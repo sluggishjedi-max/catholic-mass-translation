@@ -134,7 +134,7 @@
     const dailySourceRefreshRequests = new Map();
     const eucharistSongMapCache = new WeakMap();
     let speakerLabelFitFrame = 0;
-    const APP_VERSION = 'V31.5-20261130-1';
+    const APP_VERSION = 'V31.5-20261130-2';
     appVersionFooterHtml();
     const STORAGE_PREFIX = `ordoMass:${APP_VERSION}:`;
     const DATE_NAV_LIMIT_DAYS = 7;
@@ -21003,8 +21003,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return !cleanNodeText(content);
     }
 
-    function shouldSuppressAIFallbackForLine(line, baseId, lower, suppressPsalmGapFallback = false) {
-        if (suppressPsalmGapFallback) return true;
+    function shouldSuppressAIFallbackForLine(line, baseId, lower) {
+        if (baseId === 'psalm') return true;
         if (line?.__ordinarySource && !line.__dailyCollected && !['entrance','collect','reading1','psalm','reading2','Sequence','gospel_accl','gospel','prayer_offerings','communion','prayer_after'].includes(baseId)) return true;
         if (line?.__sourceOnlyOriginal) return true;
         if (line?.__readingAlignmentBlank?.[lower]) return true;
@@ -21017,7 +21017,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         // language. Keep that distinction in the stored data, but offer an
         // on-demand translation in the empty display column.
         if (line && line.__sourceChoiceOriginal && sourceChoiceLanguageIsEmpty(line, lower)) return false;
-        if (baseId === 'psalm' || isEucharistPrefaceLine(line, baseId)) return false;
+        if (isEucharistPrefaceLine(line, baseId)) return false;
         // Korean and English daily-Mass columns must contain authorized source
         // text only. The Korea-only Lenten acclamation remains the explicit
         // exception requested for on-demand AI translation.
@@ -21447,10 +21447,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }).join('');
     }
 
-    function appendSourceOnlyReadingRow(partContainer, leftHtml, rightHtml, extraClass = '', isStacked = false) {
+    function appendWholeTextRow(partContainer, leftHtml, rightHtml, classes, isStacked) {
         if (!cleanNodeText(leftHtml) && !cleanNodeText(rightHtml)) return;
         const row = document.createElement('div');
-        row.className = `${isStacked ? 'pair-block' : 'pc-line-row'} source-only-reading-whole${extraClass ? ` ${extraClass}` : ''}`;
+        row.className = `${isStacked ? 'pair-block' : 'pc-line-row'} ${classes}`;
         if (isStacked) {
             row.innerHTML = leftHtml + rightHtml;
             partContainer.appendChild(row);
@@ -21498,19 +21498,19 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     true,
                     false
                 );
-                appendSourceOnlyReadingRow(
+                appendWholeTextRow(
                     partContainer,
                     leftLower === sourceLower ? sourceHtml : targetHtml,
                     rightLower === sourceLower ? sourceHtml : targetHtml,
-                    'source-only-reading-body-row', isStacked
+                    'source-only-reading-whole source-only-reading-body-row', isStacked
                 );
             }
             if (sourceBodySet.has(index)) return;
-            appendSourceOnlyReadingRow(
+            appendWholeTextRow(
                 partContainer,
                 sourceOnlyReadingLanguageHtml([line], leftLower, baseId),
                 sourceOnlyReadingLanguageHtml([line], rightLower, baseId, 'translation'),
-                'source-only-reading-frame-row', isStacked
+                'source-only-reading-whole source-only-reading-frame-row', isStacked
             );
         });
         return true;
@@ -22511,12 +22511,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             .filter(line => psalmDisplayLineHasLanguageContent(line, lower))
             .map(line => {
                 const rubric = line[`rubric_${lower}`] || '';
-                const rubricHtml = rubric ? `<span class="rubric${extraClass.includes('translation') ? ' translation' : ''}">${rubric}</span>` : '';
+                const rubricHtml = rubric ? `<span class="rubric${extraClass.includes('translation') ? ' translation' : ''}" data-rubric-language="${lower}">${rubric}</span>` : '';
                 const roleClass = roleClassForLine(line, lower);
                 const classes = [extraClass, roleClass].filter(Boolean).join(' ');
                 return rubricHtml + linePairHTML(
                     line[`sp_${lower}`] || '',
-                    line[`text_${lower}`] || '',
+                    isLiturgicalPlaceholderText(line[`text_${lower}`]) ? '' : line[`text_${lower}`] || '',
                     lower,
                     classes,
                     shouldSuppressSpeaker(baseId),
@@ -22524,6 +22524,38 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 );
             })
             .join('');
+    }
+
+    function psalmPlainParagraph(value) {
+        const text = plainTextFromHtml(String(value || '').replace(/<br\s*\/?>/giu, '\n'));
+        return isLiturgicalPlaceholderText(text) ? '' : text;
+    }
+
+    function appendWholePsalmTranslation(partContainer, data, variants, leftLang, rightLang, isStacked) {
+        const left = leftLang.toLowerCase();
+        const right = rightLang.toLowerCase();
+        const lines = data.lines || [];
+        if (left === right || lines.some(line => line?.__sourceOnlyOriginal)) return false;
+
+        const hasOriginal = lower => lines.some(line => psalmPlainParagraph(line?.[`text_${lower}`]));
+        const leftOriginal = hasOriginal(left);
+        if (leftOriginal === hasOriginal(right)) return false;
+        const source = leftOriginal ? left : right;
+        const target = leftOriginal ? right : left;
+        if ((left === 'jp' || right === 'jp') && !hasDistinctPsalmSourceOption(variants, data, source, target)) return false;
+
+        const sourceText = lines.flatMap(line => [
+            psalmPlainParagraph(line?.[`rubric_${source}`]),
+            psalmPlainParagraph(line?.[`text_${source}`])
+        ]).filter(Boolean).join('\n\n');
+        const leftHtml = psalmDisplayGroupLanguageHTML(lines, leftLang, 'psalm');
+        const rightHtml = psalmDisplayGroupLanguageHTML(lines, rightLang, 'psalm', isStacked ? 'translation' : '');
+        const targetLang = leftOriginal ? rightLang : leftLang;
+        const aiHtml = linePairHTML('', makeAIButton(sourceText, '', targetLang), target,
+            isStacked && leftOriginal ? 'translation' : '', true);
+        appendWholeTextRow(partContainer, leftHtml + (leftOriginal ? '' : aiHtml),
+            rightHtml + (leftOriginal ? aiHtml : ''), 'psalm-whole-translation', isStacked);
+        return true;
     }
 
     const gospelAcclamationAlleluiaTokens = Object.freeze({
@@ -22880,12 +22912,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 return;
             }
 
-            // Missing official text in an actual source-only option may have an
-            // explicitly labelled AI translation in either language column.
+            if (baseId === 'psalm' && appendWholePsalmTranslation(partContainer, data, item.variants, leftL, rightL, isStacked)) {
+                root.appendChild(partContainer);
+                return;
+            }
+
             const sourceOnly = data.__dailySourceIndexes && dailyVariantSourceLower(data, baseId);
-            const suppressPsalmGapFallback = baseId === 'psalm' && (leftL === 'JP' || rightL === 'JP')
-                && !hasDistinctPsalmSourceOption(item.variants, data, sourceOnly,
-                    (sourceOnly === leftL.toLowerCase() ? rightL : leftL).toLowerCase());
             const sourceLines = sourceOnly && ['reading1', 'reading2', 'psalm', 'gospel'].includes(baseId)
                 ? (data.lines || []).map(line => Object.assign({}, line, {__sourceChoiceOriginal:true}))
                 : data.lines;
@@ -22943,8 +22975,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 if (!storedOrdinary && isLiturgicalPlaceholderText(rightTxt)) rightTxt = '';
                 const leftAi = line['text_' + leftKey + '_ai'] || '';
                 const rightAi = line['text_' + rightKey + '_ai'] || '';
-                const suppressLeftAiFallback = shouldSuppressAIFallbackForLine(line, baseId, leftKey, suppressPsalmGapFallback);
-                const suppressRightAiFallback = shouldSuppressAIFallbackForLine(line, baseId, rightKey, suppressPsalmGapFallback);
+                const suppressLeftAiFallback = shouldSuppressAIFallbackForLine(line, baseId, leftKey);
+                const suppressRightAiFallback = shouldSuppressAIFallbackForLine(line, baseId, rightKey);
 
                 if (!suppressLeftAiFallback && (!leftTxt || leftTxt.trim() === '') && rightTxt) {
                     const sourceText = aiFallbackSourceText(rightTxt, rightKey, baseId);
@@ -22980,8 +23012,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     block.innerHTML += linePairHTML(rightSp, rightTxt, rightKey, ['translation', rightRoleClass].filter(Boolean).join(' '), shouldSuppressSpeaker(baseId) && (!line.__ordinarySource || !rightSp));
                     if (block.innerHTML.trim()) partContainer.appendChild(block);
                 } else {
-                    const leftHtml = genLineHTML(line, leftL, baseId, suppressPsalmGapFallback);
-                    const rightHtml = genLineHTML(line, rightL, baseId, suppressPsalmGapFallback);
+                    const leftHtml = genLineHTML(line, leftL, baseId);
+                    const rightHtml = genLineHTML(line, rightL, baseId);
                     if (!leftHtml && !rightHtml) return;
                     const lineRow = document.createElement('div');
                     lineRow.className = 'pc-line-row';
@@ -23122,7 +23154,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     // PC 모드에서 한 언어 칸에 들어갈 한 줄 HTML을 만듭니다.
-    function genLineHTML(line, lang, baseId, suppressPsalmGapFallback = false) {
+    function genLineHTML(line, lang, baseId) {
         const lowerLang = lang.toLowerCase();
         const sp = line['sp_' + lowerLang] || '';
         let txt = line['text_' + lowerLang] || '';
@@ -23136,7 +23168,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         let html = line.__ordinarySource && line['cit_' + lowerLang] ? '<span class="citation">' + escapeHtml(line['cit_' + lowerLang]) + '</span>' : '';
         if (rubric) html += `<span class="rubric${line['rubricInset_' + lowerLang] ? ' rubric-inset line-' + lowerLang : ''}" data-rubric-language="${lowerLang}">${rubric}</span>`;
 
-        const suppressAiFallback = shouldSuppressAIFallbackForLine(line, baseId, lowerLang, suppressPsalmGapFallback);
+        const suppressAiFallback = shouldSuppressAIFallbackForLine(line, baseId, lowerLang);
         if ((!txt || txt.trim() === '') && otherTxt && !suppressAiFallback) {
             const aiTxt = line['text_' + lowerLang + '_ai'];
             const sourceText = aiFallbackSourceText(otherTxt, otherLang.toLowerCase(), baseId);

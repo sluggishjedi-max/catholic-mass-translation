@@ -30,7 +30,13 @@ const korean=createRuntime({country:'KR',date:'2026-11-17',source:'official'});t
 const japanese = createRuntime({country:'JP',date:'2026-11-25',source:'official'});
 try {
     const result = japanese.run(`(() => {
-        const korean = { __dailySourceIndexes:{kr:0}, cit:{cit_kr:'시편 97(96),1-3.7-9'} };
+        const korean = { __dailySourceIndexes:{kr:0}, cit:{cit_kr:'시편 97(96),1-3.7-9'}, lines:[
+            {sp_kr:'◎',text_kr:'첫 응송입니다.'},
+            {rubric_kr:'또는'},
+            {sp_kr:'◎',text_kr:'다른 응송입니다.'},
+            {sp_kr:'○',text_kr:'첫 계송입니다.<br>첫 계송의 끝입니다.'},
+            {sp_kr:'○',text_kr:'둘째 계송입니다.'}
+        ] };
         const japanese = { __dailySourceIndexes:{jp:0}, cit:{cit_jp:'詩編 97,1-3.7-9'} };
         const different = {...japanese, cit:{cit_jp:'詩編 121,1-2'}};
         return [
@@ -39,9 +45,24 @@ try {
             hasDistinctPsalmSourceOption({A:korean,B:{...different,__dailySourceIndexes:{kr:1,jp:0}}}, korean, 'kr', 'jp'),
             hasDistinctPsalmSourceOption({A:different,B:korean}, different, 'jp', 'kr'),
             hasDistinctPsalmSourceOption({A:korean}, korean, 'kr', 'jp'),
-            shouldSuppressAIFallbackForLine({text_kr:'첫 단락'}, 'psalm', 'jp', true)
+            shouldSuppressAIFallbackForLine({text_kr:'첫 단락'}, 'psalm', 'jp'),
+            shouldSuppressAIFallbackForLine({text_kr:'첫 단락'}, 'psalm', 'en'),
+            !appendWholePsalmTranslation(document.createElement('section'), korean, {A:korean,B:japanese}, 'KR', 'JP', true),
+            !appendWholePsalmTranslation(document.createElement('section'), { ...korean, lines:[
+                {...korean.lines[0],sp_jp:'会',text_jp:'同じ詩編の答唱。'}, ...korean.lines.slice(1)
+            ] }, {A:korean,B:japanese}, 'KR', 'JP', false),
+            ...[false,true].map(stacked => {
+                const section = document.createElement('section');
+                appendWholePsalmTranslation(section, korean, {A:korean,B:different}, 'JP', 'KR', stacked);
+                const buttons = section.querySelectorAll('.line-jp .btn-ai-trans');
+                const prompt = buttons[0]?.getAttribute('onclick') || '';
+                return buttons.length === 1 &&
+                    prompt.includes('첫 응송입니다.') && prompt.includes('또는') && prompt.includes('다른 응송입니다.') &&
+                    prompt.includes('첫 계송의 끝입니다.') && prompt.includes('둘째 계송입니다.') &&
+                    !prompt.includes('97(96)') && section.querySelectorAll('.line-kr .text-content').length === 4;
+            })
         ];
     })()`);
-    assert.deepEqual(Array.from(result), [false,true,true,true,false,true]);
+    assert.deepEqual(Array.from(result), [false,true,true,true,false,true,true,true,true,true,true]);
 } finally { japanese.close(); }
 console.log(JSON.stringify({realSourcePsalms:fixture.length,stanzasPerPsalm:5,responses:2,singleChoice:true,alternativeAsRubric:true,koreanAlternativePreserved:true}));

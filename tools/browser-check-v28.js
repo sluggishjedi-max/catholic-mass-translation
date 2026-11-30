@@ -897,6 +897,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       check(fontSelect.value==='18px','UI language change reset the normal font size');
       state.fontSize=originalFontSize; state.uiLang=originalUiLanguage;
       syncLocalizedChromeAndSettings();
+      const wholePsalm = typeof appendWholePsalmTranslation === 'function';
       for(const id of ['reading1','psalm']) {
         aiTranslationRecords.clear();
         const data={[id]:{cit_kr:'1코린 9,16-19',cit_zh:'聖保祿宗徒致格林多人前書 10,1-5',
@@ -908,7 +909,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
         for(const choice of ['A','B']) {
           state.options[id]=choice; render();
           const buttons=document.querySelectorAll('section[data-part-id="'+id+'"] .btn-ai-trans');
-          check(buttons.length===(id==='reading1'?1:2),id+' '+choice+' AI must cover the whole source choice (found '+buttons.length+')');
+          check(buttons.length===(id==='reading1'||wholePsalm?1:2),id+' '+choice+' AI must cover the whole source choice (found '+buttons.length+')');
         }
         if(id==='reading1') {
           state.layoutStacked=true; render();
@@ -920,7 +921,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
         try {
           translateWithGemini=async(text,lang)=>{
             check(lang==='KR' && text.includes('另一篇中文原文第一段'),'Wrong AI direction/source');
-            if(id==='reading1') check(text.includes('中文原文第二段'),'Whole source-only reading was not sent for AI translation');
+            if(id==='reading1'||wholePsalm) check(text.includes('中文原文第二段'),'Whole source choice was not sent for AI translation');
             return '확인용 AI 번역';
           };
           document.querySelector('section[data-part-id="'+id+'"] .btn-ai-trans').click();
@@ -1172,7 +1173,11 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       applyDailyReadingsToMassData({
         reading1:{cit_kr:'요엘 2,21-24.26-27',kr_lines:[parsedLine('','한가위 독서 요약','summary'),parsedLine('▥','요엘 예언서의 말씀입니다.','intro'),parsedLine('',frameBodies.reading1,'body')]},
         gospel:{cit_kr:'루카 12,15-21',kr_lines:[parsedLine('','한가위 복음 요약','summary'),parsedLine('✠','루카가 전한 거룩한 복음입니다.','intro'),parsedLine('',frameBodies.gospel,'body')]},
-        psalm:{cit_kr:'시편 67(66),2.4.5.7',kr_lines:[parsedLine('◎','하느님, 모든 민족들이 당신을 찬송하게 하소서.'),parsedLine('○','하느님은 저희에게 자비를 베푸시고 복을 내리소서.') ]}
+        psalm:{cit_kr:'시편 67(66),2.4.5.7',kr_lines:[
+          parsedLine('◎','하느님, 모든 민족들이 당신을 찬송하게 하소서.'),
+          parsedLine('○','하느님은 저희에게 자비를 베푸시고 복을 내리소서.'),
+          parsedLine('○','겨레들이 기뻐하고 환호하리이다.')
+        ]}
       });
       for(const stacked of [false,true]) {
         state.layoutStacked=stacked;render();
@@ -1187,20 +1192,36 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
             check(bodyRow&&!bodyRow.textContent.includes('요약'),'Reading summary was merged into the body row before the intro');
           }
         }
-        check(document.querySelectorAll('section[data-part-id="psalm"] .btn-ai-trans').length===2,'Chuseok KR-EN Psalm lost response/verse AI buttons');
+        check(document.querySelectorAll('section[data-part-id="psalm"] .btn-ai-trans').length===(wholePsalm?1:3),'Unexpected number of Chuseok Psalm AI buttons');
       }
       state.layoutStacked=false;render();
       const psalmTranslator=translateWithGemini;
+      let psalmRequests=0;
       try {
         translateWithGemini=async(text,lang)=>{
+          psalmRequests++;
           check(lang==='EN'&&text.includes('모든 민족'),'Psalm AI used the wrong source or language');
-          return 'Let all the peoples praise you, O God.';
+          if(wholePsalm) {
+            const paragraphs=text.split('\n\n');
+            check(paragraphs.length===3&&paragraphs[1].includes('자비를 베푸시고')&&paragraphs[2].includes('겨레들이 기뻐하고'),'Psalm AI did not receive the whole text in order');
+            check(!text.includes('67(66)'),'Psalm AI request included the citation');
+          }
+          return 'Let all the peoples praise you, O God.\n\nMay God bless us.\n\nLet the nations rejoice.';
         };
         document.querySelector('section[data-part-id="psalm"] .btn-ai-trans').click();
         await new Promise(resolve=>setTimeout(resolve,0));
         const psalmElement=document.querySelector('section[data-part-id="psalm"]');
         check(psalmElement.querySelector('.ai-badge')&&psalmElement.textContent.includes('Let all the peoples'),'Psalm AI result missing');
         check(psalmElement.textContent.includes('모든 민족들이'),'Psalm AI replaced the original');
+        if(wholePsalm) {
+          for(const stacked of [false,true]) {
+            state.layoutStacked=stacked;render();
+            const section=document.querySelector('[data-part-id="psalm"]');
+            check(section.querySelectorAll('.ai-badge').length===1&&!section.querySelector('.btn-ai-trans'),'Psalm AI replaced its single result with separate actions');
+            check(section.querySelector('.line-en .text-content').textContent.includes('Let the nations rejoice.'),'Psalm AI lost the final stanza');
+          }
+          check(psalmRequests===1,'Psalm AI was generated again after a layout change');
+        }
       } finally {translateWithGemini=psalmTranslator;aiTranslationRecords.clear();}
       // The same preface rendering path permits an AI counterpart regardless
       // of which country's language supplied the proper (including EN/KR).
