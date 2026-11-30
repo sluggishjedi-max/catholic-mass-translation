@@ -11587,6 +11587,30 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_26_martyrs",
+          "title",
+          "kr"
+        ],
+        "rows": "일본 26위 순교자 고유 감사송 — 성 바오로 미키와 동료 순교자들"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_discovery_of_christians",
+          "title",
+          "kr"
+        ],
+        "rows": "일본 신자 발견의 성모 고유 감사송"
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

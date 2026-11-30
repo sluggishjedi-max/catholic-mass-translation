@@ -12549,6 +12549,66 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_martyrs",
+          "title",
+          "kr"
+        ],
+        "rows": "베트남 순교 성인 고유 감사송"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_lunar_new_year",
+          "title",
+          "kr"
+        ],
+        "rows": "베트남 설날 고유 감사송"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_lunar_ancestors",
+          "title",
+          "kr"
+        ],
+        "rows": "베트남 설 둘째 날 고유 감사송 — 선조와 조부모와 부모를 기억함"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_lunar_work",
+          "title",
+          "kr"
+        ],
+        "rows": "베트남 설 셋째 날 고유 감사송 — 일의 성화"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_mid_autumn",
+          "title",
+          "kr"
+        ],
+        "rows": "베트남 중추절 고유 감사송 — 어린이들을 위하여"
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

@@ -658,6 +658,39 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
           localStorage.removeItem(storageKey);
         }
       }
+      if (typeof nationalPrefaceJurisdictions !== 'undefined') {
+        const savedCountries={currentLoc:state.currentLoc,selectedLocationCode:state.selectedLocationCode,
+          targetLang:state.targetLang,targetLocationCode:state.targetLocationCode};
+        try {
+          state.currentLoc=state.selectedLocationCode='KR';
+          for (const [country,lang,shown,hidden] of [
+            ['US','EN',['us_thanksgiving','kr_proper_1','common_1'],['vn_martyrs','jp_26_martyrs','jp_discovery_of_christians']],
+            ['IE','EN',['kr_proper_1','common_1'],['us_thanksgiving','vn_martyrs','jp_26_martyrs']],
+            ['VN','VN',['vn_martyrs','vn_mid_autumn','kr_proper_1'],['us_thanksgiving','jp_26_martyrs']],
+            ['JP','JP',['jp_26_martyrs','jp_discovery_of_christians','kr_proper_1'],['us_thanksgiving','vn_martyrs']]
+          ]) {
+            state.targetLang=lang;state.targetLocationCode=country;
+            const item=eucharisticPrayerEntry(getStartupOrdinaryMassData());
+            const keys=getEucharistSongKeys(item);
+            check(shown.every(key=>keys.includes(key)),country+' lost an available preface');
+            check(hidden.every(key=>!keys.includes(key)),country+' offered a preface outside its selection');
+            check(keys.every(key=>[state.currentLoc,lang].some(code=>prefaceBodyRows(getEucharistSongMap(item)[key],code).length)),
+              country+' offered a preface with no body');
+            if (country==='US') {
+              check(getEucharistSongLabels(item,'lent_1','EN').compact==='PREFACE I OF LENT','Roman Missal heading casing was lost');
+              check(getEucharistSongLabels(item,'lent_1','EN').full.includes('The spiritual meaning of Lent'),'Printed subtitle was lost');
+              for(const key of ['annunciation','baptism_of_the_lord','holy_cross','christ_the_king','passion_3',
+                'holy_spirit_1','holy_spirit_2','dedication_of_a_church','dedication_of_a_church_2']) {
+                check(keys.includes(key)&&prefaceBodyRows(item.songs[key],'KR').length===3,'Korean preface missing '+key);
+              }
+            }
+            if (country==='JP') check(getEucharistSongLabels(item,'jp_26_martyrs','KR').full.includes('일본 26위 순교자 고유 감사송'),
+              'Japanese martyrs caption used the wrong feast');
+            if (country==='VN') check(getEucharistSongLabels(item,'vn_martyrs','KR').full.includes('베트남 순교 성인 고유 감사송'),
+              'Vietnamese preface caption used the wrong label');
+          }
+        } finally { Object.assign(state,savedCountries); }
+      }
       // All six proper-text sections use one deterministic alignment engine.
       const unifiedSectionIds = ['entrance','collect','gospel_accl','prayer_offerings','communion','prayer_after'];
       for (const id of unifiedSectionIds) {

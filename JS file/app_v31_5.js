@@ -134,7 +134,7 @@
     const dailySourceRefreshRequests = new Map();
     const eucharistSongMapCache = new WeakMap();
     let speakerLabelFitFrame = 0;
-    const APP_VERSION = 'V31.5-20261130-2';
+    const APP_VERSION = 'V31.5-20261130-3';
     appVersionFooterHtml();
     const STORAGE_PREFIX = `ordoMass:${APP_VERSION}:`;
     const DATE_NAV_LIMIT_DAYS = 7;
@@ -1567,7 +1567,7 @@
 
     const prefaceSelectionBySpecialMassKey = {
         ash_wednesday: { key: 'lent_3', hint: '사순 감사송 3' },
-        palm_sunday: { key: 'passion_1', hint: '주님 수난 감사송 1' },
+        palm_sunday: { key: 'passion_3', hint: '주님 수난 감사송 1' },
         holy_thursday: { key: 'eucharist_1', hint: '성찬 감사송 1' },
         easter_vigil: { key: 'easter_1', hint: '부활 감사송 1' },
         christmas_vigil: { key: 'nativity_1', hint: '주님 성탄 감사송 1' }
@@ -1716,7 +1716,7 @@
             [/원죄 없이|Immaculate Conception|Vô Nhiễm|無原罪|Immaculata/i, 'immaculate_conception'],
             [/모든 성인|All Saints|諸聖人|Omnium Sanctorum/i, 'all_saints'],
             [/위령\s*의\s*날|All\s+Souls|Faithful\s+Departed|Các tín hữu đã qua đời|死者の日|Omnium Fidelium Defunctorum/i, 'dead_1'],
-            [/라테라노.*봉헌|Lateran.*Dedication|Cung hiến.*Latêranô|ラテラノ.*献堂|Dedicatione Basilicae Lateranensis/i, 'dedication_of_a_church'],
+            [/라테라노.*봉헌|Lateran.*Dedication|Cung hiến.*Latêranô|ラテラノ.*献堂|Dedicatione Basilicae Lateranensis/i, 'dedication_of_a_church_2'],
             [/대천사|수호천사|Archangels?|Guardian Angels?|Tổng lãnh Thiên thần|Các Thiên thần Hộ thủ|大天使|守護の天使|Michaelis.*Gabrielis.*Raphaelis|Angelorum Custodum/i, 'angels'],
             [/성모|복되신\s*동정\s*마리아|Our Lady|Blessed Virgin|Đức Mẹ|聖母|Beata Maria|Beatae Mariae/i, 'mary_1'],
             [/사도|Apostle|Tông Đồ|使徒|Apostol|evangelistae|Simonis.*Iudae/i, 'apostles_1'],
@@ -21760,13 +21760,22 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return html;
     }
 
+    const nationalPrefaceJurisdictions = Object.freeze({kr:'KR',us:'US',vn:'VN',jp:'JP',tw:'TW'});
+
     function getEucharistSongKeys(item) {
         const songs = getEucharistSongMap(item);
+        const jurisdictions = [state.selectedLocationCode, state.targetLocationCode].filter(Boolean).map(dataJurisdictionForLocation);
+        const languages = [state.currentLoc, state.targetLang].filter(Boolean);
         const lang = activePrefaceLanguage();
         const locale = { KR:'ko', VN:'vi', EN:'en', JP:'ja', LA:'la', ZH:'zh-TW', IT:'it', PT:'pt', ES:'es', DE:'de' }[lang];
         const order = ['ordinary', 'common', 'advent', 'nativity', 'lent', 'easter'];
         const collator = new Intl.Collator(locale, { numeric:true, sensitivity:'base' });
-        const rows = Object.entries(songs).map(([key, song]) => {
+        const rows = Object.entries(songs).filter(([key, song]) => {
+            const owner = song.jurisdiction || nationalPrefaceJurisdictions[key.split('_', 1)[0]];
+            if (owner && !jurisdictions.includes(owner)) return false;
+            if (/(?:_complete_prefaces|_preface_dialogue)$/u.test(key)) return false;
+            return languages.some(language => prefaceBodyRows(song, language).length);
+        }).map(([key, song]) => {
             const family = order.findIndex(prefix => key.startsWith(prefix+'_'));
             const number = Number(key.match(/^[a-z]+_(\d+)/u)?.[1] || 0);
             return { key, family:family<0 ? order.length : family, number, title:localizedChoiceLabel(song, lang) || key };
@@ -21881,17 +21890,17 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return cleanNodeText(value).toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu, '');
     }
 
-    function getEucharistSongHintKey(item) {
+    function getEucharistSongHintKey(item, keys = getEucharistSongKeys(item)) {
         const songs = getEucharistSongMap(item);
         const taiwanPrimary = activePrefaceLanguage() === 'ZH';
         const taiwanKeys = state.liturgyInfo?.taiwanPrefaceKeys ?? (taiwanPrimary ? taiwanDailyPrefaceKeys(getActiveLiturgicalSourceDate()) : []);
-        const taiwanKey = taiwanKeys.find(key => songs[key]?.content?.some(row => row.text_zh || row.rubric_zh));
+        const taiwanKey = taiwanKeys.find(key => keys.includes(key) && prefaceBodyRows(songs[key], 'ZH').length);
         if (taiwanPrimary && taiwanKey) return taiwanKey;
-        const collected=Object.entries(songs).filter(([,entry])=>entry.__dailyServer).sort((a,b)=>(a[1].__dailySourceRank||0)-(b[1].__dailySourceRank||0))[0];
+        const collected=Object.entries(songs).filter(([key,entry])=>keys.includes(key)&&entry.__dailyServer).sort((a,b)=>(a[1].__dailySourceRank||0)-(b[1].__dailySourceRank||0))[0];
         if (collected) return collected[0];
         if (taiwanKey) return taiwanKey;
         const directKey = state.liturgyInfo && state.liturgyInfo.prefaceKey;
-        if (directKey && songs[directKey]) return directKey;
+        if (keys.includes(directKey)) return directKey;
         let hint = state.liturgyInfo && state.liturgyInfo.prefaceHint;
         if (!hint) return '';
         if (hint.includes('또는')) {
@@ -21900,7 +21909,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const rawHint = hint;
         hint = normalizePrefaceMatchText(rawHint);
         if (!hint) return '';
-        const matchedTitleKey = getEucharistSongKeys(item).find(key => {
+        const matchedTitleKey = keys.find(key => {
             const entry = songs[key];
             const titles = entry && entry.title && typeof entry.title === 'object' ? Object.values(entry.title) : [entry && entry.title];
             return [key, ...titles].some(candidate => {
@@ -21924,7 +21933,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             [/聖体叙唱|MOST HOLY EUCHARIST|THÁNH THỂ|SS\.MA EUCHARISTIA/i, 'eucharist_1']
         ];
         const fallback = groupFallbacks.find(([pattern]) => pattern.test(rawHint));
-        return fallback && songs[fallback[1]] ? fallback[1] : '';
+        return fallback && keys.includes(fallback[1]) ? fallback[1] : '';
     }
 
     function koreanBlessingDateSelection(date, info = state.liturgyInfo) {
@@ -21994,9 +22003,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function getSelectedEucharistSongKey(item) {
         const keys = getEucharistSongKeys(item);
-        if (!keys.length) return state.options.eucharist_song || '';
+        if (!keys.length) return '';
         const current = state.options.eucharist_song;
-        const selected = getEucharistSongHintKey(item) || keys[0];
+        const selected = getEucharistSongHintKey(item, keys) || keys[0];
         if (current && keys.includes(current) && current !== state.autoEucharistSongKey) return current;
         state.options.eucharist_song = selected;
         state.autoEucharistSongKey = selected;
@@ -22036,7 +22045,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function prefaceSourceLanguages(lang) {
-        return [...new Set([state.currentLoc, state.targetLang, ...SUPPORTED_LANGS])].filter(code => code && code !== lang);
+        return [...new Set([state.currentLoc, state.targetLang])].filter(code => code && code !== lang);
     }
 
     const prefaceCaptionTranslations = new Map();

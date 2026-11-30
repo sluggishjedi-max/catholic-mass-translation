@@ -6484,7 +6484,7 @@
               }
             ]
           },
-          "dedication_of_a_church": {
+          "dedication_of_a_church_2": {
             "title": {
               "zh": "聖堂奉獻頌謝詞（教會為基督的淨配和聖神的宮殿）"
             },
@@ -14373,7 +14373,7 @@
       "2026-11-06": {"1NjEOBh14Y5ainNpH1gtsgUhqy0zCvC5u":["common_5"]},
       "2026-11-07": {"19zp4W7mJXApFUYIS9sIDKqBuYcE4GIjv":["common_6"]},
       "2026-11-08": {"1xlPMlvUVo1p3W9KWp685Bsg2GRYU84uC":["ordinary_1"]},
-      "2026-11-09": {"1fzHMtEK7tBvw4BnuBj60p7TW3gdsU0Ep":["dedication_of_a_church"]},
+      "2026-11-09": {"1fzHMtEK7tBvw4BnuBj60p7TW3gdsU0Ep":["dedication_of_a_church_2"]},
       "2026-11-10": {"1zoZIzviExEQmhjPi2VKLQpL-R5UlFmrr":["pastors"]},
       "2026-11-11": {"1ebEQ0vB8OHXjuYdEus68yZ756wsSB26F":["pastors"]},
       "2026-11-12": {"1Aa73wNB4F80NZFrg5264VXmKegjckMIX":["martyrs","pastors"]},

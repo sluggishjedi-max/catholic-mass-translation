@@ -23439,6 +23439,198 @@ God, for ever and ever.`
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE BAPTISM OF THE LORD"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE I OF LENT — The spiritual meaning of Lent"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE II OF LENT — Spiritual penance"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christ_the_king",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF CHRIST THE KING — Christ, King of the Universe"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_cross",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE EXALTATION OF THE HOLY CROSS — The victory of the glorious Cross"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANNUNCIATION OF THE LORD"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF ALL SAINTS"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "chrism_mass",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE CHRISM MASS — The Priesthood of Christ and the Ministry of Priests"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "angels",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANGELS — God glorified through the Angels"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF EUCHARISTIC PRAYER II"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE I"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE II"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE III"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF HOLY ORDERS"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANOINTING OF THE SICK"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF RELIGIOUS PROFESSION"
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

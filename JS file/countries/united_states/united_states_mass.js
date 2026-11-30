@@ -15708,6 +15708,482 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "passion_3"
+        ],
+        "rows": {
+          "title": {
+            "en": "PREFACE OF PALM SUNDAY — The Passion of the Lord"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God, through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:passion_3:0:text"
+              }
+            },
+            {
+              "text_en": "For, though innocent, he suffered willingly for sinners and accepted unjust condemnation to save the guilty. His Death has washed away our sins, and his Resurrection has purchased our justification.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:passion_3:1:text"
+              }
+            },
+            {
+              "text_en": "And so, with all the Angels, we praise you, as in joyful celebration we acclaim:",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:passion_3:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition (United States)",
+            "printedPage": 286
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_a_church_2"
+        ],
+        "rows": {
+          "title": {
+            "en": "PREFACE OF THE DEDICATION OF THE LATERAN BASILICA — The mystery of the Church, the Bride of Christ and the Temple of the Spirit"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:dedication_of_a_church_2:0:text"
+              }
+            },
+            {
+              "text_en": "For in your benevolence you are pleased to dwell in this house of prayer in order to perfect us as the temple of the Holy Spirit, supported by the perpetual help of your grace and resplendent with the glory of a life acceptable to you. Year by year you sanctify the Church, the Bride of Christ, foreshadowed in visible buildings, so that, rejoicing as the mother of countless children, she may be given her place in your heavenly glory.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:dedication_of_a_church_2:1:text"
+              }
+            },
+            {
+              "text_en": "And so, with all the Angels and Saints, we praise you, as without end we acclaim:",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:dedication_of_a_church_2:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition (United States)",
+            "printedPage": 990
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_1"
+        ],
+        "rows": {
+          "title": {
+            "en": "PREFACE I OF THE HOLY SPIRIT — The sending of the Spirit by the Lord upon the Church"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God, through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_1:0:text"
+              }
+            },
+            {
+              "text_en": "Ascending above all the heavens and sitting at your right hand, he poured out the promised Holy Spirit on your adopted children.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_1:1:text"
+              }
+            },
+            {
+              "text_en": "Therefore, now and for ages unending, with all the host of Angels, we sing to you with all our hearts, crying out as we acclaim:",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_1:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition (United States)",
+            "printedPage": 1340
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_2"
+        ],
+        "rows": {
+          "title": {
+            "en": "PREFACE II OF THE HOLY SPIRIT — The action of the Spirit in the Church"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_2:0:text"
+              }
+            },
+            {
+              "text_en": "For you bestow gifts suited to every season and guide the governing of your Church in wonderful ways. By the power of the Holy Spirit you come unfailingly to her aid, so that with a heart always subject to you she may never fail to seek your help in time of trouble nor cease to give you thanks in time of joy, through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_2:1:text"
+              }
+            },
+            {
+              "text_en": "And so, in company with the choirs of Angels, we praise you, and with joy we proclaim:",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "preface:holy_spirit_2:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition (United States)",
+            "printedPage": 1343
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE BAPTISM OF THE LORD"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE I OF LENT — The spiritual meaning of Lent"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE II OF LENT — Spiritual penance"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christ_the_king",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF CHRIST THE KING — Christ, King of the Universe"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_cross",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE EXALTATION OF THE HOLY CROSS — The victory of the glorious Cross"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANNUNCIATION OF THE LORD"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF ALL SAINTS"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "chrism_mass",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE CHRISM MASS — The Priesthood of Christ and the Ministry of Priests"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "angels",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANGELS — God glorified through the Angels"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF EUCHARISTIC PRAYER II"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE I"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE II"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARRIAGE III"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF HOLY ORDERS"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF THE ANOINTING OF THE SICK"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF RELIGIOUS PROFESSION"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_1",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE I — The faith of our ancestors"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_2_lunar_new_year",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE II — God of creation and salvation"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_3_chuseok",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE III — Salvation history and the praise of the Korean people"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_4_unification",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE IV — God who brings about national reconciliation and reunification"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_martyrs",
+          "title",
+          "en"
+        ],
+        "rows": "VIETNAMESE PROPER PREFACE — The Martyrs of Vietnam"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_thanksgiving",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR THANKSGIVING DAY"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_independence",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR INDEPENDENCE DAY I"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_guadalupe",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF OUR LADY OF GUADALUPE"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_26_martyrs",
+          "title",
+          "en"
+        ],
+        "rows": "JAPANESE PROPER PREFACE — The Twenty-Six Martyrs of Japan"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_discovery_of_christians",
+          "title",
+          "en"
+        ],
+        "rows": "JAPANESE PROPER PREFACE — Our Lady and the Discovery of the Hidden Christians"
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

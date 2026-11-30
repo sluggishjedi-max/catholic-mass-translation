@@ -15764,6 +15764,542 @@
           }
         ]
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_trinity"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 1 : 지극히 거룩하신 삼위일체의 신비(삼위일체 대축일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_trinity:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서는 아드님과 성령과 함께 한 하느님이시며 한 주님이시나 한 위격이 아니라 한 본체로 삼위일체 하느님이시옵니다. 주님의 계시로 저희가 믿는 주님의 영광은 아드님께도 성령께도 다름이 없나이다. 그러므로 위격으로는 각각이시요 본성으로는 한 분이시며 위엄으로는 같으심을 흠숭하오며 영원하신 참하느님을 믿어 고백하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_trinity:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 모든 천사와 대천사와 케루빔과 세라핌도 주님을 끊임없이 찬송하며 소리 맞춰 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_trinity:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260531"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 2 : 강생의 신비(3월 25일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:annunciation:0:text"
+              }
+            },
+            {
+              "text_kr": "그리스도께서 사람들을 위하여 사람들 가운데 성령의 힘에 감싸여 탄생하시리라는 천사의 알림을 동정 마리아께서는 믿음으로 받아들이시고 새로운 인류의 맏이이신 외아드님을 성령으로 잉태하시어 당신의 흠 없는 태중에 모셔 들이셨나이다. 이로써 이스라엘 후손들에게 하신 약속이 이루어지고 모든 민족들이 기다려 온 구세주가 신비롭게 세상에 드러났나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:annunciation:1:text"
+              }
+            },
+            {
+              "text_kr": "그리스도를 통하여 주님 앞에서 천사들의 군대가 영원히 기뻐하며 주님의 위엄을 흠숭하오니 저희도 환호하며 그들과 소리를 모아 주님을 찬미하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:annunciation:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260325"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 3 : 주님 세례(주님 세례 축일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:baptism_of_the_lord:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서는 요르단 강에서 새로운 세례의 신비를 드러내시고 하늘의 소리로 주님의 말씀이 사람들 가운데 계심을 믿게 하셨나이다. 또한 비둘기 모양으로 성령을 보내시어 주님의 종 그리스도에게 기쁨의 기름을 바르시고 가난한 이들에게 복음을 전하게 하셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:baptism_of_the_lord:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 하늘의 능품천사들과 함께 저희도 땅에서 주님의 위엄을 찬미하며 끝없이 외치나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:baptism_of_the_lord:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260111"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sacred_heart"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 4 : 그리스도의 무한하신 사랑(예수 성심 대축일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:sacred_heart:0:text"
+              }
+            },
+            {
+              "text_kr": "그리스도께서는 지극한 사랑으로 십자가에 높이 달리시어 저희를 위하여 몸소 자신을 제물로 바치시고 심장이 찔리시어 피와 물을 쏟으시니 거기서 교회의 성사들이 흘러나오고 모든 이가 구세주의 열린 성심께 달려가 끊임없이 구원의 샘물을 길어 올리나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:sacred_heart:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 모든 천사와 성인과 함께 저희도 주님을 찬미하며 끝없이 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:sacred_heart:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260612"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_cross"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 5 : 영광스러운 십자가의 승리(9월 14일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_cross:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서는 우리 주 그리스도를 통하여 십자 나무에서 인류 구원을 이룩하시어 죽음이 시작된 거기에서 생명이 솟아나고 나무에서 패배한 인간을 나무에서 승리하게 하셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_cross:1:text"
+              }
+            },
+            {
+              "text_kr": "그리스도를 통하여 천사들이 주님의 위엄을 찬미하고 주품천사들이 흠숭하며 권품천사들이 두려워하고 하늘 위 하늘의 능품천사들과 복된 세라핌이 다 함께 예배하며 환호하오니 저희도 그들과 소리를 모아 삼가 주님을 찬양하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_cross:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260914"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "presentation_of_the_lord"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 7 : 주님 봉헌의 신비(2월 2일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:presentation_of_the_lord:0:text"
+              }
+            },
+            {
+              "text_kr": "영원하신 성자께서는 오늘 성전에서 봉헌되시어 성령을 통하여 이스라엘의 영광과 다른 민족들의 빛으로 밝혀지셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:presentation_of_the_lord:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 저희도 하느님께서 보내신 구세주를 기쁘게 맞이하며 천사들과 성인들과 함께 주님을 찬미하며 끝없이 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:presentation_of_the_lord:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260202"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christ_the_king"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 8 : 온 누리의 임금이신 그리스도"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:christ_the_king:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서 외아드님 우리 주 예수 그리스도께 기쁨의 기름을 바르시어 영원한 사제와 온 누리의 임금으로 세우셨으며 그리스도께서는 몸소 십자가 제대 위에서 티 없는 평화의 제물로 당신을 봉헌하시어 인류 구원을 이룩하시고 만물을 당신 친히 다스리시어 그 영원하고 보편된 나라를 지극히 높으신 아버지께 바치셨나이다. 그 나라는 진리와 생명의 나라요 거룩함과 은총의 나라이며 정의와 사랑과 평화의 나라이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:christ_the_king:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 천사와 대천사와 좌품 주품 천사와 하늘의 모든 군대와 함께 저희도 주님의 영광을 찬미하며 끝없이 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:christ_the_king:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20261122"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "transfiguration"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 9 : 변모의 신비"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:transfiguration:0:text"
+              }
+            },
+            {
+              "text_kr": "그리스도께서는 뽑힌 증인들 앞에서 당신의 영광을 드러내시고 당신의 모습이 온통 찬란히 빛나게 하시어 제자들 마음속에서 십자가의 걸림돌을 없애 주셨으며 머리이신 당신에게서 신비롭게 빛난 그 영광이 당신 몸인 온 교회 안에도 가득 차리라는 것을 확실히 보여 주셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:transfiguration:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 하늘의 능품천사들과 함께 저희도 땅에서 주님의 위엄을 찬미하며 끝없이 외치나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:transfiguration:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260806"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_a_church_2"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 10-2 : 그리스도의 배필이며 성령의 성전인 교회의 신비(성당 봉헌)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church_2:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서는 기도하는 집에 자비로이 머무르시며 끊임없이 은총을 내려 주시어 저희가 성령의 성전이 되고 거룩한 생활로 주님 영광의 빛을 드러내게 하시나이다. 또한 눈에 보이는 이 집으로 교회를 드러내시고 그리스도의 배필인 교회가 나날이 거룩해져 무수한 자녀들과 함께 기뻐하며 하늘 영광에 참여하게 하시나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church_2:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 모든 천사와 성인과 함께 저희도 주님을 찬미하며 끝없이 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church_2:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20261109"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "passion_3"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님 수난 감사송 3 : 주님의 수난(성지 주일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:passion_3:0:text"
+              }
+            },
+            {
+              "text_kr": "죄 없으신 그리스도께서는 저희 죄인을 위하여 수난하시고 부당하게 단죄를 받으셨으며 십자가의 죽음으로 죄를 씻으시고 부활하시어 저희를 구원하셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:passion_3:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 저희도 모든 천사와 함께 주님을 찬미하며 기쁨에 넘쳐 큰 소리로 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:passion_3:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "url": "https://missa.cbck.or.kr/DailyMissa/20260329"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_a_church"
+        ],
+        "rows": {
+          "title": {
+            "kr": "주님의 축일과 신비 감사송 10-1 : 하느님의 성전인 교회의 신비(성당 봉헌 기념일)"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church:0:text"
+              }
+            },
+            {
+              "text_kr": "주님께서는 저희에게 눈에 보이는 이 집을 짓게 하시어 주님께 나아가도록 끊임없이 도와주시며 주님과 저희의 신비로운 결합을 이곳에서 오묘히 드러내시고 굳게 하시나이다. 또한 여기에서 저희를 주님의 살아 있는 성전이 되게 하시어 온 세상에 널리 퍼져 있는 교회를 그리스도의 몸으로 자라게 하시고 마침내 천상 도읍 예루살렘에서 평화의 나라로 완성하시나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 저희는 주님의 영광스러운 성전에서 모든 복된 무리와 함께 주님을 기리고 찬미하며 주님께 영광을 드리나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:dedication_of_a_church:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "printedPages": "977–980",
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_1"
+        ],
+        "rows": {
+          "title": {
+            "kr": "성령 감사송 1 : 주님께서 교회에 보내신 성령"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 우리 주 그리스도를 통하여 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_1:0:text"
+              }
+            },
+            {
+              "text_kr": "그리스도께서는 하늘에 오르시어 성부 오른편에 앉으시고 약속하신 성령을 주님의 자녀들에게 보내셨나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_1:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 이제와 영원히 모든 천사와 함께 저희도 주님의 영광을 찬미하며 끝없이 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_1:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "printedPages": "1266–1267",
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_2"
+        ],
+        "rows": {
+          "title": {
+            "kr": "성령 감사송 2 : 교회 안에서 성령의 활동"
+          },
+          "content": [
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_2:0:text"
+              }
+            },
+            {
+              "text_kr": "아버지께서는 언제나 제때에 알맞은 은혜를 내려 주시고 오묘한 방법으로 주님의 교회를 다스리시며 성령의 힘으로 교회를 끊임없이 도와주시어 저희가 언제나 순종하는 마음으로 우리 주 그리스도를 통하여 어려울 때에 간청하고 기쁠 때에 감사하게 하시나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_2:1:text"
+              }
+            },
+            {
+              "text_kr": "그러므로 저희도 천사들의 무리와 함께 주님을 찬미하며 기쁨에 넘쳐 큰 소리로 노래하나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "preface:holy_spirit_2:2:text"
+              }
+            }
+          ],
+          "source": {
+            "title": "한국천주교주교회의 로마 미사 경본",
+            "printedPages": "1268",
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END
