@@ -13949,6 +13949,567 @@
           "zh": "基督的司祭職與教會的聖職"
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "forms",
+          "3"
+        ],
+        "rows": [
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "2:text"
+            },
+            "sp_zh": "主祭",
+            "text_zh": "上主，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753660643-1:text"
+            },
+            "text_zh": "祢實在是神聖的，祢所創造的萬物、理當讚美祢:"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753687443-3:text"
+            },
+            "text_zh": "因為祢藉著祢的聖子、"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753718337-6:text"
+            },
+            "text_zh": "我們的主耶穌基督，以聖神的德能，養育聖化萬物，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753717923-5:text"
+            },
+            "text_zh": "又不斷為祢召集子民，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753781289-7:text"
+            },
+            "text_zh": "好能時時處處，向祢呈上純潔的祭獻。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "4:text"
+            },
+            "sp_zh": "主祭",
+            "text_zh": "上主，所以我們懇求祢，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753794579-8:text"
+            },
+            "text_zh": "藉著聖神，聖化我們獻給祢的這些禮品，"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "5:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "使成為祢的聖子、我們的主耶穌基督的聖體 ✠ 聖血，"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "6:text:segment:1"
+            },
+            "text_zh": "我們遵照祂的命令，舉行這項奧蹟。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "8:text:segment:0"
+            },
+            "sp_zh": "",
+            "text_zh": "祂在被出賣的那個晚上， "
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "8:text:segment:1"
+            },
+            "text_zh": " 拿起麵餅，感謝讚頌祢，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753863000-9:text"
+            },
+            "text_zh": "把麵餅分開，交給祂的門徒說:"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753866015-10:text"
+            },
+            "text_zh": "<b>你們大家拿去吃:</b>"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753897578-11:text"
+            },
+            "text_zh": "<b>這就是我的身體，</b>"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753904727-12:text"
+            },
+            "text_zh": "<b>將為你們而犧牲。</b>"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "9:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "雙手舉起聖體，再放回聖盤內，請安"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "11:text:segment:0"
+            },
+            "sp_zh": "主祭",
+            "text_zh": "晚餐後，祂同樣拿起杯來， "
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "11:text:segment:1"
+            },
+            "text_zh": "感謝讚頌祢，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753976895-13:text"
+            },
+            "text_zh": "交給祂的門徒說:"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795753985436-14:text"
+            },
+            "text_zh": "<b>你們大家拿去喝:</b>"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754003387-17:text"
+            },
+            "text_zh": "<b>這一杯就是我的血，新而永久的盟約之血，</b>"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754003114-16:text"
+            },
+            "text_zh": "<b>將為你們和眾人傾流，</b>"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754014185-18:text"
+            },
+            "text_zh": "<b>以赦免罪惡。</b>"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "12:text"
+            },
+            "text_zh": "<b>你們要這樣做、來紀念我。</b>"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "13:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "雙手舉起聖爵，置於聖體布上，請安"
+          },
+          {
+            "dividerBefore": "before-memorial-acclamation",
+            "__massEditorPairKeys": {
+              "text_zh": "15:text"
+            },
+            "sp_zh": "主祭",
+            "text_zh": "信德的奧蹟:"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "17:text"
+            },
+            "sp_zh": "信友",
+            "text_zh": "基督，我們傳報祢的聖死，我們歌頌祢的復活，我們期待祢光榮地來臨。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "18:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "或:"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "19:text"
+            },
+            "sp_zh": "",
+            "text_zh": "基督，我們每次吃這餅，飲這杯，就是傳報祢的聖死，期待祢光榮的來臨。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "20:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "或:"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "21:text"
+            },
+            "sp_zh": "",
+            "text_zh": "救世的恩主，祢藉著苦難及復活，恢復了我們的自由，求祢拯救我們。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "23:text"
+            },
+            "sp_zh": "主祭",
+            "text_zh": "上主，因此我們紀念祢的聖子為拯救世人所受的苦難，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754128179-19:text"
+            },
+            "text_zh": "和祂光榮的復活、升天，並期待祂再度來臨，"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "24:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "以感恩的心情，獻上這具有生命的聖祭。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "26:text"
+            },
+            "text_zh": "請垂顧祢教會的奉獻，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754175535-20:text"
+            },
+            "text_zh": "並接受這贖罪的犧牲，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754182923-21:text"
+            },
+            "text_zh": ""
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754195799-22:text"
+            },
+            "text_zh": "求祢使我們藉祢聖子的聖體聖血得到滋養，並充滿祂的聖神，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754210879-23:text"
+            },
+            "text_zh": "在基督內成為一心一體。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "27:text"
+            },
+            "text_zh": "願聖神使我們成為祢永恆的祭品，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754227061-24:text"
+            },
+            "text_zh": "得與祢簡選的人，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754234022-25:text"
+            },
+            "text_zh": "首先與天主之母童貞榮福瑪利亞、"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754240474-26:text"
+            },
+            "text_zh": "祢的聖宗徒及光榮的殉道者"
+          },
+          {
+            "__massEditorPairKeys": {
+              "rubric_zh": "28:rubric"
+            },
+            "rubricInset_zh": true,
+            "rubric_zh": "本日的聖人或主保"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "29:rubric"
+            },
+            "text_zh": "〔和聖......〕，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754280928-27:text"
+            },
+            "text_zh": "以及全體聖人，共同繼承天國的產業;"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "30:text"
+            },
+            "text_zh": "我們靠他們的轉求，不斷的獲得助祐。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "31:text"
+            },
+            "text_zh": "上主，但願這與祢修好之祭，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754326445-28:text"
+            },
+            "text_zh": "有助於整個世界的和平與得救，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754338137-29:text"
+            },
+            "text_zh": "並使旅途中的教會:"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754343769-30:text"
+            },
+            "text_zh": "我們的教宗 [某某]、"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754405818-31:text"
+            },
+            "text_zh": "我們的主教[某某]、所有主教、"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754414367-32:text"
+            },
+            "text_zh": "聖職人員，以及祢所救贖的全體子民，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754421564-33:text"
+            },
+            "text_zh": "在信德和愛德中堅定不移。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "32:text"
+            },
+            "text_zh": "祢既願這大家庭侍立在祢台前，求祢也俯允全家的願望。"
+          },
+          {
+            "__massEditorPairKeys": {
+              "text_zh": "33:text"
+            },
+            "text_zh": "仁慈的聖父，"
+          },
+          {
+            "sp_zh": "",
+            "__massEditorPairKeys": {
+              "text_zh": "editor-1795754434263-34:text"
+            },
+            "text_zh": "求祢使散居各處的子女，和祢團聚。"
+          },
+          {
+            "type": "optionBlock",
+            "optionKey": "eucharist3_intercession",
+            "defaultOption": "ordinary",
+            "label": {
+              "zh": "感恩經第三式轉求"
+            },
+            "options": {
+              "ordinary": {
+                "label": {
+                  "zh": "一般彌撒"
+                },
+                "lines": [
+                  {
+                    "text_zh": "求祢垂憐我們的祖先、已亡的親友，"
+                  },
+                  {
+                    "text_zh": "和所有在祢寵愛中去世的人，"
+                  },
+                  {
+                    "text_zh": "恩准他們進入天國。"
+                  },
+                  {
+                    "text_zh": "我們也希望將來在天國永遠同他們共享祢的光榮。"
+                  },
+                  {
+                    "rubric_zh": "（合掌）",
+                    "rubricInset_zh": true
+                  },
+                  {
+                    "text_zh": "以上所求，"
+                  },
+                  {
+                    "text_zh": "是靠我們的主基督，"
+                  },
+                  {
+                    "text_zh": "因為祢藉著祂賜給世界一切美善。"
+                  }
+                ]
+              },
+              "funeral": {
+                "label": {
+                  "zh": "追思彌撒"
+                },
+                "splitByLanguage": true,
+                "lines": [
+                  {
+                    "rubric_zh": "追思彌撒可以念以下經文。",
+                    "__massEditorPairKeys": {
+                      "rubric_zh": "editor-1795754743757-35:rubric"
+                    }
+                  },
+                  {
+                    "text_zh": "求祢垂念祢的僕人 [某某]，祢(今天)從人世將他(她)召回。",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756416852-47:text"
+                    }
+                  },
+                  {
+                    "text_zh": "他(她)既因聖洗和祢的聖子一樣地死亡，",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756416636-46:text"
+                    }
+                  },
+                  {
+                    "text_zh": "求祢也使他(她)和祢的聖子一樣的復活;",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756416476-45:text"
+                    }
+                  },
+                  {
+                    "text_zh": "將來基督使肉身復活的時候，",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756476386-51:text"
+                    }
+                  },
+                  {
+                    "text_zh": "我們卑微的肉軀，也能相似祂光榮的身體。",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756476214-50:text"
+                    }
+                  },
+                  {
+                    "text_zh": "求祢也垂憐我們的祖先、已亡親友，和所有在祢寵愛中去世的人，恩准他們進入天國。",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756476049-49:text"
+                    }
+                  },
+                  {
+                    "text_zh": "我們也希望將來在天國，",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756475499-48:text"
+                    }
+                  },
+                  {
+                    "text_zh": "永遠同他們共享祢的光榮:",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756416300-44:text"
+                    }
+                  },
+                  {
+                    "text_zh": "那時祢將擦乾我們的眼淚，",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756530300-54:text"
+                    }
+                  },
+                  {
+                    "text_zh": "因為我們要親眼看見祢，",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756530063-53:text"
+                    }
+                  },
+                  {
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795754783483-37:text"
+                    },
+                    "text_zh": "我們的天主，"
+                  },
+                  {
+                    "text_zh": "永遠相似祢，不停地讚美祢。",
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795756518606-52:text"
+                    }
+                  },
+                  {
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795754804635-40:text"
+                    },
+                    "text_zh": "以上所求，是靠我們的主基督，"
+                  },
+                  {
+                    "sp_zh": "",
+                    "__massEditorPairKeys": {
+                      "text_zh": "editor-1795754812901-41:text"
+                    },
+                    "text_zh": "因為祢藉著祂賜給世界一切美善。"
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

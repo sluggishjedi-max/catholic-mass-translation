@@ -21651,23 +21651,21 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return (names[lower] && (names[lower][lowerLang] || names[lower].en)) || lower;
     }
 
-    function eucharistInlineSplitLabel(baseLabel, sourceLower) {
-        const sourceNames = {
-            kr: '한국어 원문',
-            vn: 'Nguyên bản tiếng Việt',
-            en: 'English source',
-            jp: '日本語原文',
-            la: 'Textus Latinus',
-            zh: '繁體中文原文',
-            it: 'Testo italiano'
-        };
-        return {
-            kr: `${baseLabel.kr || '죽은 이를 위한 미사'} - ${eucharistInlineLanguageName(sourceLower, 'KR')} 원문`,
-            vn: `${baseLabel.vn || 'Thánh lễ cầu cho người qua đời'} - ${eucharistInlineLanguageName(sourceLower, 'VN')}`,
-            en: `${baseLabel.en || 'Mass for the Dead'} - ${eucharistInlineLanguageName(sourceLower, 'EN')} source`,
-            jp: `${baseLabel.jp || '死者のためのミサ'} - ${eucharistInlineLanguageName(sourceLower, 'JP')}原文`,
-            la: `${baseLabel.la || 'Missa pro defunctis'} - ${sourceNames[sourceLower] || sourceLower}`
-        };
+    const eucharist3IntercessionLabels = Object.freeze({
+        KR: ['제3양식 전구', '일반 미사', '죽은 이를 위한 미사'],
+        VN: ['Lời chuyển cầu Kinh Nguyện Thánh Thể III', 'Thánh lễ thông thường', 'Thánh lễ cầu cho người qua đời'],
+        EN: ['Eucharistic Prayer III intercession', 'Ordinary Mass', 'Mass for the Dead'],
+        JP: ['第三奉献文の共同祈願', '通常のミサ', '死者のためのミサ'],
+        LA: ['Intercessio Precis Eucharisticae III', 'Missa ordinaria', 'Missa pro defunctis'],
+        ZH: ['感恩經第三式轉求', '一般彌撒', '追思彌撒'],
+        IT: ['Intercessione della Preghiera eucaristica III', 'Messa ordinaria', 'Messa per i defunti'],
+        PT: ['Intercessão da Oração Eucarística III', 'Missa ordinária', 'Missa pelos defuntos'],
+        ES: ['Intercesión de la Plegaria eucarística III', 'Misa ordinaria', 'Misa por los difuntos'],
+        DE: ['Fürbitten im Dritten Hochgebet', 'Gewöhnliche Messe', 'Messe für Verstorbene']
+    });
+
+    function eucharist3IntercessionLabel(label, lang, index) {
+        return label?.[lang.toLowerCase()] || label?.[lang] || eucharist3IntercessionLabels[lang]?.[index];
     }
 
     function cloneEucharistInlineLinesForLanguage(lines, sourceLower) {
@@ -21690,11 +21688,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 options[optionKey] = option;
                 return;
             }
-            const keys = displayContext.activeKeys.length ? displayContext.activeKeys : ['kr', 'vn'];
+            const keys = displayContext.activeKeys.filter(lower => option.lines?.some(line => line['text_' + lower]?.trim()));
             keys.forEach(sourceLower => {
                 const splitKey = `${optionKey}_${sourceLower}`;
                 options[splitKey] = Object.assign({}, option, {
-                    label: eucharistInlineSplitLabel(option.label || {}, sourceLower),
                     lines: cloneEucharistInlineLinesForLanguage(option.lines || [], sourceLower),
                     sourceOptionKey: optionKey,
                     sourceLanguage: sourceLower
@@ -21742,7 +21739,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const options = eucharistInlineDisplayOptions(block, context);
         const option = options ? options[optionKey] : null;
         const label = option && option.label;
-        return getLocalizedObjectValue(label, langCode) || optionKey;
+        const source = option?.sourceLanguage;
+        const baseKey = option?.sourceOptionKey || optionKey;
+        const labelIndex = ['ordinary', 'funeral'].indexOf(baseKey) + 1;
+        const text = (block.optionKey === 'eucharist3_intercession' && labelIndex
+            ? eucharist3IntercessionLabel(label, langCode, labelIndex) : '')
+            || getLocalizedObjectValue(label, langCode) || optionKey;
+        return source ? text + ' (' + localizedLanguageNameForUi(source.toUpperCase(), langCode) + ')' : text;
     }
 
     function genEucharistInlineOptionControl(line, langCode, context = {}) {
@@ -21751,7 +21754,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const keys = options ? Object.keys(options) : [];
         if (!block || !keys.length || !block.optionKey) return '';
         const selectedKey = activeEucharistInlineOptionKey(block, context);
-        const blockLabel = getLocalizedObjectValue(block.label, langCode) || 'Eucharistic Prayer III intercession';
+        const blockLabel = (block.optionKey === 'eucharist3_intercession'
+            ? eucharist3IntercessionLabel(block.label, langCode, 0) : '')
+            || getLocalizedObjectValue(block.label, langCode) || 'Eucharistic Prayer III intercession';
         let html = `<div class="inline-option-control-row"><select class="select-inline" aria-label="${escapeAttr(blockLabel)}" onchange="optChange('${escapeAttr(block.optionKey)}', this.value)">`;
         keys.forEach(optionKey => {
             const selected = selectedKey === optionKey ? 'selected' : '';
@@ -22075,13 +22080,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const native = prefaceNativeCaption(entry, lang);
         const sources = prefaceSourceLanguages(lang);
         const labels = prefaceLabels[lang] || prefaceLabels.EN;
+        const hasOwnBody = prefaceBodyRows(entry, lang).length > 0;
         const [, family, number] = key.match(/^(ordinary|common)_(\d+)$/u) || [];
         const categoryTitle = number ? labels[family === 'ordinary' ? 1 : 2] + ' ' + number : '';
         const parts = [native.title || categoryTitle, native.subtitle].map((text, index) => {
-            if (text || native.title) return {text};
+            if (text || (index === 1 && native.title && hasOwnBody)) return {text};
             const field = index ? 'subtitle' : 'title';
             for (const sourceLang of sources) {
-                if (field === 'subtitle' && lang === 'ZH' && sourceLang === 'KR') continue;
                 const original = prefaceNativeCaption(entry, sourceLang)[field];
                 if (!original) continue;
                 const id = aiTranslationKey(original, lang);
@@ -22089,7 +22094,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             }
             return {text:''};
         });
-        return {parts, labels, missingBody: !prefaceBodyRows(entry, lang).length &&
+        return {parts, labels, missingBody: !hasOwnBody &&
             sources.some(code => prefaceBodyRows(entry, code).length)};
     }
 
@@ -22617,19 +22622,17 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }).join('\n\n');
     }
 
-    function appendWholePsalmTranslation(partContainer, data, variants, leftLang, rightLang, isStacked) {
+    function appendWholePsalmTranslation(partContainer, data, leftLang, rightLang, isStacked) {
         const left = leftLang.toLowerCase();
         const right = rightLang.toLowerCase();
         const lines = data.lines || [];
-        if (left === right || lines.some(line => line?.__sourceOnlyOriginal)) return false;
+        if (left === right) return false;
 
         const hasOriginal = lower => lines.some(line => psalmPlainParagraph(line?.[`text_${lower}`]));
         const leftOriginal = hasOriginal(left);
         if (leftOriginal === hasOriginal(right)) return false;
         const source = leftOriginal ? left : right;
         const target = leftOriginal ? right : left;
-        if ((left === 'jp' || right === 'jp') && !hasDistinctPsalmSourceOption(variants, data, source, target)) return false;
-
         const paragraphs = psalmTranslationParagraphs(lines, source);
         const sourceText = JSON.stringify(paragraphs);
         const leftHtml = psalmDisplayGroupLanguageHTML(lines, leftLang, 'psalm');
@@ -22996,7 +22999,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 return;
             }
 
-            if (baseId === 'psalm' && appendWholePsalmTranslation(partContainer, data, item.variants, leftL, rightL, isStacked)) {
+            if (baseId === 'psalm' && appendWholePsalmTranslation(partContainer, data, leftL, rightL, isStacked)) {
                 root.appendChild(partContainer);
                 return;
             }
@@ -23045,8 +23048,14 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     return;
                 }
                 if (line && line.type === 'inlineOptionControl') {
-                    const controlHtml = genEucharistInlineOptionControl(line, leftL, { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() });
-                    if (controlHtml) partContainer.insertAdjacentHTML('beforeend', controlHtml);
+                    const context = { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() };
+                    const original = genEucharistInlineOptionControl(line, leftL, context);
+                    if (line.optionKey === 'eucharist3_intercession' && leftL !== rightL) {
+                        const translated = genEucharistInlineOptionControl(line, rightL, context);
+                        appendWholeTextRow(partContainer, original, translated, 'eucharist-3-intercession-controls', isStacked);
+                    } else if (original) {
+                        partContainer.insertAdjacentHTML('beforeend', original);
+                    }
                     return;
                 }
                 const leftKey = leftL.toLowerCase();

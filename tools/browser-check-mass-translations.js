@@ -48,7 +48,8 @@ async function checkPage(browser, base, width) {
             }
             const captions = {
                 'Preface II of Holy Martyrs':'순교자 감사송 2',
-                'The victory of the Martyrs':'순교자들의 승리'
+                'The victory of the Martyrs':'순교자들의 승리',
+                'The work of God in the Saints':'성인들 안에서 이루어진 하느님의 일'
             };
             result = JSON.stringify(Object.fromEntries(Object.entries(items).map(([id, item]) => [id, captions[item.text] || item.text])));
         } else if (prompt.includes('entire Catholic responsorial psalm')) {
@@ -87,6 +88,11 @@ async function checkPage(browser, base, width) {
                     title:{en:'Preface II of Holy Martyrs'},
                     subtitle:{en:'The victory of the Martyrs'},
                     content:[{text_en:'For the victory of the Martyrs.'}]
+                },
+                saints_2: {
+                    title:{kr:'성인 감사송 2',en:'Preface II of Saints'},
+                    subtitle:{en:'The work of God in the Saints'},
+                    content:[{text_en:'For your work in the Saints.'}]
                 }
             };
             const blessing = massData.find(entry => getBaseId(entry.id) === 'blessing');
@@ -123,6 +129,8 @@ async function checkPage(browser, base, width) {
         const untranslatedChoice = 'select[data-preface-lang="KR"] option[value="martyrs_2"]';
         await page.waitForFunction(selector => document.querySelector(selector)?.textContent ===
             '순교자 감사송 2 : 순교자들의 승리 (한국어 본문 없음)', untranslatedChoice);
+        await page.waitForFunction(() => document.querySelector('select[data-preface-lang="KR"] option[value="saints_2"]')?.textContent ===
+            '성인 감사송 2 : 성인들 안에서 이루어진 하느님의 일 (한국어 본문 없음)');
         assert.notEqual(await page.locator('select[data-preface-lang="KR"]').inputValue(), 'martyrs_2');
 
         const separators = await page.evaluate(() => Object.fromEntries(SUPPORTED_LANGS.map(lang => {
@@ -165,6 +173,18 @@ async function checkPage(browser, base, width) {
             IT:'V. Localized stanza. - R.',PT:'V. Localized stanza. - R.',ES:'V. Localized stanza. - R.',
             DE:'V. Localized stanza. - Kv'
         });
+        const missingPsalmLanguages = await page.evaluate(() => SUPPORTED_LANGS.filter(lang => {
+            const target = lang;
+            const source = lang === 'KR' ? 'EN' : 'KR';
+            const lower = source.toLowerCase();
+            const host = document.createElement('section');
+            const display = appendWholePsalmTranslation(host, {lines:[
+                {['sp_'+lower]:psalmResponseSpeakers[source],['text_'+lower]:'Antiphon'},
+                {['sp_'+lower]:psalmVersicleSpeakers[source],['text_'+lower]:'Stanza'}
+            ]}, source, target, innerWidth < 700);
+            return !display || !host.querySelector('.line-' + target.toLowerCase() + ' .btn-ai-trans');
+        }));
+        assert.deepEqual(missingPsalmLanguages, [], 'Languages without the structured Psalm translation control');
 
         const blessing = page.locator('[data-part-id="blessing"]');
         const category = blessing.locator('select[data-blessing-category]').first();
@@ -197,6 +217,31 @@ async function checkPage(browser, base, width) {
             if (expected !== 'A') assert.equal(await detail.inputValue(), expected, value);
             else assert.equal(await detail.count(), 0);
         }
+
+        await page.evaluate(() => {
+            state.currentLoc = state.selectedLocationCode = 'KR';
+            state.targetLang = 'ZH';
+            state.targetLocationCode = 'TW';
+            state.layoutStacked = innerWidth < 700;
+            state.options = {eucharist:'3', eucharist3_intercession:'ordinary'};
+            resetMassDataFrom(getStartupOrdinaryMassData());
+            render();
+        });
+        const originalChoice = page.getByRole('combobox', {name:'제3양식 전구',exact:true});
+        const translatedChoice = page.getByRole('combobox', {name:'感恩經第三式轉求',exact:true});
+        assert.equal(await originalChoice.inputValue(), 'ordinary');
+        assert.equal(await translatedChoice.inputValue(), 'ordinary');
+        assert.match((await originalChoice.locator('option').allTextContents()).join(' '), /일반 미사.*죽은 이를 위한 미사/u);
+        assert.match((await translatedChoice.locator('option').allTextContents()).join(' '), /一般彌撒.*追思彌撒/u);
+        const ep3 = page.locator('[data-part-id="eucharist"]');
+        assert.match(await ep3.innerText(), /求祢垂憐我們的祖先、已亡的親友/u);
+        assert.doesNotMatch(await ep3.innerText(), /那時祢將擦乾我們的眼淚/u);
+        const taiwanFuneral = width < 700 ? 'funeral' : 'funeral_zh';
+        await translatedChoice.selectOption(taiwanFuneral);
+        assert.equal(await originalChoice.inputValue(), taiwanFuneral);
+        assert.match(await ep3.innerText(), /追思彌撒可以念以下經文。/u);
+        assert.match(await ep3.innerText(), /那時祢將擦乾我們的眼淚/u);
+        assert.doesNotMatch(await ep3.innerText(), /求祢垂憐我們的祖先、已亡的親友/u);
         assert.deepEqual(errors, []);
         console.log(JSON.stringify({width, version:preliminary.version, automaticCaptionTranslation:true, separators:10, prayers:general.length, seasonalDefaults:dates.length, taiwan:'Release'}));
     } finally {

@@ -47,13 +47,13 @@ try {
             hasDistinctPsalmSourceOption({A:korean}, korean, 'kr', 'jp'),
             shouldSuppressAIFallbackForLine({text_kr:'첫 단락'}, 'psalm', 'jp'),
             shouldSuppressAIFallbackForLine({text_kr:'첫 단락'}, 'psalm', 'en'),
-            !appendWholePsalmTranslation(document.createElement('section'), korean, {A:korean,B:japanese}, 'KR', 'JP', true),
+            appendWholePsalmTranslation(document.createElement('section'), korean, 'KR', 'JP', true),
             !appendWholePsalmTranslation(document.createElement('section'), { ...korean, lines:[
                 {...korean.lines[0],sp_jp:'会',text_jp:'同じ詩編の答唱。'}, ...korean.lines.slice(1)
-            ] }, {A:korean,B:japanese}, 'KR', 'JP', false),
+            ] }, 'KR', 'JP', false),
             ...[false,true].map(stacked => {
                 const section = document.createElement('section');
-                appendWholePsalmTranslation(section, korean, {A:korean,B:different}, 'JP', 'KR', stacked);
+                appendWholePsalmTranslation(section, korean, 'JP', 'KR', stacked);
                 const buttons = section.querySelectorAll('.line-jp .btn-ai-trans');
                 const prompt = buttons[0]?.getAttribute('onclick') || '';
                 return buttons.length === 1 &&
