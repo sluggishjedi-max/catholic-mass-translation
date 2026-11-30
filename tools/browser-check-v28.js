@@ -32,7 +32,7 @@ const firebaseMetadataRegistry = Object.fromEntries(metadataTool.countryMetadata
     });
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, channel: process.env.ORDO_CHROME_CHANNEL || undefined });
   try {
     const page = await browser.newPage();
     await page.addInitScript(({ mass, metadata }) => {
@@ -610,7 +610,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       check(taiwanPrayerSelect && taiwanPrayerSelect.options.length === 4, 'Taiwan Eucharistic Prayer I-IV selector missing');
       check(taiwanPrefaceSelect && taiwanPrefaceSelect.options.length >= 80, 'Taiwan preface selector missing');
       check(taiwanEucharistSection.textContent.includes('파스카의 신비로'), 'Selected Taiwan preface was not rendered');
-      if (APP_VERSION.match(/^V31\.[45]-/)) {
+      if (APP_VERSION.match(/^V31\.[456]-/)) {
         const koreanEucharist = eucharisticPrayerEntry(kr);
         const nativeTitles = {KR:'공통 감사송 5',ZH:'通用頌謝詞（五）'};
         const nativeLabels = {
@@ -931,6 +931,8 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       state.fontSize=originalFontSize; state.uiLang=originalUiLanguage;
       syncLocalizedChromeAndSettings();
       const wholePsalm = typeof appendWholePsalmTranslation === 'function';
+      const structuredPsalm = typeof translatePsalmWithGemini === 'function';
+      const psalmSourceText = source => JSON.parse(source).map(paragraph => paragraph.text).join('\n\n');
       for(const id of ['reading1','psalm']) {
         aiTranslationRecords.clear();
         const data={[id]:{cit_kr:'1코린 9,16-19',cit_zh:'聖保祿宗徒致格林多人前書 10,1-5',
@@ -951,18 +953,25 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
           state.layoutStacked=false; render();
         }
         const originalTranslator=translateWithGemini;
+        const originalPsalmTranslator=structuredPsalm ? translatePsalmWithGemini : null;
         try {
-          translateWithGemini=async(text,lang)=>{
+          const translator=async(text,lang)=>{
             check(lang==='KR' && text.includes('另一篇中文原文第一段'),'Wrong AI direction/source');
             if(id==='reading1'||wholePsalm) check(text.includes('中文原文第二段'),'Whole source choice was not sent for AI translation');
             return '확인용 AI 번역';
           };
+          if(id==='psalm' && structuredPsalm) translatePsalmWithGemini=(source,lang)=>translator(psalmSourceText(source),lang);
+          else translateWithGemini=translator;
           document.querySelector('section[data-part-id="'+id+'"] .btn-ai-trans').click();
           await new Promise(resolve=>setTimeout(resolve,0));
           const element=document.querySelector('section[data-part-id="'+id+'"]');
           check(element.querySelector('.ai-badge') && element.textContent.includes('확인용 AI 번역'),id+' labelled AI output missing');
           check(element.textContent.includes('另一篇中文原文'),id+' original overwritten by AI');
-        } finally { translateWithGemini=originalTranslator; aiTranslationRecords.clear(); }
+        } finally {
+          translateWithGemini=originalTranslator;
+          if(structuredPsalm) translatePsalmWithGemini=originalPsalmTranslator;
+          aiTranslationRecords.clear();
+        }
       }
       aiTranslationRecords.clear();
       resetMassDataFrom(getStartupOrdinaryMassData());
@@ -1229,9 +1238,10 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       }
       state.layoutStacked=false;render();
       const psalmTranslator=translateWithGemini;
+      const structuredPsalmTranslator=structuredPsalm ? translatePsalmWithGemini : null;
       let psalmRequests=0;
       try {
-        translateWithGemini=async(text,lang)=>{
+        const translator=async(text,lang)=>{
           psalmRequests++;
           check(lang==='EN'&&text.includes('모든 민족'),'Psalm AI used the wrong source or language');
           if(wholePsalm) {
@@ -1241,6 +1251,8 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
           }
           return 'Let all the peoples praise you, O God.\n\nMay God bless us.\n\nLet the nations rejoice.';
         };
+        if(structuredPsalm) translatePsalmWithGemini=(source,lang)=>translator(psalmSourceText(source),lang);
+        else translateWithGemini=translator;
         document.querySelector('section[data-part-id="psalm"] .btn-ai-trans').click();
         await new Promise(resolve=>setTimeout(resolve,0));
         const psalmElement=document.querySelector('section[data-part-id="psalm"]');
@@ -1255,7 +1267,11 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
           }
           check(psalmRequests===1,'Psalm AI was generated again after a layout change');
         }
-      } finally {translateWithGemini=psalmTranslator;aiTranslationRecords.clear();}
+      } finally {
+        translateWithGemini=psalmTranslator;
+        if(structuredPsalm) translatePsalmWithGemini=structuredPsalmTranslator;
+        aiTranslationRecords.clear();
+      }
       // The same preface rendering path permits an AI counterpart regardless
       // of which country's language supplied the proper (including EN/KR).
       for(const lang of SUPPORTED_LANGS) {

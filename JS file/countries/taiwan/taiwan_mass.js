@@ -14051,7 +14051,7 @@
       url: OFFICIAL.ordinary,
       appendixUrl: OFFICIAL.eucharisticPrayers
     }),
-    beta: true,
+    beta: false,
     source: Object.freeze({
       title: '天主教會台灣地區主教團禮儀委員會',
       url: OFFICIAL.commission,
