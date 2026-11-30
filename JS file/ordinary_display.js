@@ -33,7 +33,9 @@
   // choose their position. Explicit option containers keep their own rows.
   function mergeRows(left,right){
     const a=left||[],b=right||[],output=[];
-    const control=row=>row?.optionKey||row?.type==='optionBlock'||row?.isDivider;
+    const rightKeys=new Set(b.map(row=>row?.pairKey).filter(Boolean));
+    const sharedKeys=new Set(a.map(row=>row?.pairKey).filter(key=>rightKeys.has(key)));
+    const control=row=>sharedKeys.has(row?.pairKey)||row?.optionKey||row?.type==='optionBlock'||row?.isDivider;
     const key=row=>control(row)?row.pairKey||row.optionKey||'divider:'+row.isDivider:'';
     const append=(x,y)=>{let i=0,j=0;while(i<x.length||j<y.length){
       if(i>=x.length){output.push(copy(y[j++]));continue;}

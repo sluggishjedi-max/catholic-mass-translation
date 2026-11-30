@@ -10197,6 +10197,2358 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_1"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 1"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_1:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_1:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_1:invitation"
+              },
+              "pairKey": "blessing:people_general_1:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_1:hands"
+              },
+              "pairKey": "blessing:people_general_1:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin đoái thương dân Chúa, và không ngừng ban ơn an ủi đời tạm này cho dân mà Chúa muốn đem về hưởng hạnh phúc muôn đời. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_1:petition:0"
+              },
+              "pairKey": "blessing:people_general_1:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_1:response:0"
+              },
+              "pairKey": "blessing:people_general_1:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_1:ending"
+              },
+              "pairKey": "blessing:people_general_1:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_1:amen"
+              },
+              "pairKey": "blessing:people_general_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 152
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_2"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 2"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_2:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_2:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_2:invitation"
+              },
+              "pairKey": "blessing:people_general_2:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_2:hands"
+              },
+              "pairKey": "blessing:people_general_2:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa ban cho các dân Kitô Giáo nhìn nhận điều họ tuyên xưng và yêu mến ơn thiêng mà họ năng lãnh nhận. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_2:petition:0"
+              },
+              "pairKey": "blessing:people_general_2:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_2:response:0"
+              },
+              "pairKey": "blessing:people_general_2:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_2:ending"
+              },
+              "pairKey": "blessing:people_general_2:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_2:amen"
+              },
+              "pairKey": "blessing:people_general_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 152
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_3"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 3"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_3:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_3:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_3:invitation"
+              },
+              "pairKey": "blessing:people_general_3:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_3:hands"
+              },
+              "pairKey": "blessing:people_general_3:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin cho dân Chúa nhận được ơn phúc lành thánh thiện, nhờ đó họ xa tránh những điều nguy hại và tìm được những điều họ ước mong. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_3:petition:0"
+              },
+              "pairKey": "blessing:people_general_3:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_3:response:0"
+              },
+              "pairKey": "blessing:people_general_3:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_3:ending"
+              },
+              "pairKey": "blessing:people_general_3:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_3:amen"
+              },
+              "pairKey": "blessing:people_general_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 152
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_4"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 4"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_4:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_4:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_4:invitation"
+              },
+              "pairKey": "blessing:people_general_4:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_4:hands"
+              },
+              "pairKey": "blessing:people_general_4:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa làm cho dân Chúa hết lòng quay về với Chúa, vì Chúa bênh vực cả những kẻ tội lỗi, thì Chúa càng thương xót chở che những người thành tâm sốt mến. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_4:petition:0"
+              },
+              "pairKey": "blessing:people_general_4:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_4:response:0"
+              },
+              "pairKey": "blessing:people_general_4:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_4:ending"
+              },
+              "pairKey": "blessing:people_general_4:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_4:amen"
+              },
+              "pairKey": "blessing:people_general_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 152
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_5"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 5"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_5:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_5:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_5:invitation"
+              },
+              "pairKey": "blessing:people_general_5:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_5:hands"
+              },
+              "pairKey": "blessing:people_general_5:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin đoái thương soi sáng gia đình Chúa, để khi mộ mến những điều đẹp lòng Chúa, họ có thể thực thi mọi việc tốt lành. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_5:petition:0"
+              },
+              "pairKey": "blessing:people_general_5:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_5:response:0"
+              },
+              "pairKey": "blessing:people_general_5:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_5:ending"
+              },
+              "pairKey": "blessing:people_general_5:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_5:amen"
+              },
+              "pairKey": "blessing:people_general_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 153
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_6"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 6"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_6:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_6:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_6:invitation"
+              },
+              "pairKey": "blessing:people_general_6:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_6:hands"
+              },
+              "pairKey": "blessing:people_general_6:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa nhân từ rộng ban cho các tín hữu Chúa ơn tha thứ và bình an, để họ vừa được tẩy sạch mọi tội lỗi, vừa được vững tâm phụng thờ Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_6:petition:0"
+              },
+              "pairKey": "blessing:people_general_6:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_6:response:0"
+              },
+              "pairKey": "blessing:people_general_6:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_6:ending"
+              },
+              "pairKey": "blessing:people_general_6:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_6:amen"
+              },
+              "pairKey": "blessing:people_general_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_7"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 7"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_7:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_7:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_7:invitation"
+              },
+              "pairKey": "blessing:people_general_7:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_7:hands"
+              },
+              "pairKey": "blessing:people_general_7:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa lấy lòng nhân từ bởi trời mà gia tăng dân thần phục Chúa, và luôn làm cho họ biết tuân giữ các lệnh truyền của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_7:petition:0"
+              },
+              "pairKey": "blessing:people_general_7:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_7:response:0"
+              },
+              "pairKey": "blessing:people_general_7:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_7:ending"
+              },
+              "pairKey": "blessing:people_general_7:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_7:amen"
+              },
+              "pairKey": "blessing:people_general_7:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_8"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 8"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_8:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_8:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_8:invitation"
+              },
+              "pairKey": "blessing:people_general_8:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_8:hands"
+              },
+              "pairKey": "blessing:people_general_8:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin đoái thương dân Chúa, để khi được giải thoát khỏi mọi sự dữ, họ hết lòng phụng sự Chúa và luôn sống dưới sự che chở của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_8:petition:0"
+              },
+              "pairKey": "blessing:people_general_8:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_8:response:0"
+              },
+              "pairKey": "blessing:people_general_8:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_8:ending"
+              },
+              "pairKey": "blessing:people_general_8:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_8:amen"
+              },
+              "pairKey": "blessing:people_general_8:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_9"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 9"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_9:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_9:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_9:invitation"
+              },
+              "pairKey": "blessing:people_general_9:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_9:hands"
+              },
+              "pairKey": "blessing:people_general_9:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin cho gia đình Chúa vừa luôn vui mừng vì các mầu nhiệm cứu chuộc họ cử hành vừa biết kiên trì tìm kiếm các hồng ân cứu chuộc ấy. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_9:petition:0"
+              },
+              "pairKey": "blessing:people_general_9:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_9:response:0"
+              },
+              "pairKey": "blessing:people_general_9:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_9:ending"
+              },
+              "pairKey": "blessing:people_general_9:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_9:amen"
+              },
+              "pairKey": "blessing:people_general_9:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_10"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 10"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_10:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_10:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_10:invitation"
+              },
+              "pairKey": "blessing:people_general_10:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_10:hands"
+              },
+              "pairKey": "blessing:people_general_10:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa là Thiên Chúa, nhờ lượng từ bi dư tràn của Chúa, xin làm cho các tôi tớ Chúa được phong phú, được yên hàn, để khi được các phúc lành của Chúa củng cố, họ luôn biết cảm tạ Chúa nhiều hơn và hằng hân hoan chúc tụng Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_10:petition:0"
+              },
+              "pairKey": "blessing:people_general_10:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_10:response:0"
+              },
+              "pairKey": "blessing:people_general_10:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_10:ending"
+              },
+              "pairKey": "blessing:people_general_10:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_10:amen"
+              },
+              "pairKey": "blessing:people_general_10:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_11"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 11"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_11:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_11:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_11:invitation"
+              },
+              "pairKey": "blessing:people_general_11:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_11:hands"
+              },
+              "pairKey": "blessing:people_general_11:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa lấy lòng nhân từ mà gìn giữ gia đình Chúa, để nhờ Chúa che chở, họ được giải thoát khỏi mọi điều nghịch hại và biết sốt sắng làm mọi việc lành mà tôn vinh danh Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_11:petition:0"
+              },
+              "pairKey": "blessing:people_general_11:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_11:response:0"
+              },
+              "pairKey": "blessing:people_general_11:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_11:ending"
+              },
+              "pairKey": "blessing:people_general_11:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_11:amen"
+              },
+              "pairKey": "blessing:people_general_11:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_12"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 12"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_12:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_12:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_12:invitation"
+              },
+              "pairKey": "blessing:people_general_12:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_12:hands"
+              },
+              "pairKey": "blessing:people_general_12:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa thanh tẩy các tín hữu Chúa cả xác lẫn hồn, để khi được Chúa soi sáng mà biết thống hối, họ có thể xa lánh những thú vui độc hại và luôn được hưởng sự ngọt ngào của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_12:petition:0"
+              },
+              "pairKey": "blessing:people_general_12:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_12:response:0"
+              },
+              "pairKey": "blessing:people_general_12:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_12:ending"
+              },
+              "pairKey": "blessing:people_general_12:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_12:amen"
+              },
+              "pairKey": "blessing:people_general_12:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 155
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_13"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 13"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_13:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_13:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_13:invitation"
+              },
+              "pairKey": "blessing:people_general_13:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_13:hands"
+              },
+              "pairKey": "blessing:people_general_13:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin phúc lành linh thánh của Chúa phù trợ các tín hữu, làm cho tâm trí họ được nên hăng hái nhiệt tình, để nhờ yêu mến Chúa họ được thêm sức mạnh mà thực hiện các công việc của mình. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_13:petition:0"
+              },
+              "pairKey": "blessing:people_general_13:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_13:response:0"
+              },
+              "pairKey": "blessing:people_general_13:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_13:ending"
+              },
+              "pairKey": "blessing:people_general_13:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_13:amen"
+              },
+              "pairKey": "blessing:people_general_13:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_14"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 14"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_14:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_14:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_14:invitation"
+              },
+              "pairKey": "blessing:people_general_14:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_14:hands"
+              },
+              "pairKey": "blessing:people_general_14:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin phù trợ các tín hữu đang thành tâm tôn phục danh Chúa, vì không có Chúa, họ không làm được gì giúp họ nên công chính, nhưng nhờ lòng thương xót Chúa rộng ban, họ vừa nhận ra những gì là chính đáng vừa hiểu biết những gì sẽ sinh ích cho mình. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_14:petition:0"
+              },
+              "pairKey": "blessing:people_general_14:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_14:response:0"
+              },
+              "pairKey": "blessing:people_general_14:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_14:ending"
+              },
+              "pairKey": "blessing:people_general_14:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_14:amen"
+              },
+              "pairKey": "blessing:people_general_14:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_15"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 15"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_15:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_15:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_15:invitation"
+              },
+              "pairKey": "blessing:people_general_15:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_15:hands"
+              },
+              "pairKey": "blessing:people_general_15:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa mau đến với đoàn tín hữu đang cầu khẩn Chúa, mà đoái thương trợ giúp thân phận loài người mong manh, để khi biết thành tâm mến Chúa, họ được hưởng những phương dược đời này và đời sau. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_15:petition:0"
+              },
+              "pairKey": "blessing:people_general_15:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_15:response:0"
+              },
+              "pairKey": "blessing:people_general_15:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_15:ending"
+              },
+              "pairKey": "blessing:people_general_15:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_15:amen"
+              },
+              "pairKey": "blessing:people_general_15:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_16"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 16"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_16:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_16:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_16:invitation"
+              },
+              "pairKey": "blessing:people_general_16:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_16:hands"
+              },
+              "pairKey": "blessing:people_general_16:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin đoái thương nhìn đến gia đình Chúa đang khẩn cầu mà luôn tỏ lòng thương xót, vì nếu Chúa không xót thương, họ hoàn toàn không thể làm được gì đẹp lòng Chúa, nhưng nhờ lòng Chúa thương xót, họ có thể hoàn tất các mệnh lệnh sinh ơn cứu độ của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_16:petition:0"
+              },
+              "pairKey": "blessing:people_general_16:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_16:response:0"
+              },
+              "pairKey": "blessing:people_general_16:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_16:ending"
+              },
+              "pairKey": "blessing:people_general_16:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_16:amen"
+              },
+              "pairKey": "blessing:people_general_16:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_17"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 17"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_17:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_17:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_17:invitation"
+              },
+              "pairKey": "blessing:people_general_17:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_17:hands"
+              },
+              "pairKey": "blessing:people_general_17:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin đổ muôn ơn trời trên các tín hữu Chúa : để miệng lưỡi, tâm hồn và cả đời sống họ đều ca tụng Chúa. Bởi vì chúng con có là gì cũng do Chúa ban, thì xin cho mọi điều xảy đến với chúng con đều là của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_17:petition:0"
+              },
+              "pairKey": "blessing:people_general_17:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_17:response:0"
+              },
+              "pairKey": "blessing:people_general_17:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_17:ending"
+              },
+              "pairKey": "blessing:people_general_17:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_17:amen"
+              },
+              "pairKey": "blessing:people_general_17:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_18"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 18"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_18:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_18:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_18:invitation"
+              },
+              "pairKey": "blessing:people_general_18:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_18:hands"
+              },
+              "pairKey": "blessing:people_general_18:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa dùng các huấn lệnh bởi trời mà dạy dỗ dân Chúa, để khi biết tránh những gì xấu xa và tìm kiếm những điều tốt lành, họ không làm Chúa nổi giận nhưng luôn được Chúa xót thương. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_18:petition:0"
+              },
+              "pairKey": "blessing:people_general_18:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_18:response:0"
+              },
+              "pairKey": "blessing:people_general_18:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_18:ending"
+              },
+              "pairKey": "blessing:people_general_18:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_18:amen"
+              },
+              "pairKey": "blessing:people_general_18:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 157
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_19"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 19"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_19:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_19:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_19:invitation"
+              },
+              "pairKey": "blessing:people_general_19:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_19:hands"
+              },
+              "pairKey": "blessing:people_general_19:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin trợ giúp những người đang khẩn cầu Chúa và nhân từ gìn giữ những người đặt niềm hy vọng vào lòng Chúa xót thương, để họ luôn trung thành sống thánh thiện, được đầy đủ ở đời tạm này và được thừa hưởng lời hứa của Chúa đến muôn đời. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_19:petition:0"
+              },
+              "pairKey": "blessing:people_general_19:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_19:response:0"
+              },
+              "pairKey": "blessing:people_general_19:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_19:ending"
+              },
+              "pairKey": "blessing:people_general_19:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_19:amen"
+              },
+              "pairKey": "blessing:people_general_19:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 157
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_20"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 20"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_20:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_20:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_20:invitation"
+              },
+              "pairKey": "blessing:people_general_20:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_20:hands"
+              },
+              "pairKey": "blessing:people_general_20:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin rộng ban ân sủng của lòng nhân từ Chúa cho dân Chúa đang khẩn cầu, để khi đã được Chúa tạo dựng và đã được Chúa chữa lành, họ luôn được Chúa ra tay cứu độ. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_20:petition:0"
+              },
+              "pairKey": "blessing:people_general_20:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_20:response:0"
+              },
+              "pairKey": "blessing:people_general_20:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_20:ending"
+              },
+              "pairKey": "blessing:people_general_20:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_20:amen"
+              },
+              "pairKey": "blessing:people_general_20:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 157
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_21"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 21"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_21:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_21:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_21:invitation"
+              },
+              "pairKey": "blessing:people_general_21:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_21:hands"
+              },
+              "pairKey": "blessing:people_general_21:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa cho đoàn tín hữu được tiến triển dưới sự thúc đẩy của lòng nhân từ Chúa, và nhờ niềm hăng say lành thánh khích lệ, họ hân hoan hoàn tất những điều Chúa truyền để được lãnh nhận những điều Chúa hứa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_21:petition:0"
+              },
+              "pairKey": "blessing:people_general_21:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_21:response:0"
+              },
+              "pairKey": "blessing:people_general_21:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_21:ending"
+              },
+              "pairKey": "blessing:people_general_21:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_21:amen"
+              },
+              "pairKey": "blessing:people_general_21:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 157
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_22"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 22"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_22:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_22:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_22:invitation"
+              },
+              "pairKey": "blessing:people_general_22:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_22:hands"
+              },
+              "pairKey": "blessing:people_general_22:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa mở lòng nhân từ trước đoàn dân yếu đuối đang thành tâm tôn kính Chúa, và xin Chúa cho lời khẩn cầu trung kiên được Chúa xót thương đoái đến, để những gì không đáng hưởng theo công trạng, họ vẫn nhận được do lòng khoan dung vô biên của Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_22:petition:0"
+              },
+              "pairKey": "blessing:people_general_22:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_22:response:0"
+              },
+              "pairKey": "blessing:people_general_22:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_22:ending"
+              },
+              "pairKey": "blessing:people_general_22:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_22:amen"
+              },
+              "pairKey": "blessing:people_general_22:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_23"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 23"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_23:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_23:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_23:invitation"
+              },
+              "pairKey": "blessing:people_general_23:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_23:hands"
+              },
+              "pairKey": "blessing:people_general_23:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa dang cánh tay uy quyền bênh vực con cái Chúa, và xin cho những ai vâng phục ý Chúa là Cha, mãi mãi được lòng nhân từ Chúa chở che. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_23:petition:0"
+              },
+              "pairKey": "blessing:people_general_23:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_23:response:0"
+              },
+              "pairKey": "blessing:people_general_23:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_23:ending"
+              },
+              "pairKey": "blessing:people_general_23:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_23:amen"
+              },
+              "pairKey": "blessing:people_general_23:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_24"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 24"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_24:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_24:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_24:invitation"
+              },
+              "pairKey": "blessing:people_general_24:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_24:hands"
+              },
+              "pairKey": "blessing:people_general_24:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin lắng nghe những lời gia đình Chúa kêu xin, và xin nâng đỡ người đang tha thiết khẩn cầu để khi được vững mạnh nhờ những trợ giúp thích hợp, họ kiên trì tuyên xưng danh Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_24:petition:0"
+              },
+              "pairKey": "blessing:people_general_24:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_24:response:0"
+              },
+              "pairKey": "blessing:people_general_24:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_24:ending"
+              },
+              "pairKey": "blessing:people_general_24:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_24:amen"
+              },
+              "pairKey": "blessing:people_general_24:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_25"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 25"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_25:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_25:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_25:invitation"
+              },
+              "pairKey": "blessing:people_general_25:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_25:hands"
+              },
+              "pairKey": "blessing:people_general_25:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa gìn giữ gia đình Chúa và thương ban dồi dào những ân sủng của lòng Chúa nhân từ, để gia đình Chúa được tăng trưởng nhờ những giáo huấn và ân huệ bởi trời. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_25:petition:0"
+              },
+              "pairKey": "blessing:people_general_25:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_25:response:0"
+              },
+              "pairKey": "blessing:people_general_25:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_25:ending"
+              },
+              "pairKey": "blessing:people_general_25:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_25:amen"
+              },
+              "pairKey": "blessing:people_general_25:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_26"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 26"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_26:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_26:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_26:invitation"
+              },
+              "pairKey": "blessing:people_general_26:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_26:hands"
+              },
+              "pairKey": "blessing:people_general_26:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa cho đoàn tín hữu được vui mừng nhờ tay Chúa nâng đỡ, và khi tiến triển trong nếp sống Kitô hữu, họ được hưởng những ơn lành đời này và đời sau. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_26:petition:0"
+              },
+              "pairKey": "blessing:people_general_26:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_26:response:0"
+              },
+              "pairKey": "blessing:people_general_26:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_26:ending"
+              },
+              "pairKey": "blessing:people_general_26:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_26:amen"
+              },
+              "pairKey": "blessing:people_general_26:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_27"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 27"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_27:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_27:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_27:invitation"
+              },
+              "pairKey": "blessing:people_general_27:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_27:hands"
+              },
+              "pairKey": "blessing:people_general_27:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, xin cho dân Kitô hữu được hân hoan khi tôn kính các phần tử ưu tú của Con Chúa và khi tôn thờ Chúa qua việc mừng kính các Thánh, họ được tham dự vào phần phúc vĩnh cửu của các ngài, và luôn được cùng vui hưởng vinh quang Chúa. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_27:petition:0"
+              },
+              "pairKey": "blessing:people_general_27:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_27:response:0"
+              },
+              "pairKey": "blessing:people_general_27:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_27:ending"
+              },
+              "pairKey": "blessing:people_general_27:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_27:amen"
+              },
+              "pairKey": "blessing:people_general_27:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 159
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_28"
+        ],
+        "rows": {
+          "label": {
+            "vn": "Lời nguyện trên dân chúng 28"
+          },
+          "lines": [
+            {
+              "text_vn": "Chúa ở cùng anh chị em.",
+              "__massEditorPairKeys": {
+                "text_vn": "0:text"
+              },
+              "sp_vn": "LM.",
+              "pairKey": "blessing:people_general_28:greeting"
+            },
+            {
+              "text_vn": "Và ở cùng cha.",
+              "__massEditorPairKeys": {
+                "text_vn": "1:text"
+              },
+              "sp_vn": "GĐ.",
+              "pairKey": "blessing:people_general_28:greeting-response"
+            },
+            {
+              "text_vn": "Anh chị em hãy cúi mình đón nhận phép lành.",
+              "sp_vn": "PT.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_28:invitation"
+              },
+              "pairKey": "blessing:people_general_28:invitation"
+            },
+            {
+              "rubric_vn": "Linh mục dang hai tay trên cộng đoàn.",
+              "rubricInset_vn": true,
+              "__massEditorPairKeys": {
+                "rubric_vn": "blessing:people_general_28:hands"
+              },
+              "pairKey": "blessing:people_general_28:hands"
+            },
+            {
+              "text_vn": "Lạy Chúa, chúng con nài xin Chúa luôn hướng lòng dân Chúa về với Chúa, và cho dân mà Chúa hết mực bênh đỡ, luôn được Chúa cai quản hộ phù. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_28:petition:0"
+              },
+              "pairKey": "blessing:people_general_28:petition:0"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_28:response:0"
+              },
+              "pairKey": "blessing:people_general_28:response:0"
+            },
+            {
+              "text_vn": "Và xin phúc lành của Chúa toàn năng là Cha và Con ✠ và Thánh Thần, xuống trên anh chị em và ở cùng anh chị em luôn mãi.",
+              "sp_vn": "LM.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_28:ending"
+              },
+              "pairKey": "blessing:people_general_28:ending"
+            },
+            {
+              "text_vn": "Amen.",
+              "sp_vn": "CĐ.",
+              "__massEditorPairKeys": {
+                "text_vn": "blessing:people_general_28:amen"
+              },
+              "pairKey": "blessing:people_general_28:amen"
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ · Các lời nguyện trên dân chúng",
+            "pdfPage": 159
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

@@ -18,4 +18,22 @@ const merged=display.mergeRows(display.rows(a,'kr'),display.rows(b,'vn'));
 assert.deepEqual(parts(merged,'kr'),parts(a,'kr'));assert.deepEqual(parts(merged,'vn'),parts(b,'vn'));
 const structural=display.merge(display.prepare([{type:'optionBlock',optionKey:'test',options:{a:{label:{kr:'선택'},lines:a}}}],'kr'),display.prepare([{type:'optionBlock',optionKey:'test',options:{a:{label:{vn:'Lựa chọn'},lines:b}}}],'vn'));
 assert.equal(structural[0].options.a.label.kr,'선택');assert.equal(structural[0].options.a.label.vn,'Lựa chọn');assert.deepEqual(parts(structural[0].options.a.lines,'kr'),parts(a,'kr'));assert.deepEqual(parts(structural[0].options.a.lines,'vn'),parts(b,'vn'));
+const blessing=(country,key)=>{
+  const module=countries[country];
+  const lines=module.ordinary.find(entry=>entry.id==='4.2 blessing').variants[key].lines;
+  return display.rows(lines,(module.ordinaryLanguage||module.language).toLowerCase());
+};
+for (const country of ['US','VA','TW']) {
+  const lower=(countries[country].ordinaryLanguage||countries[country].language).toLowerCase();
+  for (const day of ['lent_1_0','lent_2_0','lent_3_0','lent_6_0']) {
+    const key='people_'+day;
+    const left=blessing('KR',key),right=blessing(country,key);
+    const paired=display.mergeRows(left,right);
+    assert.deepEqual(parts(paired,'kr'),parts(left,'kr'));
+    assert.deepEqual(parts(paired,lower),parts(right,lower));
+    const responses=paired.filter(row=>row.text_kr==='아멘.');
+    assert.equal(responses.length,2);
+    assert.ok(responses.every(row=>row['text_'+lower]),country+' unpaired Amen in '+key);
+  }
+}
 console.log(JSON.stringify({countries:Object.keys(countries).length,blocks,rows,sourceTextRubricsSpeakersAndOrderPreserved:true,conflictingEditorAnchorsPreserveBothOrders:true,nestedChoicesPreserved:true}));

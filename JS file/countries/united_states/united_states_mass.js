@@ -9456,6 +9456,6258 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 1"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_1:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_1:invitation"
+              },
+              "pairKey": "blessing:people_general_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_1:hands"
+              },
+              "pairKey": "blessing:people_general_1:hands"
+            },
+            {
+              "text_en": "Be gracious to your people, O Lord, and do not withhold consolation on earth from those you call to strive for heaven. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_1:petition:0"
+              },
+              "pairKey": "blessing:people_general_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_1:response:0"
+              },
+              "pairKey": "blessing:people_general_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_1:ending"
+              },
+              "pairKey": "blessing:people_general_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_1:amen"
+              },
+              "pairKey": "blessing:people_general_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 683
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 2"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_2:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_2:invitation"
+              },
+              "pairKey": "blessing:people_general_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_2:hands"
+              },
+              "pairKey": "blessing:people_general_2:hands"
+            },
+            {
+              "text_en": "Grant, O Lord, we pray, that the Christian people may understand the truths they profess and love the heavenly liturgy in which they participate. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_2:petition:0"
+              },
+              "pairKey": "blessing:people_general_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_2:response:0"
+              },
+              "pairKey": "blessing:people_general_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_2:ending"
+              },
+              "pairKey": "blessing:people_general_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_2:amen"
+              },
+              "pairKey": "blessing:people_general_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 683
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 3"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_3:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_3:invitation"
+              },
+              "pairKey": "blessing:people_general_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_3:hands"
+              },
+              "pairKey": "blessing:people_general_3:hands"
+            },
+            {
+              "text_en": "May your people receive your holy blessing, O Lord, we pray, and, by that gift, spurn all that would harm them and obtain what they desire. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_3:petition:0"
+              },
+              "pairKey": "blessing:people_general_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_3:response:0"
+              },
+              "pairKey": "blessing:people_general_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_3:ending"
+              },
+              "pairKey": "blessing:people_general_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_3:amen"
+              },
+              "pairKey": "blessing:people_general_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 683
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 4"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_4:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_4:invitation"
+              },
+              "pairKey": "blessing:people_general_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_4:hands"
+              },
+              "pairKey": "blessing:people_general_4:hands"
+            },
+            {
+              "text_en": "Turn your people to you with all their heart, O Lord, we pray, for you protect even those who go astray, but when they serve you with undivided heart, you sustain them with still greater care. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_4:petition:0"
+              },
+              "pairKey": "blessing:people_general_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_4:response:0"
+              },
+              "pairKey": "blessing:people_general_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_4:ending"
+              },
+              "pairKey": "blessing:people_general_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_4:amen"
+              },
+              "pairKey": "blessing:people_general_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 683
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 5"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_5:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_5:invitation"
+              },
+              "pairKey": "blessing:people_general_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_5:hands"
+              },
+              "pairKey": "blessing:people_general_5:hands"
+            },
+            {
+              "text_en": "Graciously enlighten your family, O Lord, we pray, that by holding fast to what is pleasing to you, they may be worthy to accomplish all that is good. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_5:petition:0"
+              },
+              "pairKey": "blessing:people_general_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_5:response:0"
+              },
+              "pairKey": "blessing:people_general_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_5:ending"
+              },
+              "pairKey": "blessing:people_general_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_5:amen"
+              },
+              "pairKey": "blessing:people_general_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 683
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 6"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_6:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_6:invitation"
+              },
+              "pairKey": "blessing:people_general_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_6:hands"
+              },
+              "pairKey": "blessing:people_general_6:hands"
+            },
+            {
+              "text_en": "Bestow pardon and peace, O Lord, we pray, upon your faithful, that they may be cleansed from every offense and serve you with untroubled hearts. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_6:petition:0"
+              },
+              "pairKey": "blessing:people_general_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_6:response:0"
+              },
+              "pairKey": "blessing:people_general_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_6:ending"
+              },
+              "pairKey": "blessing:people_general_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_6:amen"
+              },
+              "pairKey": "blessing:people_general_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_7"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 7"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_7:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_7:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_7:invitation"
+              },
+              "pairKey": "blessing:people_general_7:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_7:hands"
+              },
+              "pairKey": "blessing:people_general_7:hands"
+            },
+            {
+              "text_en": "May your heavenly favor, O Lord, we pray, increase in number the people subject to you and make them always obedient to your commands. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_7:petition:0"
+              },
+              "pairKey": "blessing:people_general_7:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_7:response:0"
+              },
+              "pairKey": "blessing:people_general_7:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_7:ending"
+              },
+              "pairKey": "blessing:people_general_7:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_7:amen"
+              },
+              "pairKey": "blessing:people_general_7:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_8"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 8"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_8:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_8:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_8:invitation"
+              },
+              "pairKey": "blessing:people_general_8:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_8:hands"
+              },
+              "pairKey": "blessing:people_general_8:hands"
+            },
+            {
+              "text_en": "Be propitious to your people, O God, that, freed from every evil, they may serve you with all their heart and ever stand firm under your protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_8:petition:0"
+              },
+              "pairKey": "blessing:people_general_8:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_8:response:0"
+              },
+              "pairKey": "blessing:people_general_8:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_8:ending"
+              },
+              "pairKey": "blessing:people_general_8:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_8:amen"
+              },
+              "pairKey": "blessing:people_general_8:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_9"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 9"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_9:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_9:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_9:invitation"
+              },
+              "pairKey": "blessing:people_general_9:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_9:hands"
+              },
+              "pairKey": "blessing:people_general_9:hands"
+            },
+            {
+              "text_en": "May your family always rejoice together, O God, over the mysteries of redemption they have celebrated, and grant its members the perseverance to attain the effects that flow from them. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_9:petition:0"
+              },
+              "pairKey": "blessing:people_general_9:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_9:response:0"
+              },
+              "pairKey": "blessing:people_general_9:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_9:ending"
+              },
+              "pairKey": "blessing:people_general_9:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_9:amen"
+              },
+              "pairKey": "blessing:people_general_9:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_10"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 10"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_10:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_10:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_10:invitation"
+              },
+              "pairKey": "blessing:people_general_10:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_10:hands"
+              },
+              "pairKey": "blessing:people_general_10:hands"
+            },
+            {
+              "text_en": "Lord God, from the abundance of your mercies provide for your servants and ensure their safety, so that, strengthened by your blessings, they may at all times abound in thanksgiving and bless you with unending exultation. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_10:petition:0"
+              },
+              "pairKey": "blessing:people_general_10:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_10:response:0"
+              },
+              "pairKey": "blessing:people_general_10:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_10:ending"
+              },
+              "pairKey": "blessing:people_general_10:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_10:amen"
+              },
+              "pairKey": "blessing:people_general_10:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_11"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 11"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_11:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_11:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_11:invitation"
+              },
+              "pairKey": "blessing:people_general_11:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_11:hands"
+              },
+              "pairKey": "blessing:people_general_11:hands"
+            },
+            {
+              "text_en": "Keep your family, we pray, O Lord, in your constant care, so that, under your protection, they may be free from all troubles and by good works show dedication to your name. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_11:petition:0"
+              },
+              "pairKey": "blessing:people_general_11:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_11:response:0"
+              },
+              "pairKey": "blessing:people_general_11:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_11:ending"
+              },
+              "pairKey": "blessing:people_general_11:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_11:amen"
+              },
+              "pairKey": "blessing:people_general_11:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_12"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 12"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_12:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_12:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_12:invitation"
+              },
+              "pairKey": "blessing:people_general_12:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_12:hands"
+              },
+              "pairKey": "blessing:people_general_12:hands"
+            },
+            {
+              "text_en": "Purify your faithful, both in body and in mind, O Lord, we pray, so that, feeling the compunction you inspire, they may be able to avoid harmful pleasures and ever feed upon your delights. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_12:petition:0"
+              },
+              "pairKey": "blessing:people_general_12:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_12:response:0"
+              },
+              "pairKey": "blessing:people_general_12:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_12:ending"
+              },
+              "pairKey": "blessing:people_general_12:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_12:amen"
+              },
+              "pairKey": "blessing:people_general_12:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 684
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_13"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 13"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_13:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_13:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_13:invitation"
+              },
+              "pairKey": "blessing:people_general_13:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_13:hands"
+              },
+              "pairKey": "blessing:people_general_13:hands"
+            },
+            {
+              "text_en": "May the effects of your sacred blessing, O Lord, make themselves felt among your faithful, to prepare with spiritual sustenance the minds of all, that they may be strengthened by the power of your love to carry out works of charity. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_13:petition:0"
+              },
+              "pairKey": "blessing:people_general_13:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_13:response:0"
+              },
+              "pairKey": "blessing:people_general_13:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_13:ending"
+              },
+              "pairKey": "blessing:people_general_13:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_13:amen"
+              },
+              "pairKey": "blessing:people_general_13:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 685
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_14"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 14"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_14:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_14:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_14:invitation"
+              },
+              "pairKey": "blessing:people_general_14:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_14:hands"
+              },
+              "pairKey": "blessing:people_general_14:hands"
+            },
+            {
+              "text_en": "The hearts of your faithful submitted to your name, entreat your help, O Lord, and since without you they can do nothing that is just, grant by your abundant mercy that they may both know what is right and receive all that they need for their good. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_14:petition:0"
+              },
+              "pairKey": "blessing:people_general_14:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_14:response:0"
+              },
+              "pairKey": "blessing:people_general_14:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_14:ending"
+              },
+              "pairKey": "blessing:people_general_14:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_14:amen"
+              },
+              "pairKey": "blessing:people_general_14:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 685
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_15"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 15"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_15:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_15:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_15:invitation"
+              },
+              "pairKey": "blessing:people_general_15:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_15:hands"
+              },
+              "pairKey": "blessing:people_general_15:hands"
+            },
+            {
+              "text_en": "Hasten to the aid of your faithful people who call upon you, O Lord, we pray, and graciously give strength in their human weakness, so that, being dedicated to you in complete sincerity, they may find gladness in your remedies both now and in the life to come. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_15:petition:0"
+              },
+              "pairKey": "blessing:people_general_15:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_15:response:0"
+              },
+              "pairKey": "blessing:people_general_15:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_15:ending"
+              },
+              "pairKey": "blessing:people_general_15:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_15:amen"
+              },
+              "pairKey": "blessing:people_general_15:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 685
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_16"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 16"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_16:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_16:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_16:invitation"
+              },
+              "pairKey": "blessing:people_general_16:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_16:hands"
+              },
+              "pairKey": "blessing:people_general_16:hands"
+            },
+            {
+              "text_en": "Look with favor on your family, O Lord, and bestow your endless mercy on those who seek it: and just as without your mercy, they can do nothing truly worthy of you, so through it, may they merit to obey your saving commands. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_16:petition:0"
+              },
+              "pairKey": "blessing:people_general_16:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_16:response:0"
+              },
+              "pairKey": "blessing:people_general_16:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_16:ending"
+              },
+              "pairKey": "blessing:people_general_16:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_16:amen"
+              },
+              "pairKey": "blessing:people_general_16:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 685
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_17"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 17"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_17:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_17:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_17:invitation"
+              },
+              "pairKey": "blessing:people_general_17:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_17:hands"
+              },
+              "pairKey": "blessing:people_general_17:hands"
+            },
+            {
+              "text_en": "Bestow increase of heavenly grace on your faithful, O Lord; may they praise you with their lips, with their souls, with their lives; and since it is by your gift that we exist, may our whole lives be yours. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_17:petition:0"
+              },
+              "pairKey": "blessing:people_general_17:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_17:response:0"
+              },
+              "pairKey": "blessing:people_general_17:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_17:ending"
+              },
+              "pairKey": "blessing:people_general_17:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_17:amen"
+              },
+              "pairKey": "blessing:people_general_17:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 685
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_18"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 18"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_18:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_18:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_18:invitation"
+              },
+              "pairKey": "blessing:people_general_18:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_18:hands"
+              },
+              "pairKey": "blessing:people_general_18:hands"
+            },
+            {
+              "text_en": "Direct your people, O Lord, we pray, with heavenly instruction, that by avoiding every evil and pursuing all that is good, they may earn not your anger but your unending mercy. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_18:petition:0"
+              },
+              "pairKey": "blessing:people_general_18:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_18:response:0"
+              },
+              "pairKey": "blessing:people_general_18:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_18:ending"
+              },
+              "pairKey": "blessing:people_general_18:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_18:amen"
+              },
+              "pairKey": "blessing:people_general_18:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_19"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 19"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_19:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_19:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_19:invitation"
+              },
+              "pairKey": "blessing:people_general_19:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_19:hands"
+              },
+              "pairKey": "blessing:people_general_19:hands"
+            },
+            {
+              "text_en": "Be near to those who call on you, O Lord, and graciously grant your protection to all who place their hope in your mercy, that they may remain faithful in holiness of life and, having enough for their needs in this world, they may be made full heirs of your promise for eternity. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_19:petition:0"
+              },
+              "pairKey": "blessing:people_general_19:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_19:response:0"
+              },
+              "pairKey": "blessing:people_general_19:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_19:ending"
+              },
+              "pairKey": "blessing:people_general_19:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_19:amen"
+              },
+              "pairKey": "blessing:people_general_19:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_20"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 20"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_20:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_20:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_20:invitation"
+              },
+              "pairKey": "blessing:people_general_20:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_20:hands"
+              },
+              "pairKey": "blessing:people_general_20:hands"
+            },
+            {
+              "text_en": "Bestow the grace of your kindness upon your supplicant people, O Lord, that, formed by you, their creator, and restored by you, their sustainer, through your constant action they may be saved. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_20:petition:0"
+              },
+              "pairKey": "blessing:people_general_20:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_20:response:0"
+              },
+              "pairKey": "blessing:people_general_20:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_20:ending"
+              },
+              "pairKey": "blessing:people_general_20:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_20:amen"
+              },
+              "pairKey": "blessing:people_general_20:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_21"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 21"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_21:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_21:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_21:invitation"
+              },
+              "pairKey": "blessing:people_general_21:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_21:hands"
+              },
+              "pairKey": "blessing:people_general_21:hands"
+            },
+            {
+              "text_en": "May your faithful people, O Lord, we pray, always respond to the promptings of your love and, moved by wholesome compunction, may they do gladly what you command, so as to receive the things you promise. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_21:petition:0"
+              },
+              "pairKey": "blessing:people_general_21:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_21:response:0"
+              },
+              "pairKey": "blessing:people_general_21:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_21:ending"
+              },
+              "pairKey": "blessing:people_general_21:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_21:amen"
+              },
+              "pairKey": "blessing:people_general_21:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_22"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 22"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_22:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_22:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_22:invitation"
+              },
+              "pairKey": "blessing:people_general_22:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_22:hands"
+              },
+              "pairKey": "blessing:people_general_22:hands"
+            },
+            {
+              "text_en": "May the weakness of your devoted people stir your compassion, O Lord, we pray, and let their faithful pleading win your mercy, that what they do not presume upon by their merits they may receive by your generous pardon. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_22:petition:0"
+              },
+              "pairKey": "blessing:people_general_22:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_22:response:0"
+              },
+              "pairKey": "blessing:people_general_22:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_22:ending"
+              },
+              "pairKey": "blessing:people_general_22:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_22:amen"
+              },
+              "pairKey": "blessing:people_general_22:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_23"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 23"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_23:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_23:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_23:invitation"
+              },
+              "pairKey": "blessing:people_general_23:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_23:hands"
+              },
+              "pairKey": "blessing:people_general_23:hands"
+            },
+            {
+              "text_en": "In defense of your children, O Lord, we pray, stretch forth the right hand of your majesty, so that, obeying your fatherly will, they may have the unfailing protection of your fatherly care. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_23:petition:0"
+              },
+              "pairKey": "blessing:people_general_23:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_23:response:0"
+              },
+              "pairKey": "blessing:people_general_23:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_23:ending"
+              },
+              "pairKey": "blessing:people_general_23:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_23:amen"
+              },
+              "pairKey": "blessing:people_general_23:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 686
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_24"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 24"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_24:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_24:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_24:invitation"
+              },
+              "pairKey": "blessing:people_general_24:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_24:hands"
+              },
+              "pairKey": "blessing:people_general_24:hands"
+            },
+            {
+              "text_en": "Look, O Lord, on the prayers of your family, and grant them the assistance they humbly implore, so that, strengthened by the help they need, they may persevere in confessing your name. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_24:petition:0"
+              },
+              "pairKey": "blessing:people_general_24:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_24:response:0"
+              },
+              "pairKey": "blessing:people_general_24:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_24:ending"
+              },
+              "pairKey": "blessing:people_general_24:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_24:amen"
+              },
+              "pairKey": "blessing:people_general_24:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 687
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_25"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 25"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_25:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_25:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_25:invitation"
+              },
+              "pairKey": "blessing:people_general_25:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_25:hands"
+              },
+              "pairKey": "blessing:people_general_25:hands"
+            },
+            {
+              "text_en": "Keep your family safe, O Lord, we pray, and grant them the abundance of your mercies, that they may find growth through the teachings and the gifts of heaven. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_25:petition:0"
+              },
+              "pairKey": "blessing:people_general_25:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_25:response:0"
+              },
+              "pairKey": "blessing:people_general_25:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_25:ending"
+              },
+              "pairKey": "blessing:people_general_25:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_25:amen"
+              },
+              "pairKey": "blessing:people_general_25:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 687
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_26"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 26"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_26:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_26:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_26:invitation"
+              },
+              "pairKey": "blessing:people_general_26:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_26:hands"
+              },
+              "pairKey": "blessing:people_general_26:hands"
+            },
+            {
+              "text_en": "May your faithful people rejoice, we pray, O Lord, to be upheld by your right hand, and, progressing in the Christian life, may they delight in good things both now and in the time to come. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_26:petition:0"
+              },
+              "pairKey": "blessing:people_general_26:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_26:response:0"
+              },
+              "pairKey": "blessing:people_general_26:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_26:ending"
+              },
+              "pairKey": "blessing:people_general_26:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_26:amen"
+              },
+              "pairKey": "blessing:people_general_26:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 687
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_27"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 27"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_27:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_27:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_27:invitation"
+              },
+              "pairKey": "blessing:people_general_27:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_27:hands"
+              },
+              "pairKey": "blessing:people_general_27:hands"
+            },
+            {
+              "text_en": "May the Christian people exult, O Lord, at the glorification of the illustrious members of your Son’s Body, and may they gain a share in the eternal lot of the Saints on whose feast day they reaffirm their devotion to you, rejoicing with them for ever in your glory. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_27:petition:0"
+              },
+              "pairKey": "blessing:people_general_27:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_27:response:0"
+              },
+              "pairKey": "blessing:people_general_27:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_27:ending"
+              },
+              "pairKey": "blessing:people_general_27:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_27:amen"
+              },
+              "pairKey": "blessing:people_general_27:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 687
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_28"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - 28"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_general_28:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_general_28:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_28:invitation"
+              },
+              "pairKey": "blessing:people_general_28:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_general_28:hands"
+              },
+              "pairKey": "blessing:people_general_28:hands"
+            },
+            {
+              "text_en": "Turn the hearts of your people always to you, O Lord, we pray, and, as you give them the help of such great patrons as these, grant also the unfailing help of your protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_28:petition:0"
+              },
+              "pairKey": "blessing:people_general_28:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_28:response:0"
+              },
+              "pairKey": "blessing:people_general_28:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_28:ending"
+              },
+              "pairKey": "blessing:people_general_28:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_general_28:amen"
+              },
+              "pairKey": "blessing:people_general_28:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 687
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Ash Wednesday"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_0_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_0_3:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_3:hands"
+              },
+              "pairKey": "blessing:people_lent_0_3:hands"
+            },
+            {
+              "text_en": "says this prayer: Pour out a spirit of compunction, O God, on those who bow before your majesty, and by your mercy may they merit the rewards you promise to those who do penance. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_3:ending"
+              },
+              "pairKey": "blessing:people_lent_0_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_3:amen"
+              },
+              "pairKey": "blessing:people_lent_0_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 210
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday after Ash Wednesday"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_0_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_0_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_4:optional"
+              },
+              "pairKey": "blessing:people_lent_0_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_4:hands"
+              },
+              "pairKey": "blessing:people_lent_0_4:hands"
+            },
+            {
+              "text_en": "Almighty God, who have made known to your people the ways of eternal life, lead them by that path, we pray, to you, the unfading light. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_4:ending"
+              },
+              "pairKey": "blessing:people_lent_0_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_4:amen"
+              },
+              "pairKey": "blessing:people_lent_0_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 211
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday after Ash Wednesday"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_0_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_0_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_5:optional"
+              },
+              "pairKey": "blessing:people_lent_0_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_5:hands"
+              },
+              "pairKey": "blessing:people_lent_0_5:hands"
+            },
+            {
+              "text_en": "For your mighty deeds, O God of mercy, may your people offer endless thanks, and, by observing the age-old disciplines along their pilgrim journey, may they merit to come and behold you for ever. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_5:ending"
+              },
+              "pairKey": "blessing:people_lent_0_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_5:amen"
+              },
+              "pairKey": "blessing:people_lent_0_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 212
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday after Ash Wednesday"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_0_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_0_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_6:optional"
+              },
+              "pairKey": "blessing:people_lent_0_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_0_6:hands"
+              },
+              "pairKey": "blessing:people_lent_0_6:hands"
+            },
+            {
+              "text_en": "Abide graciously, O Lord, with your people, who have touched the sacred mysteries, that no dangers may bring affliction to those who trust in you, their protector. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_6:ending"
+              },
+              "pairKey": "blessing:people_lent_0_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_0_6:amen"
+              },
+              "pairKey": "blessing:people_lent_0_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 213
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - First Sunday of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_0:hands"
+              },
+              "pairKey": "blessing:people_lent_1_0:hands"
+            },
+            {
+              "text_en": "May bountiful blessing, O Lord, we pray, come down upon your people, that hope may grow in tribulation, virtue be strengthened in temptation, and eternal redemption be assured. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_0:ending"
+              },
+              "pairKey": "blessing:people_lent_1_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_0:amen"
+              },
+              "pairKey": "blessing:people_lent_1_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 217
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_1:optional"
+              },
+              "pairKey": "blessing:people_lent_1_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_1:hands"
+              },
+              "pairKey": "blessing:people_lent_1_1:hands"
+            },
+            {
+              "text_en": "Enlighten the minds of your people, Lord, we pray, with the light of your glory, that they may see what must be done and have the strength to do what is right. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_1:ending"
+              },
+              "pairKey": "blessing:people_lent_1_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_1:amen"
+              },
+              "pairKey": "blessing:people_lent_1_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 218
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_2:optional"
+              },
+              "pairKey": "blessing:people_lent_1_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_2:hands"
+              },
+              "pairKey": "blessing:people_lent_1_2:hands"
+            },
+            {
+              "text_en": "May your faithful be strengthened, O God, by your blessing: in grief, may you be their consolation, in tribulation, their power to endure, and in peril, their protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_2:ending"
+              },
+              "pairKey": "blessing:people_lent_1_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_2:amen"
+              },
+              "pairKey": "blessing:people_lent_1_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 219
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_3:optional"
+              },
+              "pairKey": "blessing:people_lent_1_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_3:hands"
+              },
+              "pairKey": "blessing:people_lent_1_3:hands"
+            },
+            {
+              "text_en": "Watch over your people, Lord, and in your kindness cleanse them from all sins, for if evil has no dominion over them, no trial can do them harm. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_3:ending"
+              },
+              "pairKey": "blessing:people_lent_1_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_3:amen"
+              },
+              "pairKey": "blessing:people_lent_1_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 220
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_4:optional"
+              },
+              "pairKey": "blessing:people_lent_1_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_4:hands"
+              },
+              "pairKey": "blessing:people_lent_1_4:hands"
+            },
+            {
+              "text_en": "May the mercy they have hoped for, O Lord, come to those who make supplication to you, and may the riches of heaven be given them, that they may know what it is right to ask and receive what they have sought. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_4:ending"
+              },
+              "pairKey": "blessing:people_lent_1_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_4:amen"
+              },
+              "pairKey": "blessing:people_lent_1_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 221
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_5:optional"
+              },
+              "pairKey": "blessing:people_lent_1_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_5:hands"
+              },
+              "pairKey": "blessing:people_lent_1_5:hands"
+            },
+            {
+              "text_en": "Look with favor on your people, O Lord, that what their observance outwardly declares it may inwardly bring about. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_5:ending"
+              },
+              "pairKey": "blessing:people_lent_1_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_5:amen"
+              },
+              "pairKey": "blessing:people_lent_1_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 222
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday of the First Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_1_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_1_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_6:optional"
+              },
+              "pairKey": "blessing:people_lent_1_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_1_6:hands"
+              },
+              "pairKey": "blessing:people_lent_1_6:hands"
+            },
+            {
+              "text_en": "May the blessing for which they have longed strengthen your faithful, O God, so that, never straying from your will, they may always rejoice in your benefits. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_6:ending"
+              },
+              "pairKey": "blessing:people_lent_1_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_1_6:amen"
+              },
+              "pairKey": "blessing:people_lent_1_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 223
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Second Sunday of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_0:hands"
+              },
+              "pairKey": "blessing:people_lent_2_0:hands"
+            },
+            {
+              "text_en": "Bless your faithful, we pray, O Lord, with a blessing that endures for ever, and keep them faithful to the Gospel of your Only Begotten Son, so that they may always desire and at last attain that glory whose beauty he showed in his own Body, to the amazement of his Apostles. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_0:ending"
+              },
+              "pairKey": "blessing:people_lent_2_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_0:amen"
+              },
+              "pairKey": "blessing:people_lent_2_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 227
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_1:optional"
+              },
+              "pairKey": "blessing:people_lent_2_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_1:hands"
+              },
+              "pairKey": "blessing:people_lent_2_1:hands"
+            },
+            {
+              "text_en": "Confirm the hearts of your faithful, O Lord, we pray, and strengthen them by the power of your grace, that they may be constant in making supplication to you and sincere in love for one another. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_1:ending"
+              },
+              "pairKey": "blessing:people_lent_2_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_1:amen"
+              },
+              "pairKey": "blessing:people_lent_2_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 228
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_2:optional"
+              },
+              "pairKey": "blessing:people_lent_2_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_2:hands"
+              },
+              "pairKey": "blessing:people_lent_2_2:hands"
+            },
+            {
+              "text_en": "Graciously hear the cries of your faithful, O Lord, and relieve the weariness of their souls, that, having received your forgiveness, they may ever rejoice in your blessing. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_2:ending"
+              },
+              "pairKey": "blessing:people_lent_2_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_2:amen"
+              },
+              "pairKey": "blessing:people_lent_2_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 229
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_3:optional"
+              },
+              "pairKey": "blessing:people_lent_2_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_3:hands"
+              },
+              "pairKey": "blessing:people_lent_2_3:hands"
+            },
+            {
+              "text_en": "Bestow upon your servants, Lord, abundance of grace and protection; grant health of mind and body; grant fullness of fraternal charity, and make them always devoted to you. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_3:ending"
+              },
+              "pairKey": "blessing:people_lent_2_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_3:amen"
+              },
+              "pairKey": "blessing:people_lent_2_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 230
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_4:optional"
+              },
+              "pairKey": "blessing:people_lent_2_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_4:hands"
+              },
+              "pairKey": "blessing:people_lent_2_4:hands"
+            },
+            {
+              "text_en": "Abide with your servants, O Lord, who implore the help of your grace, that they may receive from you the support and guidance of your protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_4:ending"
+              },
+              "pairKey": "blessing:people_lent_2_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_4:amen"
+              },
+              "pairKey": "blessing:people_lent_2_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 231
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_5:optional"
+              },
+              "pairKey": "blessing:people_lent_2_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_5:hands"
+              },
+              "pairKey": "blessing:people_lent_2_5:hands"
+            },
+            {
+              "text_en": "Grant your people, O Lord, we pray, health of mind and body, that by constancy in good deeds they may always merit the defense of your protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_5:ending"
+              },
+              "pairKey": "blessing:people_lent_2_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_5:amen"
+              },
+              "pairKey": "blessing:people_lent_2_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 232
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday of the Second Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_2_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_2_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_6:optional"
+              },
+              "pairKey": "blessing:people_lent_2_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_2_6:hands"
+              },
+              "pairKey": "blessing:people_lent_2_6:hands"
+            },
+            {
+              "text_en": "May the ears of your mercy be open, O Lord, to the prayers of those who call upon you; and that you may grant what they desire, have them ask what is pleasing to you. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_6:ending"
+              },
+              "pairKey": "blessing:people_lent_2_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_2_6:amen"
+              },
+              "pairKey": "blessing:people_lent_2_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 233
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Third Sunday of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_0:hands"
+              },
+              "pairKey": "blessing:people_lent_3_0:hands"
+            },
+            {
+              "text_en": "Direct, O Lord, we pray, the hearts of your faithful, and in your kindness grant your servants this grace: that, abiding in the love of you and their neighbor, they may fulfill the whole of your commands. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_0:ending"
+              },
+              "pairKey": "blessing:people_lent_3_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_0:amen"
+              },
+              "pairKey": "blessing:people_lent_3_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 237
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_1:optional"
+              },
+              "pairKey": "blessing:people_lent_3_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_1:hands"
+              },
+              "pairKey": "blessing:people_lent_3_1:hands"
+            },
+            {
+              "text_en": "May your right hand, we ask, O Lord, protect this people that makes entreaty to you: graciously purify them and give them instruction, that, finding solace in this life, they may reach the good things to come. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_1:ending"
+              },
+              "pairKey": "blessing:people_lent_3_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_1:amen"
+              },
+              "pairKey": "blessing:people_lent_3_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 238
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_2:optional"
+              },
+              "pairKey": "blessing:people_lent_3_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_2:hands"
+              },
+              "pairKey": "blessing:people_lent_3_2:hands"
+            },
+            {
+              "text_en": "O God, founder and ruler of your people, drive away the sins that assail them, that they may always be pleasing to you and ever safe under your protection. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_2:ending"
+              },
+              "pairKey": "blessing:people_lent_3_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_2:amen"
+              },
+              "pairKey": "blessing:people_lent_3_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 239
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_3:optional"
+              },
+              "pairKey": "blessing:people_lent_3_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_3:hands"
+              },
+              "pairKey": "blessing:people_lent_3_3:hands"
+            },
+            {
+              "text_en": "Give to your people, our God, a resolve that is pleasing to you, for, by conforming them to your teachings, you bestow on them every favor. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_3:ending"
+              },
+              "pairKey": "blessing:people_lent_3_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_3:amen"
+              },
+              "pairKey": "blessing:people_lent_3_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 240
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_4:optional"
+              },
+              "pairKey": "blessing:people_lent_3_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_4:hands"
+              },
+              "pairKey": "blessing:people_lent_3_4:hands"
+            },
+            {
+              "text_en": "We call on your loving kindness and trust in your mercy, O Lord, that, since we have from you all that we are, through your grace we may seek what is right and have strength to do the good we desire. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_4:ending"
+              },
+              "pairKey": "blessing:people_lent_3_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_4:amen"
+              },
+              "pairKey": "blessing:people_lent_3_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 241
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_5:optional"
+              },
+              "pairKey": "blessing:people_lent_3_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_5:hands"
+              },
+              "pairKey": "blessing:people_lent_3_5:hands"
+            },
+            {
+              "text_en": "Look graciously, O Lord, upon the faithful who implore your mercy, that, trusting in your kindness, they may spread far and wide the gifts your charity has bestowed. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_5:ending"
+              },
+              "pairKey": "blessing:people_lent_3_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_5:amen"
+              },
+              "pairKey": "blessing:people_lent_3_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 242
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday of the Third Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_3_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_3_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_6:optional"
+              },
+              "pairKey": "blessing:people_lent_3_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_3_6:hands"
+              },
+              "pairKey": "blessing:people_lent_3_6:hands"
+            },
+            {
+              "text_en": "Hold out to your faithful people, Lord, the right hand of heavenly assistance, that they may seek you with all their heart and merit the granting of what they ask. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_6:ending"
+              },
+              "pairKey": "blessing:people_lent_3_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_3_6:amen"
+              },
+              "pairKey": "blessing:people_lent_3_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 243
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Fourth Sunday of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_0:hands"
+              },
+              "pairKey": "blessing:people_lent_4_0:hands"
+            },
+            {
+              "text_en": "Look upon those who call to you, O Lord, and sustain the weak; give life by your unfailing light to those who walk in the shadow of death, and bring those rescued by your mercy from every evil to reach the highest good. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_0:ending"
+              },
+              "pairKey": "blessing:people_lent_4_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_0:amen"
+              },
+              "pairKey": "blessing:people_lent_4_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 247
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_1:optional"
+              },
+              "pairKey": "blessing:people_lent_4_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_1:hands"
+              },
+              "pairKey": "blessing:people_lent_4_1:hands"
+            },
+            {
+              "text_en": "Renew your people within and without, O Lord, and, since it is your will that they be unhindered by bodily delights, give them, we pray, perseverance in their spiritual intent. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_1:ending"
+              },
+              "pairKey": "blessing:people_lent_4_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_1:amen"
+              },
+              "pairKey": "blessing:people_lent_4_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 248
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_2:optional"
+              },
+              "pairKey": "blessing:people_lent_4_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_2:hands"
+              },
+              "pairKey": "blessing:people_lent_4_2:hands"
+            },
+            {
+              "text_en": "Grant, O merciful God, that your people may remain always devoted to you and may constantly receive from your kindness whatever is for their good. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_2:ending"
+              },
+              "pairKey": "blessing:people_lent_4_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_2:amen"
+              },
+              "pairKey": "blessing:people_lent_4_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 249
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_3:optional"
+              },
+              "pairKey": "blessing:people_lent_4_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_3:hands"
+              },
+              "pairKey": "blessing:people_lent_4_3:hands"
+            },
+            {
+              "text_en": "May your servants be shielded, O Lord, by the protection of your loving-kindness, that, doing what is good in this world, they may reach you, their highest good. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_3:ending"
+              },
+              "pairKey": "blessing:people_lent_4_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_3:amen"
+              },
+              "pairKey": "blessing:people_lent_4_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 250
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_4:optional"
+              },
+              "pairKey": "blessing:people_lent_4_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_4:hands"
+              },
+              "pairKey": "blessing:people_lent_4_4:hands"
+            },
+            {
+              "text_en": "O God, protector of all who hope in you, bless your people, keep them safe, defend them, prepare them, that, free from sin and safe from the enemy, they may persevere always in your love. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_4:ending"
+              },
+              "pairKey": "blessing:people_lent_4_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_4:amen"
+              },
+              "pairKey": "blessing:people_lent_4_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 251
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_5:optional"
+              },
+              "pairKey": "blessing:people_lent_4_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_5:hands"
+              },
+              "pairKey": "blessing:people_lent_4_5:hands"
+            },
+            {
+              "text_en": "Look upon your servants, O Lord, and in your goodness protect with heavenly assistance those who trust in your mercy. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_5:ending"
+              },
+              "pairKey": "blessing:people_lent_4_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_5:amen"
+              },
+              "pairKey": "blessing:people_lent_4_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 252
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday of the Fourth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_4_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_4_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_6:optional"
+              },
+              "pairKey": "blessing:people_lent_4_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_4_6:hands"
+              },
+              "pairKey": "blessing:people_lent_4_6:hands"
+            },
+            {
+              "text_en": "Look upon your people, O Lord, and, as they draw near to the coming festivities, bestow upon them abundance of heavenly grace, that, helped by the consolations of this world, they may be impelled more readily towards higher goods that cannot be seen. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_6:ending"
+              },
+              "pairKey": "blessing:people_lent_4_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_4_6:amen"
+              },
+              "pairKey": "blessing:people_lent_4_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 253
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Fifth Sunday of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_0:hands"
+              },
+              "pairKey": "blessing:people_lent_5_0:hands"
+            },
+            {
+              "text_en": "Bless, O Lord, your people, who long for the gift of your mercy, and grant that what, at your prompting, they desire they may receive by your generous gift. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_0:ending"
+              },
+              "pairKey": "blessing:people_lent_5_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_0:amen"
+              },
+              "pairKey": "blessing:people_lent_5_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 257
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_1:optional"
+              },
+              "pairKey": "blessing:people_lent_5_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_1:hands"
+              },
+              "pairKey": "blessing:people_lent_5_1:hands"
+            },
+            {
+              "text_en": "Set free from their sins, O Lord, we pray, the people who call upon you, that, living a holy way of life, they may be kept safe from every trial. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_1:ending"
+              },
+              "pairKey": "blessing:people_lent_5_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_1:amen"
+              },
+              "pairKey": "blessing:people_lent_5_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 259
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_2:optional"
+              },
+              "pairKey": "blessing:people_lent_5_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_2:hands"
+              },
+              "pairKey": "blessing:people_lent_5_2:hands"
+            },
+            {
+              "text_en": "O God, who choose to show mercy not anger to those who hope in you, grant that your faithful may weep, as they should, for the evil they have done, and so merit the grace of your consolation. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_2:ending"
+              },
+              "pairKey": "blessing:people_lent_5_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_2:amen"
+              },
+              "pairKey": "blessing:people_lent_5_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 260
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_3:optional"
+              },
+              "pairKey": "blessing:people_lent_5_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_3:hands"
+              },
+              "pairKey": "blessing:people_lent_5_3:hands"
+            },
+            {
+              "text_en": "Attend, almighty God, to the prayers of your people, and, as you endow them with confident hope in your compassion, let them feel as ever the effects of your mercy. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_3:ending"
+              },
+              "pairKey": "blessing:people_lent_5_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_3:amen"
+              },
+              "pairKey": "blessing:people_lent_5_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 261
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_4"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Thursday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_4:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_4:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_4:optional"
+              },
+              "pairKey": "blessing:people_lent_5_4:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_4:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_4:hands"
+              },
+              "pairKey": "blessing:people_lent_5_4:hands"
+            },
+            {
+              "text_en": "Be gracious to your people, Lord, we pray, that, as from day to day they reject what does not please you, they may be filled instead with delight at your commands. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_4:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_4:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_4:ending"
+              },
+              "pairKey": "blessing:people_lent_5_4:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_4:amen"
+              },
+              "pairKey": "blessing:people_lent_5_4:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 263
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_5"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Friday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_5:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_5:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_5:optional"
+              },
+              "pairKey": "blessing:people_lent_5_5:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_5:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_5:hands"
+              },
+              "pairKey": "blessing:people_lent_5_5:hands"
+            },
+            {
+              "text_en": "Grant, we pray, almighty God, that your servants, who seek the grace of your protection, may be free from every evil and serve you in peace of mind. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_5:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_5:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_5:ending"
+              },
+              "pairKey": "blessing:people_lent_5_5:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_5:amen"
+              },
+              "pairKey": "blessing:people_lent_5_5:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 265
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_6"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Saturday of the Fifth Week of Lent"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_5_6:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_5_6:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_6:optional"
+              },
+              "pairKey": "blessing:people_lent_5_6:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_6:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_5_6:hands"
+              },
+              "pairKey": "blessing:people_lent_5_6:hands"
+            },
+            {
+              "text_en": "Have mercy, Lord, on your Church, as she brings you her supplications, and be attentive to those who incline their hearts before you: do not allow, we pray, those you have redeemed by the Death of your Only Begotten Son, to be harmed by their sins or weighed down by their trials. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_6:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_6:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_6:ending"
+              },
+              "pairKey": "blessing:people_lent_5_6:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_5_6:amen"
+              },
+              "pairKey": "blessing:people_lent_5_6:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 267
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_0"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Palm Sunday of the Passion of the Lord"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_6_0:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_6_0:greeting-response"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_0:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_0:hands"
+              },
+              "pairKey": "blessing:people_lent_6_0:hands"
+            },
+            {
+              "text_en": "Look, we pray, O Lord, on this your family, for whom our Lord Jesus Christ did not hesitate to be delivered into the hands of the wicked and submit to the agony of the Cross. Who lives and reigns for ever and ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_0:ending"
+              },
+              "pairKey": "blessing:people_lent_6_0:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_0:amen"
+              },
+              "pairKey": "blessing:people_lent_6_0:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 284
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_1"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Monday of Holy Week"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_6_1:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_6_1:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_1:optional"
+              },
+              "pairKey": "blessing:people_lent_6_1:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_1:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_1:hands"
+              },
+              "pairKey": "blessing:people_lent_6_1:hands"
+            },
+            {
+              "text_en": "May your protection, O Lord, we pray, defend the humble and keep ever safe those who trust in your mercy, that they may celebrate the paschal festivities not only with bodily observance but above all with purity of mind. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_1:ending"
+              },
+              "pairKey": "blessing:people_lent_6_1:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_1:amen"
+              },
+              "pairKey": "blessing:people_lent_6_1:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 285
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_2"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Tuesday of Holy Week"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_6_2:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_6_2:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_2:optional"
+              },
+              "pairKey": "blessing:people_lent_6_2:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_2:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_2:hands"
+              },
+              "pairKey": "blessing:people_lent_6_2:hands"
+            },
+            {
+              "text_en": "May your mercy, O God, cleanse the people that are subject to you from all seduction of former ways and make them capable of new holiness. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_2:ending"
+              },
+              "pairKey": "blessing:people_lent_6_2:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_2:amen"
+              },
+              "pairKey": "blessing:people_lent_6_2:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 286
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_3"
+        ],
+        "rows": {
+          "label": {
+            "en": "Prayer over the People - Wednesday of Holy Week"
+          },
+          "lines": [
+            {
+              "text_en": "The Lord be with you.",
+              "__massEditorPairKeys": {
+                "text_en": "0:text"
+              },
+              "sp_en": "P.",
+              "pairKey": "blessing:people_lent_6_3:greeting"
+            },
+            {
+              "text_en": "And with your spirit.",
+              "__massEditorPairKeys": {
+                "text_en": "1:text"
+              },
+              "sp_en": "ALL",
+              "pairKey": "blessing:people_lent_6_3:greeting-response"
+            },
+            {
+              "rubric_en": "The Prayer over the People may be used.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_3:optional"
+              },
+              "pairKey": "blessing:people_lent_6_3:optional"
+            },
+            {
+              "text_en": "Bow down for the blessing.",
+              "sp_en": "D.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_3:invitation"
+            },
+            {
+              "rubric_en": "The Priest extends his hands over the people.",
+              "rubricInset_en": true,
+              "__massEditorPairKeys": {
+                "rubric_en": "blessing:people_lent_6_3:hands"
+              },
+              "pairKey": "blessing:people_lent_6_3:hands"
+            },
+            {
+              "text_en": "Grant your faithful, O Lord, we pray, to partake unceasingly of the paschal mysteries and to await with longing the gifts to come, that, persevering in the Sacraments of their rebirth, they may be led by Lenten works to newness of life. Through Christ our Lord.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:petition:0"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:response:0"
+            },
+            {
+              "text_en": "And may the blessing of almighty God, the Father, and the Son, ✠ and the Holy Spirit, come down on you and remain with you for ever.",
+              "sp_en": "P.",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_3:ending"
+              },
+              "pairKey": "blessing:people_lent_6_3:ending"
+            },
+            {
+              "text_en": "Amen.",
+              "sp_en": "ALL",
+              "__massEditorPairKeys": {
+                "text_en": "blessing:people_lent_6_3:amen"
+              },
+              "pairKey": "blessing:people_lent_6_3:amen"
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 287
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

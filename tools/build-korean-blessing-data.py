@@ -26,12 +26,14 @@ LENTEN_PAGES: dict[int, tuple[str, str, bool]] = {
     220: ("lent_0_4", "재의 예식 다음 목요일", True),
     222: ("lent_0_5", "재의 예식 다음 금요일", True),
     224: ("lent_0_6", "재의 예식 다음 토요일", True),
+    226: ("lent_1_0", "사순 제1주일", False),
     228: ("lent_1_1", "사순 제1주간 월요일", True),
     230: ("lent_1_2", "사순 제1주간 화요일", True),
     232: ("lent_1_3", "사순 제1주간 수요일", True),
     234: ("lent_1_4", "사순 제1주간 목요일", True),
     236: ("lent_1_5", "사순 제1주간 금요일", True),
     238: ("lent_1_6", "사순 제1주간 토요일", True),
+    240: ("lent_2_0", "사순 제2주일", False),
     242: ("lent_2_1", "사순 제2주간 월요일", True),
     244: ("lent_2_2", "사순 제2주간 화요일", True),
     246: ("lent_2_3", "사순 제2주간 수요일", True),
@@ -59,6 +61,59 @@ LENTEN_PAGES: dict[int, tuple[str, str, bool]] = {
     293: ("lent_5_4", "사순 제5주간 목요일", True),
     295: ("lent_5_5", "사순 제5주간 금요일", True),
     297: ("lent_5_6", "사순 제5주간 토요일", True),
+    552: ("lent_6_0", "주님 수난 성지 주일", False),
+    554: ("lent_6_1", "성주간 월요일", True),
+    556: ("lent_6_2", "성주간 화요일", True),
+    558: ("lent_6_3", "성주간 수요일", True),
+}
+
+# These prayers were checked directly against the scanned Missal pages.
+LENTEN_PDF_TRANSCRIPTIONS: dict[int, list[str]] = {
+    226: [
+        "주님, 간절히 비오니",
+        "주님 백성 위에 풍성한 복을 내려 주시어",
+        "고난을 겪으면서도 희망을 키우고",
+        "유혹을 받으면서도 덕행을 쌓아 영원한 구원을 얻게 하소서.",
+        "우리 주 그리스도를 통하여 비나이다.",
+    ],
+    240: [
+        "주님, 믿는 이들에게 끝없는 복을 내리시고",
+        "외아드님의 복음을 충실히 따르게 하시어",
+        "사도들에게 보여 주신 영광을 끊임없이 바라며",
+        "마침내 그 영광에 이르는 행복을 누리게 하소서.",
+        "우리 주 그리스도를 통하여 비나이다.",
+    ],
+    552: [
+        "주님,",
+        "우리 주 예수 그리스도께서 박해자들의 손에 넘겨져",
+        "십자가의 고통을 기꺼이 받으시고 인류를 구원하셨으니",
+        "여기 모인 주님의 가족을 돌보아 주소서.",
+        "성자께서는 영원히 살아 계시며 다스리시나이다.",
+    ],
+    554: [
+        "주님,",
+        "비천한 이들을 언제나 지켜 주시고",
+        "주님의 자비를 믿는 이들을 보호하시어",
+        "육신의 재계를 지키며",
+        "더욱더 깨끗한 마음으로",
+        "다가오는 파스카 축제를 지내게 하소서.",
+        "우리 주 그리스도를 통하여 비나이다.",
+    ],
+    556: [
+        "하느님,",
+        "하느님의 백성에게 자비를 베푸시어",
+        "옛 사람이 매여 있던 온갖 올가미에서 벗어나",
+        "새사람에 어울리는 거룩함을 지니게 하소서.",
+        "우리 주 그리스도를 통하여 비나이다.",
+    ],
+    558: [
+        "주님,",
+        "주님을 믿는 이들이 끊임없이 파스카 성사에 참여하고",
+        "다가오는 축제를 간절한 마음으로 기다리며",
+        "새로 태어난 그 신비를 언제나 간직하여",
+        "그 신비의 힘으로 새로운 삶에 이르게 하소서.",
+        "우리 주 그리스도를 통하여 비나이다.",
+    ],
 }
 
 LINE_FIXES = {
@@ -207,7 +262,9 @@ def prayer_lines_from_page(page: int, text: str) -> list[str]:
 def build_lenten_prayers(pages: dict[int, str]) -> dict[str, dict[str, Any]]:
     result: dict[str, dict[str, Any]] = {}
     for page, (key, title, optional) in LENTEN_PAGES.items():
-        lines = prayer_lines_from_page(page, pages.get(page, ""))
+        lines = LENTEN_PDF_TRANSCRIPTIONS.get(page) or prayer_lines_from_page(
+            page, pages.get(page, "")
+        )
         result[key] = {
             "title": title,
             "pdfPage": page,
@@ -273,6 +330,10 @@ def clean_hasang_blessings(path: Path | None) -> dict[str, dict[str, Any]]:
             "source": "한국어 미사경본 PDF",
             "lines": solemn_lines(fallback["prayers"]),
         }
+    for number in range(1, 7):
+        entry = result.get(f"ordinary_{number}")
+        if entry:
+            entry["label"] = f"연중 시기 {number}"
     return result
 
 
@@ -294,10 +355,10 @@ def main() -> int:
     workbook = locate_workbook(args.root)
     pages = workbook_pages(workbook)
     data = {
-        "version": "2026-07-16-v2",
+        "version": "2026-11-30-v3",
         "source": {
             "missalWorkbook": workbook.name,
-            "missalPdfPages": "215-297, 408-426",
+            "missalPdfPages": "215-297, 408-426, 552-558",
             "hasangApp": "가톨릭하상 > 매일 미사 > 미사통상문 > 마침",
             "generalPrayerCollectionExposed": False,
         },

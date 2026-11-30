@@ -12684,6 +12684,3086 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_0"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 사순 제1주일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_1_0:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_1_0:greeting-response"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_1_0:invitation"
+            },
+            {
+              "text_kr": "주님, 간절히 비오니 주님 백성 위에 풍성한 복을 내려 주시어 고난을 겪으면서도 희망을 키우고 유혹을 받으면서도 덕행을 쌓아 영원한 구원을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_1_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_1_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_1_0:ending"
+              },
+              "pairKey": "blessing:people_lent_1_0:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_1_0:amen"
+              },
+              "pairKey": "blessing:people_lent_1_0:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 226,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_0"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 사순 제2주일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_2_0:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_2_0:greeting-response"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_2_0:invitation"
+            },
+            {
+              "text_kr": "주님, 믿는 이들에게 끝없는 복을 내리시고 외아드님의 복음을 충실히 따르게 하시어 사도들에게 보여 주신 영광을 끊임없이 바라며 마침내 그 영광에 이르는 행복을 누리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_2_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_2_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_2_0:ending"
+              },
+              "pairKey": "blessing:people_lent_2_0:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_2_0:amen"
+              },
+              "pairKey": "blessing:people_lent_2_0:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 240,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_0"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 주님 수난 성지 주일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_6_0:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_6_0:greeting-response"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_6_0:invitation"
+            },
+            {
+              "text_kr": "주님, 우리 주 예수 그리스도께서 박해자들의 손에 넘겨져 십자가의 고통을 기꺼이 받으시고 인류를 구원하셨으니 여기 모인 주님의 가족을 돌보아 주소서. 성자께서는 영원히 살아 계시며 다스리시나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_0:ending"
+              },
+              "pairKey": "blessing:people_lent_6_0:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_0:amen"
+              },
+              "pairKey": "blessing:people_lent_6_0:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 552,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_1"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 성주간 월요일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_6_1:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_6_1:greeting-response"
+            },
+            {
+              "rubric_kr": "이 기도는 자유로이 바칠 수 있다.",
+              "rubricInset_kr": true,
+              "__massEditorPairKeys": {
+                "rubric_kr": "blessing:people_lent_6_1:optional"
+              },
+              "pairKey": "blessing:people_lent_6_1:optional"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_6_1:invitation"
+            },
+            {
+              "text_kr": "주님, 비천한 이들을 언제나 지켜 주시고 주님의 자비를 믿는 이들을 보호하시어 육신의 재계를 지키며 더욱더 깨끗한 마음으로 다가오는 파스카 축제를 지내게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_1:ending"
+              },
+              "pairKey": "blessing:people_lent_6_1:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_1:amen"
+              },
+              "pairKey": "blessing:people_lent_6_1:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 554,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_2"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 성주간 화요일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_6_2:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_6_2:greeting-response"
+            },
+            {
+              "rubric_kr": "이 기도는 자유로이 바칠 수 있다.",
+              "rubricInset_kr": true,
+              "__massEditorPairKeys": {
+                "rubric_kr": "blessing:people_lent_6_2:optional"
+              },
+              "pairKey": "blessing:people_lent_6_2:optional"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_6_2:invitation"
+            },
+            {
+              "text_kr": "하느님, 하느님의 백성에게 자비를 베푸시어 옛 사람이 매여 있던 온갖 올가미에서 벗어나 새사람에 어울리는 거룩함을 지니게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_2:ending"
+              },
+              "pairKey": "blessing:people_lent_6_2:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_2:amen"
+              },
+              "pairKey": "blessing:people_lent_6_2:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 556,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_3"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 성주간 수요일"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_lent_6_3:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_lent_6_3:greeting-response"
+            },
+            {
+              "rubric_kr": "이 기도는 자유로이 바칠 수 있다.",
+              "rubricInset_kr": true,
+              "__massEditorPairKeys": {
+                "rubric_kr": "blessing:people_lent_6_3:optional"
+              },
+              "pairKey": "blessing:people_lent_6_3:optional"
+            },
+            {
+              "rubric_kr": "고개를 숙여 강복을 받는다.",
+              "__massEditorPairKeys": {
+                "rubric_kr": "2:rubric"
+              },
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_lent_6_3:invitation"
+            },
+            {
+              "text_kr": "주님, 주님을 믿는 이들이 끊임없이 파스카 성사에 참여하고 다가오는 축제를 간절한 마음으로 기다리며 새로 태어난 그 신비를 언제나 간직하여 그 신비의 힘으로 새로운 삶에 이르게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+              "sp_kr": "✚",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_3:ending"
+              },
+              "pairKey": "blessing:people_lent_6_3:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "sp_kr": "◎",
+              "__massEditorPairKeys": {
+                "text_kr": "blessing:people_lent_6_3:amen"
+              },
+              "pairKey": "blessing:people_lent_6_3:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 한국천주교주교회의",
+            "pdfPage": 558,
+            "url": "https://missale.cbck.or.kr/Ebook"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_1",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 1"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_2",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 2"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_3",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 3"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_4",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 4"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_5",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 5"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_ordinary_6",
+          "label"
+        ],
+        "rows": {
+          "kr": "장엄강복 - 연중 시기 6"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_0_3:invitation"
+          },
+          {
+            "text_kr": "하느님, 엄위하신 하느님 앞에 머리 숙여 비는 이들에게 깊이 뉘우치는 마음을 부어 주시고 참회하는 이들에게 약속하신 상급을 자비로이 내려 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_0_4:invitation"
+          },
+          {
+            "text_kr": "전능하신 하느님, 하느님의 백성에게 영원한 생명의 길을 알려 주시니 그 길을 통하여 불멸의 빛이신 하느님께 이르게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_0_5:invitation"
+          },
+          {
+            "text_kr": "자비로우신 하느님, 이 백성이 언제나 하느님의 크신 은총에 감사하며 지난 삶을 뉘우치오니 이 세상 순례를 마치고 영원토록 주님을 비옵게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_0_6:invitation"
+          },
+          {
+            "text_kr": "주님, 거룩한 신비에 참여한 이 백성에게 자비를 베푸시어 어떠한 위험도 겪지 않고 주님의 보호를 받게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_0_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_0_6:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_1",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_1:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_1:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_1:invitation"
+          },
+          {
+            "text_kr": "주님, 이 백성의 마음을 주님의 밝은 빛으로 비추시어 해야 할 것을 깨닫고 올바른 일을 실천하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_1:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_1:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_1:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_1:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_2",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_2:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_2:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_2:invitation"
+          },
+          {
+            "text_kr": "하느님, 하느님의 강복으로 믿는 이들을 굳세게 하시고 슬픔에는 위로를 고통에는 인내를 주시며 위험할 때에는 보호하여 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_2:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_2:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_2:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_2:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_3:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 백성을 보살피시고 모든 죄를 인자로이 씻어 주시어 그들이 온갖 역경에서도 해를 입지 않고 어떤 불의에도 굴복하지 않게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_4:invitation"
+          },
+          {
+            "text_kr": "주님, 간절히 비오니 이 백성이 바라던 자비를 베푸시고 천상 은혜를 내리시어 청해야 할 것을 올바로 알고 또한 청한 것을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_5:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 백성을 인자로이 굽어보시어 겉으로 지키는 재계로 마음속 깊이 회개하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_1_6:invitation"
+          },
+          {
+            "text_kr": "하느님, 믿는 이들이 바라던 복을 내리시어 그 믿음을 굳건하게 하시고 언제나 하느님의 은혜에 감사하며 온전히 하느님의 뜻을 이루게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_1_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_1_6:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_1",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_1:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_1:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_1:invitation"
+          },
+          {
+            "text_kr": "주님, 믿는 이들의 마음을 굳건하게 하시고 주님 은총으로 힘을 북돋아 주시어 경건한 마음으로 주님께 기도하고 참된 마음으로 서로 사랑하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_1:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_1:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_1:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_1:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_2",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_2:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_2:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_2:invitation"
+          },
+          {
+            "text_kr": "주님, 믿는 이들의 기도를 자비로이 들으시고 영혼의 병을 고쳐 주시어 죄를 용서받고 주님의 강복으로 언제나 기뻐하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_2:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_2:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_2:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_2:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_3:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 종들을 언제나 보호하시고 풍성한 은총을 베푸시어 건강한 몸과 마음으로 형제들을 한없이 사랑하며 언제나 주님과 하나 되어 살게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_4:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 도우심을 간청하는 종들을 굽어보시어 주님의 힘으로 보호하시고 이끌어 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_5:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 백성이 건강한 몸과 마음으로 선행에 힘쓰고 언제나 주님의 보호를 받게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_2_6:invitation"
+          },
+          {
+            "text_kr": "주님, 주님께 간청하는 이들의 기도에 자비로이 귀를 기울이시어 주님 뜻에 맞는 것을 청하고 바라는 것을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_2_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_2_6:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_0",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_0:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_0:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_0:invitation"
+          },
+          {
+            "text_kr": "주님, 주님을 믿는 이들의 마음을 이끄시고 주님을 섬기는 이들에게 자비로이 은총을 베푸시어 주님 사랑과 이웃 사랑을 실천하며 주님의 계명을 완수하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_0:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_0:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_0:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_0:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_1",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_1:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_1:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_1:invitation"
+          },
+          {
+            "text_kr": "주님, 간절히 기도하는 백성을 주님의 오른손으로 지켜 주시고 깨끗하게 하시어 현세의 위로를 받으며 미래의 행복에 이르게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_1:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_1:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_1:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_1:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_2",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_2:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_2:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_2:invitation"
+          },
+          {
+            "text_kr": "하느님, 저희를 하느님 백성으로 세우시고 이끄시니 저희를 괴롭히는 죄를 물리치시어 저희가 언제나 하느님 마음에 들게 하시고 안전하게 지켜 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_2:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_2:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_2:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_2:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_3:invitation"
+          },
+          {
+            "text_kr": "하느님, 하느님의 뜻을 백성들이 따르게 하시어 하느님의 가르침에 맞는 것을 실천하고 넘치는 행복을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_4:invitation"
+          },
+          {
+            "text_kr": "주님, 인자하신 주님을 믿고 자비를 청하오니 주님께 생명을 얻어 살아가는 이 백성이 주님 은총으로 좋은 것을 바라고 바라는 것을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_5:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 자비를 간청하는 이 백성을 인자로이 굽어보시어 언제나 주님의 자애에 의지하며 어디서나 주님의 사랑을 전하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_3_6:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 오른팔을 펼치시어 믿는 이들에게 하늘의 도움을 내려 주시고 마음을 다하여 주님을 찾아 합당하게 청한 것을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_3_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_3_6:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_0",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_0:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_0:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_0:invitation"
+          },
+          {
+            "text_kr": "주님, 주님께 탄원하는 이들을 지켜 주시고 약한 이들의 힘을 북돋아 주시며 세상의 어둠 속에서 방황하는 이들을 언제나 주님 빛으로 이끄시고 온갖 악에서 인자로이 구해 주시어 모두 완전한 행복에 이르게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_0:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_0:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_0:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "14:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_0:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_1",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_1:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_1:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_1:invitation"
+          },
+          {
+            "text_kr": "주님, 이 백성의 몸과 마음을 새롭게 하시어 육신의 쾌락에 빠지지 않고 영신의 목적을 향하여 나아가게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_1:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_1:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_1:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_1:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_2",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_2:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_2:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_2:invitation"
+          },
+          {
+            "text_kr": "자비로우신 하느님, 이 백성이 언제나 하느님께 자신을 봉헌하게 하시고 인자로이 돌보시어 풍성한 은혜를 베풀어 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_2:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_2:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_2:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_2:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_3:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 종들을 자애로이 지켜 주시어 이 세상에서 좋은 일을 하며 지극히 좋으신 주님께 나아가게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_4:invitation"
+          },
+          {
+            "text_kr": "하느님, 하느님께 희망을 두는 이들을 보살피고 이끄시며 구원하시니 이 백성에게 강복하시어 원수에게서 풀려나 죄에서 해방되고 언제나 하느님 사랑 안에 머물게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_5:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 종들을 굽어보시어 주님의 자비에 의지하는 이들을 천상 은총으로 자애로이 지켜 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_4_6:invitation"
+          },
+          {
+            "text_kr": "주님, 주님의 백성을 보살피시고 천상 은총을 풍성히 베푸시어 다가오는 거룩한 신비를 올바로 준비하며 보이는 위로로 도움을 받고 보이지 않는 선을 향하여 달리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_4_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_4_6:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_0",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_0:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_0:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_0:invitation"
+          },
+          {
+            "text_kr": "주님, 자비의 은총을 바라는 주님의 백성에게 강복하시어 저희가 청해야 할 것을 가르쳐 주시고 청한 것을 너그러이 베풀어 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_0:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_0:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_0:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_0:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_1",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_1:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_1:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_1:invitation"
+          },
+          {
+            "text_kr": "주님, 주님께 간청하는 백성을 죄에서 구하시어 어떤 어려움에도 흔들리지 않고 거룩히 살게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_1:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_1:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_1:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_1:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_2",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_2:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_2:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_2:invitation"
+          },
+          {
+            "text_kr": "하느님, 하느님께 희망을 두는 이들에게 분노보다는 자비를 베푸시니 믿는 이들이 눈물로 악행을 뉘우치고 위로의 은총을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_2:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_2:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_2:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_2:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_3",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_3:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_3:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_3:invitation"
+          },
+          {
+            "text_kr": "전능하신 하느님, 하느님의 사랑을 굳게 믿고 바라는 이 백성의 간청을 들어주시어 풍성한 자비를 끊임없이 베풀어 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_3:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "7:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_3:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_3:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_3:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_4",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_4:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_4:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_4:invitation"
+          },
+          {
+            "text_kr": "주님, 이 백성에게 자비를 베푸시어 주님의 뜻에 어긋나는 것을 물리치고 나날이 주님 계명을 지키며 더욱더 큰 기쁨을 누리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_4:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_4:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_4:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_4:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_5",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_5:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_5:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_5:invitation"
+          },
+          {
+            "text_kr": "전능하신 하느님, 하느님의 이 종들을 은혜로이 지켜 주시어 모든 악에서 풀려나 평온한 마음으로 하느님을 섬기게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_5:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "8:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_5:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_5:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "11:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_5:amen"
+          }
+        ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_6",
+          "lines"
+        ],
+        "rows": [
+          {
+            "text_kr": "주님께서 여러분과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "0:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_6:greeting"
+          },
+          {
+            "text_kr": "또한 사제의 영과 함께.",
+            "__massEditorPairKeys": {
+              "text_kr": "1:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_6:greeting-response"
+          },
+          {
+            "rubric_kr": "고개를 숙여 강복을 받는다.",
+            "__massEditorPairKeys": {
+              "rubric_kr": "2:rubric"
+            },
+            "rubricInset_kr": true,
+            "pairKey": "blessing:people_lent_5_6:invitation"
+          },
+          {
+            "text_kr": "주님, 기도하는 교회에 자비를 베푸시고 주님께 마음을 두는 이들을 인자로이 돌보시어 외아드님의 죽음으로 구원하신 이들이 다시 죄에 빠져 불행을 겪지 않도록 지켜 주소서. 우리 주 그리스도를 통하여 비나이다.",
+            "__massEditorPairKeys": {
+              "text_kr": "3:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_6:petition:0"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "9:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_6:response:0"
+          },
+          {
+            "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하소서.",
+            "__massEditorPairKeys": {
+              "text_kr": "10:text"
+            },
+            "sp_kr": "✚",
+            "pairKey": "blessing:people_lent_5_6:ending"
+          },
+          {
+            "text_kr": "아멘.",
+            "__massEditorPairKeys": {
+              "text_kr": "12:text"
+            },
+            "sp_kr": "◎",
+            "pairKey": "blessing:people_lent_5_6:amen"
+          }
+        ]
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

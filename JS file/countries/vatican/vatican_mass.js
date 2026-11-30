@@ -9099,6 +9099,6258 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 1"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_1:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_1:invitation"
+              },
+              "pairKey": "blessing:people_general_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_1:hands"
+              },
+              "pairKey": "blessing:people_general_1:hands"
+            },
+            {
+              "text_la": "Esto, Dómine, propítius plebi tuæ, et temporáli consolatióne non déseras, quamvis ad ætérna conténdere. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_1:petition:0"
+              },
+              "pairKey": "blessing:people_general_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_1:response:0"
+              },
+              "pairKey": "blessing:people_general_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_1:ending"
+              },
+              "pairKey": "blessing:people_general_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_1:amen"
+              },
+              "pairKey": "blessing:people_general_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 2"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_2:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_2:invitation"
+              },
+              "pairKey": "blessing:people_general_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_2:hands"
+              },
+              "pairKey": "blessing:people_general_2:hands"
+            },
+            {
+              "text_la": "Da, quǽsumus, Dómine, pópulis christiánis, et quæ profiténtur agnóscere, et cæléste munus dilígere, quod frequéntant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_2:petition:0"
+              },
+              "pairKey": "blessing:people_general_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_2:response:0"
+              },
+              "pairKey": "blessing:people_general_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_2:ending"
+              },
+              "pairKey": "blessing:people_general_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_2:amen"
+              },
+              "pairKey": "blessing:people_general_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 3"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_3:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_3:invitation"
+              },
+              "pairKey": "blessing:people_general_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_3:hands"
+              },
+              "pairKey": "blessing:people_general_3:hands"
+            },
+            {
+              "text_la": "Plebs tua, Dómine, quǽsumus, benedictiónis sanctæ munus accípiat, per quod et nóxia quæque declínet, et optáta repériat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_3:petition:0"
+              },
+              "pairKey": "blessing:people_general_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_3:response:0"
+              },
+              "pairKey": "blessing:people_general_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_3:ending"
+              },
+              "pairKey": "blessing:people_general_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_3:amen"
+              },
+              "pairKey": "blessing:people_general_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 4"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_4:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_4:invitation"
+              },
+              "pairKey": "blessing:people_general_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_4:hands"
+              },
+              "pairKey": "blessing:people_general_4:hands"
+            },
+            {
+              "text_la": "Pópulum tuum, Dómine, quǽsumus, ad te toto corde convérte, quia, quos deféndis étiam delinquéntes, maióre pietáte tuéris sincéra mente devótos. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_4:petition:0"
+              },
+              "pairKey": "blessing:people_general_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_4:response:0"
+              },
+              "pairKey": "blessing:people_general_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_4:ending"
+              },
+              "pairKey": "blessing:people_general_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_4:amen"
+              },
+              "pairKey": "blessing:people_general_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 5"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_5:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_5:invitation"
+              },
+              "pairKey": "blessing:people_general_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_5:hands"
+              },
+              "pairKey": "blessing:people_general_5:hands"
+            },
+            {
+              "text_la": "Famíliam tuam, quǽsumus, Dómine, propitiátus illústra, ut, beneplácitis inhæréndo, cuncta quæ bona sunt mereátur exercére. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_5:petition:0"
+              },
+              "pairKey": "blessing:people_general_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_5:response:0"
+              },
+              "pairKey": "blessing:people_general_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_5:ending"
+              },
+              "pairKey": "blessing:people_general_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_5:amen"
+              },
+              "pairKey": "blessing:people_general_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 6"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_6:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_6:invitation"
+              },
+              "pairKey": "blessing:people_general_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_6:hands"
+              },
+              "pairKey": "blessing:people_general_6:hands"
+            },
+            {
+              "text_la": "Largíre, quǽsumus, Dómine, fidélibus tuis indulgéntiam placátus et pacem, ut pariter ab ómnibus mundéntur offénsis, et secúra tibi mente desérviant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_6:petition:0"
+              },
+              "pairKey": "blessing:people_general_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_6:response:0"
+              },
+              "pairKey": "blessing:people_general_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_6:ending"
+              },
+              "pairKey": "blessing:people_general_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_6:amen"
+              },
+              "pairKey": "blessing:people_general_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 379
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_7"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 7"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_7:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_7:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_7:invitation"
+              },
+              "pairKey": "blessing:people_general_7:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_7:hands"
+              },
+              "pairKey": "blessing:people_general_7:hands"
+            },
+            {
+              "text_la": "Subiéctum tibi pópulum, quǽsumus, Dómine, propitiátio cæléstis amplíficet, et tuis semper fáciat servíre mandátis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_7:petition:0"
+              },
+              "pairKey": "blessing:people_general_7:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_7:response:0"
+              },
+              "pairKey": "blessing:people_general_7:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_7:ending"
+              },
+              "pairKey": "blessing:people_general_7:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_7:amen"
+              },
+              "pairKey": "blessing:people_general_7:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_8"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 8"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_8:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_8:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_8:invitation"
+              },
+              "pairKey": "blessing:people_general_8:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_8:hands"
+              },
+              "pairKey": "blessing:people_general_8:hands"
+            },
+            {
+              "text_la": "Propitiáre pópulo tuo, Deus, ut, ab omni malo liberátus, et toto tibi corde desérviat, et sub tua semper protectióne consístat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_8:petition:0"
+              },
+              "pairKey": "blessing:people_general_8:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_8:response:0"
+              },
+              "pairKey": "blessing:people_general_8:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_8:ending"
+              },
+              "pairKey": "blessing:people_general_8:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_8:amen"
+              },
+              "pairKey": "blessing:people_general_8:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_9"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 9"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_9:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_9:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_9:invitation"
+              },
+              "pairKey": "blessing:people_general_9:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_9:hands"
+              },
+              "pairKey": "blessing:people_general_9:hands"
+            },
+            {
+              "text_la": "Família tua, Deus, et de celebrátis mystériis suæ redemptiónis iúgiter collætétur, et eius dona perseveránter acquírat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_9:petition:0"
+              },
+              "pairKey": "blessing:people_general_9:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_9:response:0"
+              },
+              "pairKey": "blessing:people_general_9:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_9:ending"
+              },
+              "pairKey": "blessing:people_general_9:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_9:amen"
+              },
+              "pairKey": "blessing:people_general_9:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_10"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 10"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_10:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_10:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_10:invitation"
+              },
+              "pairKey": "blessing:people_general_10:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_10:hands"
+              },
+              "pairKey": "blessing:people_general_10:hands"
+            },
+            {
+              "text_la": "Dómine Deus, de abundántia misericordiárum tuárum fámulos præsta locuplétes, præsta secúros, ut, confirmáti benedictiónibus tuis, in omni gratiárum actióne semper abúndent, teque perpétua exsultatióne benedícant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_10:petition:0"
+              },
+              "pairKey": "blessing:people_general_10:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_10:response:0"
+              },
+              "pairKey": "blessing:people_general_10:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_10:ending"
+              },
+              "pairKey": "blessing:people_general_10:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_10:amen"
+              },
+              "pairKey": "blessing:people_general_10:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_11"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 11"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_11:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_11:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_11:invitation"
+              },
+              "pairKey": "blessing:people_general_11:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_11:hands"
+              },
+              "pairKey": "blessing:people_general_11:hands"
+            },
+            {
+              "text_la": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi, ut a cunctis adversitátibus, te protegénte, sit líbera, et in bonis áctibus tuo nómini sit devóta. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_11:petition:0"
+              },
+              "pairKey": "blessing:people_general_11:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_11:response:0"
+              },
+              "pairKey": "blessing:people_general_11:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_11:ending"
+              },
+              "pairKey": "blessing:people_general_11:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_11:amen"
+              },
+              "pairKey": "blessing:people_general_11:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_12"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 12"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_12:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_12:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_12:invitation"
+              },
+              "pairKey": "blessing:people_general_12:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_12:hands"
+              },
+              "pairKey": "blessing:people_general_12:hands"
+            },
+            {
+              "text_la": "Fidéles tuos, quǽsumus, Dómine, córpore páriter et mente purífica, ut, tua inspiratióne compúncti, nóxias delectatiónes vitáre præváleant, atque tua semper suavitáte pascántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_12:petition:0"
+              },
+              "pairKey": "blessing:people_general_12:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_12:response:0"
+              },
+              "pairKey": "blessing:people_general_12:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_12:ending"
+              },
+              "pairKey": "blessing:people_general_12:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_12:amen"
+              },
+              "pairKey": "blessing:people_general_12:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_13"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 13"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_13:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_13:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_13:invitation"
+              },
+              "pairKey": "blessing:people_general_13:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_13:hands"
+              },
+              "pairKey": "blessing:people_general_13:hands"
+            },
+            {
+              "text_la": "Adsit, Dómine, fidélibus tuis sacræ benedictiónis efféctus, qui mentes ómnium spiritáli vegetatióne dispónat, ut ad ópera sua exercénda virtúte caritátis tuæ roboréntur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_13:petition:0"
+              },
+              "pairKey": "blessing:people_general_13:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_13:response:0"
+              },
+              "pairKey": "blessing:people_general_13:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_13:ending"
+              },
+              "pairKey": "blessing:people_general_13:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_13:amen"
+              },
+              "pairKey": "blessing:people_general_13:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 380
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_14"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 14"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_14:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_14:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_14:invitation"
+              },
+              "pairKey": "blessing:people_general_14:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_14:hands"
+              },
+              "pairKey": "blessing:people_general_14:hands"
+            },
+            {
+              "text_la": "Auxílium tuum, Dómine, nómini tuo súbdita poscunt corda fidélium, ut quia sine te nihil possunt implére quod iustum est, tua misericórdia largiénte, et quæ recta sunt apprehéndant et ómnia sibi profutúra percípiant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_14:petition:0"
+              },
+              "pairKey": "blessing:people_general_14:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_14:response:0"
+              },
+              "pairKey": "blessing:people_general_14:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_14:ending"
+              },
+              "pairKey": "blessing:people_general_14:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_14:amen"
+              },
+              "pairKey": "blessing:people_general_14:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_15"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 15"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_15:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_15:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_15:invitation"
+              },
+              "pairKey": "blessing:people_general_15:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_15:hands"
+              },
+              "pairKey": "blessing:people_general_15:hands"
+            },
+            {
+              "text_la": "Succúrre, Dómine, quǽsumus, pópulo fidéli deprecánti et opem tríbue benígnus fragilitáti humánæ, ut sincéra tibi mente devótus et præséntis vitæ remédiis gáudeat et futúræ. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_15:petition:0"
+              },
+              "pairKey": "blessing:people_general_15:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_15:response:0"
+              },
+              "pairKey": "blessing:people_general_15:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_15:ending"
+              },
+              "pairKey": "blessing:people_general_15:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_15:amen"
+              },
+              "pairKey": "blessing:people_general_15:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_16"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 16"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_16:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_16:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_16:invitation"
+              },
+              "pairKey": "blessing:people_general_16:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_16:hands"
+              },
+              "pairKey": "blessing:people_general_16:hands"
+            },
+            {
+              "text_la": "Réspice, Dómine, propítius famíliam tuam et perpétuam largíre misericórdiam supplicánti; ut sine qua nihil potest a te dignum prorsus effícere, per eam salutária tua præcépta mereátur implére. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_16:petition:0"
+              },
+              "pairKey": "blessing:people_general_16:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_16:response:0"
+              },
+              "pairKey": "blessing:people_general_16:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_16:ending"
+              },
+              "pairKey": "blessing:people_general_16:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_16:amen"
+              },
+              "pairKey": "blessing:people_general_16:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_17"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 17"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_17:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_17:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_17:invitation"
+              },
+              "pairKey": "blessing:people_general_17:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_17:hands"
+              },
+              "pairKey": "blessing:people_general_17:hands"
+            },
+            {
+              "text_la": "Grátiam cæléstem, Dómine, super fidéles tuos multíplica: quorum laudent te ora, laudet ánima, laudet et vita, et quia tui múneris est quod sumus, tuum sit omne quod vivémus. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_17:petition:0"
+              },
+              "pairKey": "blessing:people_general_17:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_17:response:0"
+              },
+              "pairKey": "blessing:people_general_17:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_17:ending"
+              },
+              "pairKey": "blessing:people_general_17:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_17:amen"
+              },
+              "pairKey": "blessing:people_general_17:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_18"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 18"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_18:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_18:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_18:invitation"
+              },
+              "pairKey": "blessing:people_general_18:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_18:hands"
+              },
+              "pairKey": "blessing:people_general_18:hands"
+            },
+            {
+              "text_la": "Pópulum tuum, Dómine, quǽsumus, cæléstibus ínstrue disciplínis, ut, ómnia vitándo quæ mala sunt et bona cuncta sectándo, non indignátionem tuam, sed iúgiter misercórdiam consequátur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_18:petition:0"
+              },
+              "pairKey": "blessing:people_general_18:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_18:response:0"
+              },
+              "pairKey": "blessing:people_general_18:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_18:ending"
+              },
+              "pairKey": "blessing:people_general_18:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_18:amen"
+              },
+              "pairKey": "blessing:people_general_18:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_19"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 19"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_19:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_19:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_19:invitation"
+              },
+              "pairKey": "blessing:people_general_19:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_19:hands"
+              },
+              "pairKey": "blessing:people_general_19:hands"
+            },
+            {
+              "text_la": "Adésto, Dómine, supplícibus tuis, et spem suam in tua misericórdia collocántes tuére propítius, ut in sancta conversatióne fidéles permáneant et, consequéntes sufficiéntiam temporálem, promissiónis tuæ perficiántur herédes in ætérnum. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_19:petition:0"
+              },
+              "pairKey": "blessing:people_general_19:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_19:response:0"
+              },
+              "pairKey": "blessing:people_general_19:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_19:ending"
+              },
+              "pairKey": "blessing:people_general_19:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_19:amen"
+              },
+              "pairKey": "blessing:people_general_19:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_20"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 20"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_20:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_20:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_20:invitation"
+              },
+              "pairKey": "blessing:people_general_20:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_20:hands"
+              },
+              "pairKey": "blessing:people_general_20:hands"
+            },
+            {
+              "text_la": "Tuæ largíre pietátis grátiam, Dómine, pópulo tuo supplicánti, ut qui te factóre cónditus, te est reparátus auctóre, te iúgiter operánte salvétur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_20:petition:0"
+              },
+              "pairKey": "blessing:people_general_20:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_20:response:0"
+              },
+              "pairKey": "blessing:people_general_20:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_20:ending"
+              },
+              "pairKey": "blessing:people_general_20:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_20:amen"
+              },
+              "pairKey": "blessing:people_general_20:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 381
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_21"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 21"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_21:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_21:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_21:invitation"
+              },
+              "pairKey": "blessing:people_general_21:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_21:hands"
+              },
+              "pairKey": "blessing:people_general_21:hands"
+            },
+            {
+              "text_la": "Profíciat, quǽsumus, Dómine, fidélis pópulus tuæ pietátis instínctu et, salúbri compunctióne motus, gratánter quæ prǽcipis exsequátur, ut quæ promíttis accípiat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_21:petition:0"
+              },
+              "pairKey": "blessing:people_general_21:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_21:response:0"
+              },
+              "pairKey": "blessing:people_general_21:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_21:ending"
+              },
+              "pairKey": "blessing:people_general_21:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_21:amen"
+              },
+              "pairKey": "blessing:people_general_21:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_22"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 22"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_22:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_22:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_22:invitation"
+              },
+              "pairKey": "blessing:people_general_22:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_22:hands"
+              },
+              "pairKey": "blessing:people_general_22:hands"
+            },
+            {
+              "text_la": "Móveat pietátem tuam, quǽsumus, Dómine, fragílitas plebis tibi devótæ et misericórdiam tuam supplicátio fidélis obtíneat, ut quod méritis non præsúmit, indulgéntiæ tuæ largitáte percípiat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_22:petition:0"
+              },
+              "pairKey": "blessing:people_general_22:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_22:response:0"
+              },
+              "pairKey": "blessing:people_general_22:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_22:ending"
+              },
+              "pairKey": "blessing:people_general_22:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_22:amen"
+              },
+              "pairKey": "blessing:people_general_22:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_23"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 23"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_23:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_23:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_23:invitation"
+              },
+              "pairKey": "blessing:people_general_23:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_23:hands"
+              },
+              "pairKey": "blessing:people_general_23:hands"
+            },
+            {
+              "text_la": "Ad defensiónem filiórum, Dómine, quǽsumus, déxteram tuæ maiestátis exténde et patérnæ voluntáti obœdiéntes perpétua pietátis tuæ protectióne muniántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_23:petition:0"
+              },
+              "pairKey": "blessing:people_general_23:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_23:response:0"
+              },
+              "pairKey": "blessing:people_general_23:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_23:ending"
+              },
+              "pairKey": "blessing:people_general_23:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_23:amen"
+              },
+              "pairKey": "blessing:people_general_23:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_24"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 24"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_24:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_24:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_24:invitation"
+              },
+              "pairKey": "blessing:people_general_24:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_24:hands"
+              },
+              "pairKey": "blessing:people_general_24:hands"
+            },
+            {
+              "text_la": "Réspice, Dómine, famíliæ tuæ preces et opem tríbue supplíciter imploránti, ut cóngruis subsídiis roborátus in confessióne tui nóminis perséveret. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_24:petition:0"
+              },
+              "pairKey": "blessing:people_general_24:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_24:response:0"
+              },
+              "pairKey": "blessing:people_general_24:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_24:ending"
+              },
+              "pairKey": "blessing:people_general_24:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_24:amen"
+              },
+              "pairKey": "blessing:people_general_24:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_25"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 25"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_25:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_25:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_25:invitation"
+              },
+              "pairKey": "blessing:people_general_25:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_25:hands"
+              },
+              "pairKey": "blessing:people_general_25:hands"
+            },
+            {
+              "text_la": "Consérva, Dómine, quǽsumus, famíliam tuam et misericordiárum tuárum propítius ubertátem concéde, ut cæléstibus eruditiónibus multiplicétur et donis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_25:petition:0"
+              },
+              "pairKey": "blessing:people_general_25:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_25:response:0"
+              },
+              "pairKey": "blessing:people_general_25:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_25:ending"
+              },
+              "pairKey": "blessing:people_general_25:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_25:amen"
+              },
+              "pairKey": "blessing:people_general_25:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_26"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 26"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_26:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_26:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_26:invitation"
+              },
+              "pairKey": "blessing:people_general_26:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_26:hands"
+              },
+              "pairKey": "blessing:people_general_26:hands"
+            },
+            {
+              "text_la": "Lætétur, Dómine, quǽsumus, pópulus fidélis déxtera tua sublevátus et christiána conversatióne profíciens, et præséntibus gáudeat bonis et futúris. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_26:petition:0"
+              },
+              "pairKey": "blessing:people_general_26:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_26:response:0"
+              },
+              "pairKey": "blessing:people_general_26:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_26:ending"
+              },
+              "pairKey": "blessing:people_general_26:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_26:amen"
+              },
+              "pairKey": "blessing:people_general_26:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_27"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 27"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_27:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_27:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_27:invitation"
+              },
+              "pairKey": "blessing:people_general_27:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_27:hands"
+              },
+              "pairKey": "blessing:people_general_27:hands"
+            },
+            {
+              "text_la": "Exsúltet, Dómine, pópulus christiánus de magnórum Fílii tui glorificatióne membrórum, et in quorum est celebritáte tibi devótus, partem acquírat in eórum sorte perpétua, atque de tua glória semper congáudeat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_27:petition:0"
+              },
+              "pairKey": "blessing:people_general_27:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_27:response:0"
+              },
+              "pairKey": "blessing:people_general_27:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_27:ending"
+              },
+              "pairKey": "blessing:people_general_27:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_27:amen"
+              },
+              "pairKey": "blessing:people_general_27:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 382
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_28"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - 28"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_general_28:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_general_28:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_28:invitation"
+              },
+              "pairKey": "blessing:people_general_28:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_general_28:hands"
+              },
+              "pairKey": "blessing:people_general_28:hands"
+            },
+            {
+              "text_la": "Plebis tuæ, quǽsumus, Dómine, ad te semper corda convérte, et quam tantis facis patrocíniis adiuvári, perpétuis non désinas gubernáre præsídiis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_28:petition:0"
+              },
+              "pairKey": "blessing:people_general_28:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_28:response:0"
+              },
+              "pairKey": "blessing:people_general_28:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_28:ending"
+              },
+              "pairKey": "blessing:people_general_28:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_general_28:amen"
+              },
+              "pairKey": "blessing:people_general_28:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 383
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Cinerum"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_0_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_0_3:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_3:hands"
+              },
+              "pairKey": "blessing:people_lent_0_3:hands"
+            },
+            {
+              "text_la": "Super inclinántes se tuæ maiestáti, Deus, spíritum compunctiónis propítius effúnde, et præmia pæniténtibus repromíssa misericórditer cónsequi mereántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_3:ending"
+              },
+              "pairKey": "blessing:people_lent_0_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_3:amen"
+              },
+              "pairKey": "blessing:people_lent_0_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 125
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V post Cineres"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_0_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_0_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_4:optional"
+              },
+              "pairKey": "blessing:people_lent_0_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_4:hands"
+              },
+              "pairKey": "blessing:people_lent_0_4:hands"
+            },
+            {
+              "text_la": "Qui pópulo tuo, omnípotens Deus, notas fecísti vias vitæ ætérnæ, per eas ad te, lumen indefíciens, nos fácias, quǽsumus, perveníre. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_4:ending"
+              },
+              "pairKey": "blessing:people_lent_0_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_4:amen"
+              },
+              "pairKey": "blessing:people_lent_0_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 126
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI post Cineres"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_0_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_0_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_5:optional"
+              },
+              "pairKey": "blessing:people_lent_0_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_5:hands"
+              },
+              "pairKey": "blessing:people_lent_0_5:hands"
+            },
+            {
+              "text_la": "De magnálibus tuis, Deus miséricors, grátias iúgiter réferat plebs tua, et observatiónes antíquas peregrína recenséndo ad perpétuam tui visiónem perveníre mereátur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_5:ending"
+              },
+              "pairKey": "blessing:people_lent_0_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_5:amen"
+              },
+              "pairKey": "blessing:people_lent_0_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 127
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_0_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII post Cineres"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_0_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_0_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_6:optional"
+              },
+              "pairKey": "blessing:people_lent_0_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_0_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_0_6:hands"
+              },
+              "pairKey": "blessing:people_lent_0_6:hands"
+            },
+            {
+              "text_la": "Adésto, Dómine, benígnus pópulo tuo, qui sacra mystéria contígerit, ut nullis perículis affligátur, qui in te protectórem confídit. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_0_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_0_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_6:ending"
+              },
+              "pairKey": "blessing:people_lent_0_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_0_6:amen"
+              },
+              "pairKey": "blessing:people_lent_0_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 128
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica I in Quadragesima"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_0:hands"
+              },
+              "pairKey": "blessing:people_lent_1_0:hands"
+            },
+            {
+              "text_la": "Super pópulum tuum, Dómine, quǽsumus, benedíctio copiósa descéndat, ut spes in tribulatióne succréscat, virtus in tentatióne firmétur, ætérna redémptio tribuátur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_0:ending"
+              },
+              "pairKey": "blessing:people_lent_1_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_0:amen"
+              },
+              "pairKey": "blessing:people_lent_1_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 129
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_1:optional"
+              },
+              "pairKey": "blessing:people_lent_1_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_1:hands"
+              },
+              "pairKey": "blessing:people_lent_1_1:hands"
+            },
+            {
+              "text_la": "Mentem pópuli tui, quǽsumus, Dómine, lúmine tuæ claritátis illústra, ut vidére possit, quæ agénda sunt, et, quæ recta sunt, ágere váleat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_1:ending"
+              },
+              "pairKey": "blessing:people_lent_1_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_1:amen"
+              },
+              "pairKey": "blessing:people_lent_1_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 130
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_2:optional"
+              },
+              "pairKey": "blessing:people_lent_1_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_2:hands"
+              },
+              "pairKey": "blessing:people_lent_1_2:hands"
+            },
+            {
+              "text_la": "Fidéles tui, Deus, benedictióne tua firméntur, sis eis in mæróre solátium, in tribulatióne patiéntia, in perículo præsídium. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_2:ending"
+              },
+              "pairKey": "blessing:people_lent_1_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_2:amen"
+              },
+              "pairKey": "blessing:people_lent_1_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 131
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_3:optional"
+              },
+              "pairKey": "blessing:people_lent_1_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_3:hands"
+              },
+              "pairKey": "blessing:people_lent_1_3:hands"
+            },
+            {
+              "text_la": "Tuére, Dómine, pópulum tuum, et ab ómnibus peccátis cleménter emúnda, quia nulla ei nocébit advérsitas, si nulla ei dominétur iníquitas. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_3:ending"
+              },
+              "pairKey": "blessing:people_lent_1_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_3:amen"
+              },
+              "pairKey": "blessing:people_lent_1_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 132
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_4:optional"
+              },
+              "pairKey": "blessing:people_lent_1_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_4:hands"
+              },
+              "pairKey": "blessing:people_lent_1_4:hands"
+            },
+            {
+              "text_la": "Advéniat, quǽsumus, Dómine, misericórdia speráta supplícibus, et eísdem cæléstis munificéntia tribuátur, qua et recte poscénda cognóscant et postuláta percípiant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_4:ending"
+              },
+              "pairKey": "blessing:people_lent_1_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_4:amen"
+              },
+              "pairKey": "blessing:people_lent_1_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 133
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_5:optional"
+              },
+              "pairKey": "blessing:people_lent_1_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_5:hands"
+              },
+              "pairKey": "blessing:people_lent_1_5:hands"
+            },
+            {
+              "text_la": "Réspice, Dómine, propítius ad plebem tuam, ut quod eius observántia profitétur extrínsecus, intérius operétur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_5:ending"
+              },
+              "pairKey": "blessing:people_lent_1_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_5:amen"
+              },
+              "pairKey": "blessing:people_lent_1_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 134
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII Hebdomadæ I Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_1_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_1_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_6:optional"
+              },
+              "pairKey": "blessing:people_lent_1_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_1_6:hands"
+              },
+              "pairKey": "blessing:people_lent_1_6:hands"
+            },
+            {
+              "text_la": "Fidéles tuos, Deus, benedíctio desideráta confírmet, quæ eos et a tua voluntáte numquam fáciat discrepáre, et tuis semper indúlgeat benefíciis gratulári. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_6:ending"
+              },
+              "pairKey": "blessing:people_lent_1_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_1_6:amen"
+              },
+              "pairKey": "blessing:people_lent_1_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 135
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica II in Quadragesima"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_0:hands"
+              },
+              "pairKey": "blessing:people_lent_2_0:hands"
+            },
+            {
+              "text_la": "Bénedic, Dómine, fidéles tuos benedictióne perpétua, et fac eos Unigéniti tui Evangélio sic adhærére, ut ad illam glóriam, cuius in se spéciem Apóstolis osténdit, et suspiráre iúgiter et felíciter váleant perveníre. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_0:ending"
+              },
+              "pairKey": "blessing:people_lent_2_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_0:amen"
+              },
+              "pairKey": "blessing:people_lent_2_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 136
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_1:optional"
+              },
+              "pairKey": "blessing:people_lent_2_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_1:hands"
+              },
+              "pairKey": "blessing:people_lent_2_1:hands"
+            },
+            {
+              "text_la": "Confírma, Dómine, quǽsumus, tuórum corda fidélium, et grátiæ tuæ virtúte corróbora, ut et in tua sint supplicatióne devóti, et mútua dilectióne sincéri. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_1:ending"
+              },
+              "pairKey": "blessing:people_lent_2_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_1:amen"
+              },
+              "pairKey": "blessing:people_lent_2_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 137
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_2:optional"
+              },
+              "pairKey": "blessing:people_lent_2_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_2:hands"
+              },
+              "pairKey": "blessing:people_lent_2_2:hands"
+            },
+            {
+              "text_la": "Propitiáre, Dómine, supplicatiónibus tuórum fidélium, et animárum eórum medére languóribus, ut, remissióne percépta, in tua semper benedictióne læténtur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_2:ending"
+              },
+              "pairKey": "blessing:people_lent_2_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_2:amen"
+              },
+              "pairKey": "blessing:people_lent_2_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 138
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_3:optional"
+              },
+              "pairKey": "blessing:people_lent_2_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_3:hands"
+              },
+              "pairKey": "blessing:people_lent_2_3:hands"
+            },
+            {
+              "text_la": "Præsta fámulis tuis, Dómine, abundántiam protectiónis et grátiæ, da salútem mentis et córporis, da plenitúdinem fratérnæ caritátis et eos tibi semper fac esse devótos. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_3:ending"
+              },
+              "pairKey": "blessing:people_lent_2_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_3:amen"
+              },
+              "pairKey": "blessing:people_lent_2_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 139
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_4:optional"
+              },
+              "pairKey": "blessing:people_lent_2_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_4:hands"
+              },
+              "pairKey": "blessing:people_lent_2_4:hands"
+            },
+            {
+              "text_la": "Adésto, Dómine, fámulis tuis, implorántibus grátiæ tuæ auxílium, ut protectiónis tuæ munímen et régimen obtíneant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_4:ending"
+              },
+              "pairKey": "blessing:people_lent_2_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_4:amen"
+              },
+              "pairKey": "blessing:people_lent_2_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 139
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_5:optional"
+              },
+              "pairKey": "blessing:people_lent_2_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_5:hands"
+              },
+              "pairKey": "blessing:people_lent_2_5:hands"
+            },
+            {
+              "text_la": "Da, quǽsumus, Dómine, pópulo tuo salútem mentis et córporis, ut, bonis opéribus inhæréndo, tua semper mereátur protectióne deféndi. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_5:ending"
+              },
+              "pairKey": "blessing:people_lent_2_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_5:amen"
+              },
+              "pairKey": "blessing:people_lent_2_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 140
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII Hebdomadæ II Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_2_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_2_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_6:optional"
+              },
+              "pairKey": "blessing:people_lent_2_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_2_6:hands"
+              },
+              "pairKey": "blessing:people_lent_2_6:hands"
+            },
+            {
+              "text_la": "Páteant aures misericórdiæ tuæ, Dómine, précibus supplicántium, et, ut peténtibus desideráta concédas, fac eos, quæ tibi sunt plácita postuláre. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_6:ending"
+              },
+              "pairKey": "blessing:people_lent_2_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_2_6:amen"
+              },
+              "pairKey": "blessing:people_lent_2_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 141
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica III in Quadragesima"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_0:hands"
+              },
+              "pairKey": "blessing:people_lent_3_0:hands"
+            },
+            {
+              "text_la": "Rege, Dómine, quǽsumus, tuórum corda fidélium, et servis tuis hanc grátiam largíre propítius, ut in tui et próximi dilectióne manéntes plenitúdinem mandatórum tuórum adímpleant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_0:ending"
+              },
+              "pairKey": "blessing:people_lent_3_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_0:amen"
+              },
+              "pairKey": "blessing:people_lent_3_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 143
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_1:optional"
+              },
+              "pairKey": "blessing:people_lent_3_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_1:hands"
+              },
+              "pairKey": "blessing:people_lent_3_1:hands"
+            },
+            {
+              "text_la": "Tueátur, quǽsumus, Dómine, déxtera tua pópulum deprecántem, et purificátum dignánter erúdiat, ut consolatióne præsénti ad futúra bona profíciat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_1:ending"
+              },
+              "pairKey": "blessing:people_lent_3_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_1:amen"
+              },
+              "pairKey": "blessing:people_lent_3_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 144
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_2:optional"
+              },
+              "pairKey": "blessing:people_lent_3_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_2:hands"
+              },
+              "pairKey": "blessing:people_lent_3_2:hands"
+            },
+            {
+              "text_la": "Pópuli tui, Deus, institútor et rector, peccáta, quibus impugnátur, expélle, ut semper tibi plácitus et tuo munímine sit secúrus. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_2:ending"
+              },
+              "pairKey": "blessing:people_lent_3_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_2:amen"
+              },
+              "pairKey": "blessing:people_lent_3_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 145
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_3:optional"
+              },
+              "pairKey": "blessing:people_lent_3_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_3:hands"
+              },
+              "pairKey": "blessing:people_lent_3_3:hands"
+            },
+            {
+              "text_la": "Tibi plácitam, Deus noster, pópulo tuo tríbue voluntátem, quia tunc illi próspera cuncta præstábis cum tuis aptum féceris institútis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_3:ending"
+              },
+              "pairKey": "blessing:people_lent_3_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_3:amen"
+              },
+              "pairKey": "blessing:people_lent_3_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 146
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_4:optional"
+              },
+              "pairKey": "blessing:people_lent_3_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_4:hands"
+              },
+              "pairKey": "blessing:people_lent_3_4:hands"
+            },
+            {
+              "text_la": "Cleméntiam tuam implorámus, Dómine, in misericórdia tua confidéntes, ut, sicut nos ex te habémus esse quod sumus, sic per grátiam tuam et bene velle sumámus et bonum posse quod vólumus. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_4:ending"
+              },
+              "pairKey": "blessing:people_lent_3_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_4:amen"
+              },
+              "pairKey": "blessing:people_lent_3_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 146
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_5:optional"
+              },
+              "pairKey": "blessing:people_lent_3_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_5:hands"
+              },
+              "pairKey": "blessing:people_lent_3_5:hands"
+            },
+            {
+              "text_la": "Implorántes, Dómine, misericórdiam tuam, fidéles tuos propítius intuére, ut, qui de tua pietáte confídunt, tuæ caritátis dona ubíque diffúndere váleant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_5:ending"
+              },
+              "pairKey": "blessing:people_lent_3_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_5:amen"
+              },
+              "pairKey": "blessing:people_lent_3_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 147
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII Hebdomadæ III Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_3_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_3_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_6:optional"
+              },
+              "pairKey": "blessing:people_lent_3_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_3_6:hands"
+              },
+              "pairKey": "blessing:people_lent_3_6:hands"
+            },
+            {
+              "text_la": "Præténde, Dómine, fidélibus tuis déxteram cæléstis auxílii, ut te toto corde perquírant, et quæ digne póstulant cónsequi mereántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_6:ending"
+              },
+              "pairKey": "blessing:people_lent_3_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_3_6:amen"
+              },
+              "pairKey": "blessing:people_lent_3_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 148
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica IV in Quadragesima"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_0:hands"
+              },
+              "pairKey": "blessing:people_lent_4_0:hands"
+            },
+            {
+              "text_la": "Tuére, Dómine, súpplices tuos, susténta frágiles, et inter ténebras mortálium ambulántes tua semper luce vivífica, atque a malis ómnibus cleménter eréptos, ad summa bona perveníre concéde. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_0:ending"
+              },
+              "pairKey": "blessing:people_lent_4_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_0:amen"
+              },
+              "pairKey": "blessing:people_lent_4_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 150
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_1:optional"
+              },
+              "pairKey": "blessing:people_lent_4_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_1:hands"
+              },
+              "pairKey": "blessing:people_lent_4_1:hands"
+            },
+            {
+              "text_la": "Plebem tuam, Dómine, quǽsumus, intérius exteriúsque restáura, ut quam corpóreis non vis delectatiónibus impedíre, spiritáli fácias vigére propósito. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_1:ending"
+              },
+              "pairKey": "blessing:people_lent_4_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_1:amen"
+              },
+              "pairKey": "blessing:people_lent_4_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 151
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_2:optional"
+              },
+              "pairKey": "blessing:people_lent_4_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_2:hands"
+              },
+              "pairKey": "blessing:people_lent_4_2:hands"
+            },
+            {
+              "text_la": "Concéde, miséricors Deus, ut devótus tibi pópulus semper exístat et de tua cleméntia, quod ei prosit, indesinénter obtíneat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_2:ending"
+              },
+              "pairKey": "blessing:people_lent_4_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_2:amen"
+              },
+              "pairKey": "blessing:people_lent_4_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 152
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_3:optional"
+              },
+              "pairKey": "blessing:people_lent_4_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_3:hands"
+              },
+              "pairKey": "blessing:people_lent_4_3:hands"
+            },
+            {
+              "text_la": "Fámuli tui, Dómine, pietátis tuæ protectióne muniántur, ut bonum in hoc sǽculo faciéntes ad te, summum bonum, pervéniant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_3:ending"
+              },
+              "pairKey": "blessing:people_lent_4_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_3:amen"
+              },
+              "pairKey": "blessing:people_lent_4_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 153
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_4:optional"
+              },
+              "pairKey": "blessing:people_lent_4_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_4:hands"
+              },
+              "pairKey": "blessing:people_lent_4_4:hands"
+            },
+            {
+              "text_la": "Protéctor in te sperántium, Deus, bénedic pópulum tuum, salva, tuére, dispóne, ut, a peccátis liber, ab hoste secúrus, in tuo semper amóre persevéret. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_4:ending"
+              },
+              "pairKey": "blessing:people_lent_4_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_4:amen"
+              },
+              "pairKey": "blessing:people_lent_4_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 154
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_5:optional"
+              },
+              "pairKey": "blessing:people_lent_4_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_5:hands"
+              },
+              "pairKey": "blessing:people_lent_4_5:hands"
+            },
+            {
+              "text_la": "Réspice, Dómine, super fámulos tuos, et in tua misericórdia confiténtes cælésti prótege benígnus auxílio. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_5:ending"
+              },
+              "pairKey": "blessing:people_lent_4_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_5:amen"
+              },
+              "pairKey": "blessing:people_lent_4_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 155
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII Hebdomadæ IV Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_4_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_4_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_6:optional"
+              },
+              "pairKey": "blessing:people_lent_4_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_4_6:hands"
+              },
+              "pairKey": "blessing:people_lent_4_6:hands"
+            },
+            {
+              "text_la": "Tuére, Dómine, plebem tuam, ad sacra ventúra properántem et cæléstis grátiæ largitáte proséquere, ut visibílibus adiúta soláciis ad invisibília bona prómptius incitétur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_6:ending"
+              },
+              "pairKey": "blessing:people_lent_4_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_4_6:amen"
+              },
+              "pairKey": "blessing:people_lent_4_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 156
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica V in Quadragesima"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_0:hands"
+              },
+              "pairKey": "blessing:people_lent_5_0:hands"
+            },
+            {
+              "text_la": "Bénedic, Dómine, plebem tuam, quæ munus tuæ miseratiónis exspéctat, et concéde, ut, quod, te inspiránte, desíderat, te largiénte percípiat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_0:ending"
+              },
+              "pairKey": "blessing:people_lent_5_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_0:amen"
+              },
+              "pairKey": "blessing:people_lent_5_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 158
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_1:optional"
+              },
+              "pairKey": "blessing:people_lent_5_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_1:hands"
+              },
+              "pairKey": "blessing:people_lent_5_1:hands"
+            },
+            {
+              "text_la": "Líbera, Dómine, quǽsumus, a peccátis tibi pópulum supplicántem, ut in sancta conversatióne vivens nullis affligátur advérsis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_1:ending"
+              },
+              "pairKey": "blessing:people_lent_5_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_1:amen"
+              },
+              "pairKey": "blessing:people_lent_5_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 159
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_2:optional"
+              },
+              "pairKey": "blessing:people_lent_5_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_2:hands"
+              },
+              "pairKey": "blessing:people_lent_5_2:hands"
+            },
+            {
+              "text_la": "Deus, qui sperántibus in te miseréri pótius éligis, quam irásci, da fidélibus tuis digne flere mala, quæ fecérunt, ut tuæ consolatiónis grátiam inveníre mereántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_2:ending"
+              },
+              "pairKey": "blessing:people_lent_5_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_2:amen"
+              },
+              "pairKey": "blessing:people_lent_5_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 160
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_3:optional"
+              },
+              "pairKey": "blessing:people_lent_5_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_3:hands"
+              },
+              "pairKey": "blessing:people_lent_5_3:hands"
+            },
+            {
+              "text_la": "Adésto supplicátionibus pópuli tui, omnípotens Deus, et, quibus fidúciam sperándæ pietátis indúlges, consuétæ misericórdiæ tríbue benígnus efféctum. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_3:ending"
+              },
+              "pairKey": "blessing:people_lent_5_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_3:amen"
+              },
+              "pairKey": "blessing:people_lent_5_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 161
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_4"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria V Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_4:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_4:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_4:optional"
+              },
+              "pairKey": "blessing:people_lent_5_4:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_4:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_4:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_4:hands"
+              },
+              "pairKey": "blessing:people_lent_5_4:hands"
+            },
+            {
+              "text_la": "Esto, quǽsumus, Dómine, propítius plebi tuæ, ut, de die in diem, quæ tibi non plácent réspuens, tuórum pótius repleátur delectatiónibus mandatórum. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_4:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_4:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_4:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_4:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_4:ending"
+              },
+              "pairKey": "blessing:people_lent_5_4:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_4:amen"
+              },
+              "pairKey": "blessing:people_lent_5_4:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 162
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_5"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VI Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_5:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_5:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_5:optional"
+              },
+              "pairKey": "blessing:people_lent_5_5:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_5:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_5:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_5:hands"
+              },
+              "pairKey": "blessing:people_lent_5_5:hands"
+            },
+            {
+              "text_la": "Concéde, quǽsumus, omnípotens Deus, ut, fámuli tui, qui protectiónis tuæ quǽ runt grátiam, liberáti a malis ómnibus, secúra tibi mente sérviant. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_5:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_5:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_5:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_5:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_5:ending"
+              },
+              "pairKey": "blessing:people_lent_5_5:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_5:amen"
+              },
+              "pairKey": "blessing:people_lent_5_5:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 163
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_6"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria VII Hebdomadæ V Quadragesimæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_5_6:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_5_6:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_6:optional"
+              },
+              "pairKey": "blessing:people_lent_5_6:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_6:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_6:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_5_6:hands"
+              },
+              "pairKey": "blessing:people_lent_5_6:hands"
+            },
+            {
+              "text_la": "Miserére, Dómine, deprecántis Ecclésiæ tuæ, et inclinántibus tibi sua corda propitiátus inténde, ut, quos Unigéniti Fílii tui morte redemísti, nec peccátis fíeri permíttas obnóxios, nec ópprimi patiáris advérsis. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_6:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_6:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_6:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_6:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_6:ending"
+              },
+              "pairKey": "blessing:people_lent_5_6:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_5_6:amen"
+              },
+              "pairKey": "blessing:people_lent_5_6:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 164
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_0"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Dominica in Palmis de Passione Domini"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_6_0:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_6_0:greeting-response"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_0:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_0:hands"
+              },
+              "pairKey": "blessing:people_lent_6_0:hands"
+            },
+            {
+              "text_la": "Réspice, quǽsumus, Dómine, super hanc famíliam tuam, pro qua Dóminus noster Iesus Christus non dubitávit mánibus tradi nocéntium, et crucis subíre torméntum. Qui vivit et regnat in sǽcula sæculórum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_0:ending"
+              },
+              "pairKey": "blessing:people_lent_6_0:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_0:amen"
+              },
+              "pairKey": "blessing:people_lent_6_0:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 174
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_1"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria II Hebdomadæ Sanctæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_6_1:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_6_1:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_1:optional"
+              },
+              "pairKey": "blessing:people_lent_6_1:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_1:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_1:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_1:hands"
+              },
+              "pairKey": "blessing:people_lent_6_1:hands"
+            },
+            {
+              "text_la": "Defénsio tua, Dómine, quǽsumus, adsit humílibus, et iúgiter prótegat in tua misericórdia confidéntes, ut, ad festa paschália celebránda, non solum observántiam corporálem, sed, quod est pótius, hábeant méntium puritátem. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_1:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_1:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_1:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_1:ending"
+              },
+              "pairKey": "blessing:people_lent_6_1:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_1:amen"
+              },
+              "pairKey": "blessing:people_lent_6_1:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 175
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_2"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria III Hebdomadæ Sanctæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_6_2:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_6_2:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_2:optional"
+              },
+              "pairKey": "blessing:people_lent_6_2:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_2:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_2:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_2:hands"
+              },
+              "pairKey": "blessing:people_lent_6_2:hands"
+            },
+            {
+              "text_la": "Tua misericórdia, Deus, pópulum tibi súbditum et ab omni subreptióne vetustátis expúrget, et capácem sanctæ novitátis effíciat. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_2:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_2:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_2:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_2:ending"
+              },
+              "pairKey": "blessing:people_lent_6_2:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_2:amen"
+              },
+              "pairKey": "blessing:people_lent_6_2:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 176
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_3"
+        ],
+        "rows": {
+          "label": {
+            "la": "Oratio super populum - Feria IV Hebdomadæ Sanctæ"
+          },
+          "lines": [
+            {
+              "text_la": "Dóminus vobíscum.",
+              "__massEditorPairKeys": {
+                "text_la": "0:text"
+              },
+              "sp_la": "S.",
+              "pairKey": "blessing:people_lent_6_3:greeting"
+            },
+            {
+              "text_la": "Et cum Spíritu tuo.",
+              "__massEditorPairKeys": {
+                "text_la": "1:text"
+              },
+              "sp_la": "P.",
+              "pairKey": "blessing:people_lent_6_3:greeting-response"
+            },
+            {
+              "rubric_la": "Ad libitum adhibenda.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_3:optional"
+              },
+              "pairKey": "blessing:people_lent_6_3:optional"
+            },
+            {
+              "text_la": "Inclináte vos ad benedictiónem.",
+              "sp_la": "D.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_3:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_3:invitation"
+            },
+            {
+              "rubric_la": "Sacerdos manus super populum extendit.",
+              "rubricInset_la": true,
+              "__massEditorPairKeys": {
+                "rubric_la": "blessing:people_lent_6_3:hands"
+              },
+              "pairKey": "blessing:people_lent_6_3:hands"
+            },
+            {
+              "text_la": "Da, quǽsumus, Dómine, fidélibus tuis et sine cessatióne cápere paschália sacraménta, et desideránter exspectáre dona ventúra, ut, mystériis quibus renáti sunt permanéntes, ad novam vitam his opéribus perducántur. Per Christum Dóminum nostrum.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_3:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:petition:0"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_3:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_3:response:0"
+            },
+            {
+              "text_la": "Et benedíctio Dei omnipoténtis, Patris, et Fílii, ✠ et Spíritus Sancti, descéndat super vos et máneat semper.",
+              "sp_la": "S.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_3:ending"
+              },
+              "pairKey": "blessing:people_lent_6_3:ending"
+            },
+            {
+              "text_la": "Amen.",
+              "sp_la": "P.",
+              "__massEditorPairKeys": {
+                "text_la": "blessing:people_lent_6_3:amen"
+              },
+              "pairKey": "blessing:people_lent_6_3:amen"
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 177
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

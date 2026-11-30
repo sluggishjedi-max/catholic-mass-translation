@@ -13299,6 +13299,617 @@
         ],
         "rows": {}
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_1_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 四旬期第一主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_1_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_1_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_1_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_1_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_1_0:hands"
+              },
+              "pairKey": "blessing:people_lent_1_0:hands"
+            },
+            {
+              "text_zh": "上主，我們懇求祢，豐厚地降福祢的子民；使他們的望德，在困難中得到增長；使他們的德行，在誘惑的磨練中，得到加強；並賞賜他們永遠的救恩。以上所求，是靠我們的主基督。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_1_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_1_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_1_0:response:0"
+            },
+            {
+              "text_zh": "願全能天主，聖父、聖子 ✠、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_1_0:ending"
+              },
+              "pairKey": "blessing:people_lent_1_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_1_0:amen"
+              },
+              "pairKey": "blessing:people_lent_1_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 1,
+            "url": "https://sliturgy.catholic.org.tw/3A/3A1/3A-1-4.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_2_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 四旬期第二主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_2_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_2_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_2_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_2_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_2_0:hands"
+              },
+              "pairKey": "blessing:people_lent_2_0:hands"
+            },
+            {
+              "text_zh": "上主，求祢常常降福你的信眾，激勵他們遵從祢唯一聖子的福音；今生時常渴望祢聖子向宗徒所顯示的光榮，來日享見祂聖容的光輝。以上所求，是靠我們的主基督。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_2_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_2_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_2_0:response:0"
+            },
+            {
+              "text_zh": "願全能天主，聖父、聖子 ✠、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_2_0:ending"
+              },
+              "pairKey": "blessing:people_lent_2_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_2_0:amen"
+              },
+              "pairKey": "blessing:people_lent_2_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 2,
+            "url": "https://sliturgy.catholic.org.tw/3A/3A1/3A-1-4.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_3_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 四旬期第三主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_3_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_3_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_3_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_3_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_3_0:hands"
+              },
+              "pairKey": "blessing:people_lent_3_0:hands"
+            },
+            {
+              "text_zh": "上主，我們懇求祢，時常引導祢信眾的心；恩賜他們常能存留在祢的愛內，並能兼愛近人，以滿全祢的所有誡命。以上所求，是靠我們的主基督。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_3_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_3_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_3_0:response:0"
+            },
+            {
+              "text_zh": "願全能天主，聖父、聖子 ✠、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_3_0:ending"
+              },
+              "pairKey": "blessing:people_lent_3_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_3_0:amen"
+              },
+              "pairKey": "blessing:people_lent_3_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 3,
+            "url": "https://sliturgy.catholic.org.tw/3A/3A1/3A-1-4.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_4_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 四旬期第四主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_4_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_4_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_4_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_4_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_4_0:hands"
+              },
+              "pairKey": "blessing:people_lent_4_0:hands"
+            },
+            {
+              "text_zh": "上主，求祢保護向祢祈求的人；堅強軟弱的人；並以生命之光，光照那些走在黑暗中和死影下的人。祢既仁慈地拯救他們脫免一切邪惡，求祢也幫助他們邁向至善的境界。以上所求，是靠我們的主基督。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_4_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_4_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_4_0:response:0"
+            },
+            {
+              "text_zh": "願全能天主，聖父、聖子 ✠、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_4_0:ending"
+              },
+              "pairKey": "blessing:people_lent_4_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_4_0:amen"
+              },
+              "pairKey": "blessing:people_lent_4_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 4,
+            "url": "https://sliturgy.catholic.org.tw/3A/3A1/3A-1-4.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_5_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 四旬期第五主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_5_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_5_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_5_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_5_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_5_0:hands"
+              },
+              "pairKey": "blessing:people_lent_5_0:hands"
+            },
+            {
+              "text_zh": "上主，祢的子民正期待祢的憐憫；求祢降福他們，俾能由祢手中，接受祢所啟發他們渴求的恩惠。以上所求，是靠我們的主基督。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_5_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_5_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_5_0:response:0"
+            },
+            {
+              "text_zh": "願全能天主，聖父、聖子 ✠、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_5_0:ending"
+              },
+              "pairKey": "blessing:people_lent_5_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_5_0:amen"
+              },
+              "pairKey": "blessing:people_lent_5_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 5,
+            "url": "https://sliturgy.catholic.org.tw/3A/3A1/3A-1-4.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_lent_6_0"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重祝福 - 基督苦難（聖枝）主日"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:people_lent_6_0:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:people_lent_6_0:greeting-response"
+            },
+            {
+              "text_zh": "請大家俯首，接受天主的降福。",
+              "sp_zh": "執事",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_6_0:invitation"
+              },
+              "pairKey": "blessing:people_lent_6_0:invitation"
+            },
+            {
+              "rubric_zh": "主祭向會眾伸手。",
+              "rubricInset_zh": true,
+              "__massEditorPairKeys": {
+                "rubric_zh": "blessing:people_lent_6_0:hands"
+              },
+              "pairKey": "blessing:people_lent_6_0:hands"
+            },
+            {
+              "text_zh": "上主，我們懇求祢，垂顧這大家庭，因為我們的主耶穌基督曾為了她，毫不遲疑地把自己交於惡人手中，並接受了十字架苦刑。祂是天主，永生永王。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_6_0:petition:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_6_0:response:0"
+              },
+              "pairKey": "blessing:people_lent_6_0:response:0"
+            },
+            {
+              "text_zh": "願全能的天主，聖父、聖子、聖神的降福臨於你們，並永遠存留在你們當中。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_6_0:ending"
+              },
+              "pairKey": "blessing:people_lent_6_0:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:people_lent_6_0:amen"
+              },
+              "pairKey": "blessing:people_lent_6_0:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 4,
+            "url": "https://sliturgy.catholic.org.tw/H1/H1_3-22.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "solemn_easter_vigil"
+        ],
+        "rows": {
+          "label": {
+            "zh": "隆重降福 - 復活前夕與復活節"
+          },
+          "lines": [
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "0:text"
+              },
+              "sp_zh": "主祭",
+              "text_zh": "願主與你們同在。",
+              "pairKey": "blessing:solemn_easter_vigil:greeting"
+            },
+            {
+              "__massEditorPairKeys": {
+                "text_zh": "1:text"
+              },
+              "sp_zh": "信友",
+              "text_zh": "也與你的心靈同在。",
+              "pairKey": "blessing:solemn_easter_vigil:greeting-response"
+            },
+            {
+              "text_zh": "願全能的天主，藉著今天逾越節的隆重典禮，降福你們，護祐你們脫離一切罪惡。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:petition:0"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:petition:0"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:response:0"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:response:0"
+            },
+            {
+              "text_zh": "願天主因獨生子的復活，恩賜你們常生，永享真福。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:petition:1"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:petition:1"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:response:1"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:response:1"
+            },
+            {
+              "text_zh": "你們歡欣慶祝了耶穌復活良辰，但願你們懷著愉快的心情，去參加祂天上永福的慶節。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:petition:2"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:petition:2"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:response:2"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:response:2"
+            },
+            {
+              "text_zh": "願全能的天主，聖父、聖子 ✠、聖神，降福你們，並常與你們同在。",
+              "sp_zh": "主祭",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:ending"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:ending"
+            },
+            {
+              "text_zh": "阿們。",
+              "sp_zh": "信友",
+              "__massEditorPairKeys": {
+                "text_zh": "blessing:solemn_easter_vigil:amen"
+              },
+              "pairKey": "blessing:solemn_easter_vigil:amen"
+            }
+          ],
+          "source": {
+            "title": "《感恩祭典》・主教團禮儀委員會",
+            "pdfPage": 10,
+            "url": "https://sliturgy.catholic.org.tw/10/2025%E5%B9%B44%E6%9C%88/0419_6.pdf"
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

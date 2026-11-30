@@ -1,6 +1,31 @@
 'use strict';
 const assert=require('assert/strict'),{createRuntime}=require('../functions/daily-runtime'),fixture=require('./fixtures/psalm-refrains-20261117.json');
 for(const sample of fixture){const r=createRuntime({country:'US',date:sample.date,source:'official'});try{r.window.__source=sample.html;const part=r.run("ordoDailyContent.normalizeParsed(strictParseDailyMass('EN',__source,getActiveLiturgicalSourceDate(),'US')).data.psalm");assert(!part.options,sample.date+' refrain-only differences became different psalms');assert.equal(part.lines.filter(line=>line.sp==='R.').length,2);assert.equal(part.lines.filter(line=>line.rubric==='or:'||line.rubric==='Or:').length,1);const verses=part.lines.filter(line=>line.sp==='Versicle');assert.equal(verses.length,sample.stanzas,sample.date+' stanza boundaries collapsed');assert(verses.every(line=>line.text.length>35));assert(!part.lines.some(line=>/^(?:or|Or):?$/u.test(line.text)));if(sample.date==='2026-11-17'){assert(verses.at(-1).text.includes('want for no good thing'));assert(part.lines.some(line=>line.text==='Taste and see the goodness of the Lord.'));}}finally{r.close();}}
+const stAndrew = createRuntime({country:'US',date:'2026-11-30',source:'official'});
+try {
+    const sharedBlock = '<div class="b-verse">' + [
+        ['Reading I','Romans 10:9-18','A reading with a complete body.'],
+        ['Responsorial Psalm','Psalm 19:8, 9',
+            'R. (10) The judgments of the Lord are true.<br>or:<br>R. (John 6:63) Your words, Lord, are Spirit and life.<br>' +
+            'The first stanza is shared.<br>R. The judgments of the Lord are true.<br>or:<br>R. Your words, Lord, are Spirit and life.<br>' +
+            'The second stanza is shared.<br>R. The judgments of the Lord are true.<br>or: R. Your words, Lord, are Spirit and life.'],
+        ['Alleluia','Matthew 4:19','R. Alleluia.<br>Come after me, says the Lord.<br>R. Alleluia.'],
+        ['Gospel','Matthew 4:18-22','A complete Gospel proclamation.']
+    ].map(([section,citation,body]) => '<header class="content-header"><h3 class="name">' + section +
+        '</h3><p class="address">' + citation + '</p></header><p>' + body + '</p>').join('') + '</div>';
+    stAndrew.window.__source = sharedBlock;
+    const parsed = stAndrew.run("JSON.parse(JSON.stringify(ordoDailyContent.normalizeParsed(strictParseDailyMass('EN',__source,getActiveLiturgicalSourceDate(),'US'))))");
+    assert.ok(parsed.data.reading1?.text && parsed.data.gospel_accl?.text && parsed.data.gospel?.text);
+    const psalm = parsed.data.psalm;
+    assert.equal(psalm.options, undefined);
+    assert.equal(psalm.cit_en, 'Psalm 19:8, 9 (10; John 6:63)');
+    assert.deepEqual(Array.from(psalm.lines.filter(line => line.sp === 'R.'), line => line.text),
+        ['The judgments of the Lord are true.', 'Your words, Lord, are Spirit and life.']);
+    assert.deepEqual(Array.from(psalm.lines.filter(line => line.sp === 'Versicle'), line => line.verseRefs.join()), ['8', '9']);
+    assert.equal(psalm.lines.filter(line => line.rubric === 'or:').length, 1);
+    assert.ok(!psalm.text.includes('John 6:63'));
+    assert.equal(stAndrew.run("englishPsalmResponseParts('(In prayer) we wait for the Lord.').text"), '(In prayer) we wait for the Lord.');
+} finally { stAndrew.close(); }
 const korean=createRuntime({country:'KR',date:'2026-11-17',source:'official'});try{const part=korean.run("ordoDailyContent.normalizeSection(strictFormatSection('KR','psalm',{heading:'화답송',lines:['시편 34(33),2-3.4-5','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.','○ 첫 선창 본문을 보존합니다.','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.','○ 마지막 선창 본문도 보존합니다.','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.']}))");assert(!part.options);assert.equal(part.lines.filter(line=>line.sp==='◎').length,2);assert.equal(part.lines.filter(line=>line.sp==='○').length,2);assert.equal(part.lines.find(line=>line.rubric)?.rubric,'또는');}finally{korean.close();}
 const japanese = createRuntime({country:'JP',date:'2026-11-25',source:'official'});
 try {

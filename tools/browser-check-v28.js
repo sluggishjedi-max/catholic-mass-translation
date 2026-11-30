@@ -610,7 +610,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
       check(taiwanPrayerSelect && taiwanPrayerSelect.options.length === 4, 'Taiwan Eucharistic Prayer I-IV selector missing');
       check(taiwanPrefaceSelect && taiwanPrefaceSelect.options.length >= 80, 'Taiwan preface selector missing');
       check(taiwanEucharistSection.textContent.includes('파스카의 신비로'), 'Selected Taiwan preface was not rendered');
-      if (APP_VERSION.startsWith('V31.4-')) {
+      if (APP_VERSION.match(/^V31\.[45]-/)) {
         const koreanEucharist = eucharisticPrayerEntry(kr);
         const nativeTitles = {KR:'공통 감사송 5',ZH:'通用頌謝詞（五）'};
         const nativeLabels = {
@@ -1236,7 +1236,7 @@ Jesús dijo: tome su cruz de cada día y me siga.`;
     });
     assert.equal((mobile.gospel.match(/주님 영광 받으소서/g) || []).length, 1);
     assert(mobile.width <= mobile.viewport + 2, 'Mobile horizontal overflow');
-    if (result.version.startsWith('V31.4-')) {
+    if (result.version.match(/^V31\.[45]-/)) {
       for (const width of [1280, 320]) {
         await page.setViewportSize({width, height:900});
         const speakers = await page.evaluate(async () => {

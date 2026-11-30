@@ -9207,6 +9207,2386 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_1"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 1"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_1:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_1:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_1:invitation"
+              },
+              "pairKey": "blessing:people_general_1:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_1:hands"
+              },
+              "pairKey": "blessing:people_general_1:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民にいつくしみを注いでください。日々の生活をいつも見守り、永遠のいのちに導いてくださいますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_1:petition:0"
+              },
+              "pairKey": "blessing:people_general_1:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_1:response:0"
+              },
+              "pairKey": "blessing:people_general_1:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_1:ending"
+              },
+              "pairKey": "blessing:people_general_1:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_1:amen"
+              },
+              "pairKey": "blessing:people_general_1:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 88,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_2"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 2"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_2:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_2:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_2:invitation"
+              },
+              "pairKey": "blessing:people_general_2:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_2:hands"
+              },
+              "pairKey": "blessing:people_general_2:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民を顧みてください。キリストの福音を深く悟り、日々の典礼の喜びを深めることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_2:petition:0"
+              },
+              "pairKey": "blessing:people_general_2:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_2:response:0"
+              },
+              "pairKey": "blessing:people_general_2:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_2:ending"
+              },
+              "pairKey": "blessing:people_general_2:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_2:amen"
+              },
+              "pairKey": "blessing:people_general_2:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 88,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_3"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 3"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_3:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_3:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_3:invitation"
+              },
+              "pairKey": "blessing:people_general_3:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_3:hands"
+              },
+              "pairKey": "blessing:people_general_3:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民を祝福してください。あらゆる過ちから守られ、一人ひとりの願いが実現しますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_3:petition:0"
+              },
+              "pairKey": "blessing:people_general_3:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_3:response:0"
+              },
+              "pairKey": "blessing:people_general_3:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_3:ending"
+              },
+              "pairKey": "blessing:people_general_3:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_3:amen"
+              },
+              "pairKey": "blessing:people_general_3:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 88,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_4"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 4"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_4:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_4:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_4:invitation"
+              },
+              "pairKey": "blessing:people_general_4:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_4:hands"
+              },
+              "pairKey": "blessing:people_general_4:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民をまことの回心に導いてください。罪をゆるされた民が、心からあなたを愛することができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_4:petition:0"
+              },
+              "pairKey": "blessing:people_general_4:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_4:response:0"
+              },
+              "pairKey": "blessing:people_general_4:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_4:ending"
+              },
+              "pairKey": "blessing:people_general_4:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_4:amen"
+              },
+              "pairKey": "blessing:people_general_4:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 88,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_5"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 5"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_5:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_5:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_5:invitation"
+              },
+              "pairKey": "blessing:people_general_5:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_5:hands"
+              },
+              "pairKey": "blessing:people_general_5:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族を照らしてください。み心に従い、正しい行いに励むことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_5:petition:0"
+              },
+              "pairKey": "blessing:people_general_5:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_5:response:0"
+              },
+              "pairKey": "blessing:people_general_5:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_5:ending"
+              },
+              "pairKey": "blessing:people_general_5:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_5:amen"
+              },
+              "pairKey": "blessing:people_general_5:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 88,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_6"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 6"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_6:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_6:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_6:invitation"
+              },
+              "pairKey": "blessing:people_general_6:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_6:hands"
+              },
+              "pairKey": "blessing:people_general_6:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民にゆるしと平和を与えてください。あらゆる過ちを退け、清い心であなたをたえず求めることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_6:petition:0"
+              },
+              "pairKey": "blessing:people_general_6:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_6:response:0"
+              },
+              "pairKey": "blessing:people_general_6:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_6:ending"
+              },
+              "pairKey": "blessing:people_general_6:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_6:amen"
+              },
+              "pairKey": "blessing:people_general_6:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_7"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 7"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_7:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_7:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_7:invitation"
+              },
+              "pairKey": "blessing:people_general_7:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_7:hands"
+              },
+              "pairKey": "blessing:people_general_7:hands"
+            },
+            {
+              "text_jp": "神よ、あなたに従う民を顧み、天の祝福で満たし、成長させてください。たえずみ旨を行うことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_7:petition:0"
+              },
+              "pairKey": "blessing:people_general_7:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_7:response:0"
+              },
+              "pairKey": "blessing:people_general_7:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_7:ending"
+              },
+              "pairKey": "blessing:people_general_7:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_7:amen"
+              },
+              "pairKey": "blessing:people_general_7:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_8"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 8"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_8:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_8:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_8:invitation"
+              },
+              "pairKey": "blessing:people_general_8:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_8:hands"
+              },
+              "pairKey": "blessing:people_general_8:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民にいつくしみを注いでください。わたしたちが悪から解放され、心からあなたに仕え、いつも恵みに守られて生きることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_8:petition:0"
+              },
+              "pairKey": "blessing:people_general_8:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_8:response:0"
+              },
+              "pairKey": "blessing:people_general_8:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_8:ending"
+              },
+              "pairKey": "blessing:people_general_8:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_8:amen"
+              },
+              "pairKey": "blessing:people_general_8:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_9"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 9"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_9:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_9:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_9:invitation"
+              },
+              "pairKey": "blessing:people_general_9:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_9:hands"
+              },
+              "pairKey": "blessing:people_general_9:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族を力づけてください。救いのみわざを喜びのうちに祝ったわたしたちが、その恵みにたえずこたえて生きることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_9:petition:0"
+              },
+              "pairKey": "blessing:people_general_9:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_9:response:0"
+              },
+              "pairKey": "blessing:people_general_9:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_9:ending"
+              },
+              "pairKey": "blessing:people_general_9:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_9:amen"
+              },
+              "pairKey": "blessing:people_general_9:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_10"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 10"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_10:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_10:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_10:invitation"
+              },
+              "pairKey": "blessing:people_general_10:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_10:hands"
+              },
+              "pairKey": "blessing:people_general_10:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民をいつくしみのうちに守ってください。あなたの祝福によって豊かにされ、いつも感謝をもって喜びのうちに生きることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_10:petition:0"
+              },
+              "pairKey": "blessing:people_general_10:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_10:response:0"
+              },
+              "pairKey": "blessing:people_general_10:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_10:ending"
+              },
+              "pairKey": "blessing:people_general_10:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_10:amen"
+              },
+              "pairKey": "blessing:people_general_10:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_11"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 11"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_11:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_11:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_11:invitation"
+              },
+              "pairKey": "blessing:people_general_11:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_11:hands"
+              },
+              "pairKey": "blessing:people_general_11:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族に愛を注ぎ、支えてください。あらゆる災いから守られ、み心にかなう行いをもってあなたに仕えることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_11:petition:0"
+              },
+              "pairKey": "blessing:people_general_11:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_11:response:0"
+              },
+              "pairKey": "blessing:people_general_11:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_11:ending"
+              },
+              "pairKey": "blessing:people_general_11:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_11:amen"
+              },
+              "pairKey": "blessing:people_general_11:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_12"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 12"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_12:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_12:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_12:invitation"
+              },
+              "pairKey": "blessing:people_general_12:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_12:hands"
+              },
+              "pairKey": "blessing:people_general_12:hands"
+            },
+            {
+              "text_jp": "神よ、あなたを信じる民の心とからだを清めてください。聖霊の息吹に強められ、悪の誘惑に打ち勝ち、あなたのいつくしみを味わうことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_12:petition:0"
+              },
+              "pairKey": "blessing:people_general_12:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_12:response:0"
+              },
+              "pairKey": "blessing:people_general_12:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_12:ending"
+              },
+              "pairKey": "blessing:people_general_12:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_12:amen"
+              },
+              "pairKey": "blessing:people_general_12:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 89,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_13"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 13"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_13:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_13:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_13:invitation"
+              },
+              "pairKey": "blessing:people_general_13:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_13:hands"
+              },
+              "pairKey": "blessing:people_general_13:hands"
+            },
+            {
+              "text_jp": "神よ、あなたを信じる人々を祝福し、豊かな実りを与えてください。一人ひとりの行いが、あなたの愛の力で支えられますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_13:petition:0"
+              },
+              "pairKey": "blessing:people_general_13:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_13:response:0"
+              },
+              "pairKey": "blessing:people_general_13:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_13:ending"
+              },
+              "pairKey": "blessing:people_general_13:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_13:amen"
+              },
+              "pairKey": "blessing:people_general_13:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 90,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_14"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 14"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_14:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_14:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_14:invitation"
+              },
+              "pairKey": "blessing:people_general_14:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_14:hands"
+              },
+              "pairKey": "blessing:people_general_14:hands"
+            },
+            {
+              "text_jp": "神よ、あなたに従う民の願いを聞き入れ、強めてください。あなたから離れては何もできないわたしたちが、あわれみに支えられてなすべきことを悟り、正義を行うことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_14:petition:0"
+              },
+              "pairKey": "blessing:people_general_14:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_14:response:0"
+              },
+              "pairKey": "blessing:people_general_14:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_14:ending"
+              },
+              "pairKey": "blessing:people_general_14:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_14:amen"
+              },
+              "pairKey": "blessing:people_general_14:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 90,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_15"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 15"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_15:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_15:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_15:invitation"
+              },
+              "pairKey": "blessing:people_general_15:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_15:hands"
+              },
+              "pairKey": "blessing:people_general_15:hands"
+            },
+            {
+              "text_jp": "神よ、あなたに祈る民を助け、人間の弱さを顧みてください。あなたに仕える民が、心もからだもいやされて、喜びを味わうことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_15:petition:0"
+              },
+              "pairKey": "blessing:people_general_15:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_15:response:0"
+              },
+              "pairKey": "blessing:people_general_15:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_15:ending"
+              },
+              "pairKey": "blessing:people_general_15:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_15:amen"
+              },
+              "pairKey": "blessing:people_general_15:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 90,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_16"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 16"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_16:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_16:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_16:invitation"
+              },
+              "pairKey": "blessing:people_general_16:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_16:hands"
+              },
+              "pairKey": "blessing:people_general_16:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族を顧み、尽きることのないあわれみを注いでください。あなたを離れては何もできないわたしたちが、あなたのいつくしみによって救いの道を歩むことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_16:petition:0"
+              },
+              "pairKey": "blessing:people_general_16:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_16:response:0"
+              },
+              "pairKey": "blessing:people_general_16:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_16:ending"
+              },
+              "pairKey": "blessing:people_general_16:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_16:amen"
+              },
+              "pairKey": "blessing:people_general_16:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 90,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_17"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 17"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_17:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_17:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_17:invitation"
+              },
+              "pairKey": "blessing:people_general_17:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_17:hands"
+              },
+              "pairKey": "blessing:people_general_17:hands"
+            },
+            {
+              "text_jp": "神よ、信じる者に救いの恵みを豊かに注いでください。わたしたちがいまあるのは、あなたの恵みによるものです。わたしたちが、思い、ことば、行いによって、あなたを賛美することができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_17:petition:0"
+              },
+              "pairKey": "blessing:people_general_17:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_17:response:0"
+              },
+              "pairKey": "blessing:people_general_17:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_17:ending"
+              },
+              "pairKey": "blessing:people_general_17:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_17:amen"
+              },
+              "pairKey": "blessing:people_general_17:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 90,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_18"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 18"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_18:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_18:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_18:invitation"
+              },
+              "pairKey": "blessing:people_general_18:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_18:hands"
+              },
+              "pairKey": "blessing:people_general_18:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民にいのちの道を示してください。悪を退け、善を求め、あなたのあわれみをいつも受けることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_18:petition:0"
+              },
+              "pairKey": "blessing:people_general_18:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_18:response:0"
+              },
+              "pairKey": "blessing:people_general_18:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_18:ending"
+              },
+              "pairKey": "blessing:people_general_18:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_18:amen"
+              },
+              "pairKey": "blessing:people_general_18:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_19"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 19"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_19:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_19:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_19:invitation"
+              },
+              "pairKey": "blessing:people_general_19:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_19:hands"
+              },
+              "pairKey": "blessing:people_general_19:hands"
+            },
+            {
+              "text_jp": "神よ、あなたに希望をおくわたしたちを強めてください。正しい信仰を保ち、恵みに満たされた生活を送り、約束された永遠のいのちを受け継ぐことができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_19:petition:0"
+              },
+              "pairKey": "blessing:people_general_19:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_19:response:0"
+              },
+              "pairKey": "blessing:people_general_19:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_19:ending"
+              },
+              "pairKey": "blessing:people_general_19:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_19:amen"
+              },
+              "pairKey": "blessing:people_general_19:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_20"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 20"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_20:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_20:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_20:invitation"
+              },
+              "pairKey": "blessing:people_general_20:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_20:hands"
+              },
+              "pairKey": "blessing:people_general_20:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民に愛といつくしみを注いでください。あなたによって造られた民が、あなたによって新たにされ、救われますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_20:petition:0"
+              },
+              "pairKey": "blessing:people_general_20:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_20:response:0"
+              },
+              "pairKey": "blessing:people_general_20:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_20:ending"
+              },
+              "pairKey": "blessing:people_general_20:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_20:amen"
+              },
+              "pairKey": "blessing:people_general_20:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_21"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 21"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_21:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_21:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_21:invitation"
+              },
+              "pairKey": "blessing:people_general_21:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_21:hands"
+              },
+              "pairKey": "blessing:people_general_21:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民の愛を強めてください。わたしたちが悔い改めのわざに励み、あなたから命じられたことを喜んで果たし、約束された救いの恵みを受けることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_21:petition:0"
+              },
+              "pairKey": "blessing:people_general_21:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_21:response:0"
+              },
+              "pairKey": "blessing:people_general_21:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_21:ending"
+              },
+              "pairKey": "blessing:people_general_21:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_21:amen"
+              },
+              "pairKey": "blessing:people_general_21:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_22"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 22"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_22:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_22:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_22:invitation"
+              },
+              "pairKey": "blessing:people_general_22:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_22:hands"
+              },
+              "pairKey": "blessing:people_general_22:hands"
+            },
+            {
+              "text_jp": "神よ、あなたに従う民の弱さを顧みてください。あなたの豊かな愛によって、人の思いを越える恵みを受けることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_22:petition:0"
+              },
+              "pairKey": "blessing:people_general_22:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_22:response:0"
+              },
+              "pairKey": "blessing:people_general_22:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_22:ending"
+              },
+              "pairKey": "blessing:people_general_22:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_22:amen"
+              },
+              "pairKey": "blessing:people_general_22:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_23"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 23"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_23:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_23:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_23:invitation"
+              },
+              "pairKey": "blessing:people_general_23:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_23:hands"
+              },
+              "pairKey": "blessing:people_general_23:hands"
+            },
+            {
+              "text_jp": "神よ、力強い右の手を差し伸べ、あなたの家族を支えてください。わたしたちがみ心に従い、いつくしみに満ちた愛によってたえず守られますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_23:petition:0"
+              },
+              "pairKey": "blessing:people_general_23:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_23:response:0"
+              },
+              "pairKey": "blessing:people_general_23:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_23:ending"
+              },
+              "pairKey": "blessing:people_general_23:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_23:amen"
+              },
+              "pairKey": "blessing:people_general_23:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 91,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_24"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 24"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_24:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_24:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_24:invitation"
+              },
+              "pairKey": "blessing:people_general_24:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_24:hands"
+              },
+              "pairKey": "blessing:people_general_24:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族の祈りを聞き入れ、必要な力と助けを与えてください。たえずあなたの名をたたえることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_24:petition:0"
+              },
+              "pairKey": "blessing:people_general_24:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_24:response:0"
+              },
+              "pairKey": "blessing:people_general_24:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_24:ending"
+              },
+              "pairKey": "blessing:people_general_24:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_24:amen"
+              },
+              "pairKey": "blessing:people_general_24:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 92,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_25"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 25"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_25:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_25:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_25:invitation"
+              },
+              "pairKey": "blessing:people_general_25:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_25:hands"
+              },
+              "pairKey": "blessing:people_general_25:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの家族を見守り、あわれみを注いでください。天の知恵とたまものによって満たされますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_25:petition:0"
+              },
+              "pairKey": "blessing:people_general_25:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_25:response:0"
+              },
+              "pairKey": "blessing:people_general_25:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_25:ending"
+              },
+              "pairKey": "blessing:people_general_25:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_25:amen"
+              },
+              "pairKey": "blessing:people_general_25:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 92,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_26"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 26"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_26:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_26:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_26:invitation"
+              },
+              "pairKey": "blessing:people_general_26:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_26:hands"
+              },
+              "pairKey": "blessing:people_general_26:hands"
+            },
+            {
+              "text_jp": "神よ、あなたの民を力強い右の手で支え、喜びで満たしてください。キリストの弟子として生活し、いまもいつも、あなたのいつくしみをたたえることができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_26:petition:0"
+              },
+              "pairKey": "blessing:people_general_26:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_26:response:0"
+              },
+              "pairKey": "blessing:people_general_26:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_26:ending"
+              },
+              "pairKey": "blessing:people_general_26:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_26:amen"
+              },
+              "pairKey": "blessing:people_general_26:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 92,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_27"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 27"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_27:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_27:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_27:invitation"
+              },
+              "pairKey": "blessing:people_general_27:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_27:hands"
+              },
+              "pairKey": "blessing:people_general_27:hands"
+            },
+            {
+              "text_jp": "神よ、キリストを信じる民を喜びで満たしてください。聖人を記念するわたしたちが、ともに永遠のいのちを受け継ぎ、あなたの栄光をたえず賛美することができますように。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_27:petition:0"
+              },
+              "pairKey": "blessing:people_general_27:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_27:response:0"
+              },
+              "pairKey": "blessing:people_general_27:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_27:ending"
+              },
+              "pairKey": "blessing:people_general_27:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_27:amen"
+              },
+              "pairKey": "blessing:people_general_27:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 92,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_28"
+        ],
+        "rows": {
+          "label": {
+            "jp": "会衆のための祈願 28"
+          },
+          "lines": [
+            {
+              "text_jp": "主は皆さんとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "0:text"
+              },
+              "sp_jp": "司",
+              "pairKey": "blessing:people_general_28:greeting"
+            },
+            {
+              "text_jp": "またあなたとともに。",
+              "__massEditorPairKeys": {
+                "text_jp": "1:text"
+              },
+              "sp_jp": "会",
+              "pairKey": "blessing:people_general_28:greeting-response"
+            },
+            {
+              "text_jp": "祝福を受けるために頭を下げて祈りましょう。",
+              "sp_jp": "助祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_28:invitation"
+              },
+              "pairKey": "blessing:people_general_28:invitation"
+            },
+            {
+              "rubric_jp": "司祭は会衆の上に両手を伸べる。",
+              "rubricInset_jp": true,
+              "__massEditorPairKeys": {
+                "rubric_jp": "blessing:people_general_28:hands"
+              },
+              "pairKey": "blessing:people_general_28:hands"
+            },
+            {
+              "text_jp": "神よ、信じる民の心をいつもあなたに向かわせてください。聖人の取り次ぎによってわたしたちを守り、たえず助け、導いてください。わたしたちの主イエス・キリストによって。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_28:petition:0"
+              },
+              "pairKey": "blessing:people_general_28:petition:0"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_28:response:0"
+              },
+              "pairKey": "blessing:people_general_28:response:0"
+            },
+            {
+              "text_jp": "全能の神、父と子と聖霊の祝福が 皆さんの上にいつもありますように。",
+              "sp_jp": "司祭",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_28:ending"
+              },
+              "pairKey": "blessing:people_general_28:ending"
+            },
+            {
+              "text_jp": "アーメン。",
+              "sp_jp": "会衆",
+              "__massEditorPairKeys": {
+                "text_jp": "blessing:people_general_28:amen"
+              },
+              "pairKey": "blessing:people_general_28:amen"
+            }
+          ],
+          "source": {
+            "title": "ミサの式次第（2022年）",
+            "pdfPage": 92,
+            "url": "https://www.cbcj.catholic.jp/wp-content/uploads/2017/01/henkou2022.pdf"
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END
