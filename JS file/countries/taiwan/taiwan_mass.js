@@ -13910,6 +13910,45 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "subtitle"
+        ],
+        "rows": {
+          "zh": "約旦河畔的新洗禮"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "mary_magdalene",
+          "subtitle"
+        ],
+        "rows": {
+          "zh": "向使徒報喜的使徒"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "tw_high_priest",
+          "subtitle"
+        ],
+        "rows": {
+          "zh": "基督的司祭職與教會的聖職"
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

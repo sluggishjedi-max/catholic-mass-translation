@@ -12609,6 +12609,279 @@
         ],
         "rows": "베트남 중추절 고유 감사송 — 어린이들을 위하여"
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Phép Rửa mới tại sông Giođan"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Ý nghĩa thiêng liêng của Mùa Chay"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Tâm tình sám hối"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christ_the_king",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Đức Kitô là Tư Tế đời đời và Vua vũ trụ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_cross",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Chiến thắng của Thánh Giá"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "peter_and_paul",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Sứ mạng của hai thánh Phêrô và Phaolô trong Hội Thánh"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Mầu nhiệm Ngôi Lời nhập thể"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Vinh quang của Giêrusalem thiên quốc"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "chrism_mass",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Chức tư tế của Đức Kitô và thừa tác vụ linh mục"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "angels",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Vinh quang Thiên Chúa nơi các thiên thần"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Mầu nhiệm cứu độ trong Đức Kitô"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Phẩm giá của giao ước hôn nhân"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Bí tích Hôn Phối cao cả"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Hôn nhân là dấu chỉ tình yêu Thiên Chúa"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Chức tư tế của Đức Kitô và thừa tác vụ linh mục"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Thiên Chúa nâng đỡ người đau yếu"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Noi gương Đức Kitô để phụng sự Thiên Chúa"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_martyrs",
+          "subtitle"
+        ],
+        "rows": {
+          "vn": "Chứng tá đức tin của các Thánh Tử Đạo Việt Nam"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "martyrs_2"
+        ],
+        "rows": {
+          "title": {
+            "vn": "Kinh Tiền Tụng Thánh Tử Đạo II"
+          },
+          "subtitle": {
+            "vn": "Công trình kỳ diệu của Thiên Chúa nơi sự vinh thắng của các vị Tử Đạo"
+          },
+          "content": [
+            {
+              "rubric_vn": "Đọc kinh Tiền tụng này trong các lễ trọng, lễ kính về các Thánh Tử Đạo. Có thể đọc trong các lễ nhớ về các ngài.",
+              "rubricInset_vn": true
+            },
+            {
+              "text_vn": "Lạy Chúa là Cha chí Thánh, là Thiên Chúa toàn năng hằng hữu, chúng con tạ ơn Chúa mọi nơi mọi lúc, thật là chính đáng, phải đạo và đem lại ơn cứu độ cho chúng con.",
+              "sp_vn": "LM."
+            },
+            {
+              "text_vn": "Vì Chúa được vinh hiển khi các Thánh của Chúa dâng lời ca ngợi, và những gì liên quan tới cuộc khổ nạn của các ngài, đều là công trình kỳ diệu của quyền năng Chúa là Đấng làm cho các ngài bừng cháy lửa đức tin, thôi thúc các ngài bền đỗ đến cùng, và ban tặng vinh thắng khi các ngài chiến đấu, nhờ Đức Kitô, Chúa chúng con.",
+              "sp_vn": "LM."
+            },
+            {
+              "text_vn": "Bởi đó, mọi loài trên trời dưới đất hát bài ca mới thờ lạy Chúa, và cùng với toàn thể đạo binh các Thiên thần, chúng con không ngừng tung hô Chúa rằng:",
+              "sp_vn": "LM."
+            }
+          ],
+          "source": {
+            "title": "Nghi thức Thánh lễ",
+            "pdfPage": 72
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

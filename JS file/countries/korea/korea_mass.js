@@ -16300,6 +16300,2499 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "참회"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "어머니인 천상 예루살렘의 영광"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "chrism_mass",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "그리스도의 사제직과 사제들의 직무"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "angels",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "천사들을 통하여 드러나는 하느님의 영광"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "그리스도 안에서 이루어진 구원의 신비"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "혼인 계약의 존엄함"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "혼인 성사의 위대한 신비"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "하느님 사랑의 표징인 혼인"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "그리스도의 사제직과 사제들의 직무"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "병자들을 위로하시는 하느님"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "subtitle"
+        ],
+        "rows": {
+          "kr": "그리스도를 본받아 하느님을 섬기는 봉헌 생활"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1",
+          "prefaceOrder"
+        ],
+        "rows": 1
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "prefaceOrder"
+        ],
+        "rows": 2
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_3",
+          "prefaceOrder"
+        ],
+        "rows": 3
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_4",
+          "prefaceOrder"
+        ],
+        "rows": 4
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1st_sunday",
+          "prefaceOrder"
+        ],
+        "rows": 5
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2nd_sunday",
+          "prefaceOrder"
+        ],
+        "rows": 6
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_3rd_sunday",
+          "prefaceOrder"
+        ],
+        "rows": 7
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_4th_sunday",
+          "prefaceOrder"
+        ],
+        "rows": 8
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_5th_sunday",
+          "prefaceOrder"
+        ],
+        "rows": 9
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_1"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 1"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_1:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_1:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_1:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_1:hands"
+            },
+            {
+              "text_kr": "주님, 영원한 생명으로 이끌고자 하시는 백성에게 자비를 베푸시어 이 세상에서도 위로를 받게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_1:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_1:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_1:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_1:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 421,
+            "printedPage": 657
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_2"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 2"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_2:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_2:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_2:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_2:hands"
+            },
+            {
+              "text_kr": "주님, 모든 교우가 스스로 고백하는 바를 깨닫게 하시고 이들이 받아 누리는 천상 선물을 소중히 여기게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_2:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_2:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_2:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_2:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 421,
+            "printedPage": 657
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_3"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 3"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_3:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_3:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_3:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_3:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 백성에게 거룩히 강복하시어 해로운 것은 멀리하고 유익한 것은 찾아 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_3:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_3:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_3:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_3:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 421,
+            "printedPage": 657
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_4"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 4"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_4:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_4:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_4:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_4:hands"
+            },
+            {
+              "text_kr": "주님, 백성이 잘못을 저질러도 보호하여 주시니 이 교우들의 마음을 온전히 주님께 향하게 하시고 더욱 열심히 주님을 섬기게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_4:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_4:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_4:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_4:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 421,
+            "printedPage": 657
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_5"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 5"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_5:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_5:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_5:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_5:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 온 가족을 자비로이 비추시어 이 교우들이 주님의 뜻을 충실히 따르며 옳은 일을 하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_5:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_5:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_5:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_5:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 421,
+            "printedPage": 657
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_6"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 6"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_6:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_6:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_6:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_6:hands"
+            },
+            {
+              "text_kr": "주님, 주님을 믿는 이들을 용서하시고 평화롭게 하시어 모든 허물에서 벗어나 온전한 마음으로 주님을 섬기게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_6:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_6:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_6:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_6:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 422,
+            "printedPage": 658
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_7"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 7"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_7:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_7:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_7:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_7:hands"
+            },
+            {
+              "text_kr": "주님, 풍성한 자비를 베푸시어 주님을 섬기는 백성의 수를 많게 하시고 그들이 언제나 계명을 충실히 지키게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_7:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_7:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_7:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_7:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 422,
+            "printedPage": 658
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_8"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 8"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_8:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_8:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_8:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_8:hands"
+            },
+            {
+              "text_kr": "하느님, 구원하신 백성을 어여삐 여기시어 모든 악에서 벗어나게 하시고 마음을 다하여 하느님을 섬기며 언제나 하느님의 보호를 받으며 살게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_8:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_8:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_8:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_8:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 422,
+            "printedPage": 658
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_9"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 9"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_9:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_9:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_9:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_9:hands"
+            },
+            {
+              "text_kr": "하느님, 구원의 신비에 참여한 하느님의 가족이 모두 함께 기뻐하며 언제나 이 성사의 은혜를 누리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_9:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_9:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_9:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_9:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 422,
+            "printedPage": 658
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_10"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 10"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_10:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_10:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_10:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_10:hands"
+            },
+            {
+              "text_kr": "주 하느님, 사랑하시는 주님의 종들에게 풍성한 은총을 베푸시고 보호하시어 주님의 강복으로 힘을 얻고 언제 어디서나 감사하며 주님을 찬미하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_10:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_10:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_10:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_10:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 422,
+            "printedPage": 658
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_11"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 11"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_11:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_11:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_11:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_11:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 가족을 언제나 사랑으로 지켜 주시고 모든 역경에서 보호하시어 주님의 이름으로 좋은 일에 힘쓰게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_11:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_11:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_11:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_11:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 423,
+            "printedPage": 659
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_12"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 12"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_12:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_12:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_12:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_12:hands"
+            },
+            {
+              "text_kr": "주님, 자녀들의 몸과 마음을 깨끗하게 하시며 헛된 향락을 피하고 참된 기쁨을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_12:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_12:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_12:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_12:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 423,
+            "printedPage": 659
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_13"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 13"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_13:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_13:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_13:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_13:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 백성에게 복을 내리시어 그들의 생각과 마음을 성숙하게 하시며 사랑으로 힘을 얻어 맡겨진 사명을 다하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_13:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_13:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_13:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_13:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 423,
+            "printedPage": 659
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_14"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 14"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_14:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_14:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_14:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_14:hands"
+            },
+            {
+              "text_kr": "주님, 주님 없이는 아무것도 할 수 없기에 주님의 이름에 순종하며 도움을 청하오니 이 백성에게 자비를 베푸시어 올바른 것을 깨닫고 이로운 것을 모두 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_14:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_14:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_14:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_14:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 423,
+            "printedPage": 659
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_15"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 15"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_15:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_15:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_15:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_15:hands"
+            },
+            {
+              "text_kr": "주님, 기도하는 백성을 인자로이 도우시고 나약한 인간에게 힘을 주시어 성실한 마음으로 주님을 섬기며 현재와 미래에 생명을 주는 기쁨의 영약을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_15:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_15:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_15:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_15:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 423,
+            "printedPage": 659
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_16"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 16"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_16:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_16:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_16:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_16:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 가족을 굽어보시고 기도하는 이 가족에게 영원한 자비를 베푸시어 주님의 사랑 없이는 아무것도 할 수 없음을 깨닫고 주님의 계명을 충실히 지켜 구원을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_16:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_16:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_16:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_16:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 424,
+            "printedPage": 660
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_17"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 17"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_17:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_17:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_17:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_17:hands"
+            },
+            {
+              "text_kr": "주님, 주님을 믿는 이들에게 천상 은총을 풍성히 베푸시어 입을 모아 주님을 찬양하고 마음을 다하여 주님을 찬미하며 삶으로 주님을 고백하게 하시고 오로지 주님의 은총으로 살아가는 그 삶이 모두 주님의 것이 되게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_17:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_17:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_17:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_17:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 424,
+            "printedPage": 660
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_18"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 18"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_18:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_18:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_18:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_18:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 백성이 천상 진리를 바르게 배워 좋은 것은 모두 본받고 나쁜 것은 모두 피하며 주님의 진노가 아니라 언제나 주님의 자비를 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_18:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_18:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_18:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_18:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 424,
+            "printedPage": 660
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_19"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 19"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_19:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_19:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_19:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_19:hands"
+            },
+            {
+              "text_kr": "주님, 간절히 기도하는 이들을 자비로이 굽어보시고 그 소원을 이루어 주시며 이들이 거룩한 생활에 충실하여 현세의 삶에서 행복을 누리고 주님께서 약속하신 영원한 생명을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_19:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_19:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_19:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_19:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 424,
+            "printedPage": 660
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_20"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 20"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_20:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_20:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_20:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_20:hands"
+            },
+            {
+              "text_kr": "주님, 간절히 기도하는 주님의 백성에게 사랑의 은총을 풍성히 베푸시어 주님께서 창조하시고 다시 새롭게 하신 이 백성이 언제나 주님의 도우심으로 구원을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_20:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_20:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_20:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_20:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 425,
+            "printedPage": 661
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_21"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 21"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_21:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_21:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_21:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_21:hands"
+            },
+            {
+              "text_kr": "주님, 믿음의 백성이 주님의 사랑으로 구원을 향하여 나아가며 기쁜 마음으로 주님의 가르침을 따라 주님께서 약속하신 영원한 생명을 얻게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_21:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_21:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_21:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_21:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 425,
+            "printedPage": 661
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_22"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 22"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_22:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_22:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_22:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_22:hands"
+            },
+            {
+              "text_kr": "주님, 주님을 섬기는 나약한 백성을 사랑으로 굽어보시어 이 백성이 꾸준한 기도로 주님의 자애를 입게 하시고 공덕으로는 얻지 못할 은혜를 주님의 크신 자비로 베풀어 주소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_22:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_22:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_22:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_22:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 425,
+            "printedPage": 661
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_23"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 23"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_23:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_23:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_23:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_23:hands"
+            },
+            {
+              "text_kr": "주님, 전능하신 오른팔을 펼치시어 주님의 뜻에 순종하는 자녀들을 지켜 주시고 주님의 영원한 사랑으로 보호하여 주소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_23:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_23:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_23:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_23:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 425,
+            "printedPage": 661
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_24"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 24"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_24:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_24:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_24:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_24:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 가족이 올리는 간청을 들으시어 이들이 주님의 도우심으로 힘을 얻고 끊임없이 주님의 이름을 고백하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_24:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_24:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_24:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_24:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 425,
+            "printedPage": 661
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_25"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 25"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_25:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_25:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_25:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_25:hands"
+            },
+            {
+              "text_kr": "주님, 주님의 가족을 지켜 주시고 풍성한 자비를 베푸시어 천상 가르침을 깊이 깨닫고 천상 은총으로 길이 번성하게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_25:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_25:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_25:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_25:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 426,
+            "printedPage": 662
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_26"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 26"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_26:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_26:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_26:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_26:hands"
+            },
+            {
+              "text_kr": "주님, 주님을 따르는 백성을 전능하신 오른팔로 감싸시어 이 백성이 믿음의 삶에 충실하고 현재와 미래에 영원한 복락을 누리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_26:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_26:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_26:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_26:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 426,
+            "printedPage": 662
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_27"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 27"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_27:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_27:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_27:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_27:hands"
+            },
+            {
+              "text_kr": "주님, 오늘 성인 축일을 맞아 성자와 한 몸을 이룬 성인들의 영광을 모든 교우가 정성껏 경축하게 하시고 그들의 영원한 행복에 참여하며 언제나 아버지께 영광을 드리는 기쁨을 누리게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_27:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_27:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_27:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_27:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 426,
+            "printedPage": 662
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "4.2 blessing",
+        "relativePath": [
+          "variants",
+          "people_general_28"
+        ],
+        "rows": {
+          "label": {
+            "kr": "백성을 위한 기도 - 28"
+          },
+          "lines": [
+            {
+              "text_kr": "주님께서 여러분과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "0:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_28:greeting"
+            },
+            {
+              "text_kr": "또한 사제의 영과 함께.",
+              "__massEditorPairKeys": {
+                "text_kr": "1:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_28:greeting-response"
+            },
+            {
+              "text_kr": "다 함께 고개를 숙이고 강복을 받읍시다.",
+              "sp_kr": "부제",
+              "pairKey": "blessing:people_general_28:invitation"
+            },
+            {
+              "rubric_kr": "사제가 교우들을 향하여 팔을 펴 들고 기도한다.",
+              "rubricInset_kr": true,
+              "pairKey": "blessing:people_general_28:hands"
+            },
+            {
+              "text_kr": "주님, 모든 교우의 마음을 주님께 향하게 하시고 수많은 성인들의 도움에 힘입어 언제나 주님의 보호를 받으며 살게 하소서. 우리 주 그리스도를 통하여 비나이다.",
+              "__massEditorPairKeys": {
+                "text_kr": "3:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_28:petition:0"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "8:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_28:response:0"
+            },
+            {
+              "text_kr": "전능하신 천주 성부와 ✠ 성자와 성령께서는 여기 모인 모든 이에게 강복하시어 길이 머물게 하소서.",
+              "__massEditorPairKeys": {
+                "text_kr": "9:text"
+              },
+              "sp_kr": "✚",
+              "pairKey": "blessing:people_general_28:ending"
+            },
+            {
+              "text_kr": "아멘.",
+              "__massEditorPairKeys": {
+                "text_kr": "11:text"
+              },
+              "sp_kr": "◎",
+              "pairKey": "blessing:people_general_28:amen"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 백성을 위한 기도",
+            "pdfPage": 426,
+            "printedPage": 662
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "martyrs_2"
+        ],
+        "rows": {
+          "title": {
+            "kr": "순교자 감사송 2"
+          },
+          "subtitle": {
+            "kr": "순교자들의 승리로 드러난 하느님의 놀라우신 사랑"
+          },
+          "content": [
+            {
+              "rubric_kr": "아래의 감사송은 순교 성인 대축일과 축일에 사용한다. 순교 성인 기념일에도 사용할 수 있다.",
+              "rubricInset_kr": true
+            },
+            {
+              "text_kr": "거룩하신 아버지, 전능하시고 영원하신 주 하느님, 언제나 어디서나 아버지께 감사함이 참으로 마땅하고 옳은 일이며 저희 도리요 구원의 길이옵니다.",
+              "sp_kr": "✚"
+            },
+            {
+              "text_kr": "아버지께서는 성인들의 찬미로 주님의 영광을 드러내시고 성인들이 겪은 고통스러운 수난을 통하여 주님의 권능으로 놀라우신 사랑을 드러내셨나이다. 주님께서는 순교자들에게 불같은 믿음을 심어 주시고 그 믿음을 끝까지 지킬 수 있는 굳센 힘을 주시어 우리 주 그리스도를 통하여 죽음의 고통을 이기게 하셨나이다.",
+              "sp_kr": "✚"
+            },
+            {
+              "text_kr": "그러므로 하늘과 땅이 모두 주님을 흠숭하며 새로운 노래를 부르오니 저희도 모든 천사들의 군대와 함께 큰 소리로 끝없이 외치나이다.",
+              "sp_kr": "✚"
+            }
+          ],
+          "source": {
+            "title": "로마 미사 경본 · 감사 기도",
+            "pdfPage": 37
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

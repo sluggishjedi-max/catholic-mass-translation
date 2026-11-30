@@ -11611,6 +11611,45 @@
         ],
         "rows": "일본 신자 발견의 성모 고유 감사송"
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "jp": "キリストによる救いの神秘"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_26_martyrs",
+          "subtitle"
+        ],
+        "rows": {
+          "jp": "殉教者の信仰のあかし"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_discovery_of_christians",
+          "subtitle"
+        ],
+        "rows": {
+          "jp": "信仰を守り伝えた人々と聖母"
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

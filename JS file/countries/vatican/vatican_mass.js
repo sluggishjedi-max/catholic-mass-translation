@@ -15351,6 +15351,669 @@
           }
         }
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "ordinary_5",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De creatione"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "common_1",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De universali restauratione in Christo"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De novo lavacro in Iordane"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_1",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De spiritali significatione Quadragesimæ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_2",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De spiritali pænitentia"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "lent_3",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De fructibus abstinentiæ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "easter_2",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De vita nova in Christo"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_trinity",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De unitate Trinitatis"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christ_the_king",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De Christo Sacerdote et Rege"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "transfiguration",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mysterio Transfigurationis"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sacred_heart",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De caritate Cordis Iesu"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_cross",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De victoria Crucis gloriosæ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "john_the_baptist",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De missione Præcursoris"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "mary_magdalene",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mandato nuntiandi resurrectionem"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "peter_and_paul",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De duplici missione Petri et Pauli in Ecclesia"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "saint_joseph",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De missione sancti Ioseph"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mysterio Incarnationis"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "immaculate_conception",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mysterio Mariæ et Ecclesiæ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "assumption",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De gloria Mariæ assumptæ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De gloria matris nostræ Ierusalem"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "chrism_mass",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De sacerdotio Christi et de ministerio sacerdotum"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_a_church",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mysterio templi Dei, quod est Ecclesia"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "angels",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De gloria Dei per Angelos"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De mysterio salutis in Christo"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De dignitate fœderis nuptiarum"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De magno Matrimonii sacramento"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De Matrimonio ut signum divinæ caritatis"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De Sacerdotio Christi et de ministerio sacerdotum"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De consolatione in infirmitate"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "subtitle"
+        ],
+        "rows": {
+          "la": "De vita religiosa ut servitium Dei per Christi imitationem"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "martyrs_2"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio II de sanctis Martyribus"
+          },
+          "subtitle": {
+            "la": "De mirabilibus Dei in martyrum victoria"
+          },
+          "content": [
+            {
+              "rubric_la": "Sequens præfatio dicitur in sollemnitatibus et festis Ss. Martyrum. Dici potest in memoriis ipsorum.",
+              "rubricInset_la": true
+            },
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus:",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Quóniam tu magnificáris in tuórum laude Sanctórum, et quidquid ad eórum pértinet passiónem, tuæ sunt ópera miránda poténtiæ: qui huius fídei tríbuis cleménter ardórem, qui súggeris perseverántiæ firmitátem, qui largíris in agóne victóriam, per Christum Dóminum nostrum.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Propter quod cæléstia tibi atque terréstria cánticum novum cóncinunt adorándo, et nos cum omni exércitu Angelórum proclamámus, sine fine dicéntes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 337
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "passion_3"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio III de Passione Domini"
+          },
+          "subtitle": {
+            "la": "De dominica Passione"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Qui pati pro ímpiis dignátus est ínnocens, et pro scelerátis indébite condemnári.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Cuius mors delícta nostra detérsit, et iustificatiónem nobis resurréctio comparávit.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Unde et nos cum ómnibus Angelis te laudámus, iucúnda celebratióne clamántes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 173
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_a_church_2"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio II in dedicatione ecclesiæ"
+          },
+          "subtitle": {
+            "la": "De mysterio Ecclesiæ, quæ est sponsa Christi templumque Spiritus"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus:",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Qui domum oratiónis muníficus inhabitáre dignáris, ut, grátia tua perpétuis fovénte subsídiis, templum Spíritus Sancti ipse nos perfícias, acceptábilis vitæ splendóre corúscans.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Sed et visibílibus ædifíciis adumbrátam, Christi sponsam Ecclésiam perénni operatióne sanctíficas, ut, innumerábili prole mater exsúltans, in glóriam tuam collocétur in cælis.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Et ídeo, cum Sanctis et Angelis univérsis, te collaudámus, sine fine dicéntes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 518
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "christian_unity"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio pro unitate Christianorum"
+          },
+          "subtitle": {
+            "la": "De unitate Corporis Christi, quod est Ecclesia"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Per ipsum enim nos adduxísti ad agnitiónem tuæ veritátis, ut uníus fídei et baptísmi vínculo Corpus eius efficerémur; per ipsum in cunctis géntibus largítus es Spíritum Sanctum tuum, qui, in diversitáte donórum mirábilis operátor et unitátis efféctor, fílios adoptiónis inhábitat totámque replet et regit Ecclésiam.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Et ídeo, choris angélicis sociáti, te laudámus in gáudio confiténtes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 692
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_1"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio I de Spiritu Sancto"
+          },
+          "subtitle": {
+            "la": "De missione Spiritus a Domino in Ecclesiam"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: per Christum Dóminum nostrum.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Qui, ascéndens super omnes cælos sedénsque ad déxteram tuam, promíssum Spíritum Sanctum in fílios adoptiónis effúdit.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Quaprópter nunc et usque in sǽculum, cum omni milítia Angelórum, devóta tibi mente concínimus, clamántes atque dicéntes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 733
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_spirit_2"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio II de Spiritu Sancto"
+          },
+          "subtitle": {
+            "la": "De actione Spiritus in Ecclesia"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus:",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Qui síngulis quibúsque tempóribus aptánda dispénsas, mirísque modis Ecclésiæ tuæ gubernácula moderáris.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Virtúte enim Spíritus Sancti ita eam adiuváre non désinis, ut súbdito tibi semper afféctu nec in tribulatióne supplicáre defíciat, nec inter gáudia grátias reférre desístat, per Christum Dóminum nostrum.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Et ídeo, choris angélicis sociáti, te laudámus in gáudio confiténtes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 735
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "mary_mother_of_church"
+        ],
+        "rows": {
+          "title": {
+            "la": "Præfatio de beata Maria Virgine"
+          },
+          "subtitle": {
+            "la": "De Maria, forma et Matre Ecclesiæ"
+          },
+          "content": [
+            {
+              "text_la": "Vere dignum et iustum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere: Dómine, sancte Pater, omnípotens ætérne Deus: Et te in celebratióne beátæ Maríæ Vírginis débitis magnificáre præcóniis.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Quæ Verbum tuum immaculáto corde suscípiens virgíneo méruit sinu concípere atque, páriens Conditórem, Ecclésiæ fovit exórdia.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Quæ iuxta crucem testaméntum divínæ caritátis accípiens, univérsos hómines in fílios assúmpsit, Christi morte ad supérnam vitam generátos.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Quæ, cum Apóstoli Promíssum exspectárent tuum, supplicatiónem suam discipulórum précibus iungens, exémplar éxstitit orántis Ecclésiæ.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Ad glóriam autem evécta cælórum, Ecclésiam peregrinántem matérno proséquitur amóre eiúsque gressus ad pátriam tuétur benígna, donec dies Dómini gloriósus advéniat.",
+              "sp_la": "S."
+            },
+            {
+              "text_la": "Et ídeo cum Sanctis et Angelis univérsis te collaudámus, sine fine dicéntes:",
+              "sp_la": "S."
+            }
+          ],
+          "source": {
+            "title": "Missale Romanum, Editio Typica Tertia",
+            "pdfPage": 737
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

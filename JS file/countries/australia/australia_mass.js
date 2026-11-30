@@ -10330,6 +10330,372 @@
         ],
         "rows": "PREFACE OF RELIGIOUS PROFESSION"
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "baptism_of_the_lord",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The new Baptism in the Jordan"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "peter_and_paul",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The twofold mission of Peter and Paul in the Church"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "annunciation",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The mystery of the Incarnation"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "all_saints",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The glory of Jerusalem, our mother"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The mystery of salvation in Christ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_1",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The dignity of the marriage covenant"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_2",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The great Sacrament of Matrimony"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "marriage_3",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "Matrimony as a sign of divine love"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "The Priesthood of Christ and the ministry of Priests"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "sick",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "God’s consolation in sickness"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "religious_profession",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "Religious life as service of God through the imitation of Christ"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_thanksgiving",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "Thanksgiving for God’s gifts"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_independence",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "Freedom, peace, and justice"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_guadalupe",
+          "subtitle"
+        ],
+        "rows": {
+          "en": "Mary, bearer of the Gospel to the Americas"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "martyrs_2"
+        ],
+        "rows": {
+          "title": {
+            "en": "Preface II of Holy Martyrs"
+          },
+          "subtitle": {
+            "en": "The wonders of God in the victory of the Martyrs"
+          },
+          "content": [
+            {
+              "rubric_en": "The following Preface is said on the Solemnities and Feasts of Holy Martyrs. It may also be said on their Memorials.",
+              "rubricInset_en": true
+            },
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "For you are glorified when your Saints are praised; their very sufferings are but wonders of your might: in your mercy you give ardor to their faith, to their endurance you grant firm resolve, and in their struggle the victory is yours, through Christ our Lord.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Therefore, all creatures of heaven and earth sing a new song in adoration, and we, with all the host of Angels, cry out, and without end we acclaim:",
+              "sp_en": "P."
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 602
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders_deacons"
+        ],
+        "rows": {
+          "title": {
+            "en": "Preface for the Ordination of Deacons"
+          },
+          "subtitle": {
+            "en": "Christ, source of all ministry in the Church"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "For by the anointing of the Holy Spirit you made your Only Begotten Son High Priest of the new and eternal covenant, and by your wondrous design were pleased to decree that many ministries be exercised in the Church.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "For Christ not only adorns with a royal priesthood the people he has made his own, but with a brother’s kindness he also chooses men to become sharers in his sacred ministry through the laying on of hands.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "He chooses them to lead your holy people in charity, to nourish them with the word and strengthen them with the Sacraments.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "As they give up their lives for you and for the salvation of their brothers and sisters, they strive to be conformed to the image of Christ himself and offer you a constant witness of faith and love.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "And so, Lord, with all the Angels and Saints, we, too, give you thanks, as in exultation we acclaim:",
+              "sp_en": "P."
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 1160
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_an_altar"
+        ],
+        "rows": {
+          "title": {
+            "en": "Preface for the Dedication of an Altar"
+          },
+          "subtitle": {
+            "en": "Christ himself is the altar"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God, through Christ our Lord.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Having become both the true Priest and the true oblation, he has taught us to celebrate for ever the memorial of the Sacrifice that he himself offered to you on the altar of the Cross.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Therefore, Lord, your people have raised this altar, which we dedicate to you with joyful praise.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Truly this is an exalted place, where the sacrifice of Christ is ever offered in mystery, where perfect praise is rendered to you and redemption flows forth for us.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Here is prepared the table of the Lord, where your children, fed by the Body of Christ, are gathered into the one, the holy Church.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Here the faithful drink of your Spirit from the streams that flow from Christ, the spiritual rock, through whom they, too, become a holy oblation, a living altar.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "And so, Lord, with all the Angels and Saints, we, too, give you thanks, as in exultation we acclaim:",
+              "sp_en": "P."
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 1228
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "mary_mother_of_church"
+        ],
+        "rows": {
+          "title": {
+            "en": "Preface of Mary, Mother of the Church"
+          },
+          "subtitle": {
+            "en": "Mary, Model and Mother of the Church"
+          },
+          "content": [
+            {
+              "text_en": "It is truly right and just, our duty and our salvation, always and everywhere to give you thanks, Lord, holy Father, almighty and eternal God, and to proclaim your greatness with due praise, as we honor the Blessed Virgin Mary.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Receiving your Word in her Immaculate Heart, she was found worthy to conceive him in her virgin’s womb and, giving birth to the Creator, she nurtured the beginnings of the Church.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Standing beside the Cross, she received the testament of divine love and took to herself as sons and daughters all those who by the Death of Christ are born to heavenly life.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "As the Apostles awaited the Spirit you had promised, she joined her supplication to the prayers of the disciples and so became the pattern of the Church at prayer.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "Raised to the glory of heaven, she accompanies your pilgrim Church with a mother’s love and watches in kindness over the Church’s homeward steps, until the Lord’s Day shall come in glorious splendor.",
+              "sp_en": "P."
+            },
+            {
+              "text_en": "And so, with all the Angels and Saints, we praise you, as without end we acclaim:",
+              "sp_en": "P."
+            }
+          ],
+          "source": {
+            "title": "The Roman Missal, Third Edition",
+            "pdfPage": 1344
+          }
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

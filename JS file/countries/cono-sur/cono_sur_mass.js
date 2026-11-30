@@ -25514,6 +25514,45 @@
           }
         ]
       }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "particular_uy_treinta_y_tres_1",
+          "subtitle"
+        ],
+        "rows": {
+          "es": "María, madre y protectora del pueblo uruguayo"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "particular_uy_treinta_y_tres_2",
+          "subtitle"
+        ],
+        "rows": {
+          "es": "María acompaña a su pueblo en el camino de la fe"
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "eucharistic_2",
+          "subtitle"
+        ],
+        "rows": {
+          "es": "El misterio de la salvación en Cristo"
+        }
+      }
     }
   ];
   // MASS_DATA_EDITOR_OVERRIDES_END

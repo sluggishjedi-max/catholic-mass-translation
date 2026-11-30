@@ -21777,7 +21777,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             return languages.some(language => prefaceBodyRows(song, language).length);
         }).map(([key, song]) => {
             const family = order.findIndex(prefix => key.startsWith(prefix+'_'));
-            const number = Number(key.match(/^[a-z]+_(\d+)/u)?.[1] || 0);
+            const ordinal = Number(key.match(/^[a-z]+_(\d+)/u)?.[1] || 0);
+            const number = Number.isInteger(song.prefaceOrder) ? song.prefaceOrder
+                : /_sunday$/u.test(key) ? 100 + ordinal : ordinal;
             return { key, family:family<0 ? order.length : family, number, title:localizedChoiceLabel(song, lang) || key };
         });
         return rows.sort((a, b) => a.family-b.family

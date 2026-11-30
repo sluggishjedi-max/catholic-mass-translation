@@ -246,8 +246,19 @@ function verifyCompoundRow() {
 function main() {
   const sources = readCountryMassSources();
   const loaded = getLoadedState(sources);
-  assert.equal(loaded.countries.length, 17, 'all country Mass modules should load');
-  assert.equal(loaded.countries.filter(country => country.editable).length, 17, 'all country Mass modules should be editable');
+  assert.deepEqual(loaded.countries.map(country => country.jurisdiction).sort(),
+    sources.map(source => source.jurisdiction).sort(), 'all configured Mass modules should load');
+  assert.ok(loaded.countries.every(country => country.editable), 'all country Mass modules should be editable');
+
+  const generalPrayers = code => blocksForCountry(loaded, code).filter(block =>
+    block.entryId === '4.2 blessing' && block.relativePath[1]?.startsWith('people_general_'));
+  const koreanPrayers = generalPrayers('KR');
+  const vietnameseKeys = new Set(generalPrayers('VN').map(block => block.key));
+  assert.equal(koreanPrayers.length, 28);
+  assert.equal(vietnameseKeys.size, 28);
+  for (const prayer of koreanPrayers) {
+    assert.ok(vietnameseKeys.has(prayer.key), 'Korean and Vietnamese prayers must share the editor selection');
+  }
 
   const taiwan = loaded.runtime.countries.TW;
   const blessing = taiwan.ordinary.find(entry => entry.id === '4.2 blessing');
