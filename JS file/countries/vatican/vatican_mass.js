@@ -4412,7 +4412,7 @@
           },
           "baptism_of_the_lord": {
             "title": {
-              "la": "Praefatio de Baptismo Domini"
+              "la": "PRÆFATIO DE BAPTISMO DOMINI"
             },
             "content": [
               {
@@ -4438,7 +4438,7 @@
           },
           "lent_1": {
             "title": {
-              "la": "Praefatio I de Quadragesima"
+              "la": "PRÆFATIO I DE QUADRAGESIMA"
             },
             "content": [
               {
@@ -4470,7 +4470,7 @@
           },
           "lent_2": {
             "title": {
-              "la": "Praefatio II de Quadragesima"
+              "la": "PRÆFATIO II DE QUADRAGESIMA"
             },
             "content": [
               {
@@ -4988,7 +4988,7 @@
           },
           "christ_the_king": {
             "title": {
-              "la": "Praefatio de D.N.I.C. Rege Universorum"
+              "la": "PRÆFATIO DE D.N.I.C. REGE UNIVERSORUM"
             },
             "content": [
               {
@@ -5162,7 +5162,7 @@
           },
           "holy_cross": {
             "title": {
-              "la": "Praefatio de Exaltatione Sanctae Crucis"
+              "la": "PRÆFATIO DE EXALTATIONE SANCTAE CRUCIS"
             },
             "content": [
               {
@@ -5304,7 +5304,7 @@
           },
           "annunciation": {
             "title": {
-              "la": "Praefatio de Annuntiatione Domini"
+              "la": "PRÆFATIO DE ANNUNTIATIONE DOMINI"
             },
             "content": [
               {
@@ -5400,7 +5400,7 @@
           },
           "all_saints": {
             "title": {
-              "la": "Praefatio de Omnibus Sanctis"
+              "la": "PRÆFATIO DE OMNIBUS SANCTIS"
             },
             "content": [
               {
@@ -5432,7 +5432,7 @@
           },
           "chrism_mass": {
             "title": {
-              "la": "Praefatio de Missa Chrismatis"
+              "la": "PRÆFATIO DE MISSA CHRISMATIS"
             },
             "content": [
               {
@@ -5766,7 +5766,7 @@
           },
           "angels": {
             "title": {
-              "la": "Praefatio de Angelis"
+              "la": "PRÆFATIO DE ANGELIS"
             },
             "content": [
               {
@@ -5792,7 +5792,7 @@
           },
           "eucharistic_2": {
             "title": {
-              "la": "Praefatio Eucharistica II"
+              "la": "PRÆFATIO EUCHARISTICA II"
             },
             "content": [
               {
@@ -5972,7 +5972,7 @@
           },
           "marriage_1": {
             "title": {
-              "la": "Praefatio I de Matrimonio"
+              "la": "PRÆFATIO I DE MATRIMONIO"
             },
             "content": [
               {
@@ -6004,7 +6004,7 @@
           },
           "marriage_2": {
             "title": {
-              "la": "Praefatio II de Matrimonio"
+              "la": "PRÆFATIO II DE MATRIMONIO"
             },
             "content": [
               {
@@ -6036,7 +6036,7 @@
           },
           "marriage_3": {
             "title": {
-              "la": "Praefatio III de Matrimonio"
+              "la": "PRÆFATIO III DE MATRIMONIO"
             },
             "content": [
               {
@@ -6068,7 +6068,7 @@
           },
           "holy_orders": {
             "title": {
-              "la": "Praefatio de Ordinatione"
+              "la": "PRÆFATIO DE ORDINATIONE"
             },
             "content": [
               {
@@ -6100,7 +6100,7 @@
           },
           "sick": {
             "title": {
-              "la": "Praefatio pro Infirmis"
+              "la": "PRÆFATIO PRO INFIRMIS"
             },
             "content": [
               {
@@ -6126,7 +6126,7 @@
           },
           "religious_profession": {
             "title": {
-              "la": "Praefatio de Professione Religiosa"
+              "la": "PRÆFATIO DE PROFESSIONE RELIGIOSA"
             },
             "content": [
               {
@@ -6152,7 +6152,7 @@
           },
           "kr_proper_1": {
             "title": {
-              "la": "Praefatio propria Coreae I: Fides maiorum"
+              "la": "PRÆFATIO PROPRIA COREAE I: Fides maiorum"
             },
             "content": [
               {
@@ -6177,7 +6177,7 @@
           },
           "kr_proper_2_lunar_new_year": {
             "title": {
-              "la": "Praefatio propria Coreae II: Deus creationis et salutis"
+              "la": "PRÆFATIO PROPRIA COREAE II: Deus creationis et salutis"
             },
             "content": [
               {
@@ -6202,7 +6202,7 @@
           },
           "kr_proper_3_chuseok": {
             "title": {
-              "la": "Praefatio propria Coreae III: Historia salutis et laus populi Coreani"
+              "la": "PRÆFATIO PROPRIA COREAE III: Historia salutis et laus populi Coreani"
             },
             "content": [
               {
@@ -6233,7 +6233,7 @@
           },
           "kr_proper_4_unification": {
             "title": {
-              "la": "Praefatio propria Coreae IV: Deus unitatem et reunificationem gentis perficiens"
+              "la": "PRÆFATIO PROPRIA COREAE IV: Deus unitatem et reunificationem gentis perficiens"
             },
             "content": [
               {
@@ -6258,7 +6258,7 @@
           },
           "vn_martyrs": {
             "title": {
-              "la": "Praefatio propria Vietnamiae: De Martyribus Vietnamiae",
+              "la": "PRÆFATIO PROPRIA VIETNAMIAE: De Martyribus Vietnamiae",
               "zh": "越南殉道聖人頌謝詞"
             },
             "content": [
@@ -6284,7 +6284,7 @@
           },
           "us_thanksgiving": {
             "title": {
-              "la": "Praefatio propria Civitatum Foederatarum: Pro die gratiarum actionis",
+              "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: Pro die gratiarum actionis",
               "zh": "美國感恩節頌謝詞"
             },
             "content": [
@@ -6310,7 +6310,7 @@
           },
           "us_independence": {
             "title": {
-              "la": "Praefatio propria Civitatum Foederatarum: Pro die libertatis",
+              "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: Pro die libertatis",
               "zh": "美國獨立紀念日頌謝詞"
             },
             "content": [
@@ -6336,7 +6336,7 @@
           },
           "us_guadalupe": {
             "title": {
-              "la": "Praefatio propria Civitatum Foederatarum: De Beata Maria Virgine de Guadalupe",
+              "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: De Beata Maria Virgine de Guadalupe",
               "zh": "瓜達盧佩聖母頌謝詞"
             },
             "content": [
@@ -6362,7 +6362,7 @@
           },
           "jp_26_martyrs": {
             "title": {
-              "la": "Praefatio propria Iaponiae: De viginti sex Martyribus Iaponiae",
+              "la": "PRÆFATIO PROPRIA IAPONIAE: De viginti sex Martyribus Iaponiae",
               "zh": "日本二十六位殉道聖人頌謝詞"
             },
             "content": [
@@ -6388,7 +6388,7 @@
           },
           "jp_discovery_of_christians": {
             "title": {
-              "la": "Praefatio propria Iaponiae: De Beata Maria Virgine et inventione Christianorum occultorum",
+              "la": "PRÆFATIO PROPRIA IAPONIAE: De Beata Maria Virgine et inventione Christianorum occultorum",
               "zh": "日本發現信徒紀念日頌謝詞"
             },
             "content": [
@@ -15751,7 +15751,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio II de sanctis Martyribus"
+            "la": "PRÆFATIO II DE SANCTIS MARTYRIBUS"
           },
           "subtitle": {
             "la": "De mirabilibus Dei in martyrum victoria"
@@ -15790,7 +15790,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio III de Passione Domini"
+            "la": "PRÆFATIO III DE PASSIONE DOMINI"
           },
           "subtitle": {
             "la": "De dominica Passione"
@@ -15829,7 +15829,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio II in dedicatione ecclesiæ"
+            "la": "PRÆFATIO II IN DEDICATIONE ECCLESIÆ"
           },
           "subtitle": {
             "la": "De mysterio Ecclesiæ, quæ est sponsa Christi templumque Spiritus"
@@ -15868,7 +15868,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio pro unitate Christianorum"
+            "la": "PRÆFATIO PRO UNITATE CHRISTIANORUM"
           },
           "subtitle": {
             "la": "De unitate Corporis Christi, quod est Ecclesia"
@@ -15903,7 +15903,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio I de Spiritu Sancto"
+            "la": "PRÆFATIO I DE SPIRITU SANCTO"
           },
           "subtitle": {
             "la": "De missione Spiritus a Domino in Ecclesiam"
@@ -15938,7 +15938,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio II de Spiritu Sancto"
+            "la": "PRÆFATIO II DE SPIRITU SANCTO"
           },
           "subtitle": {
             "la": "De actione Spiritus in Ecclesia"
@@ -15977,7 +15977,7 @@
         ],
         "rows": {
           "title": {
-            "la": "Præfatio de beata Maria Virgine"
+            "la": "PRÆFATIO DE BEATA MARIA VIRGINE"
           },
           "subtitle": {
             "la": "De Maria, forma et Matre Ecclesiæ"
@@ -17347,7 +17347,7 @@
         },
         "baptism_of_the_lord": {
           "title": {
-            "la": "Praefatio de Baptismo Domini"
+            "la": "PRÆFATIO DE BAPTISMO DOMINI"
           },
           "content": [{
             "sp_la": "S.",
@@ -17362,7 +17362,7 @@
         },
         "lent_1": {
           "title": {
-            "la": "Praefatio I de Quadragesima"
+            "la": "PRÆFATIO I DE QUADRAGESIMA"
           },
           "content": [{
             "sp_la": "S.",
@@ -17380,7 +17380,7 @@
         },
         "lent_2": {
           "title": {
-            "la": "Praefatio II de Quadragesima"
+            "la": "PRÆFATIO II DE QUADRAGESIMA"
           },
           "content": [{
             "sp_la": "S.",
@@ -17822,7 +17822,7 @@
         },
         "holy_cross": {
           "title": {
-            "la": "Praefatio de Exaltatione Sanctae Crucis"
+            "la": "PRÆFATIO DE EXALTATIONE SANCTAE CRUCIS"
           },
           "content": [{
             "sp_la": "S.",
@@ -17917,7 +17917,7 @@
         },
         "annunciation": {
           "title": {
-            "la": "Praefatio de Annuntiatione Domini"
+            "la": "PRÆFATIO DE ANNUNTIATIONE DOMINI"
           },
           "content": [{
             "sp_la": "S.",
@@ -17974,7 +17974,7 @@
         },
         "all_saints": {
           "title": {
-            "la": "Praefatio de Omnibus Sanctis"
+            "la": "PRÆFATIO DE OMNIBUS SANCTIS"
           },
           "content": [{
             "sp_la": "S.",
@@ -17995,7 +17995,7 @@
         },
         "chrism_mass": {
           "title": {
-            "la": "Praefatio de Missa Chrismatis"
+            "la": "PRÆFATIO DE MISSA CHRISMATIS"
           },
           "content": [{
             "sp_la": "S.",
@@ -18202,7 +18202,7 @@
         },
         "angels": {
           "title": {
-            "la": "Praefatio de Angelis"
+            "la": "PRÆFATIO DE ANGELIS"
           },
           "content": [{
             "sp_la": "S.",
@@ -18220,7 +18220,7 @@
         },
         "eucharistic_2": {
           "title": {
-            "la": "Praefatio Eucharistica II"
+            "la": "PRÆFATIO EUCHARISTICA II"
           },
           "content": [{
             "sp_la": "S.",
@@ -18325,7 +18325,7 @@
         },
         "marriage_1": {
           "title": {
-            "la": "Praefatio I de Matrimonio"
+            "la": "PRÆFATIO I DE MATRIMONIO"
           },
           "content": [{
             "sp_la": "S.",
@@ -18343,7 +18343,7 @@
         },
         "marriage_2": {
           "title": {
-            "la": "Praefatio II de Matrimonio"
+            "la": "PRÆFATIO II DE MATRIMONIO"
           },
           "content": [{
             "sp_la": "S.",
@@ -18361,7 +18361,7 @@
         },
         "marriage_3": {
           "title": {
-            "la": "Praefatio III de Matrimonio"
+            "la": "PRÆFATIO III DE MATRIMONIO"
           },
           "content": [{
             "sp_la": "S.",
@@ -18382,7 +18382,7 @@
         },
         "holy_orders": {
           "title": {
-            "la": "Praefatio de Ordinatione"
+            "la": "PRÆFATIO DE ORDINATIONE"
           },
           "content": [{
             "sp_la": "S.",
@@ -18400,7 +18400,7 @@
         },
         "sick": {
           "title": {
-            "la": "Praefatio pro Infirmis"
+            "la": "PRÆFATIO PRO INFIRMIS"
           },
           "content": [{
             "sp_la": "S.",
@@ -18415,7 +18415,7 @@
         },
         "religious_profession": {
           "title": {
-            "la": "Praefatio de Professione Religiosa"
+            "la": "PRÆFATIO DE PROFESSIONE RELIGIOSA"
           },
           "content": [{
             "sp_la": "S.",
@@ -18430,7 +18430,7 @@
         },
         "kr_proper_1": {
           "title": {
-            "la": "Praefatio propria Coreae I: Fides maiorum"
+            "la": "PRÆFATIO PROPRIA COREAE I: Fides maiorum"
           },
           "content": [{
             "sp_la": "",
@@ -18445,7 +18445,7 @@
         },
         "kr_proper_2_lunar_new_year": {
           "title": {
-            "la": "Praefatio propria Coreae II: Deus creationis et salutis"
+            "la": "PRÆFATIO PROPRIA COREAE II: Deus creationis et salutis"
           },
           "content": [{
             "sp_la": "",
@@ -18460,7 +18460,7 @@
         },
         "kr_proper_3_chuseok": {
           "title": {
-            "la": "Praefatio propria Coreae III: Historia salutis et laus populi Coreani"
+            "la": "PRÆFATIO PROPRIA COREAE III: Historia salutis et laus populi Coreani"
           },
           "content": [{
             "sp_la": "",
@@ -18478,7 +18478,7 @@
         },
         "kr_proper_4_unification": {
           "title": {
-            "la": "Praefatio propria Coreae IV: Deus unitatem et reunificationem gentis perficiens"
+            "la": "PRÆFATIO PROPRIA COREAE IV: Deus unitatem et reunificationem gentis perficiens"
           },
           "content": [{
             "sp_la": "",
@@ -18493,7 +18493,7 @@
         },
         "vn_martyrs": {
           "title": {
-            "la": "Praefatio propria Vietnamiae: De Martyribus Vietnamiae",
+            "la": "PRÆFATIO PROPRIA VIETNAMIAE: De Martyribus Vietnamiae",
             "zh": "越南殉道聖人頌謝詞"
           },
           "content": [{
@@ -18509,7 +18509,7 @@
         },
         "us_thanksgiving": {
           "title": {
-            "la": "Praefatio propria Civitatum Foederatarum: Pro die gratiarum actionis",
+            "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: Pro die gratiarum actionis",
             "zh": "美國感恩節頌謝詞"
           },
           "content": [{
@@ -18525,7 +18525,7 @@
         },
         "us_independence": {
           "title": {
-            "la": "Praefatio propria Civitatum Foederatarum: Pro die libertatis",
+            "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: Pro die libertatis",
             "zh": "美國獨立紀念日頌謝詞"
           },
           "content": [{
@@ -18541,7 +18541,7 @@
         },
         "us_guadalupe": {
           "title": {
-            "la": "Praefatio propria Civitatum Foederatarum: De Beata Maria Virgine de Guadalupe",
+            "la": "PRÆFATIO PROPRIA CIVITATUM FOEDERATARUM: De Beata Maria Virgine de Guadalupe",
             "zh": "瓜達盧佩聖母頌謝詞"
           },
           "content": [{
@@ -18557,7 +18557,7 @@
         },
         "jp_26_martyrs": {
           "title": {
-            "la": "Praefatio propria Iaponiae: De viginti sex Martyribus Iaponiae",
+            "la": "PRÆFATIO PROPRIA IAPONIAE: De viginti sex Martyribus Iaponiae",
             "zh": "日本二十六位殉道聖人頌謝詞"
           },
           "content": [{
@@ -18573,7 +18573,7 @@
         },
         "jp_discovery_of_christians": {
           "title": {
-            "la": "Praefatio propria Iaponiae: De Beata Maria Virgine et inventione Christianorum occultorum",
+            "la": "PRÆFATIO PROPRIA IAPONIAE: De Beata Maria Virgine et inventione Christianorum occultorum",
             "zh": "日本發現信徒紀念日頌謝詞"
           },
           "content": [{

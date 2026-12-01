@@ -21607,7 +21607,15 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                         const collected = {['text_' + lower]:matched.body,__ordinaryPairKey:anchor,__dailyCollected:true};
                         content = ordoOrdinaryDisplay.mergeRows(content, [collected]);
                     }
-                    title[lower] ||= globalThis.ordoPrefaceMatcher.displayTitle(matched.key, matched.heading, lower) || 'Collected preface';
+                    if (!title[lower]) {
+                        const heading = globalThis.ordoPrefaceMatcher.displayTitle(matched.key, matched.heading, lower);
+                        if (lower === 'la') {
+                            const [main, topic] = splitPrefaceCaption(heading || 'PRÆFATIO');
+                            title[lower] = [latinPrefaceHeading(main), topic].filter(Boolean).join(' - ');
+                        } else {
+                            title[lower] = heading || 'Collected preface';
+                        }
+                    }
                     result[key] = Object.assign({}, base, {title,content,__dailyServer:true,__dailySourceRank:Math.min(base.__dailySourceRank ?? Infinity, rank++),__dailySourceLanguages:{...base.__dailySourceLanguages,[lower]:true}});
                 });
             });
@@ -21666,6 +21674,24 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function eucharist3IntercessionLabel(label, lang, index) {
         return label?.[lang.toLowerCase()] || label?.[lang] || eucharist3IntercessionLabels[lang]?.[index];
+    }
+
+    const romanCanonSeasonLabels = Object.freeze({
+        KR: ['연중 시기', '성탄', '주님 공현', '부활', '주님 승천', '성령 강림'],
+        VN: ['Thường niên', 'Giáng Sinh', 'Hiển Linh', 'Phục Sinh', 'Thăng Thiên', 'Hiện Xuống'],
+        EN: ['Ordinary Time', 'Christmas', 'Epiphany', 'Easter', 'Ascension', 'Pentecost'],
+        JP: ['年間', '主の降誕', '主の公現', '復活', '主の昇天', '聖霊降臨'],
+        LA: ['Per annum', 'Nativitas Domini', 'Epiphania', 'Pascha', 'Ascensio Domini', 'Pentecostes'],
+        ZH: ['常年期', '聖誕', '主顯節', '復活', '耶穌升天', '聖神降臨'],
+        IT: ['Tempo ordinario', 'Natale', 'Epifania', 'Pasqua', 'Ascensione', 'Pentecoste'],
+        PT: ['Tempo Comum', 'Natal', 'Epifania', 'Páscoa', 'Ascensão', 'Pentecostes'],
+        ES: ['Tiempo Ordinario', 'Navidad', 'Epifanía', 'Pascua', 'Ascensión', 'Pentecostés'],
+        DE: ['Im Jahreskreis', 'Weihnachten', 'Erscheinung des Herrn', 'Ostern', 'Christi Himmelfahrt', 'Pfingsten']
+    });
+    const romanCanonSeasonOptions = ['ordinary', 'christmas', 'epiphany', 'easter', 'ascension', 'pentecost'];
+
+    function romanCanonSeasonLabel(label, lang, optionKey) {
+        return label?.[lang.toLowerCase()] || label?.[lang] || romanCanonSeasonLabels[lang]?.[romanCanonSeasonOptions.indexOf(optionKey)];
     }
 
     function cloneEucharistInlineLinesForLanguage(lines, sourceLower) {
@@ -21742,9 +21768,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const source = option?.sourceLanguage;
         const baseKey = option?.sourceOptionKey || optionKey;
         const labelIndex = ['ordinary', 'funeral'].indexOf(baseKey) + 1;
+        const canonLabel = block.optionKey === 'roman_canon_season' ? romanCanonSeasonLabel(label, langCode, baseKey) : '';
         const text = (block.optionKey === 'eucharist3_intercession' && labelIndex
             ? eucharist3IntercessionLabel(label, langCode, labelIndex) : '')
-            || getLocalizedObjectValue(label, langCode) || optionKey;
+            || canonLabel || getLocalizedObjectValue(label, langCode) || optionKey;
         return source ? text + ' (' + localizedLanguageNameForUi(source.toUpperCase(), langCode) + ')' : text;
     }
 
@@ -21756,6 +21783,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const selectedKey = activeEucharistInlineOptionKey(block, context);
         const blockLabel = (block.optionKey === 'eucharist3_intercession'
             ? eucharist3IntercessionLabel(block.label, langCode, 0) : '')
+            || (block.optionKey === 'roman_canon_season' ? romanCanonSeasonLabel(block.label, langCode, 'ordinary') : '')
             || getLocalizedObjectValue(block.label, langCode) || 'Eucharistic Prayer III intercession';
         let html = `<div class="inline-option-control-row"><select class="select-inline" aria-label="${escapeAttr(blockLabel)}" onchange="optChange('${escapeAttr(block.optionKey)}', this.value)">`;
         keys.forEach(optionKey => {
@@ -22035,7 +22063,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         VN:['Kinh tiền tụng', 'Kinh tiền tụng Chúa Nhật Thường Niên', 'Kinh tiền tụng chung', 'Không có bản văn tiếng Việt'],
         EN:['Preface', 'Sunday Preface in Ordinary Time', 'Common Preface', 'No English text'],
         JP:['叙唱', '年間主日叙唱', '共通叙唱', '日本語本文なし'],
-        LA:['Præfatio', 'Præfatio dominicalis per annum', 'Præfatio communis', 'Textus Latinus deest'],
+        LA:['PRÆFATIO', 'PRÆFATIO DOMINICALIS PER ANNUM', 'PRÆFATIO COMMUNIS', 'Textus Latinus deest'],
         ZH:['頌謝詞', '常年主日頌謝詞', '通用頌謝詞', '無繁體中文本文'],
         IT:['Prefazio', 'Prefazio delle domeniche del Tempo Ordinario', 'Prefazio comune', 'Testo italiano assente'],
         PT:['Prefácio', 'Prefácio dominical do Tempo Comum', 'Prefácio comum', 'Sem texto em português'],
@@ -22073,6 +22101,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (!numeral.test(qualifier.normalize('NFKC'))) return [parenthetical[1].trim(), qualifier];
         }
         return [value, ''];
+    }
+
+    function latinPrefaceHeading(title) {
+        return title.toUpperCase().replace(/^PRAEFATIO(?=\s|$)/u, 'PRÆFATIO');
     }
 
     function prefaceCaption(item, key, lang) {
@@ -22142,6 +22174,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 const prompt = [
                     'Translate every Roman Missal preface title or subtitle below into ' + target + '.',
                     catholicTranslationStyleInstruction(lang),
+                    lang === 'LA' ? 'Use Roman Missal style. Capitalize the entire title and write the subtitle in sentence case, retaining proper names.' : '',
                     'Preserve edition numbers and Roman numerals in titles. In Italian subtitles, a leading I before a plural noun is the article, and should be translated.',
                     'Return only a JSON object with the same keys and translated string values.',
                     JSON.stringify(request)
@@ -22159,7 +22192,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             const captionText = (value, field) => {
                 const text = typeof value === 'string' ? cleanNodeText(value) : '';
                 const generic = (prefaceLabels[lang] || prefaceLabels.EN)[0];
-                return field === 'title' && text.toLowerCase() === generic.toLowerCase() ? '' : text;
+                const caption = lang === 'LA' && field === 'title' ? latinPrefaceHeading(text) : text;
+                return field === 'title' && caption.toLowerCase() === generic.toLowerCase() ? '' : caption;
             };
             for (const {id, original, sourceLang, field} of batch) {
                 let translated = captionText(translations[id], field);
@@ -23050,9 +23084,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 if (line && line.type === 'inlineOptionControl') {
                     const context = { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() };
                     const original = genEucharistInlineOptionControl(line, leftL, context);
-                    if (line.optionKey === 'eucharist3_intercession' && leftL !== rightL) {
+                    if (leftL !== rightL) {
                         const translated = genEucharistInlineOptionControl(line, rightL, context);
-                        appendWholeTextRow(partContainer, original, translated, 'eucharist-3-intercession-controls', isStacked);
+                        appendWholeTextRow(partContainer, original, translated, 'eucharist-inline-options', isStacked);
                     } else if (original) {
                         partContainer.insertAdjacentHTML('beforeend', original);
                     }
@@ -23177,6 +23211,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     const blessingOptionCollator = new Intl.Collator('en', {numeric:true});
 
+    function ordinaryPeoplePrayerNumber(key) {
+        const number = /^people_general_(\d+)$/u.exec(key)?.[1];
+        return number ? Number(number) : Number.MAX_SAFE_INTEGER;
+    }
+
     function genBlessingControls(item, lang) {
         const {variants} = item;
         const labels = blessingCategoryLabels[lang] || blessingCategoryLabels.EN;
@@ -23185,7 +23224,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const groups = [
             variants.A ? ['A'] : [],
             variants.B ? ['B'] : [],
-            keys.filter(key => key.startsWith('people_')).sort(blessingOptionCollator.compare),
+            keys.filter(key => key.startsWith('people_')).sort((left, right) =>
+                ordinaryPeoplePrayerNumber(left) - ordinaryPeoplePrayerNumber(right) || blessingOptionCollator.compare(left, right)),
             keys.filter(key => key.startsWith('solemn_')).sort(blessingOptionCollator.compare)
         ];
         const selectedGroup = groups.findIndex(group => group.includes(selected));

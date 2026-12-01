@@ -10,7 +10,7 @@ const release = require('./app-release');
 
 const root = path.resolve(__dirname, '..');
 const registry = mass.runCountryMassSources(mass.readCountryMassSources()).registry;
-const countries = Object.fromEntries(['KR','US','TW'].map(code => [code, registry[code]]));
+const countries = Object.fromEntries(['KR','US','TW','VA'].map(code => [code, registry[code]]));
 const remote = process.argv.find(arg => arg.startsWith('--base='))?.slice(7);
 const html = remote ? new URL(release.html, remote).href : '';
 
@@ -96,6 +96,7 @@ async function checkPage(browser, base, width) {
                 }
             };
             const blessing = massData.find(entry => getBaseId(entry.id) === 'blessing');
+            blessing.variants = Object.fromEntries(Object.entries(blessing.variants).sort(([left], [right]) => left.localeCompare(right)));
             massData.splice(0, massData.length, {
                 id:'2.2 psalm', type:'part', header:{kr:'화답송', en:'Responsorial Psalm'},
                 lines:[
@@ -197,6 +198,9 @@ async function checkPage(browser, base, width) {
         await category.selectOption('people_general_1');
         const general = await detail.locator('option[value^="people_general_"]').evaluateAll(options => options.map(option => option.value));
         assert.deepEqual(general, Array.from({length:28}, (_,i) => 'people_general_' + (i+1)));
+        const displayedNumbers = (await detail.locator('option[value^="people_general_"]').allTextContents())
+            .map(label => Number(label.match(/\d+/u)?.[0]));
+        assert.deepEqual(displayedNumbers, Array.from({length:28}, (_,i) => i+1));
         await detail.selectOption('people_general_10');
         assert.equal(await category.inputValue(), 'people_general_10');
         assert.match(await blessing.innerText(), /풍성한 은총을 베푸시고/u);
@@ -242,6 +246,43 @@ async function checkPage(browser, base, width) {
         assert.match(await ep3.innerText(), /追思彌撒可以念以下經文。/u);
         assert.match(await ep3.innerText(), /那時祢將擦乾我們的眼淚/u);
         assert.doesNotMatch(await ep3.innerText(), /求祢垂憐我們的祖先、已亡的親友/u);
+
+        await page.evaluate(() => optChange('eucharist','1'));
+        const canon = page.locator('[data-part-id="eucharist"] select[onchange*="roman_canon_season"]');
+        assert.equal(await canon.count(), 2);
+        assert.deepEqual(await canon.first().locator('option').allTextContents(),
+            ['연중 시기','성탄','주님 공현','부활','주님 승천','성령 강림']);
+        assert.deepEqual(await canon.last().locator('option').allTextContents(),
+            ['常年期','聖誕','主顯節','復活','耶穌升天','聖神降臨']);
+        await canon.first().selectOption('epiphany');
+        assert.equal(await canon.last().inputValue(),'epiphany');
+        await canon.last().selectOption('pentecost');
+        assert.equal(await canon.first().inputValue(),'pentecost');
+        await page.evaluate(() => {
+            const christmas = new Date(2026,11,25,12);
+            getActiveLiturgicalSourceDate = () => christmas;
+            state.liturgyInfo = buildGeneratedLiturgyInfo(christmas);
+            state.options.roman_canon_season = '';
+            state.autoRomanCanonSeason = '';
+            render();
+        });
+        assert.equal(await canon.first().inputValue(),'christmas');
+        assert.equal(await canon.last().inputValue(),'christmas');
+
+        await page.evaluate(() => {
+            state.currentLoc = 'LA';
+            state.selectedLocationCode = 'VA';
+            state.targetLang = 'KR';
+            state.targetLocationCode = 'KR';
+            state.options = {eucharist:'2',eucharist_song:'lent_1'};
+            resetMassDataFrom(getStartupOrdinaryMassData());
+            render();
+        });
+        const latin = page.locator('select[data-preface-lang="LA"]');
+        assert.equal(await latin.locator('option[value="lent_1"]').textContent(),
+            'PRÆFATIO I DE QUADRAGESIMA - De spiritali significatione Quadragesimæ');
+        assert.equal(await latin.locator('option[value="common_1"]').textContent(),
+            'PRÆFATIO COMMUNIS I - De universali restauratione in Christo');
         assert.deepEqual(errors, []);
         console.log(JSON.stringify({width, version:preliminary.version, automaticCaptionTranslation:true, separators:10, prayers:general.length, seasonalDefaults:dates.length, taiwan:'Release'}));
     } finally {
