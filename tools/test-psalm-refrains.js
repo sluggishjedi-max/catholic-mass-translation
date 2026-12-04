@@ -26,6 +26,24 @@ try {
     assert.ok(!psalm.text.includes('John 6:63'));
     assert.equal(stAndrew.run("englishPsalmResponseParts('(In prayer) we wait for the Lord.').text"), '(In prayer) we wait for the Lord.');
 } finally { stAndrew.close(); }
+const hanoi = createRuntime({country:'VN',date:'2026-12-06',source:'hanoi'});
+try {
+    const wires = [
+        'Tv 84, 9ab-10. 11-12. 13-14',
+        'Ðáp: Lạy Chúa, xin nghe chúng con. Xướng: Đây là câu đầu tiên. - Đáp.',
+        'Xướng: Đây là câu thứ hai.',
+        'Xướng: Đây là câu thứ ba. – Đáp.'
+    ];
+    hanoi.window.__hanoiPsalmLines = wires;
+    const actual = JSON.parse(hanoi.run("JSON.stringify(ordoDailyContent.normalizeSection(strictFormatSection('VN','psalm',{heading:'Đáp ca',lines:__hanoiPsalmLines})))"));
+    assert.deepEqual(actual.lines.map(({sp,text})=>[sp,text]), [
+        ['Đáp','Lạy Chúa, xin nghe chúng con.'],
+        ['Xướng','Đây là câu đầu tiên. - Đáp.'],
+        ['Xướng','Đây là câu thứ hai. - Đáp.'],
+        ['Xướng','Đây là câu thứ ba. - Đáp.']
+    ]);
+    assert.deepEqual(actual.lines.slice(1).map(row=>row.verseRefs), [[9,10],[11,12],[13,14]]);
+} finally { hanoi.close(); }
 const korean=createRuntime({country:'KR',date:'2026-11-17',source:'official'});try{const part=korean.run("ordoDailyContent.normalizeSection(strictFormatSection('KR','psalm',{heading:'화답송',lines:['시편 34(33),2-3.4-5','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.','○ 첫 선창 본문을 보존합니다.','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.','○ 마지막 선창 본문도 보존합니다.','◎ 첫째 응답입니다.','또는','◎ 둘째 응답입니다.']}))");assert(!part.options);assert.equal(part.lines.filter(line=>line.sp==='◎').length,2);assert.equal(part.lines.filter(line=>line.sp==='○').length,2);assert.equal(part.lines.find(line=>line.rubric)?.rubric,'또는');}finally{korean.close();}
 const japanese = createRuntime({country:'JP',date:'2026-11-25',source:'official'});
 try {

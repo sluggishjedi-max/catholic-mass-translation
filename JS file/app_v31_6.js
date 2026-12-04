@@ -8455,7 +8455,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             }
             current = null;
         };
-        splitSourceBlocks(lines).forEach(line => {
+        // Hanoi can put the first Xướng: in the same paragraph as Đáp:.
+        // Split role labels here without treating the trailing "- Đáp." as a new refrain.
+        const blocks = splitSourceBlocks(lines).flatMap(block =>
+            block.split(/\s+(?=(?:Xướng|[ĐÐ]áp|Dap)\s*[:：])/iu));
+        blocks.forEach(line => {
             const alternative = strictAlternativeMatch(line.replace(/^\((.*)\)$/u, '$1'));
             if (alternative) {
                 flush();
