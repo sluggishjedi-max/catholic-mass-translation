@@ -55,16 +55,20 @@
     activeCountryRecords = records;
     const activeLanguages = new Set(getActiveDailySourceLanguages());
     const result = [];
-    const order = (activeRecord.insertRites || []).filter(node => node.at === 'start');
-    for (const raw of activeRecord.order || ordinary.map((item,index) => ({ordinaryIndex:index}))) {
-      order.push(raw);
+    const insertions = activeRecord.insertRites || [];
+    const order = insertions.filter(node => node.at === 'start');
+    for (const raw of activeRecord.order || ordinary.map((item, index) => ({ordinaryIndex: index}))) {
       const key = typeof raw === 'string' ? raw : raw.use || raw.rite || getBaseId(ordinary[raw.ordinaryIndex]?.id || '');
-      order.push(...(activeRecord.insertRites || []).filter(node => node.after === key));
+      if (!activeRecord.omit?.includes(key)) order.push(raw);
+      order.push(...insertions.filter(node => node.after === key));
     }
     for (const raw of order) {
       const node = typeof raw === 'string' ? {use:raw} : raw;
       if (Number.isInteger(node.ordinaryIndex)) {
         const item = clone(ordinary[node.ordinaryIndex]);
+        const key = getBaseId(item.id);
+        if (activeRecord.include?.includes(key)) delete item.if;
+        item.__specialOmitWhen = activeRecord.omitWhen?.[key];
         if ((activeRecord.insertRites || []).some(rite => rite.after === getBaseId(item.id) && rite.replaceAnchorConclusion)) {
           for (const lang of SUPPORTED_LANGS) {
             const lower = lang.toLowerCase(), lines = item.lines || [];
@@ -122,7 +126,7 @@
         const bodies = Object.fromEntries(SUPPORTED_LANGS.map(lang => {
           let lines = choice ? perLanguage[lang].variants?.[choice]?.lines || perLanguage[lang].lines || [] : perLanguage[lang].lines || [];
           if (choice && scriptureChoices && !perLanguage[lang].variants?.[choice] && choice !== 'A') lines = [];
-          if (!node.sourceOnly && !node.choices && !lines.length) lines = [{rubric:missingText(lang)}];
+          if (!node.sourceOnly && !node.choices && !Array.isArray(perLanguage[lang].lines) && !lines.length) lines = [{rubric:missingText(lang)}];
           return [lang,lines];
         }));
         const length = Math.max(1, ...Object.entries(bodies).filter(([lang])=>activeLanguages.has(lang)).map(([,lines])=>lines.length));
@@ -150,7 +154,8 @@
   }
   function namesForRecord(record) { return record.names || {EN:'Proper Preface'}; }
   function visible(item) {
-    return Object.entries(item.__specialWhen || {}).every(([key, values]) => values.includes(state.options[key]));
+    return Object.entries(item.__specialWhen || {}).every(([key, values]) => values.includes(state.options[key]))
+      && !Object.entries(item.__specialOmitWhen || {}).some(([key, values]) => values.includes(state.options[key]));
   }
   function prepareLines(item, lines) {
     if (!item.__passionGospel) return lines;

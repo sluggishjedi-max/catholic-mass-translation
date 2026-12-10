@@ -44,7 +44,7 @@ const suffix = prayerSource.slice(prayerSource.indexOf("  const order = ['KR'"))
 if (!suffix.includes('global.ordoPrayerDataApi = prayerDataApi;')) throw Error('Prayer API source boundary changed');
 output('prayer_data_api.js', generated+'(function(global) {\n  global.countryPrayerData = global.countryPrayerData || {};\n'+suffix);
 const special = evaluate('country_special_liturgies_v29.js').countrySpecialLiturgies;
-output('lazy/special-common.js', generated+'globalThis.countrySpecialLiturgies = '+JSON.stringify({schemaVersion:special.schemaVersion, universal:special.universal, countries:{}},null,2)+';\n');
+output('lazy/special-common.js', generated+'globalThis.countrySpecialLiturgies = '+JSON.stringify({schemaVersion:special.schemaVersion, specialMassIds:special.specialMassIds, universal:special.universal, countries:{}},null,2)+';\n');
 for (const [code, profile] of Object.entries(special.countries)) {
   const full = output('lazy/special-'+code+'.js',generated+'globalThis.countrySpecialLiturgies.countries['+JSON.stringify(code)+'] = '+JSON.stringify(profile,null,2)+';\n');
   manifest.special[code] = asset(full);

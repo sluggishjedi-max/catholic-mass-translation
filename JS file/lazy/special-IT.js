@@ -1714,6 +1714,13 @@ globalThis.countrySpecialLiturgies.countries["IT"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "IT": {
           "vigil_intro": {
@@ -4775,6 +4782,13 @@ globalThis.countrySpecialLiturgies.countries["IT"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "IT": {
           "palm_form": {
@@ -5825,6 +5839,13 @@ globalThis.countrySpecialLiturgies.countries["IT"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "IT": {
           "thursday_intro": {
@@ -6607,6 +6628,13 @@ globalThis.countrySpecialLiturgies.countries["IT"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "IT": {
           "friday_intro": {

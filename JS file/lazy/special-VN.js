@@ -1103,6 +1103,13 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "VN": {
           "vigil_intro": {
@@ -2311,6 +2318,13 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "VN": {
           "palm_form": {
@@ -2719,6 +2733,13 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "1",
         "2",
         "3"
+      ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
       ],
       "riteData": {
         "VN": {
@@ -3158,6 +3179,13 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "VN": {
           "friday_intro": {

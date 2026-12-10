@@ -1184,6 +1184,13 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "ZH": {
           "vigil_prayer_1": {
@@ -1776,6 +1783,13 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
           }
         }
       },
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "missalTextRegistered": true
     }
   ],
@@ -1981,6 +1995,13 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "ZH": {}
       },
@@ -2178,6 +2199,13 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "1",
         "2",
         "3"
+      ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
       ],
       "riteData": {
         "ZH": {}
@@ -2429,6 +2457,13 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "ZH": {
           "friday_opening": {

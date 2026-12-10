@@ -1020,7 +1020,7 @@ function sendJson(res, statusCode, payload) {
 }
 
 function createServer(options = {}) {
-  const specials = createSpecialEditorBackend({ root: options.specialRoot || root });
+  const specials = createSpecialEditorBackend({ root: options.specialRoot || root, countryIds: countryMassModules.map(module => module.jurisdiction) });
   return http.createServer(async (req, res) => {
     try {
       const url = new URL(req.url, `http://${DEFAULT_HOST}`);
@@ -1028,6 +1028,11 @@ function createServer(options = {}) {
       if (req.method === 'GET' && url.pathname === '/special-liturgies') {
         res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
         res.end(fs.readFileSync(path.join(__dirname, 'special-liturgy-editor.html'), 'utf8'));
+        return;
+      }
+      if (req.method === 'GET' && url.pathname === '/special-liturgy-editor-client.js') {
+        res.writeHead(200, { 'content-type': 'text/javascript; charset=utf-8', 'cache-control': 'no-store' });
+        res.end(fs.readFileSync(path.join(__dirname, 'special-liturgy-editor-client.js'), 'utf8'));
         return;
       }
       if (req.method === 'GET' && url.pathname === '/api/special/state') {
@@ -1243,7 +1248,7 @@ const INDEX_HTML = String.raw`<!doctype html>
   <header class="top editor-top">
     <h1>미사통상문 원문 · 번역문 편집기</h1>
     <p>같은 구절을 양쪽에서 비교하고 국가별 원본 파일에 직접 저장합니다.</p>
-    <p><a href="/special-liturgies">성주간 · 성야 · 전야미사 · 위령의 날 편집 →</a></p>
+    <p><a href="/special-liturgies">특수미사 편집기 →</a></p>
   </header>
   <main>
     <section class="controls editor-controls" aria-label="미사통상문 선택 및 검색">

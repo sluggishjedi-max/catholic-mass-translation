@@ -1221,6 +1221,13 @@ globalThis.countrySpecialLiturgies.countries["GB-ENG"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "EN": {
           "vigil_intro": {
@@ -4581,6 +4588,13 @@ globalThis.countrySpecialLiturgies.countries["GB-ENG"] = {
           }
         }
       },
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "missalTextRegistered": true
     }
   ],
@@ -4785,6 +4799,13 @@ globalThis.countrySpecialLiturgies.countries["GB-ENG"] = {
         "1",
         "2",
         "3"
+      ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
       ],
       "riteData": {
         "EN": {
@@ -5807,6 +5828,13 @@ globalThis.countrySpecialLiturgies.countries["GB-ENG"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "EN": {
           "thursday_intro": {
@@ -6571,6 +6599,13 @@ globalThis.countrySpecialLiturgies.countries["GB-ENG"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "EN": {
           "friday_intro": {

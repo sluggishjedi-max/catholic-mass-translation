@@ -1230,6 +1230,13 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "LA": {
           "vigil_intro": {
@@ -4483,6 +4490,13 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "LA": {
           "palm_form": {
@@ -5919,6 +5933,13 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "2",
         "3"
       ],
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "LA": {
           "thursday_intro": {
@@ -6693,6 +6714,13 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "riteData": {
         "LA": {
           "friday_intro": {

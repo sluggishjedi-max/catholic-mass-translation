@@ -9276,9 +9276,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const primary = countrySpecialMassRecord(date, state.selectedLocationCode || state.currentLoc);
         if (!primary) return null;
         const location = dailySourceLocationCode(lang), profile = specialLiturgyProfile(location);
-        const selector = getStrictMassSelector(date);
-        const counterpart = selector.allSoulsChoice ? profile.allSouls[selector.allSoulsChoice]
-            : [...profile.vigils, ...profile.celebrations].find(entry => entry.id === primary.id);
+        const counterpart = [...profile.vigils, ...profile.celebrations, profile.holySaturday].find(entry => entry?.id === primary.id);
         if (counterpart?.id === primary.id) return counterpart;
         return primary.data?.[lang] || primary.riteData?.[lang] ? primary : null;
     }
@@ -9573,6 +9571,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             state.liturgyInfo.taiwanPrefaceKeys = taiwanDailyPrefaceKeys(sourceDate, parsed);
         }
         if (!parsed.serverRecord && !parsed.primaryCalendarProjection) parsed = completeMissingDailyProperSections(parsed, lang, sourceDate);
+        const fixed = primaryCalendarSpecialRecord(lang, sourceDate)?.data?.[lang];
+        if (fixed) parsed = {...parsed, data: {...parsed.data, ...cloneData(fixed)}};
         const officialLocalProperSections = new Set(
             parsed.officialLocalProper && Array.isArray(parsed.officialLocalProper.sectionKeys)
                 ? parsed.officialLocalProper.sectionKeys
@@ -10596,10 +10596,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const celebrations = new Map((common.celebrations || []).map(entry => [entry.id, entry]));
         (country.celebrations || []).forEach(entry => celebrations.set(entry.id, mergeSpecialLiturgyDefinition(celebrations.get(entry.id), entry)));
         (published.celebrations || []).forEach(entry => celebrations.set(entry.id, mergeSpecialLiturgyDefinition(celebrations.get(entry.id), entry)));
-        const allSouls = Object.fromEntries(['first', 'second', 'third'].map(choice => [choice,
-            mergeSpecialLiturgyDefinition(mergeSpecialLiturgyDefinition((common.allSouls || {})[choice], (country.allSouls || {})[choice]), (published.allSouls || {})[choice])
-        ]));
-        return { vigils: Array.from(vigils.values()), celebrations:Array.from(celebrations.values()), allSouls, feastTransfers:mergeSpecialLiturgyDefinition(country.feastTransfers || {},published.feastTransfers || {}), definitionFile:country.definitionFile || 'tools/special_liturgies/common.py' };
+        const enabledIds = new Set(registry.specialMassIds || []);
+        return {
+            vigils: Array.from(vigils.values()).filter(entry => enabledIds.has(entry.id)),
+            celebrations: Array.from(celebrations.values()).filter(entry => enabledIds.has(entry.id)),
+            holySaturday: celebrations.get('holy_saturday'),
+            feastTransfers:mergeSpecialLiturgyDefinition(country.feastTransfers || {},published.feastTransfers || {}), definitionFile:country.definitionFile || 'tools/special_liturgies/common.py' };
     }
 
     function mergeSpecialLiturgyDefinition(base = {}, override = {}) {
@@ -10632,6 +10634,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }
         if (feast === 'ascension') return addDays(easter,calendar.ascension === 'thursday' ? 39 : 42);
         if (feast === 'pentecost') return addDays(easter,49);
+        if (feast === 'corpus_christi') return addDays(easter,calendar.corpusChristi === 'thursday' ? 60 : 63);
+        if (feast === 'corpus_christi') return addDays(easter,calendar.corpusChristi === 'thursday' ? 60 : 63);
         const dates = {assumption:[7,15],peter_paul:[5,29],john_baptist:[5,24]};
         const fixed = dates[feast];
         if (!fixed) return null;
@@ -10722,9 +10726,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const entries = [];
         for (let offset = -DATE_NAV_LIMIT_DAYS; offset <= DATE_NAV_LIMIT_DAYS; offset++) {
             const localDay = addDays(base.localDay, offset);
-            if (isAllSoulsDate(localDay)) {
-                ['first', 'second', 'third'].forEach(allSoulsChoice => entries.push({ offset, slot: 'day', allSoulsChoice }));
-            } else entries.push({ offset, slot: 'day' });
+            entries.push({ offset, slot: 'day' });
             const vigils = specialVigilsForDay(localDay);
             vigils.forEach(vigil => entries.push({ offset, slot: 'vigil', specialVigil: vigil.id }));
             if (!vigils.length && localDay.getDay() === 6) entries.push({ offset, slot: 'vigil' });
@@ -10854,14 +10856,6 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (vigil) return strictSeasonalLiturgyInfo(date, {
                 names: vigil.names, color: liturgyColorMap[vigil.color || 'gold'],
                 meta: { special: true, rank: 'solemnity', specialMassKey: vigil.id, specialPrefaceKey:vigil.prefaceKey }
-            });
-        }
-        if (isAllSoulsDate(date)) {
-            const choice = getAllSoulsMassChoice(date);
-            const entry = specialLiturgyProfile().allSouls[choice];
-            if (entry && entry.names) return strictSeasonalLiturgyInfo(date, {
-                names: entry.names, color: liturgyColorMap.black,
-                meta: { special: true, rank: 'commemoration', allSoulsChoice: choice }
             });
         }
         if (isLiveDate && isHolySaturday(date) && ctx.specialVigil !== 'easter_vigil') {
@@ -15023,8 +15017,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     function countrySpecialMassRecord(date, locationCode) {
         const selector = getStrictMassSelector(date);
         const profile = specialLiturgyProfile(locationCode);
-        if (selector.allSoulsChoice) return profile.allSouls[selector.allSoulsChoice];
         if (selector.specialVigil) return profile.vigils.find(entry => entry.id === selector.specialVigil && entry.enabled !== false);
+        if (isHolySaturday(date)) return profile.holySaturday;
         return profile.celebrations.find(entry => specialDefinitionMatchesDate(entry, date, locationCode)) || null;
     }
 
@@ -21009,7 +21003,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function shouldSuppressAIFallbackForLine(line, baseId, lower) {
-        if (baseId === 'psalm') return true;
+        if (baseId === 'psalm' || (baseId === 'gospel_accl' && line?.__lentenAcclamationResponse)) return true;
         if (line?.__ordinarySource && !line.__dailyCollected && !['entrance','collect','reading1','psalm','reading2','Sequence','gospel_accl','gospel','prayer_offerings','communion','prayer_after'].includes(baseId)) return true;
         if (line?.__sourceOnlyOriginal) return true;
         if (line?.__readingAlignmentBlank?.[lower]) return true;
@@ -21023,9 +21017,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         // on-demand translation in the empty display column.
         if (line && line.__sourceChoiceOriginal && sourceChoiceLanguageIsEmpty(line, lower)) return false;
         if (isEucharistPrefaceLine(line, baseId)) return false;
-        // Korean and English daily-Mass columns must contain authorized source
-        // text only. The Korea-only Lenten acclamation remains the explicit
-        // exception requested for on-demand AI translation.
+        // Gospel acclamation versicles may use on-demand translation when the counterpart is absent.
         if (['kr', 'en'].includes(lower) && baseId !== 'gospel_accl') return true;
         // Source-choice variants deliberately leave a language empty when no
         // authorized text exists. Do not present AI output as source text.
@@ -22752,9 +22744,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     // Alleluia is a fixed congregational response, not the proper versicle.
     // Translate its exact source-language repetition locally for every missing
-    // language. Other responses (including Korea-only Lenten formulas such as
-    // “말씀이신 그리스도님…”) deliberately remain empty so the ordinary AI
-    // translation path is still offered for them.
+    // language. Lenten responses are handled by role below.
     function fillGospelAcclamationAlleluiaLines(lines) {
         if (!Array.isArray(lines)) return lines || [];
         const lowers = SUPPORTED_LANGS.map(lang => lang.toLowerCase());
@@ -22772,6 +22762,39 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             });
         });
         return lines;
+    }
+
+    function alignLentenAcclamationLines(lines) {
+        const korean = lines.filter(line => cleanNodeText(line.text_kr));
+        const response = korean.find(line => line.sp_kr === '◎' && !gospelAcclamationAlleluiaProfile(line.text_kr));
+        if (!response || korean.some(line => gospelAcclamationAlleluiaProfile(line.text_kr))) return lines;
+        const responseText = normalizeSemanticText(response.text_kr);
+        const fields = ['sp', 'text', 'rubric', 'role'];
+        const groups = [[], [], []];
+        for (const lang of SUPPORTED_LANGS) {
+            const lower = lang.toLowerCase();
+            const parts = [[], [], []];
+            let hasVersicle = false;
+            for (const line of lines) {
+                const value = cleanNodeText(line[`text_${lower}`]);
+                if (!value && !line[`rubric_${lower}`]) continue;
+                const speaker = line[`sp_${lower}`];
+                const isResponse = value && (line[`role_${lower}`] === 'response'
+                    || (lower === 'kr' ? speaker === '◎' || (responseText && normalizeSemanticText(value) === responseText)
+                        : speaker === peopleSpeakerByLang[lower] || ['R.','℟','Đ.','答'].includes(speaker)));
+                if (value && !isResponse) hasVersicle = true;
+                parts[isResponse ? (hasVersicle ? 2 : 0) : 1].push(line);
+            }
+            parts.forEach((part, position) => part.forEach((source, index) => {
+                const row = groups[position][index] ||= {__lentenAcclamationResponse: position !== 1};
+                for (const field of fields) {
+                    const key = `${field}_${lower}`;
+                    if (source[key] !== undefined) row[key] = source[key];
+                }
+                if (position === 1 && source[`text_${lower}_ai`]) row[`text_${lower}_ai`] = source[`text_${lower}_ai`];
+            }));
+        }
+        return groups.flat();
     }
 
     const sourceChoiceVariantPartIds = new Set(['entrance', 'communion', 'collect', 'prayer_offerings', 'prayer_after']);
@@ -23014,7 +23037,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             // Source-only prayer choices still share the authorized conclusion
             // formula. Supply it after clearing the opposite display language.
             if (strictPrayerKeys.has(baseId) && !data.__publishedDailySource) ensureLocalizedPrayerConclusions(data.lines, baseId);
-            if (baseId === 'gospel_accl') fillGospelAcclamationAlleluiaLines(data.lines);
+            if (baseId === 'gospel_accl') {
+                data.lines = alignLentenAcclamationLines(data.lines);
+                if (!data.lines.some(line => line.__lentenAcclamationResponse)) fillGospelAcclamationAlleluiaLines(data.lines);
+            }
 
             const partContainer = document.createElement('section');
             partContainer.className = 'part-container';

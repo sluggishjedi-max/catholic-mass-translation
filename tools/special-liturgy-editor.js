@@ -14,7 +14,7 @@ function merge(base = {}, override = {}) {
   return result;
 }
 
-function createSpecialEditorBackend({ root = path.resolve(__dirname, '..') } = {}) {
+function createSpecialEditorBackend({ root = path.resolve(__dirname, '..'), countryIds = [] } = {}) {
   const registryPath = path.join(root, 'JS file', 'country_special_liturgies_v29.js');
   const compiler = path.join(root, 'tools', 'build-special-liturgies.py');
   function registry() {
@@ -23,11 +23,11 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..') } = {
     return context.countrySpecialLiturgies;
   }
   function countryFiles(country) {
-    const profile = registry().countries[country];
-    if (!profile) throw new Error('지원하지 않는 국가입니다.');
-    const file = path.basename(profile.definitionFile || '');
-    if (!/^[a-z_]+\.py$/.test(file)) throw new Error('국가 전례 파일이 없습니다.');
-    return { profile, sidecar: path.join(root, 'tools', 'special_liturgies', 'editor_overrides', file.replace(/\.py$/, '.json')) };
+    const profile = registry().countries[country] || (countryIds.includes(country) && { jurisdiction: country, allSouls: {} });
+    if (!profile || !/^[A-Z]{2,4}(?:-[A-Z]{2,3})?$/.test(country)) throw new Error('지원하지 않는 국가입니다.');
+    const file = profile.definitionFile ? path.basename(profile.definitionFile, '.py') : country.toLowerCase().replaceAll('-', '_');
+    if (!/^[a-z_]+$/.test(file)) throw new Error('국가 전례 파일이 없습니다.');
+    return { profile, sidecar: path.join(root, 'tools', 'special_liturgies', 'editor_overrides', file + '.json') };
   }
   function patchFor(country) {
     const { profile, sidecar } = countryFiles(country);
@@ -41,10 +41,7 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..') } = {
       (profile[kind] || []).forEach(entry => map.set(entry.id, merge(map.get(entry.id), entry)));
       map.forEach((entry, id) => output.push({ kind, id, entry }));
     }
-    for (const id of ['first', 'second', 'third']) {
-      output.push({ kind: 'allSouls', id, entry: merge(data.universal.allSouls[id], profile.allSouls[id]) });
-    }
-    return clone(output);
+    return clone(data.specialMassIds.map(id => output.find(item => item.id === id)).filter(Boolean));
   }
   function runCompiler(args) {
     const result = spawnSync(process.env.ORDO_PYTHON || 'python', ['-X', 'utf8', compiler, ...args], {
@@ -52,17 +49,12 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..') } = {
     });
     if (result.error || result.status !== 0) throw new Error((result.error?.message || result.stderr || result.stdout).trim());
   }
-  function validateSelection(kind, id) {
-    if (!['vigils', 'celebrations', 'allSouls'].includes(kind) || !/^[a-z][a-z0-9_]*$/.test(id || '')) throw new Error('잘못된 전례 구분입니다.');
-    if (kind === 'allSouls' && !['first', 'second', 'third'].includes(id)) throw new Error('위령의 날은 첫째·둘째·셋째 미사만 지정할 수 있습니다.');
-  }
   function save({ country, kind, id, entry }) {
-    validateSelection(kind, id);
+    if (!entries(country).some(item => item.kind === kind && item.id === id)) throw new Error('편집할 수 없는 전례입니다.');
     if (!entry || typeof entry !== 'object' || Array.isArray(entry)) throw new Error('전례 정의가 필요합니다.');
-    if (kind !== 'allSouls' && entry.id !== id) throw new Error('전례 ID가 일치하지 않습니다.');
+    if (entry.id !== id) throw new Error('전례 ID가 일치하지 않습니다.');
     const { sidecar } = countryFiles(country), patch = patchFor(country);
-    if (kind === 'allSouls') patch.allSouls[id] = clone(entry);
-    else patch[kind] = [...patch[kind].filter(item => item.id !== id), clone(entry)];
+    patch[kind] = [...(patch[kind] || []).filter(item => item.id !== id), clone(entry)];
     fs.mkdirSync(path.dirname(sidecar), { recursive: true });
     const candidate = sidecar + '.candidate.json';
     const before = fs.existsSync(sidecar) ? fs.readFileSync(sidecar) : null;
@@ -84,14 +76,18 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..') } = {
   }
   function state() {
     const data = registry();
-    return { countries: Object.keys(data.countries).map(code => ({ code, file: data.countries[code].definitionFile })), languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
+    const codes = [...new Set(['KR', ...countryIds, ...Object.keys(data.countries)])];
+    return { countries: codes.map(code => ({ code })), languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
   }
   function firebaseExport() {
     const directory = path.join(root, 'tools', 'special_liturgies', 'editor_overrides');
+    const ids = new Set(registry().specialMassIds);
     const items = fs.existsSync(directory) ? fs.readdirSync(directory).filter(file => file.endsWith('.json')).flatMap(file => {
       const patch = JSON.parse(fs.readFileSync(path.join(directory, file), 'utf8'));
       const jurisdictions = Array.isArray(patch.jurisdiction) ? patch.jurisdiction : [patch.jurisdiction];
-      return jurisdictions.map(jurisdiction => ({ ...patch, jurisdiction, __firebaseDocId: jurisdiction }));
+      const vigils = (patch.vigils || []).filter(entry => ids.has(entry.id));
+      const celebrations = (patch.celebrations || []).filter(entry => ids.has(entry.id));
+      return jurisdictions.map(jurisdiction => ({ jurisdiction, vigils, celebrations, __firebaseDocId: jurisdiction }));
     }) : [];
     return buildFirebaseUploadPayload({ collectionName: 'country_special_liturgies', label: '특수미사', items, idPrefix: 'special' });
   }

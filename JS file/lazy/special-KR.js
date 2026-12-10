@@ -2737,6 +2737,13 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
           }
         }
       },
+      "editableParts": [
+        "entrance",
+        "collect",
+        "prayer_offerings",
+        "communion",
+        "prayer_after"
+      ],
       "requiredSourceSections": {
         "KR": [
           "reading1",
