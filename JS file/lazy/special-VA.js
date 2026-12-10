@@ -763,98 +763,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "ES": "Vigilia Pascual en la Noche Santa",
         "DE": "Die Feier der Osternacht"
       },
-      "data": {
-        "LA": {
-          "prayer_offerings": {
-            "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui\ncum oblatiónibus hostiárum,\nut, paschálibus initiáta mystériis,\nad æternitátis nobis medélam, te operánte, profíciant.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui"
-              },
-              {
-                "sp": "",
-                "text": "cum oblatiónibus hostiárum,"
-              },
-              {
-                "sp": "",
-                "text": "ut, paschálibus initiáta mystériis,"
-              },
-              {
-                "sp": "",
-                "text": "ad æternitátis nobis medélam, te operánte, profíciant."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          },
-          "communion": {
-            "text": "Pascha nostrum immolátus est Christus;\nítaque epulémur in ázymis sinceritátis et veritátis, allelúia.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Pascha nostrum immolátus est Christus;"
-              },
-              {
-                "sp": "",
-                "text": "ítaque epulémur in ázymis sinceritátis et veritátis, allelúia."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,\nut, quos sacraméntis paschálibus satiásti,\ntua fácias pietáte concórdes.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,"
-              },
-              {
-                "sp": "",
-                "text": "ut, quos sacraméntis paschálibus satiásti,"
-              },
-              {
-                "sp": "",
-                "text": "tua fácias pietáte concórdes."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          },
-          "collect": {
-            "text": "Deus,qui hanc sacratíssimam noctem\nglória domínicæ resurrectiónis illústras,\néxcita in Ecclésia tua adoptiónis spíritum,\nut, córpore et mente renováti,\npuram tibi exhibeámus servitútem.\nPer Dóminum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Deus,qui hanc sacratíssimam noctem"
-              },
-              {
-                "sp": "",
-                "text": "glória domínicæ resurrectiónis illústras,"
-              },
-              {
-                "sp": "",
-                "text": "éxcita in Ecclésia tua adoptiónis spíritum,"
-              },
-              {
-                "sp": "",
-                "text": "ut, córpore et mente renováti,"
-              },
-              {
-                "sp": "",
-                "text": "puram tibi exhibeámus servitútem."
-              },
-              {
-                "sp": "",
-                "text": "Per Dóminum."
-              }
-            ]
-          }
-        }
-      },
       "order": [
         {
           "section": "light",
@@ -1229,13 +1137,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "1",
         "2",
         "3"
-      ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
       ],
       "riteData": {
         "LA": {
@@ -4490,13 +4391,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "LA": {
           "palm_form": {
@@ -5621,183 +5515,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
           }
         }
       },
-      "data": {
-        "LA": {
-          "entrance": {
-            "text": "Ante sex dies sollémnis Paschæ,\nquando venit Dóminus in civitátem Ierúsalem,\noccurrérunt ei púeri:\net in mánibus portábant ramos palmárum\net clamábant voce magna, dicéntes:\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.\nAttóllite, portæ, cápita vestra,\net elevámini, portæ æternáles,\net introíbit rex glóriæ.\nQuis est iste rex glóriæ?\nDóminus virtútum ipse est rex glóriæ.\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Ante sex dies sollémnis Paschæ,"
-              },
-              {
-                "sp": "",
-                "text": "quando venit Dóminus in civitátem Ierúsalem,"
-              },
-              {
-                "sp": "",
-                "text": "occurrérunt ei púeri:"
-              },
-              {
-                "sp": "",
-                "text": "et in mánibus portábant ramos palmárum"
-              },
-              {
-                "sp": "",
-                "text": "et clamábant voce magna, dicéntes:"
-              },
-              {
-                "sp": "",
-                "text": "* Hosánna in excélsis:"
-              },
-              {
-                "sp": "",
-                "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-              },
-              {
-                "sp": "",
-                "text": "Attóllite, portæ, cápita vestra,"
-              },
-              {
-                "sp": "",
-                "text": "et elevámini, portæ æternáles,"
-              },
-              {
-                "sp": "",
-                "text": "et introíbit rex glóriæ."
-              },
-              {
-                "sp": "",
-                "text": "Quis est iste rex glóriæ?"
-              },
-              {
-                "sp": "",
-                "text": "Dóminus virtútum ipse est rex glóriæ."
-              },
-              {
-                "sp": "",
-                "text": "* Hosánna in excélsis:"
-              },
-              {
-                "sp": "",
-                "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-              }
-            ]
-          },
-          "collect": {
-            "text": "Omnípotens sempitérne Deus,\nqui humáno géneri, ad imitándum humilitátis exémplum,\nSalvatórem nostrum carnem súmere,\net crucem subíre fecísti,\nconcéde propítius,\nut et patiéntiæ ipsíus habére documénta\net resurrectiónis consórtia mereámur.\nQui tecum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Omnípotens sempitérne Deus,"
-              },
-              {
-                "sp": "",
-                "text": "qui humáno géneri, ad imitándum humilitátis exémplum,"
-              },
-              {
-                "sp": "",
-                "text": "Salvatórem nostrum carnem súmere,"
-              },
-              {
-                "sp": "",
-                "text": "et crucem subíre fecísti,"
-              },
-              {
-                "sp": "",
-                "text": "concéde propítius,"
-              },
-              {
-                "sp": "",
-                "text": "ut et patiéntiæ ipsíus habére documénta"
-              },
-              {
-                "sp": "",
-                "text": "et resurrectiónis consórtia mereámur."
-              },
-              {
-                "sp": "",
-                "text": "Qui tecum."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "Per Unigéniti tui passiónem\nplacátio tua nobis, Dómine, sit propínqua,\nquam, etsi nostris opéribus non merémur,\ninterveniénte sacrifício singulári,\ntua percipiámus miseratióne prævénti.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Per Unigéniti tui passiónem"
-              },
-              {
-                "sp": "",
-                "text": "placátio tua nobis, Dómine, sit propínqua,"
-              },
-              {
-                "sp": "",
-                "text": "quam, etsi nostris opéribus non merémur,"
-              },
-              {
-                "sp": "",
-                "text": "interveniénte sacrifício singulári,"
-              },
-              {
-                "sp": "",
-                "text": "tua percipiámus miseratióne prævénti."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          },
-          "communion": {
-            "text": "Pater, si non potest hic calix transíre,\nnisi bibam illum, fiat volúntas tua.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Pater, si non potest hic calix transíre,"
-              },
-              {
-                "sp": "",
-                "text": "nisi bibam illum, fiat volúntas tua."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Sacro múnere satiáti,\nsúpplices te, Dómine, deprecámur,\nut, qui fecísti nos\nmorte Fílii tui speráre quod crédimus,\nfácias nos, eódem resurgénte,\nperveníre quo téndimus.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Sacro múnere satiáti,"
-              },
-              {
-                "sp": "",
-                "text": "súpplices te, Dómine, deprecámur,"
-              },
-              {
-                "sp": "",
-                "text": "ut, qui fecísti nos"
-              },
-              {
-                "sp": "",
-                "text": "morte Fílii tui speráre quod crédimus,"
-              },
-              {
-                "sp": "",
-                "text": "fácias nos, eódem resurgénte,"
-              },
-              {
-                "sp": "",
-                "text": "perveníre quo téndimus."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          }
-        }
-      },
       "missalTextRegistered": true
     },
     {
@@ -5932,13 +5649,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
         "1",
         "2",
         "3"
-      ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
       ],
       "riteData": {
         "LA": {
@@ -6399,135 +6109,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
           }
         }
       },
-      "data": {
-        "LA": {
-          "entrance": {
-            "text": "Nos autem gloriári opórtet\nin cruce Dómini nostri Iesu Christi,\nin quo est salus, vita et resurréctio nostra,\nper quem salváti et liberáti sumus.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Nos autem gloriári opórtet"
-              },
-              {
-                "sp": "",
-                "text": "in cruce Dómini nostri Iesu Christi,"
-              },
-              {
-                "sp": "",
-                "text": "in quo est salus, vita et resurréctio nostra,"
-              },
-              {
-                "sp": "",
-                "text": "per quem salváti et liberáti sumus."
-              }
-            ]
-          },
-          "collect": {
-            "text": "Sacratíssimam, Deus, frequentántibus Cenam,\nin qua Unigénitus tuus, morti se traditúrus,\nnovum in sǽcula sacrifícium\ndilectionísque suæ convívium Ecclésiæ commendávit,\nda nobis, quǽsumus, ut ex tanto mystério\nplenitúdinem caritátis hauriámus et vitæ.\nPer Dóminum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Sacratíssimam, Deus, frequentántibus Cenam,"
-              },
-              {
-                "sp": "",
-                "text": "in qua Unigénitus tuus, morti se traditúrus,"
-              },
-              {
-                "sp": "",
-                "text": "novum in sǽcula sacrifícium"
-              },
-              {
-                "sp": "",
-                "text": "dilectionísque suæ convívium Ecclésiæ commendávit,"
-              },
-              {
-                "sp": "",
-                "text": "da nobis, quǽsumus, ut ex tanto mystério"
-              },
-              {
-                "sp": "",
-                "text": "plenitúdinem caritátis hauriámus et vitæ."
-              },
-              {
-                "sp": "",
-                "text": "Per Dóminum."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "Concéde nobis, quǽsumus, Dómine,\nhæc digne frequentáre mystéria,\nquia, quóties huius hóstiæ commemorátio celebrátur,\nopus nostræ redemptiónis exercétur.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Concéde nobis, quǽsumus, Dómine,"
-              },
-              {
-                "sp": "",
-                "text": "hæc digne frequentáre mystéria,"
-              },
-              {
-                "sp": "",
-                "text": "quia, quóties huius hóstiæ commemorátio celebrátur,"
-              },
-              {
-                "sp": "",
-                "text": "opus nostræ redemptiónis exercétur."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          },
-          "communion": {
-            "text": "Hoc Corpus, quod pro vobis tradétur:\nhic calix novi testaménti est in meo Sánguine,\ndicit Dóminus;\nhoc fácite, quotiescúmque súmitis,\nin meam commemoratiónem.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Hoc Corpus, quod pro vobis tradétur:"
-              },
-              {
-                "sp": "",
-                "text": "hic calix novi testaménti est in meo Sánguine,"
-              },
-              {
-                "sp": "",
-                "text": "dicit Dóminus;"
-              },
-              {
-                "sp": "",
-                "text": "hoc fácite, quotiescúmque súmitis,"
-              },
-              {
-                "sp": "",
-                "text": "in meam commemoratiónem."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Concéde nobis, omnípotens Deus,\nut, sicut Cena Fílii tui refícimur temporáli,\nita satiári mereámur ætérna.\nPer Christum.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Concéde nobis, omnípotens Deus,"
-              },
-              {
-                "sp": "",
-                "text": "ut, sicut Cena Fílii tui refícimur temporáli,"
-              },
-              {
-                "sp": "",
-                "text": "ita satiári mereámur ætérna."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum."
-              }
-            ]
-          }
-        }
-      },
       "missalTextRegistered": true,
       "eucharistEdits": {
         "LA": [
@@ -6714,13 +6295,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "LA": {
           "friday_intro": {
@@ -8499,43 +8073,6 @@ globalThis.countrySpecialLiturgies.countries["VA"] = {
               {
                 "sp": "",
                 "text": "Adoratio sanctæ Crucis"
-              }
-            ]
-          }
-        }
-      },
-      "data": {
-        "LA": {
-          "prayer_after": {
-            "text": "Omnípotenssempitérne Deus,\nqui nos Christi tui beáta morte et resurrectióne reparásti,\nconsérva in nobis opus misericórdiæ tuæ,\nut huius mystérii participatióne\nperpétua devotióne vivámus.\nPer Christum Dóminum nostrum.\nR. Amen.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Omnípotenssempitérne Deus,"
-              },
-              {
-                "sp": "",
-                "text": "qui nos Christi tui beáta morte et resurrectióne reparásti,"
-              },
-              {
-                "sp": "",
-                "text": "consérva in nobis opus misericórdiæ tuæ,"
-              },
-              {
-                "sp": "",
-                "text": "ut huius mystérii participatióne"
-              },
-              {
-                "sp": "",
-                "text": "perpétua devotióne vivámus."
-              },
-              {
-                "sp": "",
-                "text": "Per Christum Dóminum nostrum."
-              },
-              {
-                "sp": "◎",
-                "text": "Amen."
               }
             ]
           }

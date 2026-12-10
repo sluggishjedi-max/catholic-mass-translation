@@ -80,6 +80,17 @@ async function main() {
         return route.fulfill({ contentType: 'application/json', body: JSON.stringify({ ok: true, ...body }) });
       });
       await page.goto(`http://127.0.0.1:${server.address().port}/`, { waitUntil: 'domcontentloaded' });
+      await page.waitForFunction(() => document.querySelector('#rows .row-card'));
+      const layout = await page.evaluate(() => {
+        const passage = document.querySelector('.editor-passage').getBoundingClientRect();
+        const panel = document.querySelector('.editor-sidebar');
+        const rect = panel.getBoundingClientRect();
+        return {right:rect.left >= passage.right, below:rect.top >= passage.bottom,
+          sticky:getComputedStyle(panel).position === 'sticky', fits:document.documentElement.scrollWidth <= innerWidth};
+      });
+      assert(layout.fits);
+      if (width === 1280) assert(layout.right && layout.sticky);
+      else assert(layout.below);
       await page.waitForFunction(() => state.block && state.drafts.left.length > 0);
       assert.equal(await page.locator('#add-left,#add-right,.addbar').count(), 0, 'Obsolete bottom add buttons must be removed');
       assert.equal((await page.locator('.columns-head span').nth(1).textContent()).trim(), '', 'The middle translation heading must be blank');

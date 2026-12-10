@@ -57,3 +57,24 @@ body:has(.editor-footer) .toast { bottom: calc(var(--editor-footer-height) + 30p
   .editor-controls .control-actions { grid-column: 1 / -1; }
   .editor-controls input, .editor-controls select { padding: 8px; }
 }
+
+@media (min-width:1101px) {
+  .editor-workspace {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) clamp(300px,28%,410px);
+    gap:18px;
+    align-items:start;
+  }
+  .editor-passage { min-width:0; }
+  .editor-sidebar {
+    position:sticky;
+    top:calc(var(--editor-header-height) + var(--editor-controls-height) + 26px);
+    max-height:calc(100dvh - var(--editor-header-height) - var(--editor-controls-height) - 42px);
+    overflow:auto;
+    margin-top:0;
+    min-width:0;
+  }
+  .editor-sidebar .translator-boxes { grid-template-columns:minmax(0,1fr); }
+  .editor-sidebar textarea { min-height:116px; }
+  .editor-sidebar .translator-head { align-items:start; flex-wrap:wrap; }
+}

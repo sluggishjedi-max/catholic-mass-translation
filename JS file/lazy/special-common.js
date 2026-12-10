@@ -213,13 +213,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       },
       {
@@ -354,13 +347,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       },
       {
@@ -530,14 +516,7 @@ globalThis.countrySpecialLiturgies = {
           }
         ],
         "passionGospel": true,
-        "mergeDaily": true,
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        "mergeDaily": true
       },
       {
         "id": "holy_saturday",
@@ -579,22 +558,59 @@ globalThis.countrySpecialLiturgies = {
         "insertRites": [
           {
             "rite": "blessing_and_distribution_of_ashes",
+            "after": "homily",
             "names": {
               "KR": "재의 축복과 재를 머리에 얹는 예식",
-              "EN": "Blessing and Distribution of Ashes"
-            },
-            "after": "homily"
+              "EN": "Blessing and Distribution of Ashes",
+              "VN": "Làm phép và xức tro",
+              "LA": "Benedictio et impositio cinerum",
+              "IT": "Benedizione e imposizione delle ceneri"
+            }
           }
         ],
         "riteData": {
           "KR": {
             "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  215,
+                  216,
+                  217
+                ]
+              },
               "lines": [
                 {
-                  "rubric": "강론 뒤 사제는 재의 축복을 위한 기도를 권고한다. 모두 잠시 침묵하며 기도한다."
+                  "rubric": "강론이 끝난 다음, 주례 사제는 손을 모으고 서서 말한다."
                 },
                 {
-                  "rubric": "사제는 재를 축복하고 말없이 성수를 뿌린다. 이어 신자들의 머리에 재를 얹는다."
+                  "sp": "✚",
+                  "text": "사랑하는 형제 여러분, 하느님 아버지께서 넘치는 은총을 베푸시어\n참회의 뜻으로 우리 머리에 얹는 이 재에\n강복해 주시도록 간청합시다."
+                },
+                {
+                  "rubric": "잠깐 침묵하며 기도한 다음, 사제는 팔을 벌리고 계속한다."
+                },
+                {
+                  "sp": "✚",
+                  "text": "하느님, 비천한 사람을 굽어보시고 속죄하는 사람을 용서하시니\n저희 기도를 자애로이 들으시고\n이 재를 머리에 받으려는 하느님의 종들에게 ✠ 강복하소서.\n저희가 하느님의 은총으로\n사순 시기의 재계를 충실히 지키고 마음을 깨끗이 하여\n성자의 파스카 축제를 잘 준비하게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "아멘."
+                },
+                {
+                  "rubric": "또는"
+                },
+                {
+                  "sp": "✚",
+                  "text": "하느님, 죄인들의 죽음을 바라지 않으시고 오직 회개를 바라시니\n저희의 간절한 기도를 인자로이 들으시고 자비를 베푸시어\n저희 머리에 얹으려는 이 재에 ✠ 강복하소서.\n저희가 바로 재임을 알고\n먼지로 돌아가리라는 것을 알고 있사오니\n사순 시기에 정성껏 재계를 지켜 죄를 용서받고 새 생명을 얻어\n부활하시는 성자의 모습을 닮게 하소서.\n성자께서는 영원히 살아 계시며 다스리시나이다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "아멘."
+                },
+                {
+                  "rubric": "사제는 말없이 재에 성수를 뿌린다. 그다음에 사제는 모든 사람의 머리 위에 재를 얹어 주며 말한다."
                 },
                 {
                   "sp": "✚",
@@ -608,71 +624,328 @@ globalThis.countrySpecialLiturgies = {
                   "text": "사람아, 너는 먼지이니, 먼지로 돌아갈 것을 생각하여라."
                 },
                 {
-                  "rubric": "재를 얹는 동안 알맞은 노래를 부를 수 있다. 이어서 보편 지향 기도를 바친다."
+                  "rubric": "그동안 아래의 노래를 부른다."
+                },
+                {
+                  "rubric": "첫째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "베옷으로 갈아입고 잿더미에 앉아 단식하며\n주님께 눈물로 간청하세.\n우리 하느님은 한없이 자비로우시니\n우리 죄를 용서하시리라."
+                },
+                {
+                  "rubric": "둘째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "성전 문과 제단 사이에서 주님을 섬기는 사제들이\n눈물로 간청하리라.\n용서하소서, 주님, 당신의 백성을 용서하소서.\n주님, 당신을 찬송하는 입을 막지 마소서."
+                },
+                {
+                  "rubric": "셋째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "주님, 저의 죄악을 없애소서."
+                },
+                {
+                  "rubric": "시편 51(50)편의 각 절 끝에 셋째 따름 노래를 반복할 수 있다."
+                },
+                {
+                  "rubric": "응송"
+                },
+                {
+                  "sp": "◎",
+                  "text": "저희가 모르고 죄를 지었을지라도 뉘우치며 살고자 하오니, 갑자기 죽음을 맞지 않게 하시고, 회개할 시간을 주소서. * 주님, 당신께 죄를 지었사오니, 저희를 불쌍히 여기소서."
+                },
+                {
+                  "sp": "○",
+                  "text": "저희 구원의 하느님, 저희를 도우소서. 주님 이름의 영광을 위하여 저희를 구하소서."
+                },
+                {
+                  "sp": "◎",
+                  "text": "* 주님, 당신께."
+                },
+                {
+                  "rubric": "다른 알맞은 노래도 부를 수 있다. 재의 예식이 끝나면 사제는 손을 씻은 다음, 보편 지향 기도를 바치고 보통 하던 대로 미사를 계속한다."
                 }
               ]
             }
           },
           "EN": {
             "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  208,
+                  209
+                ]
+              },
               "lines": [
                 {
-                  "rubric": "After the homily, the priest stands with hands joined."
+                  "rubric": "After the Homily, the Priest, standing with hands joined, says:"
                 },
                 {
                   "sp": "C.",
-                  "text": "Dear brethren (brothers and sisters), let us humbly ask God our Father that he be pleased to bless with the abundance of his grace these ashes, which we will put on our heads in penitence."
+                  "text": "Dear brethren (brothers and sisters), let us humbly ask God our Father\nthat he be pleased to bless with the abundance of his grace\nthese ashes, which we will put on our heads in penitence."
                 },
                 {
-                  "rubric": "After a brief prayer in silence, the priest continues with his hands extended."
+                  "rubric": "After a brief prayer in silence, and, with hands extended, he continues:"
                 },
                 {
                   "sp": "C.",
-                  "text": "O God, who are moved by acts of humility and respond with forgiveness to works of penance, lend your merciful ear to our prayers and in your kindness pour out the grace of your blessing on your servants who are marked with these ashes, that, as they follow the Lenten observances, they may be worthy to come with minds made pure to celebrate the Paschal Mystery of your Son. Through Christ our Lord."
+                  "text": "O God, who are moved by acts of humility\nand respond with forgiveness to works of penance,\nlend your merciful ear to our prayers\nand in your kindness pour out the grace of your ✠ blessing\non your servants who are marked with these ashes,\nthat, as they follow the Lenten observances,\nthey may be worthy to come with minds made pure\nto celebrate the Paschal Mystery of your Son.\nThrough Christ our Lord."
                 },
                 {
                   "sp": "ALL",
                   "text": "Amen."
                 },
                 {
-                  "rubric": "Or"
+                  "rubric": "Or:"
                 },
                 {
                   "sp": "C.",
-                  "text": "O God, who desire not the death of sinners, but their conversion, mercifully hear our prayers and in your kindness be pleased to bless these ashes, which we intend to receive upon our heads, that we, who acknowledge we are but ashes and shall return to dust, may, through a steadfast observance of Lent, gain pardon for sins and newness of life after the likeness of your Risen Son. Who lives and reigns for ever and ever."
+                  "text": "O God, who desire not the death of sinners,\nbut their conversion,\nmercifully hear our prayers\nand in your kindness be pleased to bless ✠ these ashes,\nwhich we intend to receive upon our heads,\nthat we, who acknowledge we are but ashes\nand shall return to dust,\nmay, through a steadfast observance of Lent,\ngain pardon for sins and newness of life\nafter the likeness of your Risen Son.\nWho lives and reigns for ever and ever."
                 },
                 {
                   "sp": "ALL",
                   "text": "Amen."
                 },
                 {
-                  "rubric": "The priest sprinkles the ashes silently with holy water, then places them on each person's head."
+                  "rubric": "He sprinkles the ashes with holy water, without saying anything. Then the Priest places ashes on the head of all those present who come to him, and says to each one:"
                 },
                 {
                   "sp": "C.",
                   "text": "Repent, and believe in the Gospel."
                 },
                 {
-                  "rubric": "Or"
+                  "rubric": "Or:"
                 },
                 {
                   "sp": "C.",
                   "text": "Remember that you are dust, and to dust you shall return."
                 },
                 {
-                  "rubric": "An appropriate chant may accompany the distribution. The Universal Prayer follows."
+                  "rubric": "Meanwhile, the following are sung:"
+                },
+                {
+                  "rubric": "Antiphon 1"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Let us change our garments to sackcloth and ashes,\nlet us fast and weep before the Lord,\nthat our God, rich in mercy, might forgive us our sins."
+                },
+                {
+                  "rubric": "Antiphon 2"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Let the priests, the ministers of the Lord,\nstand between the porch and the altar and weep and cry out:\nSpare, O Lord, spare your people;\ndo not close the mouths of those who sing your praise, O Lord."
+                },
+                {
+                  "rubric": "Antiphon 3"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Blot out my transgressions, O Lord."
+                },
+                {
+                  "rubric": "This may be repeated after each verse of Psalm 51 (50) (Have mercy on me, O God)."
+                },
+                {
+                  "rubric": "Responsory"
+                },
+                {
+                  "sp": "R.",
+                  "text": "Let us correct our faults which we have committed in ignorance,\nlet us not be taken unawares by the day of our death, looking in vain for leisure to repent. * Hear us, O Lord, and show us your mercy, for we have sinned against you."
+                },
+                {
+                  "sp": "V.",
+                  "text": "Help us, O God our Savior; for the sake of your name, O Lord, set us free. * Hear us, O Lord …"
+                },
+                {
+                  "rubric": "Another appropriate chant may also be sung. After the distribution of ashes, the Priest washes his hands and proceeds to the Universal Prayer, and continues the Mass in the usual way."
+                }
+              ]
+            }
+          },
+          "LA": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  123,
+                  124
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Post homiliam, sacerdos stans, manibus iunctis, dicit:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deum Patrem, fratres caríssimi, supplíciter deprecémur,\nut hos cíneres, quos pæniténtiæ causa\ncapítibus nostris impónimus,\nubertáte grátiæ suæ benedícere dignétur."
+                },
+                {
+                  "rubric": "Et, post brevem orationem in silentio, manibus extensis, prosequitur:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deus, qui humiliatióne flécteris et satisfactióne placáris,\naurem tuæ pietátis précibus nostris inclína,\net super fámulos tuos,\nhorum cínerum aspersióne contáctos,\ngrátiam tuæ benedictiónis ✠ effúnde propítius,\nut, quadragesimálem observántiam prosequéntes,\nad Fílii tui paschále mystérium celebrándum\npurificátis méntibus perveníre mereántur.\nPer Christum Dóminum nostrum."
+                },
+                {
+                  "sp": "P.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Vel:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deus, qui non mortem sed conversiónem\ndesíderas peccatórum,\npreces nostras cleménter exáudi,\net hos cíneres,\nquos capítibus nostris impóni decérnimus\nbenedícere ✠ pro tua pietáte dignáre,\nut qui nos cínerem esse\net in púlverem reversúros cognóscimus\nquadragesimális exercitatiónis stúdio,\npeccatórum véniam\net novitátem vitæ,\nad imáginem Fílii tui resurgéntis, cónsequi valeámus.\nQui vivit et regnat in sǽcula sæculórum."
+                },
+                {
+                  "sp": "P.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Et aspergit cineres aqua benedicta, nihil dicens. Deinde sacerdos imponit cineres omnibus astantibus, qui ad ipsum accedunt, dicens singulis:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Pænitémini, et crédite Evangélio."
+                },
+                {
+                  "rubric": "Vel:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Meménto, homo, quia pulvis es, et in púlverem revertéris."
+                },
+                {
+                  "rubric": "Interim cantatur:"
+                }
+              ]
+            }
+          },
+          "IT": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  152,
+                  153
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Dopo l’omelia, il sacerdote, stando in piedi, dice a mani giunte:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Fratelli e sorelle, supplichiamo Dio nostro Padre\nperché con l’abbondanza della sua grazia\nbenedica queste ceneri, che poniamo sul nostro capo\nin segno di penitenza."
+                },
+                {
+                  "rubric": "Dopo un breve momento di preghiera silenziosa, prosegue con le braccia allargate:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "O Dio, che hai pietà di chi si pente\ne doni la tua pace a chi si converte,\nascolta con paterna bontà\nle preghiere del tuo popolo\ne benedici ✠ questi tuoi figli\nche riceveranno l’austero simbolo delle ceneri,\nperché, attraverso l’itinerario spirituale della Quaresima,\ngiungano completamente rinnovati\na celebrare la Pasqua del tuo Figlio.\nEgli vive e regna nei secoli dei secoli."
+                },
+                {
+                  "sp": "Tutti",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Oppure:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "O Dio, che non vuoi la morte dei peccatori\nma la conversione,\nascolta benigno la nostra preghiera\ne benedici ✠ queste ceneri,\nche stiamo per imporre sul nostro capo\nriconoscendo che noi siamo polvere\ne in polvere ritorneremo;\nl’esercizio della penitenza quaresimale\nci ottenga il perdono dei peccati\ne una vita rinnovata a immagine del tuo Figlio risorto.\nEgli vive e regna nei secoli dei secoli."
+                },
+                {
+                  "sp": "Tutti",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Il sacerdote asperge le ceneri con l’acqua benedetta senza dire nulla. Poi impone le ceneri a quanti si presentano a lui e dice a ciascuno:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Convertitevi e credete nel Vangelo."
+                },
+                {
+                  "rubric": "Oppure:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Ricordati, uomo, che polvere tu sei e in polvere ritornerai."
+                },
+                {
+                  "rubric": "Nel frattempo si canta:"
+                }
+              ]
+            }
+          },
+          "VN": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  747,
+                  748
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Sau bài giảng, chủ tế đứng chắp tay nói:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Anh chị em thân mến, chúng ta hãy thinh lặng trước nhan thánh Chúa, và khiêm tốn xin Người giáng phúc cho chúng ta, để cử chỉ sám hối chúng ta sắp làm được Chúa thương chấp nhận."
+                },
+                {
+                  "rubric": "Thinh lặng cầu nguyện giây lát, chủ tế dang tay đọc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Lạy Chúa, Chúa nhân từ đối với ai khiêm tốn, và thứ tha cho kẻ biết ăn năn. Xin nghe lời chúng con khẩn nguyện và rộng tay giáng phúc cho hết thảy chúng con sắp nhận lấy tro này, để chúng con kiên trì giữ bốn mươi ngày chay thánh, và nhờ đó được nên tinh tuyền, xứng đáng cử hành mầu nhiệm Vượt Qua của Ðức Ki-tô, Con Một Chúa, Ðấng hằng sống và hiển trị muôn đời."
+                },
+                {
+                  "sp": "CĐ.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Hoặc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Lạy Chúa, Chúa không muốn cho người có tội phải chết, nhưng muốn họ sám hối ăn năn. Xin dủ thương nghe lời chúng con cầu nguyện và thánh ✠ hoá nắm tro mà chúng con sẽ xức lên đầu để tỏ dấu nhìn nhận mình chỉ là thân cát bụi và sẽ trở về cát bụi. Xin giúp chúng con hằng cố gắng giữ Mùa Chay thánh này để được Chúa thứ tha tội lỗi và biết sống một đời sống mới theo hình ảnh Con Chúa Phục Sinh, Ðấng hằng sống và hiển trị muôn đời."
+                },
+                {
+                  "sp": "CĐ.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Chủ tế thinh lặng rảy nước thánh, rồi xức tro cho từng người có mặt và nói:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Hãy ăn năn sám hối và đón nhận tin mừng."
+                },
+                {
+                  "rubric": "Hoặc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Ta là thân cát bụi sẽ trở về cát bụi."
+                },
+                {
+                  "rubric": "Trong khi đó hát tiền xướng."
                 }
               ]
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "presentation_of_the_lord",
@@ -694,44 +967,152 @@ globalThis.countrySpecialLiturgies = {
         "insertRites": [
           {
             "rite": "blessing_of_candles",
+            "at": "start",
+            "default": "procession",
             "names": {
               "KR": "초 축복과 행렬",
-              "EN": "Blessing of Candles and Procession"
+              "EN": "Blessing of Candles and Procession",
+              "LA": "Benedictio candelarum et processio",
+              "IT": "Benedizione delle candele e processione",
+              "VN": "Làm phép và kiệu nến"
             },
-            "at": "start"
+            "choices": {
+              "procession": {
+                "KR": "제1양식: 행렬",
+                "EN": "First Form: Procession",
+                "IT": "Prima forma: Processione",
+                "LA": "Forma prima: Processio",
+                "VN": "Hình thức 1: Kiệu nến"
+              },
+              "solemn_entrance": {
+                "KR": "제2양식: 성대한 입당",
+                "EN": "Second Form: Solemn Entrance",
+                "IT": "Seconda forma: Ingresso solenne",
+                "LA": "Forma secunda: Introitus sollemnis",
+                "VN": "Hình thức 2: Nghi thức nhập lễ trọng thể"
+              }
+            }
           }
         ],
         "riteData": {
           "KR": {
             "blessing_of_candles": {
-              "choices": {
-                "procession": {
-                  "KR": "제1양식: 행렬",
-                  "EN": "First Form: Procession"
-                },
-                "solemn_entrance": {
-                  "KR": "제2양식: 성대한 입당",
-                  "EN": "Second Form: Solemn Entrance"
-                }
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
               },
               "variants": {
                 "procession": {
                   "lines": [
                     {
-                      "rubric": "신자들은 성당 밖이나 정한 장소에서 촛불을 켠다. 따름 노래에 이어 사제는 십자 성호를 긋고 인사와 권고를 한다."
+                      "rubric": "정해진 시간에 신자들은 행렬하여 들어갈 성당 바깥의 적당한 장소나 소성당에 모인다. 초에 불을 켜고 따름 노래를 부른다. 사제는 십자 성호를 긋고 신자들에게 인사한다."
                     },
                     {
-                      "rubric": "사제는 초를 축복하고 성수를 뿌린다. 모두 촛불을 들고 성당으로 행렬하며 노래한다."
+                      "sp": "✚",
+                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
+                    },
+                    {
+                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "기도합시다.\n모든 빛의 샘이시며 근원이신 하느님,\n오늘 모든 민족들을 비추시는 계시의 빛을\n의로운 시메온에게 보여 주셨으니\n저희의 간절한 기도를 들으시어\n이 초에 ✠ 강복하시고 거룩하게 하시며\n이 초를 손에 들고 하느님의 이름을 찬미하는 백성의 정성을 굽어보시어\n현세에서 덕을 닦아 마침내 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "참빛이신 하느님,\n하느님께서는 영원한 빛을 창조하시고 온 누리를 비추시니\n신자들의 마음을 밝혀 주시고\n성전에서 저희가 바치는 이 초의 광채로\n마침내 모든 이가 하느님의 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬을 합시다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "그리스도의 이름으로. 아멘."
+                    },
+                    {
+                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
                     }
                   ]
                 },
                 "solemn_entrance": {
                   "lines": [
                     {
-                      "rubric": "신자들은 성당 안에서 촛불을 켠다. 사제는 정해진 자리에서 인사하고 권고한 뒤 초를 축복한다."
+                      "rubric": "행렬할 수 없는 곳에서는 신자들은 손에 초를 들고 성당 안에 모인다. 사제가 초 축복을 위하여 정해 놓은 자리에 도착하면 신자들은 초에 불을 켜고 따름 노래를 부른다. 이어서 사제는 인사한다."
                     },
                     {
-                      "rubric": "사제와 봉사자들은 제대를 향해 행렬한다. 이어 대영광송과 본기도를 바친다."
+                      "sp": "✚",
+                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
+                    },
+                    {
+                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "기도합시다.\n모든 빛의 샘이시며 근원이신 하느님,\n오늘 모든 민족들을 비추시는 계시의 빛을\n의로운 시메온에게 보여 주셨으니\n저희의 간절한 기도를 들으시어\n이 초에 ✠ 강복하시고 거룩하게 하시며\n이 초를 손에 들고 하느님의 이름을 찬미하는 백성의 정성을 굽어보시어\n현세에서 덕을 닦아 마침내 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "참빛이신 하느님,\n하느님께서는 영원한 빛을 창조하시고 온 누리를 비추시니\n신자들의 마음을 밝혀 주시고\n성전에서 저희가 바치는 이 초의 광채로\n마침내 모든 이가 하느님의 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬을 합시다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "그리스도의 이름으로. 아멘."
+                    },
+                    {
+                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
                     }
                   ]
                 }
@@ -740,49 +1121,327 @@ globalThis.countrySpecialLiturgies = {
           },
           "EN": {
             "blessing_of_candles": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
               "variants": {
                 "procession": {
                   "lines": [
                     {
-                      "rubric": "The faithful light their candles at the place of assembly. After the chant, the priest makes the Sign of the Cross, greets the people and gives the invitation."
-                    },
-                    {
-                      "rubric": "The priest blesses the candles."
+                      "rubric": "The faithful gather outside the church. When the Priest arrives for the blessing, the candles are lit and the antiphon or another appropriate chant is sung. The Priest makes the Sign of the Cross and greets the people."
                     },
                     {
                       "sp": "C.",
-                      "text": "O God, true light, who create light eternal, spreading it far and wide, pour, we pray, into the hearts of the faithful the brilliance of perpetual light, so that all who are brightened in your holy temple by the splendor of these candles may happily reach the light of your glory. Through Christ our Lord."
+                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
+                    },
+                    {
+                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Let us pray.\nO God, source and origin of all light,\nwho on this day showed to the just man Simeon\nthe Light for revelation to the Gentiles,\nwe humbly ask that,\nin answer to your people’s prayers,\nyou may be pleased to sanctify with your blessing ✠ these candles,\nwhich we are eager to carry in praise of your name,\nso that, treading the path of virtue,\nwe may reach that light which never fails.\nThrough Christ our Lord."
                     },
                     {
                       "sp": "ALL",
                       "text": "Amen."
                     },
                     {
-                      "rubric": "The priest sprinkles the candles with holy water. The procession goes to the church with lighted candles and singing."
+                      "rubric": "Or:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "O God, true light, who create light eternal,\nspreading it far and wide,\npour, we pray, into the hearts of the faithful\nthe brilliance of perpetual light,\nso that all who are brightened in your holy temple\nby the splendor of these candles\nmay happily reach the light of your glory.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
+                    },
+                    {
+                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
                     }
                   ]
                 },
                 "solemn_entrance": {
                   "lines": [
                     {
-                      "rubric": "The faithful light their candles in the church. The priest greets the people, gives the invitation, and blesses the candles at the appointed place."
+                      "rubric": "The faithful gather in the church holding candles. At the place of blessing the candles are lit and the antiphon or another appropriate chant is sung. The Priest greets the people."
                     },
                     {
-                      "rubric": "The priest and ministers process to the altar. The Gloria and Collect follow."
+                      "sp": "C.",
+                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
+                    },
+                    {
+                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Let us pray.\nO God, source and origin of all light,\nwho on this day showed to the just man Simeon\nthe Light for revelation to the Gentiles,\nwe humbly ask that,\nin answer to your people’s prayers,\nyou may be pleased to sanctify with your blessing ✠ these candles,\nwhich we are eager to carry in praise of your name,\nso that, treading the path of virtue,\nwe may reach that light which never fails.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Or:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "O God, true light, who create light eternal,\nspreading it far and wide,\npour, we pray, into the hearts of the faithful\nthe brilliance of perpetual light,\nso that all who are brightened in your holy temple\nby the splendor of these candles\nmay happily reach the light of your glory.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
+                    },
+                    {
+                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "LA": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "Fideles congregantur extra ecclesiam. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Vel:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "Fideles congregantur in ecclesia candelas manibus tenentes. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Vel:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "IT": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "I fedeli si radunano fuori della chiesa. Si accendono le candele e si canta l’antifona. Il sacerdote saluta il popolo."
+                    },
+                    {
+                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, fonte e principio di ogni luce,\nche oggi hai manifestato al giusto Simeone\nil Cristo, luce per rivelarti alle genti,\nti supplichiamo di benedire ✠ questi ceri\ne di ascoltare le preghiere del tuo popolo\nche viene incontro a te con questi segni luminosi\ne con inni di lode;\nguidalo sulla via del bene,\nperché giunga alla luce che non ha fine.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Oppure:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, vera luce, che crei e diffondi la luce eterna,\nriempi i cuori dei fedeli del fulgore della luce perenne,\nperché quanti nel tuo santo tempio sono illuminati\ndalla fiamma di questi ceri\ngiungano felicemente allo splendore della tua gloria.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Andiamo in pace incontro al Signore."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "I fedeli si radunano nella chiesa. Si accendono le candele mentre si canta l’antifona. Il sacerdote saluta il popolo."
+                    },
+                    {
+                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, fonte e principio di ogni luce,\nche oggi hai manifestato al giusto Simeone\nil Cristo, luce per rivelarti alle genti,\nti supplichiamo di benedire ✠ questi ceri\ne di ascoltare le preghiere del tuo popolo\nche viene incontro a te con questi segni luminosi\ne con inni di lode;\nguidalo sulla via del bene,\nperché giunga alla luce che non ha fine.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Oppure:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, vera luce, che crei e diffondi la luce eterna,\nriempi i cuori dei fedeli del fulgore della luce perenne,\nperché quanti nel tuo santo tempio sono illuminati\ndalla fiamma di questi ceri\ngiungano felicemente allo splendore della tua gloria.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Andiamo in pace incontro al Signore."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "VN": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  1055,
+                  1056
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "Hình thức 1: Kiệu nến; giáo dân tụ họp ngoài nhà thờ chính. Chủ tế chào giáo dân như thường lệ và đọc:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
+                    },
+                    {
+                      "rubric": "Làm phép nến:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
+                    },
+                    {
+                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "Hình thức 2: Nghi thức nhập lễ trọng thể; giáo dân tụ họp trong nhà thờ. Chủ tế đến nơi đã định ngoài cung thánh."
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
+                    },
+                    {
+                      "rubric": "Làm phép nến:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
+                    },
+                    {
+                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
                     }
                   ]
                 }
               }
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "pentecost",
@@ -796,14 +1455,6 @@ globalThis.countrySpecialLiturgies = {
         "include": [
           "Sequence"
         ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after",
-          "Sequence"
-        ],
         "insertRites": []
       },
       {
@@ -811,14 +1462,6 @@ globalThis.countrySpecialLiturgies = {
         "include": [
           "gloria",
           "creed"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after",
-          "Sequence"
         ],
         "observedFeast": "corpus_christi",
         "dayOffset": 0,
@@ -904,6 +1547,41 @@ globalThis.countrySpecialLiturgies = {
                     },
                     {
                       "rubric": "After the procession, Benediction is given and the Blessed Sacrament is reposed."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "LA": {
+            "eucharistic_procession": {
+              "source": {
+                "edition": "De sacra communione et de cultu mysterii eucharistici extra Missam",
+                "reference": "https://www.iubilaeum2025.va/content/dam/iubilaeum2025/programmi-eventi/locandine/spiritualita-mariana/libretto/ENG_VEGLIA.pdf"
+              },
+              "variants": {
+                "omit": {
+                  "lines": []
+                },
+                "include": {
+                  "lines": [
+                    {
+                      "rubric": "Post processionem, ad benedictionem cum Sanctissimo Sacramento cantari potest hymnus eucharisticus."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Tantum ergo Sacramentum\nveneremur cernui,\net antiquum documentum\nnovo cedat ritui;\npraestet fides supplementum\nsensuum defectui.\nGenitori Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio;\nprocedenti ab utroque\ncompar sit laudatio. Amen."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Oremus. Deus, qui nobis sub sacramento mirabili passionis tuae memoriam reliquisti: tribue, quaesumus, ita nos Corporis et Sanguinis tui sacra mysteria venerari, ut redemptionis tuae fructum in nobis iugiter sentiamus. Qui vivis et regnas in saecula saeculorum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Benedictio cum Sanctissimo Sacramento, deinde repositio."
                     }
                   ]
                 }
@@ -1417,51 +2095,9 @@ globalThis.countrySpecialLiturgies = {
             "labelPattern": "전야\\s*미사"
           }
         },
-        "data": {
-          "VN": {
-            "entrance": {
-              "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "collect": {
-              "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "prayer_offerings": {
-              "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "communion": {
-              "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "prayer_after": {
-              "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            }
-          }
-        },
         "source": {
           "kind": "missal-fixed-formulary",
           "calendarInvariant": true
-        },
-        "sourceTextFallbacks": {
-          "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
         },
         "fallbackSource": {
           "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -1598,14 +2234,7 @@ globalThis.countrySpecialLiturgies = {
               ]
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "easter_vigil",
@@ -1624,7 +2253,6 @@ globalThis.countrySpecialLiturgies = {
           "ES": "Vigilia Pascual en la Noche Santa",
           "DE": "Die Feier der Osternacht"
         },
-        "data": {},
         "order": [
           {
             "section": "light",
@@ -1999,13 +2627,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       }
     ]

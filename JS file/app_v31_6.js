@@ -9385,14 +9385,14 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return result;
     }
 
-    function dailySourceMassForPrimary(parsed, primaryData, primaryLang, lang, fixed = {}) {
+    function dailySourceMassForPrimary(parsed, primaryData, primaryLang, lang) {
         if (parsed.serverRecord?.kind === 'edited' || !Array.isArray(parsed.sourceMasses)) return parsed;
         // Some memorial and All Souls publications omit citations for optional slots.
         // Use each dated Mass as a unit and require all comparable principal readings.
         const required = ['reading1','gospel'];
         if (required.some(key => !calendarSectionOptions(primaryData[key], primaryLang).some(option => option.citation))) return parsed;
         const matches = (candidate, key) => calendarSectionOptions(primaryData[key], primaryLang).filter(original =>
-            calendarSectionOptions(fixed[key] || candidate.data?.[key], lang).some(translated =>
+            calendarSectionOptions(candidate.data?.[key], lang).some(translated =>
                 primaryCalendarOptionsCorrespond(key, original, translated, primaryLang, lang))).length;
         const score = candidate => required.every(key => matches(candidate, key))
             ? required.reduce((sum,key) => sum + 10 * matches(candidate,key), 0)
@@ -9432,8 +9432,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 || (!temporal && !knownSourceId && sameNativeIdentity && localMissalTitleScore(expected, parsed.title) >= 0.85))));
         const sameRank = primaryCalendarRank(info) === primaryCalendarRank(nativeInfo);
         const data = {}, properSources = {}, unavailable = [];
-        const primarySpecial = countrySpecialMassRecord(date, state.selectedLocationCode || state.currentLoc);
-        const primaryData = Object.assign({}, primarySpecial?.data?.[primaryLang] || {}, primary.data || {});
+        const primaryData = primary.data || {};
         // A regional lectionary may choose different readings for the same
         // observance. Retain these as language-specific options. An unnamed
         // publisher heading requires both main readings to establish identity.
@@ -9451,12 +9450,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             || confirmedTemporal || (sameNativeIdentity && unnamed && anchorsAgree)));
         const sameCelebration = !knownConflict && !!(sourceTemporal || confirmedTemporal || (sameRank && (sameName || sourceMatchesNativeName)));
         const localized = primaryCalendarMissalEntry(lang, date, info);
-        const fixed = primaryCalendarSpecialRecord(lang, date)?.data?.[lang] || {};
-        const scriptureSource = dailySourceMassForPrimary(parsed, primaryData, primaryLang, lang, fixed);
+        const scriptureSource = dailySourceMassForPrimary(parsed, primaryData, primaryLang, lang);
         const scripture = new Set(['reading1','reading2','psalm','gospel_accl','gospel']);
         for (const key of scripture) {
             if (key === 'reading2' && !sourceSectionHasContent(primaryData[key])) continue;
-            const candidate = fixed[key] || scriptureSource.data?.[key];
+            const candidate = scriptureSource.data?.[key];
             const matched = primaryCalendarScriptureSection(key, primaryData[key], candidate, primaryLang, lang);
             if (sameObservance && sourceSectionHasContent(parsed.data?.[key])) data[key] = regionalCalendarScriptureSection(parsed,key,lang,expected,scriptureSource.sourceSelection ? scriptureSource : null);
             else if (matched) data[key] = matched;
@@ -9469,7 +9467,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 if (parsed.properSources?.[key]) properSources[key] = cloneData(parsed.properSources[key]);
                 continue;
             }
-            const stored = fixed[key] || localized?.data?.[key];
+            const stored = localized?.data?.[key];
             if (sourceSectionHasContent(stored)) {
                 data[key] = typeof stored === 'object' ? cloneData(stored) : formattedLocalMissalSection(lang, key, stored);
                 properSources[key] = {kind:'primary-calendar-missal',title:localized?.sectionSources?.[key]?.title || localized?.title || expected,page:localized?.sectionSources?.[key]?.page || localized?.page || 0};
@@ -9571,8 +9569,6 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             state.liturgyInfo.taiwanPrefaceKeys = taiwanDailyPrefaceKeys(sourceDate, parsed);
         }
         if (!parsed.serverRecord && !parsed.primaryCalendarProjection) parsed = completeMissingDailyProperSections(parsed, lang, sourceDate);
-        const fixed = primaryCalendarSpecialRecord(lang, sourceDate)?.data?.[lang];
-        if (fixed) parsed = {...parsed, data: {...parsed.data, ...cloneData(fixed)}};
         const officialLocalProperSections = new Set(
             parsed.officialLocalProper && Array.isArray(parsed.officialLocalProper.sectionKeys)
                 ? parsed.officialLocalProper.sectionKeys
@@ -10597,9 +10593,18 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         (country.celebrations || []).forEach(entry => celebrations.set(entry.id, mergeSpecialLiturgyDefinition(celebrations.get(entry.id), entry)));
         (published.celebrations || []).forEach(entry => celebrations.set(entry.id, mergeSpecialLiturgyDefinition(celebrations.get(entry.id), entry)));
         const enabledIds = new Set(registry.specialMassIds || []);
+        const collect = globalThis.ordoServerCollector;
+        const server = collect ? globalThis.ordoSpecialDailyFormularies : null;
+        const selectEntries = items => Array.from(items.values()).filter(entry => collect || enabledIds.has(entry.id)).map(entry => {
+            const {data, sourceTextFallbacks, ...order} = entry;
+            if (!collect) return order;
+            const bundled = mergeSpecialLiturgyDefinition(server?.universal?.[entry.id], server?.[dataJurisdictionForLocation(locationCode)]?.[entry.id]);
+            return mergeSpecialLiturgyDefinition({...entry},bundled);
+        });
         return {
-            vigils: Array.from(vigils.values()).filter(entry => enabledIds.has(entry.id)),
-            celebrations: Array.from(celebrations.values()).filter(entry => enabledIds.has(entry.id)),
+            vigils: selectEntries(vigils),
+            celebrations: selectEntries(celebrations),
+            allSouls: collect ? mergeSpecialLiturgyDefinition(common.allSouls || {}, country.allSouls || {}) : undefined,
             holySaturday: celebrations.get('holy_saturday'),
             feastTransfers:mergeSpecialLiturgyDefinition(country.feastTransfers || {},published.feastTransfers || {}), definitionFile:country.definitionFile || 'tools/special_liturgies/common.py' };
     }
@@ -10634,7 +10639,6 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }
         if (feast === 'ascension') return addDays(easter,calendar.ascension === 'thursday' ? 39 : 42);
         if (feast === 'pentecost') return addDays(easter,49);
-        if (feast === 'corpus_christi') return addDays(easter,calendar.corpusChristi === 'thursday' ? 60 : 63);
         if (feast === 'corpus_christi') return addDays(easter,calendar.corpusChristi === 'thursday' ? 60 : 63);
         const dates = {assumption:[7,15],peter_paul:[5,29],john_baptist:[5,24]};
         const fixed = dates[feast];
@@ -15017,6 +15021,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     function countrySpecialMassRecord(date, locationCode) {
         const selector = getStrictMassSelector(date);
         const profile = specialLiturgyProfile(locationCode);
+        if (globalThis.ordoServerCollector && selector.allSoulsChoice) return profile.allSouls?.[selector.allSoulsChoice];
         if (selector.specialVigil) return profile.vigils.find(entry => entry.id === selector.specialVigil && entry.enabled !== false);
         if (isHolySaturday(date)) return profile.holySaturday;
         return profile.celebrations.find(entry => specialDefinitionMatchesDate(entry, date, locationCode)) || null;
@@ -19051,6 +19056,34 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return '';
     }
 
+    function massCopyrightNotices(lang, locationCode) {
+        const notices = {
+            KR: 'ⓒ 한국천주교주교회의, 2017. All Rights Reserved.',
+            VN: '2005 © - Hội đồng Giám mục Việt Nam',
+            EN: 'The English translation of The Roman Missal © 2010, International Commission on English in the Liturgy Corporation. All rights reserved.',
+            LA: '© Libreria Editrice Vaticana',
+            JP: '© apud Administrationem Patrimonii Sedis Apostolicae in Civitate Vaticana, 2008.',
+            ZH: '© 天主教會台灣地區主教團禮儀委員會',
+            IT: '© 2020 Fondazione di Religione Santi Francesco d’Assisi e Caterina da Siena',
+            DE: '© Ständige Kommission für die Herausgabe der gemeinsamen liturgischen Bücher im deutschen Sprachgebiet'
+        };
+        const jurisdiction = dataJurisdictionForLocation(locationCode);
+        if (lang === 'PT') {
+            return [jurisdiction === 'BR'
+                ? 'Missal Romano · Conferência Nacional dos Bispos do Brasil · Edições CNBB'
+                : '© Conferência Episcopal Portuguesa / Secretariado Nacional de Liturgia. Reservados todos os direitos de acordo com a legislação em vigor.'];
+        }
+        if (lang === 'ES') {
+            if (jurisdiction === 'MX') return ['Misal Romano · Conferencia del Episcopado Mexicano'];
+            if (conoSurCountries.has(jurisdiction)) return ['Misal Romano para los países del Cono Sur · Conferencias Episcopales del Cono Sur'];
+            return ['Misal Romano · Conferencia Episcopal Española · Libros Litúrgicos'];
+        }
+        if (lang === 'EN' && isIrelandJurisdiction(locationCode)) {
+            return [notices.EN, '© Irish Episcopal Commission for Liturgy, 2009.'];
+        }
+        return notices[lang] ? [notices[lang]] : [];
+    }
+
     function updateFooterCopyright() {
         const footer = document.getElementById('main-footer');
         if (!footer) return;
@@ -19058,18 +19091,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         if (state.activeTab === 'prayers') {
             copyright = localizedPrayerCopyrightText([state.currentLoc, state.targetLang]);
         } else if (state.activeTab !== 'hymns' && state.activeTab !== 'churches') {
-            if(state.currentLoc === 'KR' || state.targetLang === 'KR') copyright += `ⓒ 한국천주교주교회의, 2017. All Rights Reserved.<br>`;
-            if(state.currentLoc === 'VN' || state.targetLang === 'VN') copyright += `2005 © - Hội đồng Giám mục Việt Nam<br>`;
-            if(state.currentLoc === 'EN' || state.targetLang === 'EN') copyright += `© 2010, International Commission on English in the Liturgy Corporation.<br>`;
-            if((state.currentLoc === 'EN' && isIrelandJurisdiction(state.selectedLocationCode))
-                || (state.targetLang === 'EN' && isIrelandJurisdiction(state.targetLocationCode))) {
-                copyright += `© Irish Episcopal Commission for Liturgy, 2009.<br>`;
-            }
-            if(state.currentLoc === 'LA' || state.targetLang === 'LA') copyright += `© Libreria Editrice Vaticana<br>`;
-            if (state.currentLoc === 'JP' || state.targetLang === 'JP') {
-                copyright += '© apud Administrationem Patrimonii Sedis Apostolicae in Civitate Vaticana, 2008.<br>';
-            }
-            if(state.transMode === 'ai') copyright += `ⓒ Google AI Translation, 2026.`;
+            const notices = new Set([
+                ...massCopyrightNotices(state.currentLoc, state.selectedLocationCode),
+                ...massCopyrightNotices(state.targetLang, state.targetLocationCode)
+            ]);
+            if (state.transMode === 'ai') notices.add('ⓒ Google AI Translation, 2026.');
+            copyright = [...notices].map(escapeHtml).join('<br>');
         }
         appVersionFooterHtml();
         footer.innerHTML = copyright;
@@ -23034,6 +23061,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
             const sourceChoiceData = buildSourceChoiceDisplayData(data, baseId, leftL.toLowerCase(), rightL.toLowerCase());
             if (sourceChoiceData) Object.assign(data, sourceChoiceData);
+            if (item.__specialTitles) data.header = {...data.header, ...item.__specialTitles};
             // Source-only prayer choices still share the authorized conclusion
             // formula. Supply it after clearing the opposite display language.
             if (strictPrayerKeys.has(baseId) && !data.__publishedDailySource) ensureLocalizedPrayerConclusions(data.lines, baseId);

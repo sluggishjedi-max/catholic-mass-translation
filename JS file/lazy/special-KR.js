@@ -2445,72 +2445,6 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
           }
         }
       },
-      "data": {
-        "KR": {
-          "collect": {
-            "text": "하느님, 주님이신 그리스도의 영광스러운 부활로 이 거룩한 밤을 비추셨으니\n저희가 교회 안에서 하느님의 자녀가 되었음을 깨닫고\n저희 모두 몸과 마음이 새로워져 하느님을 충실히 섬기게 하소서.\n성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "하느님, 주님이신 그리스도의 영광스러운 부활로 이 거룩한 밤을 비추셨으니"
-              },
-              {
-                "sp": "",
-                "text": "저희가 교회 안에서 하느님의 자녀가 되었음을 깨닫고"
-              },
-              {
-                "sp": "",
-                "text": "저희 모두 몸과 마음이 새로워져 하느님을 충실히 섬기게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "주님, 저희가 바치는 기도와 제물을 받아들이시어\n오늘 시작하는 이 파스카 신비로 주님께서 마련하신 영원한 생명을 얻게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "주님, 저희가 바치는 기도와 제물을 받아들이시어"
-              },
-              {
-                "sp": "",
-                "text": "오늘 시작하는 이 파스카 신비로 주님께서 마련하신 영원한 생명을 얻게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "communion": {
-            "text": "그리스도 우리의 파스카 양으로 희생되셨으니, 순결과 진실의 누룩 없는 빵으로 축제를 지내세. 알렐루야.",
-            "cit_kr": "1코린 5,7-8 참조"
-          },
-          "prayer_after": {
-            "text": "주님, 저희가 파스카 성사로 힘을 얻고 비오니\n사랑의 성령을 부어 주시어 그 사랑으로 한마음이 되게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "주님, 저희가 파스카 성사로 힘을 얻고 비오니"
-              },
-              {
-                "sp": "",
-                "text": "사랑의 성령을 부어 주시어 그 사랑으로 한마음이 되게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "preface": {
-            "text": "부활 감사송 1: 파스카의 신비, 이 밤에"
-          }
-        }
-      },
       "sourceParts": {
         "KR": {}
       },
@@ -2559,52 +2493,9 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
           "labelPattern": "전야\\s*미사"
         }
       },
-      "data": {
-        "VN": {
-          "entrance": {
-            "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "collect": {
-            "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "prayer_offerings": {
-            "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "communion": {
-            "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "prayer_after": {
-            "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          }
-        }
-      },
       "source": {
         "kind": "missal-fixed-formulary",
         "calendarInvariant": true
-      },
-      "sourceTextFallbacks": {
-        "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa.",
-        "KR": "Title: 주님 성탄 대축일 전야미사\nMarkdown Content:\n입당송\n탈출 16,6-7 참조\n오늘 너희는 우리를 구원하러 오시는 분이 주님이심을 알게 되리라. 아침이 되면 주님의 영광을 보리라.\n\n본기도\n하느님, 구원을 기다리는 저희에게 해마다 기쁨을 주시니\n저희를 구원하러 오시는 성자를 기꺼이 맞이하여\n심판하러 오실 우리 주 예수 그리스도를 두려움 없이 뵈옵게 하소서.\n성자께서는 성부와 …….\n\n제1독서\n<주님께서 너를 마음에 들어 하셨다.>\n▥ 이사야서의 말씀입니다.\n62,1-5\n1 시온 때문에 나는 잠잠히 있을 수가 없고\n예루살렘 때문에 나는 가만히 있을 수가 없다,\n그의 의로움이 빛처럼 드러나고 그의 구원이 횃불처럼 타오를 때까지.\n2 그러면 민족들이 너의 의로움을, 임금들이 너의 영광을 보리라.\n너는 주님께서 친히 지어 주실 새로운 이름으로 불리리라.\n3 너는 주님의 손에 들려 있는 화려한 면류관이 되고\n너의 하느님 손바닥에 놓여 있는 왕관이 되리라.\n4 다시는 네가 ‘소박맞은 여인’이라,\n다시는 네 땅이 ‘버림받은 여인’이라 일컬어지지 않으리라.\n오히려 너는 ‘내 마음에 드는 여인’이라,\n너의 땅은 ‘혼인한 여인’이라 불리리니 주님께서 너를 마음에 들어 하시고\n네 땅을 아내로 맞아들이실 것이기 때문이다.\n5 정녕 총각이 처녀와 혼인하듯 너를 지으신 분께서 너와 혼인하고\n신랑이 신부로 말미암아 기뻐하듯\n너의 하느님께서는 너로 말미암아 기뻐하시리라.\n주님의 말씀입니다.\n◎ 하느님, 감사합니다.\n\n화답송\n시편 89(88),4-5.16-17.27과 29(◎ 2ㄱ)\n◎ 주님의 자애를 영원히 노래하오리다.\n○ 나는 내가 뽑은 이와 계약을 맺고, 나의 종 다윗에게 맹세하였노라. “영원토록 네 후손을 굳건히 하고, 대대로 이어 갈 네 왕좌를 세우노라.” ◎\n○ 행복하여라, 축제의 기쁨을 아는 백성! 주님, 그들은 당신 얼굴 그 빛 속을 걷나이다. 그들은 날마다 당신 이름으로 기뻐하고, 당신 정의로 힘차게 일어서나이다. ◎\n○ 그는 나를 부르리라. “당신은 저의 아버지, 저의 하느님, 제 구원의 바위.” 영원토록 그에게 내 자애를 베풀리니, 그와 맺은 내 계약 변함이 없으리라. ◎\n\n제2독서\n<다윗의 후손이신 그리스도에 대한 바오로의 증언>\n▥ 사도행전의 말씀입니다.\n13,16-17.22-25\n피시디아의 안티오키아에 간 바오로는 회당에서 16 일어나\n조용히 하라고 손짓한 다음 이렇게 말하였다.\n“이스라엘인 여러분, 그리고 하느님을 경외하는 여러분,\n내 말을 들어 보십시오.\n17 이 이스라엘 백성의 하느님께서는 우리 조상들을 선택하시고,\n이집트 땅에서 나그네살이할 때에 그들을 큰 백성으로 키워 주셨으며,\n권능의 팔로 그들을 거기에서 데리고 나오셨습니다.\n22 그러고 나서 그들에게 다윗을 임금으로 세우셨습니다.\n그에 대해서는 ‘내가 이사이의 아들 다윗을 찾아냈으니,\n그는 내 마음에 드는 사람으로 나의 뜻을 모두 실천할 것이다.’ 하고\n증언해 주셨습니다.\n23 이 다윗의 후손 가운데에서,\n하느님께서는 약속하신 대로 예수님을 구원자로 이스라엘에 보내셨습니다.\n24 이분께서 오시기 전에 요한이 이스라엘 온 백성에게\n회개의 세례를 미리 선포하였습니다.\n25 요한은 사명을 다 마칠 무렵 이렇게 말하였습니다.\n‘너희는 내가 누구라고 생각하느냐? 나는 그분이 아니다.\n그분께서는 내 뒤에 오시는데,\n나는 그분의 신발 끈을 풀어 드리기에도 합당하지 않다.’”\n주님의 말씀입니다.\n◎ 하느님, 감사합니다.\n\n복음 환호송\n◎ 알렐루야.\n○ 내일 세상의 죄악이 사라지고 구세주 우리를 다스리시리라.\n◎ 알렐루야.\n\n복음\n<다윗의 자손이신 예수 그리스도의 족보>\n✠ 마태오가 전한 거룩한 복음입니다.\n1,1-25\n1 다윗의 자손이시며 아브라함의 자손이신 예수 그리스도의 족보.\n2 아브라함은 이사악을 낳고 이사악은 야곱을 낳았으며\n야곱은 유다와 그 형제들을 낳았다.\n3 유다는 타마르에게서 페레츠와 제라를 낳고\n페레츠는 헤츠론을 낳았으며 헤츠론은 람을 낳았다.\n4 람은 암미나답을 낳고 암미나답은 나흐손을 낳았으며 나흐손은 살몬을 낳았다.\n5 살몬은 라합에게서 보아즈를 낳고 보아즈는 룻에게서 오벳을 낳았다.\n오벳은 이사이를 낳고 6 이사이는 다윗 임금을 낳았다.\n다윗은 우리야의 아내에게서 솔로몬을 낳고,\n7 솔로몬은 르하브암을 낳았으며 르하브암은 아비야를 낳고\n아비야는 아삽을 낳았다.\n8 아삽은 여호사팟을 낳고 여호사팟은 여호람을 낳았으며 여호람은 우찌야를 낳았다.\n9 우찌야는 요탐을 낳고 요탐은 아하즈를 낳았으며 아하즈는 히즈키야를 낳았다.\n10 히즈키야는 므나쎄를 낳고 므나쎄는 아몬을 낳았으며 아몬은 요시야를 낳았다.\n11 요시야는 바빌론 유배 때에 여호야킨과 그 동생들을 낳았다.\n12 바빌론 유배 뒤에 여호야킨은 스알티엘을 낳고 스알티엘은 즈루빠벨을 낳았다.\n13 즈루빠벨은 아비훗을 낳고 아비훗은 엘야킴을 낳았으며 엘야킴은 아조르를 낳았다.\n14 아조르는 차독을 낳고 차독은 아킴을 낳았으며 아킴은 엘리웃을 낳았다.\n15 엘리웃은 엘아자르를 낳고 엘아자르는 마탄을 낳았으며 마탄은 야곱을 낳았다.\n16 야곱은 마리아의 남편 요셉을 낳았는데,\n마리아에게서 그리스도라고 불리는 예수님께서 태어나셨다.\n17 그리하여 이 모든 세대의 수는 아브라함부터 다윗까지가 십사 대이고,\n다윗부터 바빌론 유배까지가 십사 대이며,\n바빌론 유배부터 그리스도까지가 십사 대이다.\n18 예수 그리스도께서는 이렇게 탄생하셨다.\n그분의 어머니 마리아가 요셉과 약혼하였는데,\n그들이 같이 살기 전에 마리아가 성령으로 말미암아 잉태한 사실이 드러났다.\n19 마리아의 남편 요셉은 의로운 사람이었고\n또 마리아의 일을 세상에 드러내고 싶지 않았으므로,\n남모르게 마리아와 파혼하기로 작정하였다.\n20 요셉이 그렇게 하기로 생각을 굳혔을 때, 꿈에 주님의 천사가 나타나 말하였다.\n“다윗의 자손 요셉아, 두려워하지 말고 마리아를 아내로 맞아들여라.\n그 몸에 잉태된 아기는 성령으로 말미암은 것이다.\n21 마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.\n그분께서 당신 백성을 죄에서 구원하실 것이다.”\n22 주님께서 예언자를 통하여 하신 말씀이 이루어지려고 이 모든 일이 일어났다.\n곧 23 “보아라, 동정녀가 잉태하여 아들을 낳으리니\n그 이름을 임마누엘이라고 하리라.” 하신 말씀이다.\n임마누엘은 번역하면 ‘하느님께서 우리와 함께 계시다.’는 뜻이다.\n24 잠에서 깨어난 요셉은 주님의 천사가 명령한 대로 아내를 맞아들였다.\n25 그러나 아내가 아들을 낳을 때까지 잠자리를 같이하지 않았다.\n그리고 아들의 이름을 예수라고 하였다.\n주님의 말씀입니다.\n◎ 그리스도님, 찬미합니다.\n<또는>\n<마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.>\n✠ 마태오가 전한 거룩한 복음입니다.\n1,18-25\n18 예수 그리스도께서는 이렇게 탄생하셨다.\n그분의 어머니 마리아가 요셉과 약혼하였는데,\n그들이 같이 살기 전에 마리아가 성령으로 말미암아 잉태한 사실이 드러났다.\n19 마리아의 남편 요셉은 의로운 사람이었고\n또 마리아의 일을 세상에 드러내고 싶지 않았으므로,\n남모르게 마리아와 파혼하기로 작정하였다.\n20 요셉이 그렇게 하기로 생각을 굳혔을 때, 꿈에 주님의 천사가 나타나 말하였다.\n“다윗의 자손 요셉아, 두려워하지 말고 마리아를 아내로 맞아들여라.\n그 몸에 잉태된 아기는 성령으로 말미암은 것이다.\n21 마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.\n그분께서 당신 백성을 죄에서 구원하실 것이다.”\n22 주님께서 예언자를 통하여 하신 말씀이 이루어지려고 이 모든 일이 일어났다.\n곧 23 “보아라, 동정녀가 잉태하여 아들을 낳으리니\n그 이름을 임마누엘이라고 하리라.” 하신 말씀이다.\n임마누엘은 번역하면 ‘하느님께서 우리와 함께 계시다.’는 뜻이다.\n24 잠에서 깨어난 요셉은 주님의 천사가 명령한 대로 아내를 맞아들였다.\n25 그러나 아내가 아들을 낳을 때까지 잠자리를 같이하지 않았다.\n그리고 아들의 이름을 예수라고 하였다.\n주님의 말씀입니다.\n◎ 그리스도님, 찬미합니다.\n\n예물 기도\n주님,\n성자의 탄생으로 저희 구원이 시작되었으니\n저희가 더욱 정성스러운 제사로 이 성대한 축제를 맞이하게 하소서.\n우리 주 …….\n\n영성체송\n이사 40,5 참조\n주님의 영광이 드러나리니, 모든 사람이 우리 하느님의 구원을 보리라.\n\n영성체 후 기도\n주님, 천상 양식을 먹고 마신 저희가\n성자의 탄생을 기리며 새로운 힘을 얻게 하소서.\n성자께서는 영원히 ……."
       },
       "fallbackSource": {
         "authority": "한국천주교주교회의",
@@ -2737,13 +2628,6 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
           }
         }
       },
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "requiredSourceSections": {
         "KR": [
           "reading1",
@@ -3242,81 +3126,6 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
           }
         }
       },
-      "data": {
-        "KR": {
-          "entrance": {
-            "text": "파스카 축제 엿새 전에 주님께서 예루살렘에 들어오실 때, 아이들이 종려나무 가지를 들고, 그분을 맞으러 나가 외치는 소리, “높은 데서 호산나! 당신의 크신 자비로 오시는 분, 찬미받으소서.”\n성문들아, 머리를 들어라. 영원한 문들아, 일어서라. 영광의 임금님 들어가신다. 영광의 임금님, 누구이신가? 만군의 주님, 그분이 영광의 임금님이시다.",
-            "cit_kr": "요한 12,1.12-13; 시편 24(23),9-10"
-          },
-          "collect": {
-            "text": "전능하시고 영원하신 하느님,\n구세주께서 스스로 자신을 낮추시어 사람이 되시고 십자가의 형벌을 받으셨으니\n저희도 주님의 수난에 참여하여 부활의 영광을 함께 누리게 하소서.\n성자께서는 성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "전능하시고 영원하신 하느님,"
-              },
-              {
-                "sp": "",
-                "text": "구세주께서 스스로 자신을 낮추시어 사람이 되시고 십자가의 형벌을 받으셨으니"
-              },
-              {
-                "sp": "",
-                "text": "저희도 주님의 수난에 참여하여 부활의 영광을 함께 누리게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "성자께서는 성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시나이다."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "주님, 저희 공로로는 주님과 화해할 길이 없사오니\n외아드님의 수난으로 저희를 용서하시고\n이 거룩한 희생 제사로 저희에게 자비를 베푸소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "주님, 저희 공로로는 주님과 화해할 길이 없사오니"
-              },
-              {
-                "sp": "",
-                "text": "외아드님의 수난으로 저희를 용서하시고"
-              },
-              {
-                "sp": "",
-                "text": "이 거룩한 희생 제사로 저희에게 자비를 베푸소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "communion": {
-            "text": "아버지, 이 잔을 비켜 갈 수 없어 제가 마셔야 한다면, 아버지의 뜻이 이루어지게 하소서.",
-            "cit_kr": "마태 26,42 참조"
-          },
-          "prayer_after": {
-            "text": "주님, 거룩한 양식을 가득히 받고 간절히 비오니\n성자의 죽음으로 저희 믿음에 희망이 넘치게 하셨듯이\n성자의 부활로 저희가 영원한 목적지에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "주님, 거룩한 양식을 가득히 받고 간절히 비오니"
-              },
-              {
-                "sp": "",
-                "text": "성자의 죽음으로 저희 믿음에 희망이 넘치게 하셨듯이"
-              },
-              {
-                "sp": "",
-                "text": "성자의 부활로 저희가 영원한 목적지에 이르게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          }
-        }
-      },
       "prefaceNames": {
         "KR": "주님 수난 성지 주일 감사송: 주님의 수난",
         "EN": "Palm Sunday Preface: The Passion of the Lord"
@@ -3677,80 +3486,6 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
                 581
               ]
             }
-          }
-        }
-      },
-      "data": {
-        "KR": {
-          "entrance": {
-            "text": "우리는 우리 주 예수 그리스도의 십자가를 자랑하리라. 주님은 우리 구원이요 생명이며 부활이시니, 우리는 그분을 통하여 구원과 자유를 얻었네.",
-            "cit_kr": "갈라 6,14 참조"
-          },
-          "collect": {
-            "text": "하느님, 성자께서는 죽음을 앞두시고\n이 거룩한 만찬으로 새롭고 영원한 제사와 사랑의 잔치를 교회에 맡기셨으니\n이 놀라운 신비에 참여하는 저희에게 넘치는 사랑과 생명을 주소서.\n성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "하느님, 성자께서는 죽음을 앞두시고"
-              },
-              {
-                "sp": "",
-                "text": "이 거룩한 만찬으로 새롭고 영원한 제사와 사랑의 잔치를 교회에 맡기셨으니"
-              },
-              {
-                "sp": "",
-                "text": "이 놀라운 신비에 참여하는 저희에게 넘치는 사랑과 생명을 주소서."
-              },
-              {
-                "sp": "",
-                "text": "성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "주님, 그리스도의 희생을 기념하여 이 제사를 드릴 때마다\n저희에게 구원이 이루어지오니 이 거룩한 신비를 정성껏 거행하게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "주님, 그리스도의 희생을 기념하여 이 제사를 드릴 때마다"
-              },
-              {
-                "sp": "",
-                "text": "저희에게 구원이 이루어지오니 이 거룩한 신비를 정성껏 거행하게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "communion": {
-            "text": "주님이 말씀하신다. 이는 너희를 위하여 내어 줄 내 몸이다. 이 잔은 내 피로 맺는 새 계약이다. 너희는 이 빵을 먹고 이 잔을 마실 때마다 나를 기억하여 이를 행하여라.",
-            "cit_kr": "1코린 11,24-25 참조"
-          },
-          "prayer_after": {
-            "text": "전능하신 하느님,\n저희가 현세에서 성자의 만찬으로 힘을 얻고\n영원한 잔치에서 은총을 가득히 받게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "전능하신 하느님,"
-              },
-              {
-                "sp": "",
-                "text": "저희가 현세에서 성자의 만찬으로 힘을 얻고"
-              },
-              {
-                "sp": "",
-                "text": "영원한 잔치에서 은총을 가득히 받게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
-          },
-          "preface": {
-            "text": "성찬 감사송 1: 그리스도의 제사와 성사"
           }
         }
       },
@@ -4382,31 +4117,6 @@ globalThis.countrySpecialLiturgies.countries["KR"] = {
                 593
               ]
             }
-          }
-        }
-      },
-      "data": {
-        "KR": {
-          "prayer_after": {
-            "text": "전능하시고 영원하신 하느님,\n그리스도의 영광스러운 죽음과 부활로 저희를 구원하셨으니\n자비로이 저희를 지켜 주시어 이 신비에 참여한 저희가 언제나 하느님을 섬기며 살게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "전능하시고 영원하신 하느님,"
-              },
-              {
-                "sp": "",
-                "text": "그리스도의 영광스러운 죽음과 부활로 저희를 구원하셨으니"
-              },
-              {
-                "sp": "",
-                "text": "자비로이 저희를 지켜 주시어 이 신비에 참여한 저희가 언제나 하느님을 섬기며 살게 하소서."
-              },
-              {
-                "sp": "",
-                "text": "우리 주 그리스도를 통하여 비나이다."
-              }
-            ]
           }
         }
       }

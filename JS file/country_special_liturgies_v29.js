@@ -213,13 +213,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       },
       {
@@ -354,13 +347,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       },
       {
@@ -530,14 +516,7 @@ globalThis.countrySpecialLiturgies = {
           }
         ],
         "passionGospel": true,
-        "mergeDaily": true,
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        "mergeDaily": true
       },
       {
         "id": "holy_saturday",
@@ -579,22 +558,59 @@ globalThis.countrySpecialLiturgies = {
         "insertRites": [
           {
             "rite": "blessing_and_distribution_of_ashes",
+            "after": "homily",
             "names": {
               "KR": "재의 축복과 재를 머리에 얹는 예식",
-              "EN": "Blessing and Distribution of Ashes"
-            },
-            "after": "homily"
+              "EN": "Blessing and Distribution of Ashes",
+              "VN": "Làm phép và xức tro",
+              "LA": "Benedictio et impositio cinerum",
+              "IT": "Benedizione e imposizione delle ceneri"
+            }
           }
         ],
         "riteData": {
           "KR": {
             "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  215,
+                  216,
+                  217
+                ]
+              },
               "lines": [
                 {
-                  "rubric": "강론 뒤 사제는 재의 축복을 위한 기도를 권고한다. 모두 잠시 침묵하며 기도한다."
+                  "rubric": "강론이 끝난 다음, 주례 사제는 손을 모으고 서서 말한다."
                 },
                 {
-                  "rubric": "사제는 재를 축복하고 말없이 성수를 뿌린다. 이어 신자들의 머리에 재를 얹는다."
+                  "sp": "✚",
+                  "text": "사랑하는 형제 여러분, 하느님 아버지께서 넘치는 은총을 베푸시어\n참회의 뜻으로 우리 머리에 얹는 이 재에\n강복해 주시도록 간청합시다."
+                },
+                {
+                  "rubric": "잠깐 침묵하며 기도한 다음, 사제는 팔을 벌리고 계속한다."
+                },
+                {
+                  "sp": "✚",
+                  "text": "하느님, 비천한 사람을 굽어보시고 속죄하는 사람을 용서하시니\n저희 기도를 자애로이 들으시고\n이 재를 머리에 받으려는 하느님의 종들에게 ✠ 강복하소서.\n저희가 하느님의 은총으로\n사순 시기의 재계를 충실히 지키고 마음을 깨끗이 하여\n성자의 파스카 축제를 잘 준비하게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "아멘."
+                },
+                {
+                  "rubric": "또는"
+                },
+                {
+                  "sp": "✚",
+                  "text": "하느님, 죄인들의 죽음을 바라지 않으시고 오직 회개를 바라시니\n저희의 간절한 기도를 인자로이 들으시고 자비를 베푸시어\n저희 머리에 얹으려는 이 재에 ✠ 강복하소서.\n저희가 바로 재임을 알고\n먼지로 돌아가리라는 것을 알고 있사오니\n사순 시기에 정성껏 재계를 지켜 죄를 용서받고 새 생명을 얻어\n부활하시는 성자의 모습을 닮게 하소서.\n성자께서는 영원히 살아 계시며 다스리시나이다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "아멘."
+                },
+                {
+                  "rubric": "사제는 말없이 재에 성수를 뿌린다. 그다음에 사제는 모든 사람의 머리 위에 재를 얹어 주며 말한다."
                 },
                 {
                   "sp": "✚",
@@ -608,71 +624,328 @@ globalThis.countrySpecialLiturgies = {
                   "text": "사람아, 너는 먼지이니, 먼지로 돌아갈 것을 생각하여라."
                 },
                 {
-                  "rubric": "재를 얹는 동안 알맞은 노래를 부를 수 있다. 이어서 보편 지향 기도를 바친다."
+                  "rubric": "그동안 아래의 노래를 부른다."
+                },
+                {
+                  "rubric": "첫째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "베옷으로 갈아입고 잿더미에 앉아 단식하며\n주님께 눈물로 간청하세.\n우리 하느님은 한없이 자비로우시니\n우리 죄를 용서하시리라."
+                },
+                {
+                  "rubric": "둘째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "성전 문과 제단 사이에서 주님을 섬기는 사제들이\n눈물로 간청하리라.\n용서하소서, 주님, 당신의 백성을 용서하소서.\n주님, 당신을 찬송하는 입을 막지 마소서."
+                },
+                {
+                  "rubric": "셋째 따름 노래"
+                },
+                {
+                  "sp": "◎",
+                  "text": "주님, 저의 죄악을 없애소서."
+                },
+                {
+                  "rubric": "시편 51(50)편의 각 절 끝에 셋째 따름 노래를 반복할 수 있다."
+                },
+                {
+                  "rubric": "응송"
+                },
+                {
+                  "sp": "◎",
+                  "text": "저희가 모르고 죄를 지었을지라도 뉘우치며 살고자 하오니, 갑자기 죽음을 맞지 않게 하시고, 회개할 시간을 주소서. * 주님, 당신께 죄를 지었사오니, 저희를 불쌍히 여기소서."
+                },
+                {
+                  "sp": "○",
+                  "text": "저희 구원의 하느님, 저희를 도우소서. 주님 이름의 영광을 위하여 저희를 구하소서."
+                },
+                {
+                  "sp": "◎",
+                  "text": "* 주님, 당신께."
+                },
+                {
+                  "rubric": "다른 알맞은 노래도 부를 수 있다. 재의 예식이 끝나면 사제는 손을 씻은 다음, 보편 지향 기도를 바치고 보통 하던 대로 미사를 계속한다."
                 }
               ]
             }
           },
           "EN": {
             "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  208,
+                  209
+                ]
+              },
               "lines": [
                 {
-                  "rubric": "After the homily, the priest stands with hands joined."
+                  "rubric": "After the Homily, the Priest, standing with hands joined, says:"
                 },
                 {
                   "sp": "C.",
-                  "text": "Dear brethren (brothers and sisters), let us humbly ask God our Father that he be pleased to bless with the abundance of his grace these ashes, which we will put on our heads in penitence."
+                  "text": "Dear brethren (brothers and sisters), let us humbly ask God our Father\nthat he be pleased to bless with the abundance of his grace\nthese ashes, which we will put on our heads in penitence."
                 },
                 {
-                  "rubric": "After a brief prayer in silence, the priest continues with his hands extended."
+                  "rubric": "After a brief prayer in silence, and, with hands extended, he continues:"
                 },
                 {
                   "sp": "C.",
-                  "text": "O God, who are moved by acts of humility and respond with forgiveness to works of penance, lend your merciful ear to our prayers and in your kindness pour out the grace of your blessing on your servants who are marked with these ashes, that, as they follow the Lenten observances, they may be worthy to come with minds made pure to celebrate the Paschal Mystery of your Son. Through Christ our Lord."
+                  "text": "O God, who are moved by acts of humility\nand respond with forgiveness to works of penance,\nlend your merciful ear to our prayers\nand in your kindness pour out the grace of your ✠ blessing\non your servants who are marked with these ashes,\nthat, as they follow the Lenten observances,\nthey may be worthy to come with minds made pure\nto celebrate the Paschal Mystery of your Son.\nThrough Christ our Lord."
                 },
                 {
                   "sp": "ALL",
                   "text": "Amen."
                 },
                 {
-                  "rubric": "Or"
+                  "rubric": "Or:"
                 },
                 {
                   "sp": "C.",
-                  "text": "O God, who desire not the death of sinners, but their conversion, mercifully hear our prayers and in your kindness be pleased to bless these ashes, which we intend to receive upon our heads, that we, who acknowledge we are but ashes and shall return to dust, may, through a steadfast observance of Lent, gain pardon for sins and newness of life after the likeness of your Risen Son. Who lives and reigns for ever and ever."
+                  "text": "O God, who desire not the death of sinners,\nbut their conversion,\nmercifully hear our prayers\nand in your kindness be pleased to bless ✠ these ashes,\nwhich we intend to receive upon our heads,\nthat we, who acknowledge we are but ashes\nand shall return to dust,\nmay, through a steadfast observance of Lent,\ngain pardon for sins and newness of life\nafter the likeness of your Risen Son.\nWho lives and reigns for ever and ever."
                 },
                 {
                   "sp": "ALL",
                   "text": "Amen."
                 },
                 {
-                  "rubric": "The priest sprinkles the ashes silently with holy water, then places them on each person's head."
+                  "rubric": "He sprinkles the ashes with holy water, without saying anything. Then the Priest places ashes on the head of all those present who come to him, and says to each one:"
                 },
                 {
                   "sp": "C.",
                   "text": "Repent, and believe in the Gospel."
                 },
                 {
-                  "rubric": "Or"
+                  "rubric": "Or:"
                 },
                 {
                   "sp": "C.",
                   "text": "Remember that you are dust, and to dust you shall return."
                 },
                 {
-                  "rubric": "An appropriate chant may accompany the distribution. The Universal Prayer follows."
+                  "rubric": "Meanwhile, the following are sung:"
+                },
+                {
+                  "rubric": "Antiphon 1"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Let us change our garments to sackcloth and ashes,\nlet us fast and weep before the Lord,\nthat our God, rich in mercy, might forgive us our sins."
+                },
+                {
+                  "rubric": "Antiphon 2"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Let the priests, the ministers of the Lord,\nstand between the porch and the altar and weep and cry out:\nSpare, O Lord, spare your people;\ndo not close the mouths of those who sing your praise, O Lord."
+                },
+                {
+                  "rubric": "Antiphon 3"
+                },
+                {
+                  "sp": "ALL",
+                  "text": "Blot out my transgressions, O Lord."
+                },
+                {
+                  "rubric": "This may be repeated after each verse of Psalm 51 (50) (Have mercy on me, O God)."
+                },
+                {
+                  "rubric": "Responsory"
+                },
+                {
+                  "sp": "R.",
+                  "text": "Let us correct our faults which we have committed in ignorance,\nlet us not be taken unawares by the day of our death, looking in vain for leisure to repent. * Hear us, O Lord, and show us your mercy, for we have sinned against you."
+                },
+                {
+                  "sp": "V.",
+                  "text": "Help us, O God our Savior; for the sake of your name, O Lord, set us free. * Hear us, O Lord …"
+                },
+                {
+                  "rubric": "Another appropriate chant may also be sung. After the distribution of ashes, the Priest washes his hands and proceeds to the Universal Prayer, and continues the Mass in the usual way."
+                }
+              ]
+            }
+          },
+          "LA": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  123,
+                  124
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Post homiliam, sacerdos stans, manibus iunctis, dicit:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deum Patrem, fratres caríssimi, supplíciter deprecémur,\nut hos cíneres, quos pæniténtiæ causa\ncapítibus nostris impónimus,\nubertáte grátiæ suæ benedícere dignétur."
+                },
+                {
+                  "rubric": "Et, post brevem orationem in silentio, manibus extensis, prosequitur:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deus, qui humiliatióne flécteris et satisfactióne placáris,\naurem tuæ pietátis précibus nostris inclína,\net super fámulos tuos,\nhorum cínerum aspersióne contáctos,\ngrátiam tuæ benedictiónis ✠ effúnde propítius,\nut, quadragesimálem observántiam prosequéntes,\nad Fílii tui paschále mystérium celebrándum\npurificátis méntibus perveníre mereántur.\nPer Christum Dóminum nostrum."
+                },
+                {
+                  "sp": "P.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Vel:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Deus, qui non mortem sed conversiónem\ndesíderas peccatórum,\npreces nostras cleménter exáudi,\net hos cíneres,\nquos capítibus nostris impóni decérnimus\nbenedícere ✠ pro tua pietáte dignáre,\nut qui nos cínerem esse\net in púlverem reversúros cognóscimus\nquadragesimális exercitatiónis stúdio,\npeccatórum véniam\net novitátem vitæ,\nad imáginem Fílii tui resurgéntis, cónsequi valeámus.\nQui vivit et regnat in sǽcula sæculórum."
+                },
+                {
+                  "sp": "P.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Et aspergit cineres aqua benedicta, nihil dicens. Deinde sacerdos imponit cineres omnibus astantibus, qui ad ipsum accedunt, dicens singulis:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Pænitémini, et crédite Evangélio."
+                },
+                {
+                  "rubric": "Vel:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Meménto, homo, quia pulvis es, et in púlverem revertéris."
+                },
+                {
+                  "rubric": "Interim cantatur:"
+                }
+              ]
+            }
+          },
+          "IT": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  152,
+                  153
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Dopo l’omelia, il sacerdote, stando in piedi, dice a mani giunte:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Fratelli e sorelle, supplichiamo Dio nostro Padre\nperché con l’abbondanza della sua grazia\nbenedica queste ceneri, che poniamo sul nostro capo\nin segno di penitenza."
+                },
+                {
+                  "rubric": "Dopo un breve momento di preghiera silenziosa, prosegue con le braccia allargate:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "O Dio, che hai pietà di chi si pente\ne doni la tua pace a chi si converte,\nascolta con paterna bontà\nle preghiere del tuo popolo\ne benedici ✠ questi tuoi figli\nche riceveranno l’austero simbolo delle ceneri,\nperché, attraverso l’itinerario spirituale della Quaresima,\ngiungano completamente rinnovati\na celebrare la Pasqua del tuo Figlio.\nEgli vive e regna nei secoli dei secoli."
+                },
+                {
+                  "sp": "Tutti",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Oppure:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "O Dio, che non vuoi la morte dei peccatori\nma la conversione,\nascolta benigno la nostra preghiera\ne benedici ✠ queste ceneri,\nche stiamo per imporre sul nostro capo\nriconoscendo che noi siamo polvere\ne in polvere ritorneremo;\nl’esercizio della penitenza quaresimale\nci ottenga il perdono dei peccati\ne una vita rinnovata a immagine del tuo Figlio risorto.\nEgli vive e regna nei secoli dei secoli."
+                },
+                {
+                  "sp": "Tutti",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Il sacerdote asperge le ceneri con l’acqua benedetta senza dire nulla. Poi impone le ceneri a quanti si presentano a lui e dice a ciascuno:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Convertitevi e credete nel Vangelo."
+                },
+                {
+                  "rubric": "Oppure:"
+                },
+                {
+                  "sp": "C.",
+                  "text": "Ricordati, uomo, che polvere tu sei e in polvere ritornerai."
+                },
+                {
+                  "rubric": "Nel frattempo si canta:"
+                }
+              ]
+            }
+          },
+          "VN": {
+            "blessing_and_distribution_of_ashes": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  747,
+                  748
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Sau bài giảng, chủ tế đứng chắp tay nói:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Anh chị em thân mến, chúng ta hãy thinh lặng trước nhan thánh Chúa, và khiêm tốn xin Người giáng phúc cho chúng ta, để cử chỉ sám hối chúng ta sắp làm được Chúa thương chấp nhận."
+                },
+                {
+                  "rubric": "Thinh lặng cầu nguyện giây lát, chủ tế dang tay đọc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Lạy Chúa, Chúa nhân từ đối với ai khiêm tốn, và thứ tha cho kẻ biết ăn năn. Xin nghe lời chúng con khẩn nguyện và rộng tay giáng phúc cho hết thảy chúng con sắp nhận lấy tro này, để chúng con kiên trì giữ bốn mươi ngày chay thánh, và nhờ đó được nên tinh tuyền, xứng đáng cử hành mầu nhiệm Vượt Qua của Ðức Ki-tô, Con Một Chúa, Ðấng hằng sống và hiển trị muôn đời."
+                },
+                {
+                  "sp": "CĐ.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Hoặc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Lạy Chúa, Chúa không muốn cho người có tội phải chết, nhưng muốn họ sám hối ăn năn. Xin dủ thương nghe lời chúng con cầu nguyện và thánh ✠ hoá nắm tro mà chúng con sẽ xức lên đầu để tỏ dấu nhìn nhận mình chỉ là thân cát bụi và sẽ trở về cát bụi. Xin giúp chúng con hằng cố gắng giữ Mùa Chay thánh này để được Chúa thứ tha tội lỗi và biết sống một đời sống mới theo hình ảnh Con Chúa Phục Sinh, Ðấng hằng sống và hiển trị muôn đời."
+                },
+                {
+                  "sp": "CĐ.",
+                  "text": "Amen."
+                },
+                {
+                  "rubric": "Chủ tế thinh lặng rảy nước thánh, rồi xức tro cho từng người có mặt và nói:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Hãy ăn năn sám hối và đón nhận tin mừng."
+                },
+                {
+                  "rubric": "Hoặc:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Ta là thân cát bụi sẽ trở về cát bụi."
+                },
+                {
+                  "rubric": "Trong khi đó hát tiền xướng."
                 }
               ]
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "presentation_of_the_lord",
@@ -694,44 +967,152 @@ globalThis.countrySpecialLiturgies = {
         "insertRites": [
           {
             "rite": "blessing_of_candles",
+            "at": "start",
+            "default": "procession",
             "names": {
               "KR": "초 축복과 행렬",
-              "EN": "Blessing of Candles and Procession"
+              "EN": "Blessing of Candles and Procession",
+              "LA": "Benedictio candelarum et processio",
+              "IT": "Benedizione delle candele e processione",
+              "VN": "Làm phép và kiệu nến"
             },
-            "at": "start"
+            "choices": {
+              "procession": {
+                "KR": "제1양식: 행렬",
+                "EN": "First Form: Procession",
+                "IT": "Prima forma: Processione",
+                "LA": "Forma prima: Processio",
+                "VN": "Hình thức 1: Kiệu nến"
+              },
+              "solemn_entrance": {
+                "KR": "제2양식: 성대한 입당",
+                "EN": "Second Form: Solemn Entrance",
+                "IT": "Seconda forma: Ingresso solenne",
+                "LA": "Forma secunda: Introitus sollemnis",
+                "VN": "Hình thức 2: Nghi thức nhập lễ trọng thể"
+              }
+            }
           }
         ],
         "riteData": {
           "KR": {
             "blessing_of_candles": {
-              "choices": {
-                "procession": {
-                  "KR": "제1양식: 행렬",
-                  "EN": "First Form: Procession"
-                },
-                "solemn_entrance": {
-                  "KR": "제2양식: 성대한 입당",
-                  "EN": "Second Form: Solemn Entrance"
-                }
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
               },
               "variants": {
                 "procession": {
                   "lines": [
                     {
-                      "rubric": "신자들은 성당 밖이나 정한 장소에서 촛불을 켠다. 따름 노래에 이어 사제는 십자 성호를 긋고 인사와 권고를 한다."
+                      "rubric": "정해진 시간에 신자들은 행렬하여 들어갈 성당 바깥의 적당한 장소나 소성당에 모인다. 초에 불을 켜고 따름 노래를 부른다. 사제는 십자 성호를 긋고 신자들에게 인사한다."
                     },
                     {
-                      "rubric": "사제는 초를 축복하고 성수를 뿌린다. 모두 촛불을 들고 성당으로 행렬하며 노래한다."
+                      "sp": "✚",
+                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
+                    },
+                    {
+                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "기도합시다.\n모든 빛의 샘이시며 근원이신 하느님,\n오늘 모든 민족들을 비추시는 계시의 빛을\n의로운 시메온에게 보여 주셨으니\n저희의 간절한 기도를 들으시어\n이 초에 ✠ 강복하시고 거룩하게 하시며\n이 초를 손에 들고 하느님의 이름을 찬미하는 백성의 정성을 굽어보시어\n현세에서 덕을 닦아 마침내 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "참빛이신 하느님,\n하느님께서는 영원한 빛을 창조하시고 온 누리를 비추시니\n신자들의 마음을 밝혀 주시고\n성전에서 저희가 바치는 이 초의 광채로\n마침내 모든 이가 하느님의 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬을 합시다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "그리스도의 이름으로. 아멘."
+                    },
+                    {
+                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
                     }
                   ]
                 },
                 "solemn_entrance": {
                   "lines": [
                     {
-                      "rubric": "신자들은 성당 안에서 촛불을 켠다. 사제는 정해진 자리에서 인사하고 권고한 뒤 초를 축복한다."
+                      "rubric": "행렬할 수 없는 곳에서는 신자들은 손에 초를 들고 성당 안에 모인다. 사제가 초 축복을 위하여 정해 놓은 자리에 도착하면 신자들은 초에 불을 켜고 따름 노래를 부른다. 이어서 사제는 인사한다."
                     },
                     {
-                      "rubric": "사제와 봉사자들은 제대를 향해 행렬한다. 이어 대영광송과 본기도를 바친다."
+                      "sp": "✚",
+                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
+                    },
+                    {
+                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "기도합시다.\n모든 빛의 샘이시며 근원이신 하느님,\n오늘 모든 민족들을 비추시는 계시의 빛을\n의로운 시메온에게 보여 주셨으니\n저희의 간절한 기도를 들으시어\n이 초에 ✠ 강복하시고 거룩하게 하시며\n이 초를 손에 들고 하느님의 이름을 찬미하는 백성의 정성을 굽어보시어\n현세에서 덕을 닦아 마침내 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "참빛이신 하느님,\n하느님께서는 영원한 빛을 창조하시고 온 누리를 비추시니\n신자들의 마음을 밝혀 주시고\n성전에서 저희가 바치는 이 초의 광채로\n마침내 모든 이가 하느님의 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "아멘."
+                    },
+                    {
+                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
+                    },
+                    {
+                      "rubric": "또는"
+                    },
+                    {
+                      "sp": "✚",
+                      "text": "평화의 행렬을 합시다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "그리스도의 이름으로. 아멘."
+                    },
+                    {
+                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
                     }
                   ]
                 }
@@ -740,49 +1121,327 @@ globalThis.countrySpecialLiturgies = {
           },
           "EN": {
             "blessing_of_candles": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
               "variants": {
                 "procession": {
                   "lines": [
                     {
-                      "rubric": "The faithful light their candles at the place of assembly. After the chant, the priest makes the Sign of the Cross, greets the people and gives the invitation."
-                    },
-                    {
-                      "rubric": "The priest blesses the candles."
+                      "rubric": "The faithful gather outside the church. When the Priest arrives for the blessing, the candles are lit and the antiphon or another appropriate chant is sung. The Priest makes the Sign of the Cross and greets the people."
                     },
                     {
                       "sp": "C.",
-                      "text": "O God, true light, who create light eternal, spreading it far and wide, pour, we pray, into the hearts of the faithful the brilliance of perpetual light, so that all who are brightened in your holy temple by the splendor of these candles may happily reach the light of your glory. Through Christ our Lord."
+                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
+                    },
+                    {
+                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Let us pray.\nO God, source and origin of all light,\nwho on this day showed to the just man Simeon\nthe Light for revelation to the Gentiles,\nwe humbly ask that,\nin answer to your people’s prayers,\nyou may be pleased to sanctify with your blessing ✠ these candles,\nwhich we are eager to carry in praise of your name,\nso that, treading the path of virtue,\nwe may reach that light which never fails.\nThrough Christ our Lord."
                     },
                     {
                       "sp": "ALL",
                       "text": "Amen."
                     },
                     {
-                      "rubric": "The priest sprinkles the candles with holy water. The procession goes to the church with lighted candles and singing."
+                      "rubric": "Or:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "O God, true light, who create light eternal,\nspreading it far and wide,\npour, we pray, into the hearts of the faithful\nthe brilliance of perpetual light,\nso that all who are brightened in your holy temple\nby the splendor of these candles\nmay happily reach the light of your glory.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
+                    },
+                    {
+                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
                     }
                   ]
                 },
                 "solemn_entrance": {
                   "lines": [
                     {
-                      "rubric": "The faithful light their candles in the church. The priest greets the people, gives the invitation, and blesses the candles at the appointed place."
+                      "rubric": "The faithful gather in the church holding candles. At the place of blessing the candles are lit and the antiphon or another appropriate chant is sung. The Priest greets the people."
                     },
                     {
-                      "rubric": "The priest and ministers process to the altar. The Gloria and Collect follow."
+                      "sp": "C.",
+                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
+                    },
+                    {
+                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Let us pray.\nO God, source and origin of all light,\nwho on this day showed to the just man Simeon\nthe Light for revelation to the Gentiles,\nwe humbly ask that,\nin answer to your people’s prayers,\nyou may be pleased to sanctify with your blessing ✠ these candles,\nwhich we are eager to carry in praise of your name,\nso that, treading the path of virtue,\nwe may reach that light which never fails.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Or:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "O God, true light, who create light eternal,\nspreading it far and wide,\npour, we pray, into the hearts of the faithful\nthe brilliance of perpetual light,\nso that all who are brightened in your holy temple\nby the splendor of these candles\nmay happily reach the light of your glory.\nThrough Christ our Lord."
+                    },
+                    {
+                      "sp": "ALL",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
+                    },
+                    {
+                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "LA": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "Fideles congregantur extra ecclesiam. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Vel:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "Fideles congregantur in ecclesia candelas manibus tenentes. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Vel:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "IT": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "I fedeli si radunano fuori della chiesa. Si accendono le candele e si canta l’antifona. Il sacerdote saluta il popolo."
+                    },
+                    {
+                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, fonte e principio di ogni luce,\nche oggi hai manifestato al giusto Simeone\nil Cristo, luce per rivelarti alle genti,\nti supplichiamo di benedire ✠ questi ceri\ne di ascoltare le preghiere del tuo popolo\nche viene incontro a te con questi segni luminosi\ne con inni di lode;\nguidalo sulla via del bene,\nperché giunga alla luce che non ha fine.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Oppure:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, vera luce, che crei e diffondi la luce eterna,\nriempi i cuori dei fedeli del fulgore della luce perenne,\nperché quanti nel tuo santo tempio sono illuminati\ndalla fiamma di questi ceri\ngiungano felicemente allo splendore della tua gloria.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Andiamo in pace incontro al Signore."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "I fedeli si radunano nella chiesa. Si accendono le candele mentre si canta l’antifona. Il sacerdote saluta il popolo."
+                    },
+                    {
+                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, fonte e principio di ogni luce,\nche oggi hai manifestato al giusto Simeone\nil Cristo, luce per rivelarti alle genti,\nti supplichiamo di benedire ✠ questi ceri\ne di ascoltare le preghiere del tuo popolo\nche viene incontro a te con questi segni luminosi\ne con inni di lode;\nguidalo sulla via del bene,\nperché giunga alla luce che non ha fine.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Oppure:"
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Preghiamo.\nO Dio, vera luce, che crei e diffondi la luce eterna,\nriempi i cuori dei fedeli del fulgore della luce perenne,\nperché quanti nel tuo santo tempio sono illuminati\ndalla fiamma di questi ceri\ngiungano felicemente allo splendore della tua gloria.\nPer Cristo nostro Signore."
+                    },
+                    {
+                      "sp": "Tutti",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Andiamo in pace incontro al Signore."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "VN": {
+            "blessing_of_candles": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  1055,
+                  1056
+                ]
+              },
+              "variants": {
+                "procession": {
+                  "lines": [
+                    {
+                      "rubric": "Hình thức 1: Kiệu nến; giáo dân tụ họp ngoài nhà thờ chính. Chủ tế chào giáo dân như thường lệ và đọc:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
+                    },
+                    {
+                      "rubric": "Làm phép nến:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
+                    },
+                    {
+                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
+                    }
+                  ]
+                },
+                "solemn_entrance": {
+                  "lines": [
+                    {
+                      "rubric": "Hình thức 2: Nghi thức nhập lễ trọng thể; giáo dân tụ họp trong nhà thờ. Chủ tế đến nơi đã định ngoài cung thánh."
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
+                    },
+                    {
+                      "rubric": "Làm phép nến:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
+                    },
+                    {
+                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
+                    },
+                    {
+                      "sp": "CT.",
+                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
                     }
                   ]
                 }
               }
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "pentecost",
@@ -796,14 +1455,6 @@ globalThis.countrySpecialLiturgies = {
         "include": [
           "Sequence"
         ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after",
-          "Sequence"
-        ],
         "insertRites": []
       },
       {
@@ -811,14 +1462,6 @@ globalThis.countrySpecialLiturgies = {
         "include": [
           "gloria",
           "creed"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after",
-          "Sequence"
         ],
         "observedFeast": "corpus_christi",
         "dayOffset": 0,
@@ -904,6 +1547,41 @@ globalThis.countrySpecialLiturgies = {
                     },
                     {
                       "rubric": "After the procession, Benediction is given and the Blessed Sacrament is reposed."
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "LA": {
+            "eucharistic_procession": {
+              "source": {
+                "edition": "De sacra communione et de cultu mysterii eucharistici extra Missam",
+                "reference": "https://www.iubilaeum2025.va/content/dam/iubilaeum2025/programmi-eventi/locandine/spiritualita-mariana/libretto/ENG_VEGLIA.pdf"
+              },
+              "variants": {
+                "omit": {
+                  "lines": []
+                },
+                "include": {
+                  "lines": [
+                    {
+                      "rubric": "Post processionem, ad benedictionem cum Sanctissimo Sacramento cantari potest hymnus eucharisticus."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Tantum ergo Sacramentum\nveneremur cernui,\net antiquum documentum\nnovo cedat ritui;\npraestet fides supplementum\nsensuum defectui.\nGenitori Genitoque\nlaus et iubilatio,\nsalus, honor, virtus quoque\nsit et benedictio;\nprocedenti ab utroque\ncompar sit laudatio. Amen."
+                    },
+                    {
+                      "sp": "C.",
+                      "text": "Oremus. Deus, qui nobis sub sacramento mirabili passionis tuae memoriam reliquisti: tribue, quaesumus, ita nos Corporis et Sanguinis tui sacra mysteria venerari, ut redemptionis tuae fructum in nobis iugiter sentiamus. Qui vivis et regnas in saecula saeculorum."
+                    },
+                    {
+                      "sp": "P.",
+                      "text": "Amen."
+                    },
+                    {
+                      "rubric": "Benedictio cum Sanctissimo Sacramento, deinde repositio."
                     }
                   ]
                 }
@@ -1417,51 +2095,9 @@ globalThis.countrySpecialLiturgies = {
             "labelPattern": "전야\\s*미사"
           }
         },
-        "data": {
-          "VN": {
-            "entrance": {
-              "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "collect": {
-              "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "prayer_offerings": {
-              "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "communion": {
-              "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            },
-            "prayer_after": {
-              "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-              "source": {
-                "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                "pdfPage": 719
-              }
-            }
-          }
-        },
         "source": {
           "kind": "missal-fixed-formulary",
           "calendarInvariant": true
-        },
-        "sourceTextFallbacks": {
-          "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
         },
         "fallbackSource": {
           "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -1598,14 +2234,7 @@ globalThis.countrySpecialLiturgies = {
               ]
             }
           }
-        },
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
-        ]
+        }
       },
       {
         "id": "easter_vigil",
@@ -1624,7 +2253,6 @@ globalThis.countrySpecialLiturgies = {
           "ES": "Vigilia Pascual en la Noche Santa",
           "DE": "Die Feier der Osternacht"
         },
-        "data": {},
         "order": [
           {
             "section": "light",
@@ -1999,13 +2627,6 @@ globalThis.countrySpecialLiturgies = {
           "1",
           "2",
           "3"
-        ],
-        "editableParts": [
-          "entrance",
-          "collect",
-          "prayer_offerings",
-          "communion",
-          "prayer_after"
         ]
       }
     ]
@@ -2739,122 +3360,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -3229,13 +3734,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -6368,98 +6866,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -6597,13 +7006,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -6808,13 +7210,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -7529,179 +7924,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -7836,13 +8058,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -8275,147 +8490,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -8608,13 +8682,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -10641,47 +10708,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "And all, after genuflecting to the Cross, depart in silence."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -11890,122 +11916,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -12380,13 +12290,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -15519,98 +15422,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -15748,13 +15562,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -15959,13 +15766,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -16680,179 +16480,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -16987,13 +16614,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -17426,147 +17046,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -17759,13 +17238,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -19792,47 +19264,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "And all, after genuflecting to the Cross, depart in silence."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -20637,122 +20068,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -21127,13 +20442,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -24266,98 +23574,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -24495,13 +23714,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -24706,13 +23918,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -25427,179 +24632,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -25734,13 +24766,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -26173,147 +25198,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -26506,13 +25390,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -28539,47 +27416,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "And all, after genuflecting to the Cross, depart in silence."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -29981,212 +28817,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            },
-            "LA": {
-              "prayer_offerings": {
-                "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui\ncum oblatiónibus hostiárum,\nut, paschálibus initiáta mystériis,\nad æternitátis nobis medélam, te operánte, profíciant.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui"
-                  },
-                  {
-                    "sp": "",
-                    "text": "cum oblatiónibus hostiárum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, paschálibus initiáta mystériis,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ad æternitátis nobis medélam, te operánte, profíciant."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Pascha nostrum immolátus est Christus;\nítaque epulémur in ázymis sinceritátis et veritátis, allelúia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pascha nostrum immolátus est Christus;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ítaque epulémur in ázymis sinceritátis et veritátis, allelúia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,\nut, quos sacraméntis paschálibus satiásti,\ntua fácias pietáte concórdes.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, quos sacraméntis paschálibus satiásti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tua fácias pietáte concórdes."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Deus,qui hanc sacratíssimam noctem\nglória domínicæ resurrectiónis illústras,\néxcita in Ecclésia tua adoptiónis spíritum,\nut, córpore et mente renováti,\npuram tibi exhibeámus servitútem.\nPer Dóminum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Deus,qui hanc sacratíssimam noctem"
-                  },
-                  {
-                    "sp": "",
-                    "text": "glória domínicæ resurrectiónis illústras,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "éxcita in Ecclésia tua adoptiónis spíritum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, córpore et mente renováti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "puram tibi exhibeámus servitútem."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Dóminum."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -30561,13 +29191,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -36746,98 +35369,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -36975,13 +35509,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -37186,13 +35713,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -39029,354 +37549,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            },
-            "LA": {
-              "entrance": {
-                "text": "Ante sex dies sollémnis Paschæ,\nquando venit Dóminus in civitátem Ierúsalem,\noccurrérunt ei púeri:\net in mánibus portábant ramos palmárum\net clamábant voce magna, dicéntes:\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.\nAttóllite, portæ, cápita vestra,\net elevámini, portæ æternáles,\net introíbit rex glóriæ.\nQuis est iste rex glóriæ?\nDóminus virtútum ipse est rex glóriæ.\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Ante sex dies sollémnis Paschæ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quando venit Dóminus in civitátem Ierúsalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "occurrérunt ei púeri:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et in mánibus portábant ramos palmárum"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et clamábant voce magna, dicéntes:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Hosánna in excélsis:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Attóllite, portæ, cápita vestra,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et elevámini, portæ æternáles,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et introíbit rex glóriæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Quis est iste rex glóriæ?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Dóminus virtútum ipse est rex glóriæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Hosánna in excélsis:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Omnípotens sempitérne Deus,\nqui humáno géneri, ad imitándum humilitátis exémplum,\nSalvatórem nostrum carnem súmere,\net crucem subíre fecísti,\nconcéde propítius,\nut et patiéntiæ ipsíus habére documénta\net resurrectiónis consórtia mereámur.\nQui tecum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Omnípotens sempitérne Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "qui humáno géneri, ad imitándum humilitátis exémplum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Salvatórem nostrum carnem súmere,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et crucem subíre fecísti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "concéde propítius,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut et patiéntiæ ipsíus habére documénta"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et resurrectiónis consórtia mereámur."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Qui tecum."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Per Unigéniti tui passiónem\nplacátio tua nobis, Dómine, sit propínqua,\nquam, etsi nostris opéribus non merémur,\ninterveniénte sacrifício singulári,\ntua percipiámus miseratióne prævénti.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Per Unigéniti tui passiónem"
-                  },
-                  {
-                    "sp": "",
-                    "text": "placátio tua nobis, Dómine, sit propínqua,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quam, etsi nostris opéribus non merémur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "interveniénte sacrifício singulári,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tua percipiámus miseratióne prævénti."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Pater, si non potest hic calix transíre,\nnisi bibam illum, fiat volúntas tua.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pater, si non potest hic calix transíre,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nisi bibam illum, fiat volúntas tua."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Sacro múnere satiáti,\nsúpplices te, Dómine, deprecámur,\nut, qui fecísti nos\nmorte Fílii tui speráre quod crédimus,\nfácias nos, eódem resurgénte,\nperveníre quo téndimus.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Sacro múnere satiáti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "súpplices te, Dómine, deprecámur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, qui fecísti nos"
-                  },
-                  {
-                    "sp": "",
-                    "text": "morte Fílii tui speráre quod crédimus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fácias nos, eódem resurgénte,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perveníre quo téndimus."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -39511,13 +37683,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -40407,274 +38572,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            },
-            "LA": {
-              "entrance": {
-                "text": "Nos autem gloriári opórtet\nin cruce Dómini nostri Iesu Christi,\nin quo est salus, vita et resurréctio nostra,\nper quem salváti et liberáti sumus.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nos autem gloriári opórtet"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in cruce Dómini nostri Iesu Christi,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in quo est salus, vita et resurréctio nostra,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per quem salváti et liberáti sumus."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Sacratíssimam, Deus, frequentántibus Cenam,\nin qua Unigénitus tuus, morti se traditúrus,\nnovum in sǽcula sacrifícium\ndilectionísque suæ convívium Ecclésiæ commendávit,\nda nobis, quǽsumus, ut ex tanto mystério\nplenitúdinem caritátis hauriámus et vitæ.\nPer Dóminum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Sacratíssimam, Deus, frequentántibus Cenam,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in qua Unigénitus tuus, morti se traditúrus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "novum in sǽcula sacrifícium"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dilectionísque suæ convívium Ecclésiæ commendávit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "da nobis, quǽsumus, ut ex tanto mystério"
-                  },
-                  {
-                    "sp": "",
-                    "text": "plenitúdinem caritátis hauriámus et vitæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Dóminum."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Concéde nobis, quǽsumus, Dómine,\nhæc digne frequentáre mystéria,\nquia, quóties huius hóstiæ commemorátio celebrátur,\nopus nostræ redemptiónis exercétur.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Concéde nobis, quǽsumus, Dómine,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hæc digne frequentáre mystéria,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quia, quóties huius hóstiæ commemorátio celebrátur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "opus nostræ redemptiónis exercétur."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Hoc Corpus, quod pro vobis tradétur:\nhic calix novi testaménti est in meo Sánguine,\ndicit Dóminus;\nhoc fácite, quotiescúmque súmitis,\nin meam commemoratiónem.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Hoc Corpus, quod pro vobis tradétur:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hic calix novi testaménti est in meo Sánguine,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dicit Dóminus;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hoc fácite, quotiescúmque súmitis,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in meam commemoratiónem."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Concéde nobis, omnípotens Deus,\nut, sicut Cena Fílii tui refícimur temporáli,\nita satiári mereámur ætérna.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Concéde nobis, omnípotens Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, sicut Cena Fílii tui refícimur temporáli,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ita satiári mereámur ætérna."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -40881,13 +38778,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -44700,82 +42590,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            },
-            "LA": {
-              "prayer_after": {
-                "text": "Omnípotenssempitérne Deus,\nqui nos Christi tui beáta morte et resurrectióne reparásti,\nconsérva in nobis opus misericórdiæ tuæ,\nut huius mystérii participatióne\nperpétua devotióne vivámus.\nPer Christum Dóminum nostrum.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Omnípotenssempitérne Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "qui nos Christi tui beáta morte et resurrectióne reparásti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "consérva in nobis opus misericórdiæ tuæ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut huius mystérii participatióne"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perpétua devotióne vivámus."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum Dóminum nostrum."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -45611,122 +43425,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -46101,13 +43799,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -49240,98 +46931,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -49469,13 +47071,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -49680,13 +47275,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -50401,179 +47989,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -50708,13 +48123,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -51147,147 +48555,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -51480,13 +48747,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -53518,47 +50778,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -54851,118 +52070,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "IT": {
-              "prayer_offerings": {
-                "text": "Con queste offerte\naccogli, o Signore, le preghiere del tuo popolo,\nperché i sacramenti, scaturiti dal mistero pasquale,\nper tua grazia ci ottengano la salvezza eterna.\nPer Cristo nostro Signore.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Con queste offerte"
-                  },
-                  {
-                    "sp": "",
-                    "text": "accogli, o Signore, le preghiere del tuo popolo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perché i sacramenti, scaturiti dal mistero pasquale,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per tua grazia ci ottengano la salvezza eterna."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Cristo, nostra Pasqua, è stato immolato! Alleluia.\nCelebriamo dunque la festa\ncon azzimi di sincerità e di verità.\nAlleluia, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Cristo, nostra Pasqua, è stato immolato! Alleluia."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Celebriamo dunque la festa"
-                  },
-                  {
-                    "sp": "",
-                    "text": "con azzimi di sincerità e di verità."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Alleluia, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Infondi in noi, o Signore,\nlo Spirito della tua carità,\nperché saziati dai sacramenti pasquali\nviviamo concordi nel tuo amore.\nPer Cristo nostro Signore.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Infondi in noi, o Signore,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "lo Spirito della tua carità,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perché saziati dai sacramenti pasquali"
-                  },
-                  {
-                    "sp": "",
-                    "text": "viviamo concordi nel tuo amore."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O Dio,che illumini questa santissima notte\ncon la gloria della risurrezione del Signore,\nravviva nella tua Chiesa lo spirito di adozione filiale,\nperché, rinnovati nel corpo e nell’anima,\nsiamo sempre fedeli al tuo servizio.\nPer il nostro Signore Gesù Cristo, tuo Figlio, che è Dio,\ne vive e regna con te, nell’unità dello Spirito Santo,\nper tutti i secoli dei secoli.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O Dio,che illumini questa santissima notte"
-                  },
-                  {
-                    "sp": "",
-                    "text": "con la gloria della risurrezione del Signore,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ravviva nella tua Chiesa lo spirito di adozione filiale,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perché, rinnovati nel corpo e nell’anima,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "siamo sempre fedeli al tuo servizio."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "e vive e regna con te, nell’unità dello Spirito Santo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per tutti i secoli dei secoli."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -55337,13 +52444,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "IT": {
@@ -58406,13 +55506,6 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "IT": {
               "palm_form": {
@@ -59130,195 +56223,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "IT": {
-              "entrance": {
-                "text": "Sei giorni prima della festa solenne di Pasqua,\nSal 23, 9-10 il Signore entrò in Gerusalemme.\nI fanciulli gli andarono incontro\ncon i rami di palma nelle mani.\nA gran voce acclamavano:\n* Osanna nell’alto dei cieli.\nBenedetto tu che vieni con l’immensa tua misericordia.\nAlzate, o porte i vostri archi,\nalzatevi soglie antiche,\ned entri il re della gloria.\nChi è questo re della gloria?\nIl Signore degli eserciti è il re della gloria.\n* Osanna nell’alto dei cieli.\nBenedetto tu che vieni con l’immensa tua misericordia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Sei giorni prima della festa solenne di Pasqua,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Sal 23, 9-10 il Signore entrò in Gerusalemme."
-                  },
-                  {
-                    "sp": "",
-                    "text": "I fanciulli gli andarono incontro"
-                  },
-                  {
-                    "sp": "",
-                    "text": "con i rami di palma nelle mani."
-                  },
-                  {
-                    "sp": "",
-                    "text": "A gran voce acclamavano:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Osanna nell’alto dei cieli."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedetto tu che vieni con l’immensa tua misericordia."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Alzate, o porte i vostri archi,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "alzatevi soglie antiche,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ed entri il re della gloria."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Chi è questo re della gloria?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Il Signore degli eserciti è il re della gloria."
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Osanna nell’alto dei cieli."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedetto tu che vieni con l’immensa tua misericordia."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Dio onnipotente ed eterno,\nche hai dato come modello agli uomini\nil Cristo tuo Figlio, nostro Salvatore,\nfatto uomo e umiliato fino alla morte di croce,\nfa’ che abbiamo sempre presente\nil grande insegnamento della sua passione,\nper partecipare alla gloria della risurrezione.\nEgli è Dio, e vive e regna con te,\nnell’unità dello Spirito Santo,\nper tutti i secoli dei secoli.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Dio onnipotente ed eterno,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "che hai dato come modello agli uomini"
-                  },
-                  {
-                    "sp": "",
-                    "text": "il Cristo tuo Figlio, nostro Salvatore,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fatto uomo e umiliato fino alla morte di croce,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fa’ che abbiamo sempre presente"
-                  },
-                  {
-                    "sp": "",
-                    "text": "il grande insegnamento della sua passione,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per partecipare alla gloria della risurrezione."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Egli è Dio, e vive e regna con te,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nell’unità dello Spirito Santo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per tutti i secoli dei secoli."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Dio onnipotente,\nla passione del tuo unico Figlio\naffretti il giorno del tuo perdono;\nnon lo meritiamo per le nostre opere,\nma l’ottenga dalla tua misericordia\nquesto unico mirabile sacrificio.\nPer Cristo nostro Signore.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Dio onnipotente,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "la passione del tuo unico Figlio"
-                  },
-                  {
-                    "sp": "",
-                    "text": "affretti il giorno del tuo perdono;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "non lo meritiamo per le nostre opere,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ma l’ottenga dalla tua misericordia"
-                  },
-                  {
-                    "sp": "",
-                    "text": "questo unico mirabile sacrificio."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Padre mio, se questo calice non può passare via\nsenza che io lo beva,\nsi compia la tua volontà.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Padre mio, se questo calice non può passare via"
-                  },
-                  {
-                    "sp": "",
-                    "text": "senza che io lo beva,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "si compia la tua volontà."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "O Padre, che ci hai nutriti con i tuoi santi doni,\ne con la morte del tuo Figlio\nci fai sperare nei beni in cui crediamo,\nfa’ che per la sua risurrezione\npossiamo giungere alla meta della nostra speranza.\nPer Cristo nostro Signore.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O Padre, che ci hai nutriti con i tuoi santi doni,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "e con la morte del tuo Figlio"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ci fai sperare nei beni in cui crediamo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fa’ che per la sua risurrezione"
-                  },
-                  {
-                    "sp": "",
-                    "text": "possiamo giungere alla meta della nostra speranza."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "sourceParts": {
             "IT": {
@@ -59462,13 +56366,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "IT": {
@@ -59909,163 +56806,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "IT": {
-              "entrance": {
-                "text": "Non ci sia per noi altro vanto\nche nella croce del Signore nostro Gesù Cristo.\nEgli è nostra salvezza, vita e risurrezione;\nper mezzo di lui siamo stati salvati e liberati.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Non ci sia per noi altro vanto"
-                  },
-                  {
-                    "sp": "",
-                    "text": "che nella croce del Signore nostro Gesù Cristo."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Egli è nostra salvezza, vita e risurrezione;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per mezzo di lui siamo stati salvati e liberati."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O Dio, che ci hai riuniti per celebrare la santa Cena\nnella quale il tuo unico Figlio,\nprima di consegnarsi alla morte,\naffidò alla Chiesa il nuovo ed eterno sacrificio,\nconvito nuziale del suo amore,\nfa’ che dalla partecipazione a così grande mistero\nattingiamo pienezza di carità e di vita.\nPer il nostro Signore Gesù Cristo, tuo Figlio, che è Dio,\ne vive e regna con te, nell’unità dello Spirito Santo,\nper tutti i secoli dei secoli.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O Dio, che ci hai riuniti per celebrare la santa Cena"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nella quale il tuo unico Figlio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "prima di consegnarsi alla morte,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "affidò alla Chiesa il nuovo ed eterno sacrificio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "convito nuziale del suo amore,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fa’ che dalla partecipazione a così grande mistero"
-                  },
-                  {
-                    "sp": "",
-                    "text": "attingiamo pienezza di carità e di vita."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per il nostro Signore Gesù Cristo, tuo Figlio, che è Dio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "e vive e regna con te, nell’unità dello Spirito Santo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per tutti i secoli dei secoli."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Concedi a noi tuoi fedeli, o Padre,\ndi partecipare con viva fede ai santi misteri,\npoiché, ogni volta che celebriamo questo memoriale\ndel sacrificio del tuo Figlio,\nsi compie l’opera della nostra redenzione.\nPer Cristo nostro Signore.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Concedi a noi tuoi fedeli, o Padre,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "di partecipare con viva fede ai santi misteri,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "poiché, ogni volta che celebriamo questo memoriale"
-                  },
-                  {
-                    "sp": "",
-                    "text": "del sacrificio del tuo Figlio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "si compie l’opera della nostra redenzione."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "«Questo è il mio Corpo, che è per voi;\nquesto calice è la nuova alleanza nel mio Sangue»,\ndice il Signore.\n«Ogni volta che ne mangiate e ne bevete,\nfate questo in memoria di me».",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "«Questo è il mio Corpo, che è per voi;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "questo calice è la nuova alleanza nel mio Sangue»,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dice il Signore."
-                  },
-                  {
-                    "sp": "",
-                    "text": "«Ogni volta che ne mangiate e ne bevete,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fate questo in memoria di me»."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Padre onnipotente,\nche nella vita terrena\nci nutri alla Cena del tuo Figlio,\naccoglici come tuoi commensali\nal banchetto glorioso del cielo.\nPer Cristo nostro Signore.\nReposizione del Santissimo Sacramento",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Padre onnipotente,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "che nella vita terrena"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ci nutri alla Cena del tuo Figlio,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "accoglici come tuoi commensali"
-                  },
-                  {
-                    "sp": "",
-                    "text": "al banchetto glorioso del cielo."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Reposizione del Santissimo Sacramento"
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "IT": [
@@ -60252,13 +56992,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "IT": {
               "friday_intro": {
@@ -62201,47 +58934,6 @@ globalThis.countrySpecialLiturgies = {
                   {
                     "sp": "",
                     "text": "Seconda parte: Adorazione della Santa Croce"
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "IT": {
-              "prayer_after": {
-                "text": "Dio onnipotente ed eterno,\nche ci hai rinnovati con la gloriosa morte\ne risurrezione del tuo Cristo,\ncustodisci in noi l’opera della tua misericordia,\nperché la partecipazione a questo grande mistero\nci consacri sempre al tuo servizio.\nPer Cristo nostro Signore.\nR/. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Dio onnipotente ed eterno,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "che ci hai rinnovati con la gloriosa morte"
-                  },
-                  {
-                    "sp": "",
-                    "text": "e risurrezione del tuo Cristo,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "custodisci in noi l’opera della tua misericordia,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perché la partecipazione a questo grande mistero"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ci consacri sempre al tuo servizio."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Cristo nostro Signore."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -65033,72 +61725,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "KR": {
-              "collect": {
-                "text": "하느님, 주님이신 그리스도의 영광스러운 부활로 이 거룩한 밤을 비추셨으니\n저희가 교회 안에서 하느님의 자녀가 되었음을 깨닫고\n저희 모두 몸과 마음이 새로워져 하느님을 충실히 섬기게 하소서.\n성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "하느님, 주님이신 그리스도의 영광스러운 부활로 이 거룩한 밤을 비추셨으니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "저희가 교회 안에서 하느님의 자녀가 되었음을 깨닫고"
-                  },
-                  {
-                    "sp": "",
-                    "text": "저희 모두 몸과 마음이 새로워져 하느님을 충실히 섬기게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "주님, 저희가 바치는 기도와 제물을 받아들이시어\n오늘 시작하는 이 파스카 신비로 주님께서 마련하신 영원한 생명을 얻게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "주님, 저희가 바치는 기도와 제물을 받아들이시어"
-                  },
-                  {
-                    "sp": "",
-                    "text": "오늘 시작하는 이 파스카 신비로 주님께서 마련하신 영원한 생명을 얻게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "그리스도 우리의 파스카 양으로 희생되셨으니, 순결과 진실의 누룩 없는 빵으로 축제를 지내세. 알렐루야.",
-                "cit_kr": "1코린 5,7-8 참조"
-              },
-              "prayer_after": {
-                "text": "주님, 저희가 파스카 성사로 힘을 얻고 비오니\n사랑의 성령을 부어 주시어 그 사랑으로 한마음이 되게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "주님, 저희가 파스카 성사로 힘을 얻고 비오니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "사랑의 성령을 부어 주시어 그 사랑으로 한마음이 되게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "preface": {
-                "text": "부활 감사송 1: 파스카의 신비, 이 밤에"
-              }
-            }
-          },
           "sourceParts": {
             "KR": {}
           },
@@ -65147,52 +61773,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa.",
-            "KR": "Title: 주님 성탄 대축일 전야미사\nMarkdown Content:\n입당송\n탈출 16,6-7 참조\n오늘 너희는 우리를 구원하러 오시는 분이 주님이심을 알게 되리라. 아침이 되면 주님의 영광을 보리라.\n\n본기도\n하느님, 구원을 기다리는 저희에게 해마다 기쁨을 주시니\n저희를 구원하러 오시는 성자를 기꺼이 맞이하여\n심판하러 오실 우리 주 예수 그리스도를 두려움 없이 뵈옵게 하소서.\n성자께서는 성부와 …….\n\n제1독서\n<주님께서 너를 마음에 들어 하셨다.>\n▥ 이사야서의 말씀입니다.\n62,1-5\n1 시온 때문에 나는 잠잠히 있을 수가 없고\n예루살렘 때문에 나는 가만히 있을 수가 없다,\n그의 의로움이 빛처럼 드러나고 그의 구원이 횃불처럼 타오를 때까지.\n2 그러면 민족들이 너의 의로움을, 임금들이 너의 영광을 보리라.\n너는 주님께서 친히 지어 주실 새로운 이름으로 불리리라.\n3 너는 주님의 손에 들려 있는 화려한 면류관이 되고\n너의 하느님 손바닥에 놓여 있는 왕관이 되리라.\n4 다시는 네가 ‘소박맞은 여인’이라,\n다시는 네 땅이 ‘버림받은 여인’이라 일컬어지지 않으리라.\n오히려 너는 ‘내 마음에 드는 여인’이라,\n너의 땅은 ‘혼인한 여인’이라 불리리니 주님께서 너를 마음에 들어 하시고\n네 땅을 아내로 맞아들이실 것이기 때문이다.\n5 정녕 총각이 처녀와 혼인하듯 너를 지으신 분께서 너와 혼인하고\n신랑이 신부로 말미암아 기뻐하듯\n너의 하느님께서는 너로 말미암아 기뻐하시리라.\n주님의 말씀입니다.\n◎ 하느님, 감사합니다.\n\n화답송\n시편 89(88),4-5.16-17.27과 29(◎ 2ㄱ)\n◎ 주님의 자애를 영원히 노래하오리다.\n○ 나는 내가 뽑은 이와 계약을 맺고, 나의 종 다윗에게 맹세하였노라. “영원토록 네 후손을 굳건히 하고, 대대로 이어 갈 네 왕좌를 세우노라.” ◎\n○ 행복하여라, 축제의 기쁨을 아는 백성! 주님, 그들은 당신 얼굴 그 빛 속을 걷나이다. 그들은 날마다 당신 이름으로 기뻐하고, 당신 정의로 힘차게 일어서나이다. ◎\n○ 그는 나를 부르리라. “당신은 저의 아버지, 저의 하느님, 제 구원의 바위.” 영원토록 그에게 내 자애를 베풀리니, 그와 맺은 내 계약 변함이 없으리라. ◎\n\n제2독서\n<다윗의 후손이신 그리스도에 대한 바오로의 증언>\n▥ 사도행전의 말씀입니다.\n13,16-17.22-25\n피시디아의 안티오키아에 간 바오로는 회당에서 16 일어나\n조용히 하라고 손짓한 다음 이렇게 말하였다.\n“이스라엘인 여러분, 그리고 하느님을 경외하는 여러분,\n내 말을 들어 보십시오.\n17 이 이스라엘 백성의 하느님께서는 우리 조상들을 선택하시고,\n이집트 땅에서 나그네살이할 때에 그들을 큰 백성으로 키워 주셨으며,\n권능의 팔로 그들을 거기에서 데리고 나오셨습니다.\n22 그러고 나서 그들에게 다윗을 임금으로 세우셨습니다.\n그에 대해서는 ‘내가 이사이의 아들 다윗을 찾아냈으니,\n그는 내 마음에 드는 사람으로 나의 뜻을 모두 실천할 것이다.’ 하고\n증언해 주셨습니다.\n23 이 다윗의 후손 가운데에서,\n하느님께서는 약속하신 대로 예수님을 구원자로 이스라엘에 보내셨습니다.\n24 이분께서 오시기 전에 요한이 이스라엘 온 백성에게\n회개의 세례를 미리 선포하였습니다.\n25 요한은 사명을 다 마칠 무렵 이렇게 말하였습니다.\n‘너희는 내가 누구라고 생각하느냐? 나는 그분이 아니다.\n그분께서는 내 뒤에 오시는데,\n나는 그분의 신발 끈을 풀어 드리기에도 합당하지 않다.’”\n주님의 말씀입니다.\n◎ 하느님, 감사합니다.\n\n복음 환호송\n◎ 알렐루야.\n○ 내일 세상의 죄악이 사라지고 구세주 우리를 다스리시리라.\n◎ 알렐루야.\n\n복음\n<다윗의 자손이신 예수 그리스도의 족보>\n✠ 마태오가 전한 거룩한 복음입니다.\n1,1-25\n1 다윗의 자손이시며 아브라함의 자손이신 예수 그리스도의 족보.\n2 아브라함은 이사악을 낳고 이사악은 야곱을 낳았으며\n야곱은 유다와 그 형제들을 낳았다.\n3 유다는 타마르에게서 페레츠와 제라를 낳고\n페레츠는 헤츠론을 낳았으며 헤츠론은 람을 낳았다.\n4 람은 암미나답을 낳고 암미나답은 나흐손을 낳았으며 나흐손은 살몬을 낳았다.\n5 살몬은 라합에게서 보아즈를 낳고 보아즈는 룻에게서 오벳을 낳았다.\n오벳은 이사이를 낳고 6 이사이는 다윗 임금을 낳았다.\n다윗은 우리야의 아내에게서 솔로몬을 낳고,\n7 솔로몬은 르하브암을 낳았으며 르하브암은 아비야를 낳고\n아비야는 아삽을 낳았다.\n8 아삽은 여호사팟을 낳고 여호사팟은 여호람을 낳았으며 여호람은 우찌야를 낳았다.\n9 우찌야는 요탐을 낳고 요탐은 아하즈를 낳았으며 아하즈는 히즈키야를 낳았다.\n10 히즈키야는 므나쎄를 낳고 므나쎄는 아몬을 낳았으며 아몬은 요시야를 낳았다.\n11 요시야는 바빌론 유배 때에 여호야킨과 그 동생들을 낳았다.\n12 바빌론 유배 뒤에 여호야킨은 스알티엘을 낳고 스알티엘은 즈루빠벨을 낳았다.\n13 즈루빠벨은 아비훗을 낳고 아비훗은 엘야킴을 낳았으며 엘야킴은 아조르를 낳았다.\n14 아조르는 차독을 낳고 차독은 아킴을 낳았으며 아킴은 엘리웃을 낳았다.\n15 엘리웃은 엘아자르를 낳고 엘아자르는 마탄을 낳았으며 마탄은 야곱을 낳았다.\n16 야곱은 마리아의 남편 요셉을 낳았는데,\n마리아에게서 그리스도라고 불리는 예수님께서 태어나셨다.\n17 그리하여 이 모든 세대의 수는 아브라함부터 다윗까지가 십사 대이고,\n다윗부터 바빌론 유배까지가 십사 대이며,\n바빌론 유배부터 그리스도까지가 십사 대이다.\n18 예수 그리스도께서는 이렇게 탄생하셨다.\n그분의 어머니 마리아가 요셉과 약혼하였는데,\n그들이 같이 살기 전에 마리아가 성령으로 말미암아 잉태한 사실이 드러났다.\n19 마리아의 남편 요셉은 의로운 사람이었고\n또 마리아의 일을 세상에 드러내고 싶지 않았으므로,\n남모르게 마리아와 파혼하기로 작정하였다.\n20 요셉이 그렇게 하기로 생각을 굳혔을 때, 꿈에 주님의 천사가 나타나 말하였다.\n“다윗의 자손 요셉아, 두려워하지 말고 마리아를 아내로 맞아들여라.\n그 몸에 잉태된 아기는 성령으로 말미암은 것이다.\n21 마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.\n그분께서 당신 백성을 죄에서 구원하실 것이다.”\n22 주님께서 예언자를 통하여 하신 말씀이 이루어지려고 이 모든 일이 일어났다.\n곧 23 “보아라, 동정녀가 잉태하여 아들을 낳으리니\n그 이름을 임마누엘이라고 하리라.” 하신 말씀이다.\n임마누엘은 번역하면 ‘하느님께서 우리와 함께 계시다.’는 뜻이다.\n24 잠에서 깨어난 요셉은 주님의 천사가 명령한 대로 아내를 맞아들였다.\n25 그러나 아내가 아들을 낳을 때까지 잠자리를 같이하지 않았다.\n그리고 아들의 이름을 예수라고 하였다.\n주님의 말씀입니다.\n◎ 그리스도님, 찬미합니다.\n<또는>\n<마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.>\n✠ 마태오가 전한 거룩한 복음입니다.\n1,18-25\n18 예수 그리스도께서는 이렇게 탄생하셨다.\n그분의 어머니 마리아가 요셉과 약혼하였는데,\n그들이 같이 살기 전에 마리아가 성령으로 말미암아 잉태한 사실이 드러났다.\n19 마리아의 남편 요셉은 의로운 사람이었고\n또 마리아의 일을 세상에 드러내고 싶지 않았으므로,\n남모르게 마리아와 파혼하기로 작정하였다.\n20 요셉이 그렇게 하기로 생각을 굳혔을 때, 꿈에 주님의 천사가 나타나 말하였다.\n“다윗의 자손 요셉아, 두려워하지 말고 마리아를 아내로 맞아들여라.\n그 몸에 잉태된 아기는 성령으로 말미암은 것이다.\n21 마리아가 아들을 낳으리니 그 이름을 예수라고 하여라.\n그분께서 당신 백성을 죄에서 구원하실 것이다.”\n22 주님께서 예언자를 통하여 하신 말씀이 이루어지려고 이 모든 일이 일어났다.\n곧 23 “보아라, 동정녀가 잉태하여 아들을 낳으리니\n그 이름을 임마누엘이라고 하리라.” 하신 말씀이다.\n임마누엘은 번역하면 ‘하느님께서 우리와 함께 계시다.’는 뜻이다.\n24 잠에서 깨어난 요셉은 주님의 천사가 명령한 대로 아내를 맞아들였다.\n25 그러나 아내가 아들을 낳을 때까지 잠자리를 같이하지 않았다.\n그리고 아들의 이름을 예수라고 하였다.\n주님의 말씀입니다.\n◎ 그리스도님, 찬미합니다.\n\n예물 기도\n주님,\n성자의 탄생으로 저희 구원이 시작되었으니\n저희가 더욱 정성스러운 제사로 이 성대한 축제를 맞이하게 하소서.\n우리 주 …….\n\n영성체송\n이사 40,5 참조\n주님의 영광이 드러나리니, 모든 사람이 우리 하느님의 구원을 보리라.\n\n영성체 후 기도\n주님, 천상 양식을 먹고 마신 저희가\n성자의 탄생을 기리며 새로운 힘을 얻게 하소서.\n성자께서는 영원히 ……."
           },
           "fallbackSource": {
             "authority": "한국천주교주교회의",
@@ -65325,13 +61908,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "requiredSourceSections": {
             "KR": [
               "reading1",
@@ -65830,81 +62406,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "KR": {
-              "entrance": {
-                "text": "파스카 축제 엿새 전에 주님께서 예루살렘에 들어오실 때, 아이들이 종려나무 가지를 들고, 그분을 맞으러 나가 외치는 소리, “높은 데서 호산나! 당신의 크신 자비로 오시는 분, 찬미받으소서.”\n성문들아, 머리를 들어라. 영원한 문들아, 일어서라. 영광의 임금님 들어가신다. 영광의 임금님, 누구이신가? 만군의 주님, 그분이 영광의 임금님이시다.",
-                "cit_kr": "요한 12,1.12-13; 시편 24(23),9-10"
-              },
-              "collect": {
-                "text": "전능하시고 영원하신 하느님,\n구세주께서 스스로 자신을 낮추시어 사람이 되시고 십자가의 형벌을 받으셨으니\n저희도 주님의 수난에 참여하여 부활의 영광을 함께 누리게 하소서.\n성자께서는 성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "전능하시고 영원하신 하느님,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "구세주께서 스스로 자신을 낮추시어 사람이 되시고 십자가의 형벌을 받으셨으니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "저희도 주님의 수난에 참여하여 부활의 영광을 함께 누리게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "성자께서는 성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시나이다."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "주님, 저희 공로로는 주님과 화해할 길이 없사오니\n외아드님의 수난으로 저희를 용서하시고\n이 거룩한 희생 제사로 저희에게 자비를 베푸소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "주님, 저희 공로로는 주님과 화해할 길이 없사오니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "외아드님의 수난으로 저희를 용서하시고"
-                  },
-                  {
-                    "sp": "",
-                    "text": "이 거룩한 희생 제사로 저희에게 자비를 베푸소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "아버지, 이 잔을 비켜 갈 수 없어 제가 마셔야 한다면, 아버지의 뜻이 이루어지게 하소서.",
-                "cit_kr": "마태 26,42 참조"
-              },
-              "prayer_after": {
-                "text": "주님, 거룩한 양식을 가득히 받고 간절히 비오니\n성자의 죽음으로 저희 믿음에 희망이 넘치게 하셨듯이\n성자의 부활로 저희가 영원한 목적지에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "주님, 거룩한 양식을 가득히 받고 간절히 비오니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "성자의 죽음으로 저희 믿음에 희망이 넘치게 하셨듯이"
-                  },
-                  {
-                    "sp": "",
-                    "text": "성자의 부활로 저희가 영원한 목적지에 이르게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              }
-            }
-          },
           "prefaceNames": {
             "KR": "주님 수난 성지 주일 감사송: 주님의 수난",
             "EN": "Palm Sunday Preface: The Passion of the Lord"
@@ -66265,80 +62766,6 @@ globalThis.countrySpecialLiturgies = {
                     581
                   ]
                 }
-              }
-            }
-          },
-          "data": {
-            "KR": {
-              "entrance": {
-                "text": "우리는 우리 주 예수 그리스도의 십자가를 자랑하리라. 주님은 우리 구원이요 생명이며 부활이시니, 우리는 그분을 통하여 구원과 자유를 얻었네.",
-                "cit_kr": "갈라 6,14 참조"
-              },
-              "collect": {
-                "text": "하느님, 성자께서는 죽음을 앞두시고\n이 거룩한 만찬으로 새롭고 영원한 제사와 사랑의 잔치를 교회에 맡기셨으니\n이 놀라운 신비에 참여하는 저희에게 넘치는 사랑과 생명을 주소서.\n성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "하느님, 성자께서는 죽음을 앞두시고"
-                  },
-                  {
-                    "sp": "",
-                    "text": "이 거룩한 만찬으로 새롭고 영원한 제사와 사랑의 잔치를 교회에 맡기셨으니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "이 놀라운 신비에 참여하는 저희에게 넘치는 사랑과 생명을 주소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "성부와 성령과 함께 천주로서 영원히 살아 계시며 다스리시는 성자 우리 주 예수 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "주님, 그리스도의 희생을 기념하여 이 제사를 드릴 때마다\n저희에게 구원이 이루어지오니 이 거룩한 신비를 정성껏 거행하게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "주님, 그리스도의 희생을 기념하여 이 제사를 드릴 때마다"
-                  },
-                  {
-                    "sp": "",
-                    "text": "저희에게 구원이 이루어지오니 이 거룩한 신비를 정성껏 거행하게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "주님이 말씀하신다. 이는 너희를 위하여 내어 줄 내 몸이다. 이 잔은 내 피로 맺는 새 계약이다. 너희는 이 빵을 먹고 이 잔을 마실 때마다 나를 기억하여 이를 행하여라.",
-                "cit_kr": "1코린 11,24-25 참조"
-              },
-              "prayer_after": {
-                "text": "전능하신 하느님,\n저희가 현세에서 성자의 만찬으로 힘을 얻고\n영원한 잔치에서 은총을 가득히 받게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "전능하신 하느님,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "저희가 현세에서 성자의 만찬으로 힘을 얻고"
-                  },
-                  {
-                    "sp": "",
-                    "text": "영원한 잔치에서 은총을 가득히 받게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
-              },
-              "preface": {
-                "text": "성찬 감사송 1: 그리스도의 제사와 성사"
               }
             }
           },
@@ -66970,31 +63397,6 @@ globalThis.countrySpecialLiturgies = {
                     593
                   ]
                 }
-              }
-            }
-          },
-          "data": {
-            "KR": {
-              "prayer_after": {
-                "text": "전능하시고 영원하신 하느님,\n그리스도의 영광스러운 죽음과 부활로 저희를 구원하셨으니\n자비로이 저희를 지켜 주시어 이 신비에 참여한 저희가 언제나 하느님을 섬기며 살게 하소서.\n우리 주 그리스도를 통하여 비나이다.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "전능하시고 영원하신 하느님,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "그리스도의 영광스러운 죽음과 부활로 저희를 구원하셨으니"
-                  },
-                  {
-                    "sp": "",
-                    "text": "자비로이 저희를 지켜 주시어 이 신비에 참여한 저희가 언제나 하느님을 섬기며 살게 하소서."
-                  },
-                  {
-                    "sp": "",
-                    "text": "우리 주 그리스도를 통하여 비나이다."
-                  }
-                ]
               }
             }
           }
@@ -68157,122 +64559,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -68647,13 +64933,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -71786,98 +68065,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -72015,13 +68205,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -72226,13 +68409,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -72947,179 +69123,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -73254,13 +69257,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -73693,147 +69689,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -74026,13 +69881,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -76059,47 +71907,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "And all, after genuflecting to the Cross, depart in silence."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -76900,122 +72707,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -77390,13 +73081,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -80529,98 +76213,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -80758,13 +76353,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -80969,13 +76557,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -81690,179 +77271,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -81997,13 +77405,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -82436,147 +77837,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -82769,13 +78029,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -84802,47 +80055,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "And all, after genuflecting to the Cross, depart in silence."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
                   }
                 ]
               }
@@ -86044,122 +81256,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -86534,13 +81630,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -89673,98 +84762,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -89902,13 +84902,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -90113,13 +85106,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -90834,179 +85820,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -91141,13 +85954,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -91580,147 +86386,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -91913,13 +86578,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -93951,47 +88609,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -94059,6 +88676,68 @@ globalThis.countrySpecialLiturgies = {
         "peter_paul": "british"
       },
       "definitionFile": "tools/special_liturgies/scotland.py"
+    },
+    "ES": {
+      "jurisdiction": "ES",
+      "vigils": [
+        {
+          "id": "christmas_vigil",
+          "monthDay": "12-24",
+          "riteData": {
+            "ES": {
+              "christmas_crib": {
+                "source": {
+                  "title": "Bendicional, XXXVIII, 1264–1270",
+                  "authority": "Conferencia Episcopal Española",
+                  "pdfPages": [
+                    283,
+                    284
+                  ],
+                  "url": "https://diocesisdesololachimaltenango.com/wp-content/uploads/2024/01/Bendicional.pdf#page=283"
+                },
+                "lines": [
+                  {
+                    "rubric": "Si la bendición se hace al comienzo de la Misa, se hace después del canto de entrada y del saludo inicial. Si se hace al final, después de la oración de la comunión."
+                  },
+                  {
+                    "sp": "Celebrante",
+                    "text": "Hermanos: Con la celebración de la Eucaristía vamos a dar comienzo (hemos dado comienzo) a las solemnes fiestas de Navidad de este año.\nLa imagen de Jesús en el pesebre nos ayudará a recordar los misterios que celebramos estos días en la liturgia. Pidamos, pues, a Dios Padre, que la contemplación de este Belén o nacimiento avive nuestra fe en su Hijo, que se ha hecho hombre para hacernos partícipes de su Pascua."
+                  },
+                  {
+                    "rubric": "Terminada esta monición se hace un breve silencio. Luego el celebrante bendice el pesebre con una de las siguientes oraciones:"
+                  },
+                  {
+                    "sp": "Celebrante",
+                    "text": "Oremos."
+                  },
+                  {
+                    "sp": "Celebrante",
+                    "text": "Señor Dios, Padre nuestro,\nque tanto amaste al mundo\nque nos entregaste a tu Hijo único\nnacido de María, la Virgen,\ndígnate bendecir ✠ este nacimiento\ny a la comunidad cristiana que está aquí presente,\npara que las imágenes de este Belén\nayuden a profundizar en la fe\na los adultos y a los niños.\nTe lo pedimos por Jesús, tu Hijo amado,\nque vive y reina por los siglos de los siglos."
+                  },
+                  {
+                    "sp": "R.",
+                    "text": "Amén."
+                  },
+                  {
+                    "rubric": "O bien:"
+                  },
+                  {
+                    "sp": "Celebrante",
+                    "text": "Oh Dios, Padre nuestro,\nque tanto amaste al mundo\nque nos has entregado a tu único Hijo Jesús,\nnacido de la Virgen María,\npara salvarnos y llevarnos de nuevo a ti,\nte pedimos que con tu bendición ✠\nestas imágenes del nacimiento\nnos ayuden a celebrar la Navidad con alegría\ny a ver a Cristo presente\nen todos los que necesitan nuestro amor.\nTe lo pedimos en el nombre de Jesús,\ntu Hijo amado,\nque vive y reina por los siglos de los siglos."
+                  },
+                  {
+                    "sp": "R.",
+                    "text": "Amén."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "allSouls": {},
+      "celebrations": [],
+      "definitionFile": "tools/special_liturgies/spain.py"
     },
     "TW": {
       "jurisdiction": "TW",
@@ -94810,66 +89489,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "ZH": {
-              "collect": {
-                "text": "請大家祈禱：天主，祢以復活之基督的光輝，照亮了這至聖之夜，求祢在教會內激\n起義子的精神，使我們洗心革面，好能以純潔的身心侍奉祢。以上所求，是因祢的子、\n我們的主天主、耶穌基督，祂和祢及聖神，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "請大家祈禱：天主，祢以復活之基督的光輝，照亮了這至聖之夜，求祢在教會內激"
-                  },
-                  {
-                    "sp": "",
-                    "text": "起義子的精神，使我們洗心革面，好能以純潔的身心侍奉祢。以上所求，是因祢的子、"
-                  },
-                  {
-                    "sp": "",
-                    "text": "我們的主天主、耶穌基督，祂和祢及聖神，永生永王。"
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "天主，求祢收納我們的祈禱和奉獻，使這由逾越奧蹟而開始的祭祀，靠祢的助祐，\n成為我們永生的神藥。以上所求，是因我們的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，求祢收納我們的祈禱和奉獻，使這由逾越奧蹟而開始的祭祀，靠祢的助祐，"
-                  },
-                  {
-                    "sp": "",
-                    "text": "成為我們永生的神藥。以上所求，是因我們的主基督。"
-                  }
-                ]
-              },
-              "communion": {
-                "text": "我們的逾越節羔羊──基督，已為我們作了犧牲；因此我們該用純潔和真誠的無酵\n麵餅來慶祝佳節。阿肋路亞。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "我們的逾越節羔羊──基督，已為我們作了犧牲；因此我們該用純潔和真誠的無酵"
-                  },
-                  {
-                    "sp": "",
-                    "text": "麵餅來慶祝佳節。阿肋路亞。"
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "天主，祢以逾越節聖事滋養了我們，求祢將聖愛之神，傾注在我們心中，使我們藉\n祢的愛常能和平相處。以上所求，是因我們的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，祢以逾越節聖事滋養了我們，求祢將聖愛之神，傾注在我們心中，使我們藉"
-                  },
-                  {
-                    "sp": "",
-                    "text": "祢的愛常能和平相處。以上所求，是因我們的主基督。"
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -95245,13 +89864,6 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "ZH": {
               "vigil_prayer_1": {
@@ -95595,118 +90207,9 @@ globalThis.countrySpecialLiturgies = {
               "labelPattern": "전야\\s*미사"
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "ZH": {
-              "entrance": {
-                "text": "今晚你們要知道，上主要降來救贖我們，明天早晨，你們將要看見上主的榮耀。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "今晚你們要知道，上主要降來救贖我們，明天早晨，你們將要看見上主的榮耀。"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "天主，祢使我們每年因期待救恩而喜樂。求祢賞賜我們：今天既歡欣鼓舞地迎接祢\n唯一聖子作我們的救主；日後也能無憂無懼地、瞻仰祂自天降下，來審判我們。祂是天\n主，和祢及聖神，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，祢使我們每年因期待救恩而喜樂。求祢賞賜我們：今天既歡欣鼓舞地迎接祢"
-                  },
-                  {
-                    "sp": "",
-                    "text": "唯一聖子作我們的救主；日後也能無憂無懼地、瞻仰祂自天降下，來審判我們。祂是天"
-                  },
-                  {
-                    "sp": "",
-                    "text": "主，和祢及聖神，永生永王。"
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "上主，祢聖子的降生成人是人類得救的開始；求祢悅納我們獻上的禮品，使我們藉\n這感恩聖祭，準備我們的心靈，慶祝聖誕夜的奧蹟：我們得救的根源。以上所求，是因\n我們的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "上主，祢聖子的降生成人是人類得救的開始；求祢悅納我們獻上的禮品，使我們藉"
-                  },
-                  {
-                    "sp": "",
-                    "text": "這感恩聖祭，準備我們的心靈，慶祝聖誕夜的奧蹟：我們得救的根源。以上所求，是因"
-                  },
-                  {
-                    "sp": "",
-                    "text": "我們的主基督。"
-                  }
-                ]
-              },
-              "communion": {
-                "text": "上主的榮耀就要顯示出來，所有生靈，都要看見我們天主的救援。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "上主的榮耀就要顯示出來，所有生靈，都要看見我們天主的救援。"
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "上主，我們以祢唯一聖子的聖體聖血為飲食；求祢使我們因再度慶祝祂的誕辰，而\n獲得新生與力量。祂是天主，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "上主，我們以祢唯一聖子的聖體聖血為飲食；求祢使我們因再度慶祝祂的誕辰，而"
-                  },
-                  {
-                    "sp": "",
-                    "text": "獲得新生與力量。祂是天主，永生永王。"
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
           },
           "fallbackSource": {
             "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -95844,13 +90347,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true
         }
       ],
@@ -96056,75 +90552,8 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "ZH": {}
-          },
-          "data": {
-            "ZH": {
-              "collect": {
-                "text": "全能永生的天主，祢為使人取法謙遜的榜樣，令我們的救主取了人性，接受十字\n架的苦刑，求祢使我們服膺基督堅忍的教訓，分享祂復活的恩惠。祂是天主，和祢及\n聖神，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "全能永生的天主，祢為使人取法謙遜的榜樣，令我們的救主取了人性，接受十字"
-                  },
-                  {
-                    "sp": "",
-                    "text": "架的苦刑，求祢使我們服膺基督堅忍的教訓，分享祂復活的恩惠。祂是天主，和祢及"
-                  },
-                  {
-                    "sp": "",
-                    "text": "聖神，永生永王。"
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "天主，求祢因祢聖子的苦難，寬恕我們的罪過；我們的行為雖然不配，但願我們\n依靠祢的仁慈，並藉祢聖子的祭獻，能與祢重歸於好。祂是天主，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，求祢因祢聖子的苦難，寬恕我們的罪過；我們的行為雖然不配，但願我們"
-                  },
-                  {
-                    "sp": "",
-                    "text": "依靠祢的仁慈，並藉祢聖子的祭獻，能與祢重歸於好。祂是天主，永生永王。"
-                  }
-                ]
-              },
-              "communion": {
-                "text": "聖父，如果非要我喝這杯不可，願祢的旨意成就吧！",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "聖父，如果非要我喝這杯不可，願祢的旨意成就吧！"
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "天主，我們飽饗了祢的聖筵，祢藉祢聖子的死亡，已使我們對所相信的永生有了\n確切的希望，懇求祢賞賜我們：因祂的復活，也能到達我們嚮往的天鄉。祂是天主，\n永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，我們飽饗了祢的聖筵，祢藉祢聖子的死亡，已使我們對所相信的永生有了"
-                  },
-                  {
-                    "sp": "",
-                    "text": "確切的希望，懇求祢賞賜我們：因祂的復活，也能到達我們嚮往的天鄉。祂是天主，"
-                  },
-                  {
-                    "sp": "",
-                    "text": "永生永王。"
-                  }
-                ]
-              }
-            }
           },
           "missalTextRegistered": true
         },
@@ -96261,92 +90690,8 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "ZH": {}
-          },
-          "data": {
-            "ZH": {
-              "entrance": {
-                "text": "我們要以主耶穌基督的十字架而誇耀，靠着它，我們才能得到救援，生命和復活。\n藉着它，我們獲得了解救和自由。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "我們要以主耶穌基督的十字架而誇耀，靠着它，我們才能得到救援，生命和復活。"
-                  },
-                  {
-                    "sp": "",
-                    "text": "藉着它，我們獲得了解救和自由。"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "全能的天主父，我們今晚參與祢的唯一聖子在死亡前夕，留給我們的至聖晚餐；祂\n在此晚餐中，建立了萬古常新的祭祀，也是愛的聖筵，而把它託付給教會；我們懇求祢，\n使我們從這偉大的聖事中，獲取完美的愛德和豐富的生命。以上所求，是因祢的子，我\n們的主天主、耶穌基督，祂和祢及聖神，永生永王。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "全能的天主父，我們今晚參與祢的唯一聖子在死亡前夕，留給我們的至聖晚餐；祂"
-                  },
-                  {
-                    "sp": "",
-                    "text": "在此晚餐中，建立了萬古常新的祭祀，也是愛的聖筵，而把它託付給教會；我們懇求祢，"
-                  },
-                  {
-                    "sp": "",
-                    "text": "使我們從這偉大的聖事中，獲取完美的愛德和豐富的生命。以上所求，是因祢的子，我"
-                  },
-                  {
-                    "sp": "",
-                    "text": "們的主天主、耶穌基督，祂和祢及聖神，永生永王。"
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "天主，我們每次獻祭、以紀念救主的犧牲，就是在實行祢拯救人類的工程；求祢使\n我們相稱地參與這神聖的感恩祭。以上所求，是因我們的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "天主，我們每次獻祭、以紀念救主的犧牲，就是在實行祢拯救人類的工程；求祢使"
-                  },
-                  {
-                    "sp": "",
-                    "text": "我們相稱地參與這神聖的感恩祭。以上所求，是因我們的主基督。"
-                  }
-                ]
-              },
-              "communion": {
-                "text": "主說：這就是我的身體，將為你們而犧牲；這一杯是用我的血所訂立的新約。你們\n每次喝這血時，要為了紀念我，而照樣去作。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "主說：這就是我的身體，將為你們而犧牲；這一杯是用我的血所訂立的新約。你們"
-                  },
-                  {
-                    "sp": "",
-                    "text": "每次喝這血時，要為了紀念我，而照樣去作。"
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "全能的天主，我們今天飽饗了祢聖子暫世的晚餐；求祢賞賜我們、將來在天上得享\n祢永恆的聖筵。以上所求，是因我們的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "全能的天主，我們今天飽饗了祢聖子暫世的晚餐；求祢賞賜我們、將來在天上得享"
-                  },
-                  {
-                    "sp": "",
-                    "text": "祢永恆的聖筵。以上所求，是因我們的主基督。"
-                  }
-                ]
-              }
-            }
           },
           "missalTextRegistered": true
         },
@@ -96518,13 +90863,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "ZH": {
               "friday_opening": {
@@ -97613,27 +91951,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "ZH": {
-              "prayer_after": {
-                "text": "全能永生的天主，祢藉基督的聖死和復活，賜給了我們新生命。求祢在我們身上保\n持祢仁慈的工程，使我們因參與這奧蹟，而能常常虔誠的侍奉祢。以上所求，是因我們\n的主基督。",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "全能永生的天主，祢藉基督的聖死和復活，賜給了我們新生命。求祢在我們身上保"
-                  },
-                  {
-                    "sp": "",
-                    "text": "持祢仁慈的工程，使我們因參與這奧蹟，而能常常虔誠的侍奉祢。以上所求，是因我們"
-                  },
-                  {
-                    "sp": "",
-                    "text": "的主基督。"
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         }
       ],
@@ -98370,122 +92687,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "EN": {
-              "prayer_offerings": {
-                "text": "Accept, we ask, O Lord,\nthe prayers of your people\nwith the sacrificial offerings,\nthat what has begun in the paschal mysteries\nmay, by the working of your power,\nbring us to the healing of eternity.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Accept, we ask, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the prayers of your people"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the sacrificial offerings,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that what has begun in the paschal mysteries"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may, by the working of your power,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "bring us to the healing of eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Christ our Passover has been sacrificed;\ntherefore let us keep the feast\nwith the unleavened bread of purity and truth, alleluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Christ our Passover has been sacrificed;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "therefore let us keep the feast"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the unleavened bread of purity and truth, alleluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Pour out on us, O Lord, the Spirit of your love,\nand in your kindness make those you have nourished\nby this paschal Sacrament\none in mind and heart.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pour out on us, O Lord, the Spirit of your love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and in your kindness make those you have nourished"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by this paschal Sacrament"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one in mind and heart."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who make this most sacred night radiant\nwith the glory of the Lord’s Resurrection,\nstir up in your Church a spirit of adoption,\nso that, renewed in body and mind,\nwe may render you undivided service.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who make this most sacred night radiant"
-                  },
-                  {
-                    "sp": "",
-                    "text": "with the glory of the Lord’s Resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "stir up in your Church a spirit of adoption,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, renewed in body and mind,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may render you undivided service."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -98860,13 +93061,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -102002,99 +96196,9 @@ globalThis.countrySpecialLiturgies = {
               "dateOffset": 1
             }
           },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "collect": {
-                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "communion": {
-                "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-                "source": {
-                  "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-                  "pdfPage": 719
-                }
-              }
-            },
-            "EN": {
-              "entrance": {
-                "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Today you will know that the Lord will come, and he will save us, and in the morning you will see his glory."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who gladden us year by year as we wait in hope for our redemption, grant that, just as we joyfully welcome your Only Begotten Son as our Redeemer, we may also merit to face him confidently when he comes again as our Judge. Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "As we look forward, O Lord, to the coming festivities, may we serve you all the more eagerly for knowing that in them you make manifest the beginnings of our redemption. Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "The glory of the Lord will be revealed, and all flesh will see the salvation of our God."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, O Lord, we pray, that we may draw new vigor from celebrating the Nativity of your Only Begotten Son, by whose heavenly mystery we receive both food and drink. Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "source": {
             "kind": "missal-fixed-formulary",
             "calendarInvariant": true
-          },
-          "sourceTextFallbacks": {
-            "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa.",
-            "EN": "Title: The Nativity of the Lord – Vigil Mass\nMarkdown Content:\nReading 1\nIsaiah 62:1-5\nFor Zion’s sake I will not be silent,\nfor Jerusalem’s sake I will not be quiet,\nuntil her vindication shines forth like the dawn\nand her victory like a burning torch.\nNations shall behold your vindication,\nand all the kings your glory;\nyou shall be called by a new name\npronounced by the mouth of the LORD.\nYou shall be a glorious crown in the hand of the LORD,\na royal diadem held by your God.\nNo more shall people call you “Forsaken,”\nor your land “Desolate,”\nbut you shall be called “My Delight,”\nand your land “Espoused.”\nFor the LORD delights in you\nand makes your land his spouse.\nAs a young man marries a virgin,\nyour Builder shall marry you;\nand as a bridegroom rejoices in his bride\nso shall your God rejoice in you.\n\nResponsorial Psalm\nPsalm 89:4-5, 16-17, 27, 29.\nR. (2a) For ever I will sing the goodness of the Lord.\nI have made a covenant with my chosen one,\nI have sworn to David my servant:\nForever will I confirm your posterity\nand establish your throne for all generations.\nR. For ever I will sing the goodness of the Lord.\nBlessed the people who know the joyful shout;\nin the light of your countenance, O LORD, they walk.\nAt your name they rejoice all the day,\nand through your justice they are exalted.\nR. For ever I will sing the goodness of the Lord.\nHe shall say of me, “You are my father,\nmy God, the rock, my savior.”\nForever I will maintain my kindness toward him,\nand my covenant with him stands firm.\nR. For ever I will sing the goodness of the Lord.\n\nReading 2\nActs 13:16-17, 22-25\nWhen Paul reached Antioch in Pisidia and entered the synagogue,\nhe stood up, motioned with his hand, and said,\n“Fellow Israelites and you others who are God-fearing, listen.\nThe God of this people Israel chose our ancestors\nand exalted the people during their sojourn in the\nland of Egypt.\nWith uplifted arm he led them out of it.\nThen he removed Saul and raised up David as king;\nof him he testified,\n‘I have found David, son of Jesse, a man after my own heart;\nhe will carry out my every wish.’\nFrom this man’s descendants God, according to his promise,\nhas brought to Israel a savior, Jesus.\nJohn heralded his coming by proclaiming a baptism of repentance\nto all the people of Israel;\nand as John was completing his course, he would say,\n‘What do you suppose that I am? I am not he.\nBehold, one is coming after me;\nI am not worthy to unfasten the sandals of his feet.’”\n\nAlleluia\nR. Alleluia, alleluia.\nTomorrow the wickedness of the earth will be destroyed:\nthe Savior of the world will reign over us.\nR. Alleluia, alleluia.\n\nGospel\nMatthew 1:1-25\nThe book of the genealogy of Jesus Christ,\nthe son of David, the son of Abraham.\nAbraham became the father of Isaac,\nIsaac the father of Jacob,\nJacob the father of Judah and his brothers.\nJudah became the father of Perez and Zerah,\nwhose mother was Tamar.\nPerez became the father of Hezron,\nHezron the father of Ram,\nRam the father of Amminadab.\nAmminadab became the father of Nahshon,\nNahshon the father of Salmon,\nSalmon the father of Boaz,\nwhose mother was Rahab.\nBoaz became the father of Obed,\nwhose mother was Ruth.\nObed became the father of Jesse,\nJesse the father of David the king.\nDavid became the father of Solomon,\nwhose mother had been the wife of Uriah.\nSolomon became the father of Rehoboam,\nRehoboam the father of Abijah,\nAbijah the father of Asaph.\nAsaph became the father of Jehoshaphat,\nJehoshaphat the father of Joram,\nJoram the father of Uzziah.\nUzziah became the father of Jotham,\nJotham the father of Ahaz,\nAhaz the father of Hezekiah.\nHezekiah became the father of Manasseh,\nManasseh the father of Amos,\nAmos the father of Josiah.\nJosiah became the father of Jechoniah and his brothers\nat the time of the Babylonian exile.\nAfter the Babylonian exile,\nJechoniah became the father of Shealtiel,\nShealtiel the father of Zerubbabel,\nZerubbabel the father of Abiud.\nAbiud became the father of Eliakim,\nEliakim the father of Azor,\nAzor the father of Zadok.\nZadok became the father of Achim,\nAchim the father of Eliud,\nEliud the father of Eleazar.\nEleazar became the father of Matthan,\nMatthan the father of Jacob,\nJacob the father of Joseph, the husband of Mary.\nOf her was born Jesus who is called the Christ.\nThus the total number of generations\nfrom Abraham to David\nis fourteen generations;\nfrom David to the Babylonian exile,\nfourteen generations;\nfrom the Babylonian exile to the Christ,\nfourteen generations.\nNow this is how the birth of Jesus Christ came about.\nWhen his mother Mary was betrothed to Joseph,\nbut before they lived together,\nshe was found with child through the Holy Spirit.\nJoseph her husband, since he was a righteous man,\nyet unwilling to expose her to shame,\ndecided to divorce her quietly.\nSuch was his intention when, behold,\nthe angel of the Lord appeared to him in a dream and said,\n“Joseph, son of David,\ndo not be afraid to take Mary your wife into your home.\nFor it is through the Holy Spirit\nthat this child has been conceived in her.\nShe will bear a son and you are to name him Jesus,\nbecause he will save his people from their sins.”\nAll this took place to fulfill\nwhat the Lord had said through the prophet:\nBehold, the virgin shall conceive and bear a son,\nand they shall name him Emmanuel,\nwhich means “God is with us.”\nWhen Joseph awoke,\nhe did as the angel of the Lord had commanded him\nand took his wife into his home.\nHe had no relations with her until she bore a son,\nand he named him Jesus.\nOR:\nMatthew 1:18-25\nThis is how the birth of Jesus Christ came about.\nWhen his mother Mary was betrothed to Joseph,\nbut before they lived together,\nshe was found with child through the Holy Spirit.\nJoseph her husband, since he was a righteous man,\nyet unwilling to expose her to shame,\ndecided to divorce her quietly.\nSuch was his intention when, behold,\nthe angel of the Lord appeared to him in a dream and said,\n“Joseph, son of David,\ndo not be afraid to take Mary your wife into your home.\nFor it is through the Holy Spirit\nthat this child has been conceived in her.\nShe will bear a son and you are to name him Jesus,\nbecause he will save his people from their sins.”\nAll this took place to fulfill\nwhat the Lord had said through the prophet:\nBehold, the virgin shall conceive and bear a son,\nand they shall name him Emmanuel,\nwhich means “God is with us.”\nWhen Joseph awoke,\nhe did as the angel of the Lord had commanded him\nand took his wife into his home.\nHe had no relations with her until she bore a son,\nand he named him Jesus."
           },
           "fallbackSource": {
             "authority": "USCCB",
@@ -102147,9 +96251,50 @@ globalThis.countrySpecialLiturgies = {
             },
             "EN": {
               "christmas_crib": {
+                "source": {
+                  "title": "Blessing of a Christmas Manger or Nativity Scene",
+                  "authority": "USCCB",
+                  "pdfPages": [
+                    1
+                  ],
+                  "url": "https://www.usccb.org/prayers/blessing-christmas-manger-or-nativity-scene"
+                },
                 "lines": [
                   {
-                    "rubric": "According to local custom, a procession to place the Infant Jesus in the crib and the veneration of the crib by the faithful take place before or after Mass."
+                    "rubric": "The blessing of the Christmas manger or nativity scene may take place on the Vigil of Christmas or at another suitable time."
+                  },
+                  {
+                    "rubric": "All make the sign of the cross as the leader says:"
+                  },
+                  {
+                    "sp": "Leader",
+                    "text": "Our help is in the name of the Lord."
+                  },
+                  {
+                    "sp": "R.",
+                    "text": "Who made heaven and earth."
+                  },
+                  {
+                    "rubric": "One of those present or the leader reads a text of sacred Scripture, for example, Luke 2:1–8 or Isaiah 7:10–15."
+                  },
+                  {
+                    "sp": "Reader",
+                    "text": "The Gospel of the Lord."
+                  },
+                  {
+                    "sp": "R.",
+                    "text": "Praise to you, Lord Jesus Christ."
+                  },
+                  {
+                    "rubric": "The leader prays with hands joined:"
+                  },
+                  {
+                    "sp": "Leader",
+                    "text": "God of every nation and people,\nfrom the very beginning of creation\nyou have made manifest your love:\nwhen our need for a Savior was great\nyou sent your Son to be born of the Virgin Mary.\nTo our lives he brings joy and peace,\njustice, mercy, and love.\nLord,\nbless all who look upon this manger;\nmay it remind us of the humble birth of Jesus,\nand raise our thoughts to him,\nwho is God-with-us and Savior of all,\nand who lives and reigns forever and ever."
+                  },
+                  {
+                    "sp": "R.",
+                    "text": "Amen."
                   }
                 ]
               }
@@ -102227,13 +96372,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "missalTextRegistered": true,
           "requiredSourceSections": {
             "EN": [
@@ -102447,13 +96585,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -103168,179 +97299,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "Six days before the Passover,\nwhen the Lord came into the city of Jerusalem,\nthe children ran to meet him;\nin their hands they carried palm branches\nand with a loud voice cried out:\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!\nO gates, lift high your heads;\ngrow higher, ancient doors.\nLet him enter, the king of glory!\nWho is this king of glory?\nHe, the Lord of hosts, he is the king of glory.\n*Hosanna in the highest!\nBlessed are you, who have come in your abundant mercy!",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Six days before the Passover,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when the Lord came into the city of Jerusalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the children ran to meet him;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in their hands they carried palm branches"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and with a loud voice cried out:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "O gates, lift high your heads;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grow higher, ancient doors."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Let him enter, the king of glory!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who is this king of glory?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "He, the Lord of hosts, he is the king of glory."
-                  },
-                  {
-                    "sp": "",
-                    "text": "*Hosanna in the highest!"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Blessed are you, who have come in your abundant mercy!"
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Almighty ever-living God,\nwho as an example of humility for the human race to follow\ncaused our Savior to take flesh and submit to the Cross,\ngraciously grant that we may heed his lesson of patient suffering\nand so merit a share in his Resurrection.\nWho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who as an example of humility for the human race to follow"
-                  },
-                  {
-                    "sp": "",
-                    "text": "caused our Savior to take flesh and submit to the Cross,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "graciously grant that we may heed his lesson of patient suffering"
-                  },
-                  {
-                    "sp": "",
-                    "text": "and so merit a share in his Resurrection."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Through the Passion of your Only Begotten Son, O Lord,\nmay our reconciliation with you be near at hand,\nso that, though we do not merit it by our own deeds,\nyet by this sacrifice made once for all,\nwe may feel already the effects of your mercy.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Through the Passion of your Only Begotten Son, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "may our reconciliation with you be near at hand,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so that, though we do not merit it by our own deeds,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yet by this sacrifice made once for all,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may feel already the effects of your mercy."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Father, if this chalice cannot pass without my drinking it,\nyour will be done.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Father, if this chalice cannot pass without my drinking it,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "your will be done."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Nourished with these sacred gifts,\nwe humbly beseech you, O Lord,\nthat, just as through the death of your Son\nyou have brought us to hope for what we believe,\nso by his Resurrection\nyou may lead us to where you call.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nourished with these sacred gifts,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we humbly beseech you, O Lord,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as through the death of your Son"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you have brought us to hope for what we believe,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so by his Resurrection"
-                  },
-                  {
-                    "sp": "",
-                    "text": "you may lead us to where you call."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -103475,13 +97433,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "EN": {
@@ -103914,147 +97865,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "entrance": {
-                "text": "We should glory in the Cross of our Lord Jesus Christ,\nin whom is our salvation, life and resurrection,\nthrough whom we are saved and delivered.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "We should glory in the Cross of our Lord Jesus Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in whom is our salvation, life and resurrection,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "through whom we are saved and delivered."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "O God, who have called us to participate\nin this most sacred Supper,\nin which your Only Begotten Son,\nwhen about to hand himself over to death,\nentrusted to the Church a sacrifice new for all eternity,\nthe banquet of his love,\ngrant, we pray,\nthat we may draw from so great a mystery,\nthe fullness of charity and of life.\nThrough our Lord Jesus Christ, your Son,\nwho lives and reigns with you in the unity of the Holy Spirit,\none God, for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "O God, who have called us to participate"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in this most sacred Supper,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in which your Only Begotten Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "when about to hand himself over to death,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "entrusted to the Church a sacrifice new for all eternity,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the banquet of his love,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "grant, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may draw from so great a mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the fullness of charity and of life."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through our Lord Jesus Christ, your Son,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who lives and reigns with you in the unity of the Holy Spirit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "one God, for ever and ever."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Grant us, O Lord, we pray,\nthat we may participate worthily in these mysteries,\nfor whenever the memorial of this sacrifice is celebrated\nthe work of our redemption is accomplished.\nThrough Christ our Lord.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant us, O Lord, we pray,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that we may participate worthily in these mysteries,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "for whenever the memorial of this sacrifice is celebrated"
-                  },
-                  {
-                    "sp": "",
-                    "text": "the work of our redemption is accomplished."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "This is the Body that will be given up for you;\nthis is the Chalice of the new covenant in my Blood, says the Lord;\ndo this, whenever you receive it, in memory of me.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "This is the Body that will be given up for you;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "this is the Chalice of the new covenant in my Blood, says the Lord;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "do this, whenever you receive it, in memory of me."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Grant, almighty God,\nthat, just as we are renewed\nby the Supper of your Son in this present age,\nso we may enjoy his banquet for all eternity.\nWho lives and reigns for ever and ever.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Grant, almighty God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, just as we are renewed"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the Supper of your Son in this present age,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "so we may enjoy his banquet for all eternity."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Who lives and reigns for ever and ever."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "EN": [
@@ -104247,13 +98057,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "EN": {
               "friday_intro": {
@@ -106285,47 +100088,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "EN": {
-              "prayer_after": {
-                "text": "Almighty ever-living God,\nwho have restored us to life\nby the blessed Death and Resurrection of your Christ,\npreserve in us the work of your mercy,\nthat, by partaking of this mystery,\nwe may have a life unceasingly devoted to you.\nThrough Christ our Lord.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Almighty ever-living God,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "who have restored us to life"
-                  },
-                  {
-                    "sp": "",
-                    "text": "by the blessed Death and Resurrection of your Christ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "preserve in us the work of your mercy,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "that, by partaking of this mystery,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "we may have a life unceasingly devoted to you."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Through Christ our Lord."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -107190,98 +100952,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "LA": {
-              "prayer_offerings": {
-                "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui\ncum oblatiónibus hostiárum,\nut, paschálibus initiáta mystériis,\nad æternitátis nobis medélam, te operánte, profíciant.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Súscipe, quǽsumus, Dómine, preces pópuli tui"
-                  },
-                  {
-                    "sp": "",
-                    "text": "cum oblatiónibus hostiárum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, paschálibus initiáta mystériis,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ad æternitátis nobis medélam, te operánte, profíciant."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Pascha nostrum immolátus est Christus;\nítaque epulémur in ázymis sinceritátis et veritátis, allelúia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pascha nostrum immolátus est Christus;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ítaque epulémur in ázymis sinceritátis et veritátis, allelúia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,\nut, quos sacraméntis paschálibus satiásti,\ntua fácias pietáte concórdes.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Spíritum nobis, Dómine, tuæ caritátis infúnde,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, quos sacraméntis paschálibus satiásti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tua fácias pietáte concórdes."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Deus,qui hanc sacratíssimam noctem\nglória domínicæ resurrectiónis illústras,\néxcita in Ecclésia tua adoptiónis spíritum,\nut, córpore et mente renováti,\npuram tibi exhibeámus servitútem.\nPer Dóminum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Deus,qui hanc sacratíssimam noctem"
-                  },
-                  {
-                    "sp": "",
-                    "text": "glória domínicæ resurrectiónis illústras,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "éxcita in Ecclésia tua adoptiónis spíritum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, córpore et mente renováti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "puram tibi exhibeámus servitútem."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Dóminum."
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -107656,13 +101326,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "LA": {
@@ -110917,13 +104580,6 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "LA": {
               "palm_form": {
@@ -112048,183 +105704,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "LA": {
-              "entrance": {
-                "text": "Ante sex dies sollémnis Paschæ,\nquando venit Dóminus in civitátem Ierúsalem,\noccurrérunt ei púeri:\net in mánibus portábant ramos palmárum\net clamábant voce magna, dicéntes:\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.\nAttóllite, portæ, cápita vestra,\net elevámini, portæ æternáles,\net introíbit rex glóriæ.\nQuis est iste rex glóriæ?\nDóminus virtútum ipse est rex glóriæ.\n* Hosánna in excélsis:\nBenedíctus, qui venísti in multitúdine misericórdiæ tuæ.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Ante sex dies sollémnis Paschæ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quando venit Dóminus in civitátem Ierúsalem,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "occurrérunt ei púeri:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et in mánibus portábant ramos palmárum"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et clamábant voce magna, dicéntes:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Hosánna in excélsis:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Attóllite, portæ, cápita vestra,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et elevámini, portæ æternáles,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et introíbit rex glóriæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Quis est iste rex glóriæ?"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Dóminus virtútum ipse est rex glóriæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "* Hosánna in excélsis:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Benedíctus, qui venísti in multitúdine misericórdiæ tuæ."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Omnípotens sempitérne Deus,\nqui humáno géneri, ad imitándum humilitátis exémplum,\nSalvatórem nostrum carnem súmere,\net crucem subíre fecísti,\nconcéde propítius,\nut et patiéntiæ ipsíus habére documénta\net resurrectiónis consórtia mereámur.\nQui tecum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Omnípotens sempitérne Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "qui humáno géneri, ad imitándum humilitátis exémplum,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Salvatórem nostrum carnem súmere,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et crucem subíre fecísti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "concéde propítius,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut et patiéntiæ ipsíus habére documénta"
-                  },
-                  {
-                    "sp": "",
-                    "text": "et resurrectiónis consórtia mereámur."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Qui tecum."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Per Unigéniti tui passiónem\nplacátio tua nobis, Dómine, sit propínqua,\nquam, etsi nostris opéribus non merémur,\ninterveniénte sacrifício singulári,\ntua percipiámus miseratióne prævénti.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Per Unigéniti tui passiónem"
-                  },
-                  {
-                    "sp": "",
-                    "text": "placátio tua nobis, Dómine, sit propínqua,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quam, etsi nostris opéribus non merémur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "interveniénte sacrifício singulári,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tua percipiámus miseratióne prævénti."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Pater, si non potest hic calix transíre,\nnisi bibam illum, fiat volúntas tua.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Pater, si non potest hic calix transíre,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nisi bibam illum, fiat volúntas tua."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Sacro múnere satiáti,\nsúpplices te, Dómine, deprecámur,\nut, qui fecísti nos\nmorte Fílii tui speráre quod crédimus,\nfácias nos, eódem resurgénte,\nperveníre quo téndimus.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Sacro múnere satiáti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "súpplices te, Dómine, deprecámur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, qui fecísti nos"
-                  },
-                  {
-                    "sp": "",
-                    "text": "morte Fílii tui speráre quod crédimus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "fácias nos, eódem resurgénte,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perveníre quo téndimus."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -112359,13 +105838,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "LA": {
@@ -112826,135 +106298,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "LA": {
-              "entrance": {
-                "text": "Nos autem gloriári opórtet\nin cruce Dómini nostri Iesu Christi,\nin quo est salus, vita et resurréctio nostra,\nper quem salváti et liberáti sumus.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Nos autem gloriári opórtet"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in cruce Dómini nostri Iesu Christi,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in quo est salus, vita et resurréctio nostra,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "per quem salváti et liberáti sumus."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Sacratíssimam, Deus, frequentántibus Cenam,\nin qua Unigénitus tuus, morti se traditúrus,\nnovum in sǽcula sacrifícium\ndilectionísque suæ convívium Ecclésiæ commendávit,\nda nobis, quǽsumus, ut ex tanto mystério\nplenitúdinem caritátis hauriámus et vitæ.\nPer Dóminum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Sacratíssimam, Deus, frequentántibus Cenam,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in qua Unigénitus tuus, morti se traditúrus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "novum in sǽcula sacrifícium"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dilectionísque suæ convívium Ecclésiæ commendávit,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "da nobis, quǽsumus, ut ex tanto mystério"
-                  },
-                  {
-                    "sp": "",
-                    "text": "plenitúdinem caritátis hauriámus et vitæ."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Dóminum."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Concéde nobis, quǽsumus, Dómine,\nhæc digne frequentáre mystéria,\nquia, quóties huius hóstiæ commemorátio celebrátur,\nopus nostræ redemptiónis exercétur.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Concéde nobis, quǽsumus, Dómine,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hæc digne frequentáre mystéria,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "quia, quóties huius hóstiæ commemorátio celebrátur,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "opus nostræ redemptiónis exercétur."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Hoc Corpus, quod pro vobis tradétur:\nhic calix novi testaménti est in meo Sánguine,\ndicit Dóminus;\nhoc fácite, quotiescúmque súmitis,\nin meam commemoratiónem.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Hoc Corpus, quod pro vobis tradétur:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hic calix novi testaménti est in meo Sánguine,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dicit Dóminus;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hoc fácite, quotiescúmque súmitis,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "in meam commemoratiónem."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Concéde nobis, omnípotens Deus,\nut, sicut Cena Fílii tui refícimur temporáli,\nita satiári mereámur ætérna.\nPer Christum.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Concéde nobis, omnípotens Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut, sicut Cena Fílii tui refícimur temporáli,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ita satiári mereámur ætérna."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "eucharistEdits": {
             "LA": [
@@ -113141,13 +106484,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "LA": {
               "friday_intro": {
@@ -114931,43 +108267,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "LA": {
-              "prayer_after": {
-                "text": "Omnípotenssempitérne Deus,\nqui nos Christi tui beáta morte et resurrectióne reparásti,\nconsérva in nobis opus misericórdiæ tuæ,\nut huius mystérii participatióne\nperpétua devotióne vivámus.\nPer Christum Dóminum nostrum.\nR. Amen.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Omnípotenssempitérne Deus,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "qui nos Christi tui beáta morte et resurrectióne reparásti,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "consérva in nobis opus misericórdiæ tuæ,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ut huius mystérii participatióne"
-                  },
-                  {
-                    "sp": "",
-                    "text": "perpétua devotióne vivámus."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Per Christum Dóminum nostrum."
-                  },
-                  {
-                    "sp": "◎",
-                    "text": "Amen."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true
         },
         {
@@ -115677,98 +108976,6 @@ globalThis.countrySpecialLiturgies = {
             "ES": "Vigilia Pascual en la Noche Santa",
             "DE": "Die Feier der Osternacht"
           },
-          "data": {
-            "VN": {
-              "collect": {
-                "text": "Lạy Chúa, Chúa đã dùng ánh vinh quang của Đức Ki-tô sống\nlại, làm cho đêm thánh này rực sáng. Xin cử Thánh Thần đến đổi\nmới, và làm cho chúng con thêm lòng hiếu thảo để phục vụ Chúa\ntận tình. Chúng con cầu xin...",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, Chúa đã dùng ánh vinh quang của Đức Ki-tô sống"
-                  },
-                  {
-                    "sp": "",
-                    "text": "lại, làm cho đêm thánh này rực sáng. Xin cử Thánh Thần đến đổi"
-                  },
-                  {
-                    "sp": "",
-                    "text": "mới, và làm cho chúng con thêm lòng hiếu thảo để phục vụ Chúa"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tận tình. Chúng con cầu xin..."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, xin thương nhận lời cầu và của lễ chúng con dâng\ntiến Chúa, để lễ tế này, khơi nguồn từ mầu nhiệm Vượt Qua, trở nên\nthần dược đem lại cho chúng con sức sống muôn đời. Chúng con\ncầu xin…",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, xin thương nhận lời cầu và của lễ chúng con dâng"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tiến Chúa, để lễ tế này, khơi nguồn từ mầu nhiệm Vượt Qua, trở nên"
-                  },
-                  {
-                    "sp": "",
-                    "text": "thần dược đem lại cho chúng con sức sống muôn đời. Chúng con"
-                  },
-                  {
-                    "sp": "",
-                    "text": "cầu xin…"
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Đức Kitô đã chịu sát tế\nLàm Chiên lễ Vượt Qua của chúng ta.\nVậy chúng ta hãy dùng bánh không men\nLà lòng chân thật và tinh tuyền\nĐể ăn mừng đại lễ. Hallêluia.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Đức Kitô đã chịu sát tế"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Làm Chiên lễ Vượt Qua của chúng ta."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Vậy chúng ta hãy dùng bánh không men"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Là lòng chân thật và tinh tuyền"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Để ăn mừng đại lễ. Hallêluia."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, Chúa đã dùng những bí tích Vượt Qua để nuôi\ndưỡng chúng con; xin cũng ban Thánh Thần là nguồn mạch tình\nyêu, giúp chúng con biết tâm đầu ý hợp, và chân thành yêu thương\nnhau. Chúng con cầu xin…",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, Chúa đã dùng những bí tích Vượt Qua để nuôi"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dưỡng chúng con; xin cũng ban Thánh Thần là nguồn mạch tình"
-                  },
-                  {
-                    "sp": "",
-                    "text": "yêu, giúp chúng con biết tâm đầu ý hợp, và chân thành yêu thương"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nhau. Chúng con cầu xin…"
-                  }
-                ]
-              }
-            }
-          },
           "order": [
             {
               "section": "light",
@@ -116143,13 +109350,6 @@ globalThis.countrySpecialLiturgies = {
             "1",
             "2",
             "3"
-          ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
           ],
           "riteData": {
             "VN": {
@@ -117359,13 +110559,6 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "VN": {
               "palm_form": {
@@ -117524,106 +110717,6 @@ globalThis.countrySpecialLiturgies = {
               }
             }
           },
-          "data": {
-            "VN": {
-              "collect": {
-                "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa đã muốn cho Ðấng\ncứu chuộc loài người phải sống kiếp phàm nhân và chịu khổ hình\nthập giá để nêu gương khiêm nhường cho thiên hạ noi theo. Xin cho\nchúng con biết đón nhận bài học Người để lại trong cuộc thương\nkhó, và được thông phần vinh quang phục sinh với Người. Người là\nThiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa\nThánh Thần đến muôn thuở muôn đời.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa đã muốn cho Ðấng"
-                  },
-                  {
-                    "sp": "",
-                    "text": "cứu chuộc loài người phải sống kiếp phàm nhân và chịu khổ hình"
-                  },
-                  {
-                    "sp": "",
-                    "text": "thập giá để nêu gương khiêm nhường cho thiên hạ noi theo. Xin cho"
-                  },
-                  {
-                    "sp": "",
-                    "text": "chúng con biết đón nhận bài học Người để lại trong cuộc thương"
-                  },
-                  {
-                    "sp": "",
-                    "text": "khó, và được thông phần vinh quang phục sinh với Người. Người là"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Thánh Thần đến muôn thuở muôn đời."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Lạy Thiên Chúa toàn năng, cúi xin Chúa nhớ lại cuộc khổ hình\ncủa Ðức Ki-tô và cho chúng con được làm hoà cùng Chúa. Thật\nchúng con chẳng làm gì nên công trạng, nhưng chúng con tin sẽ\nđược Chúa mở lượng khoan hồng tha thứ, nhờ hiến lễ độc nhất vô\nsong của Người. Người hằng sống và hiển trị muôn đời.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Thiên Chúa toàn năng, cúi xin Chúa nhớ lại cuộc khổ hình"
-                  },
-                  {
-                    "sp": "",
-                    "text": "của Ðức Ki-tô và cho chúng con được làm hoà cùng Chúa. Thật"
-                  },
-                  {
-                    "sp": "",
-                    "text": "chúng con chẳng làm gì nên công trạng, nhưng chúng con tin sẽ"
-                  },
-                  {
-                    "sp": "",
-                    "text": "được Chúa mở lượng khoan hồng tha thứ, nhờ hiến lễ độc nhất vô"
-                  },
-                  {
-                    "sp": "",
-                    "text": "song của Người. Người hằng sống và hiển trị muôn đời."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Lạy Cha, chén đắng này, nếu con phải uống, không sao tránh\nđược, thì xin vâng ý Cha.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Cha, chén đắng này, nếu con phải uống, không sao tránh"
-                  },
-                  {
-                    "sp": "",
-                    "text": "được, thì xin vâng ý Cha."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Lạy Chúa, tại bàn tiệc Thánh Thể, Chúa cho chúng con được\nthoả chí toại lòng. Nhờ Con Một Chúa chịu khổ hình thập giá, Chúa\nlàm cho chúng con tin tưởng vững vàng sẽ được ơn cứu độ, thì nhờ\nmầu nhiệm Người đã phục sinh, xin cho chúng con đạt tới quê trời\nnhư lòng hằng mong ước. Người hằng sống và hiển trị muôn đời.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, tại bàn tiệc Thánh Thể, Chúa cho chúng con được"
-                  },
-                  {
-                    "sp": "",
-                    "text": "thoả chí toại lòng. Nhờ Con Một Chúa chịu khổ hình thập giá, Chúa"
-                  },
-                  {
-                    "sp": "",
-                    "text": "làm cho chúng con tin tưởng vững vàng sẽ được ơn cứu độ, thì nhờ"
-                  },
-                  {
-                    "sp": "",
-                    "text": "mầu nhiệm Người đã phục sinh, xin cho chúng con đạt tới quê trời"
-                  },
-                  {
-                    "sp": "",
-                    "text": "như lòng hằng mong ước. Người hằng sống và hiển trị muôn đời."
-                  }
-                ]
-              }
-            }
-          },
           "missalTextRegistered": true,
           "prefaceText": {
             "VN": {
@@ -117775,13 +110868,6 @@ globalThis.countrySpecialLiturgies = {
             "2",
             "3"
           ],
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "VN": {
               "thursday_intro": {
@@ -117902,139 +110988,6 @@ globalThis.countrySpecialLiturgies = {
                 "lines": [
                   {
                     "rubric": "Nếu không cử hành cuộc Thương Khó của Chúa trong cùng nhà thờ vào ngày hôm sau, kết thúc Thánh Lễ như thường lệ."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "VN": {
-              "entrance": {
-                "text": "Chúng ta phải hãnh diện\nVề thập giá Đức Giêsu Kitô, Chúa chúng ta.\nNơi Người, ta được giải thoát,\nĐược sống và được sống lại;\nChính Người giải thoát và cứu độ ta.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Chúng ta phải hãnh diện"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Về thập giá Đức Giêsu Kitô, Chúa chúng ta."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Nơi Người, ta được giải thoát,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Được sống và được sống lại;"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Chính Người giải thoát và cứu độ ta."
-                  }
-                ]
-              },
-              "collect": {
-                "text": "Lạy Chúa, trong bữa tiệc ly trọng đại, trước ngày tự hiến thân\nchịu khổ hình, Đức Giêsu đã trối cho Hội thánh một hy lễ mới muôn\nđời tồn tại làm bằng chứng tình thương của Người. Chiều nay,\nchúng con đến tham dự yến tiệc cực thánh, như lời Người truyền\ndạy, xin Chúa cho tất cả chúng con được tràn đầy tình yêu và sức\nsống viên mãn của Người. Người là Thiên Chúa hằng sống và hiển\ntrị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở\nmuôn đời.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, trong bữa tiệc ly trọng đại, trước ngày tự hiến thân"
-                  },
-                  {
-                    "sp": "",
-                    "text": "chịu khổ hình, Đức Giêsu đã trối cho Hội thánh một hy lễ mới muôn"
-                  },
-                  {
-                    "sp": "",
-                    "text": "đời tồn tại làm bằng chứng tình thương của Người. Chiều nay,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "chúng con đến tham dự yến tiệc cực thánh, như lời Người truyền"
-                  },
-                  {
-                    "sp": "",
-                    "text": "dạy, xin Chúa cho tất cả chúng con được tràn đầy tình yêu và sức"
-                  },
-                  {
-                    "sp": "",
-                    "text": "sống viên mãn của Người. Người là Thiên Chúa hằng sống và hiển"
-                  },
-                  {
-                    "sp": "",
-                    "text": "trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở"
-                  },
-                  {
-                    "sp": "",
-                    "text": "muôn đời."
-                  }
-                ]
-              },
-              "prayer_offerings": {
-                "text": "Lạy Chúa, xin thương giúp cộng đoàn tín hữu chúng con, cử\nhành thánh lễ này cho xứng đáng. Vì mỗi khi chúng con dâng lễ\ntưởng niệm cuộc khổ hình của Đức Kitô, là chúng con được hưởng\nơn cứu chuộc của Người. Người hằng sống và hiển trị muôn đời.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Chúa, xin thương giúp cộng đoàn tín hữu chúng con, cử"
-                  },
-                  {
-                    "sp": "",
-                    "text": "hành thánh lễ này cho xứng đáng. Vì mỗi khi chúng con dâng lễ"
-                  },
-                  {
-                    "sp": "",
-                    "text": "tưởng niệm cuộc khổ hình của Đức Kitô, là chúng con được hưởng"
-                  },
-                  {
-                    "sp": "",
-                    "text": "ơn cứu chuộc của Người. Người hằng sống và hiển trị muôn đời."
-                  }
-                ]
-              },
-              "communion": {
-                "text": "Chúa nói:\n“Đây chính là Mình Thầy hiến tế vì anh em.\nĐây là chén Máu Thầy, Máu của giao ước mới,\nMỗi khi ăn và uống, anh em hãy làm việc này\nĐể tuởng nhớ đến Thầy.",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Chúa nói:"
-                  },
-                  {
-                    "sp": "",
-                    "text": "“Đây chính là Mình Thầy hiến tế vì anh em."
-                  },
-                  {
-                    "sp": "",
-                    "text": "Đây là chén Máu Thầy, Máu của giao ước mới,"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Mỗi khi ăn và uống, anh em hãy làm việc này"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Để tuởng nhớ đến Thầy."
-                  }
-                ]
-              },
-              "prayer_after": {
-                "text": "Lạy Thiên Chúa toàn năng và nhân hậu, chiều nay chúng con đã\nđược bổ sức tại bàn tiệc của Đức Kitô, mai ngày, xin Chúa cũng đón\nnhận chúng con vào dự tiệc muôn đời trong Nước Chúa. Chúng con\ncầu xin...",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Thiên Chúa toàn năng và nhân hậu, chiều nay chúng con đã"
-                  },
-                  {
-                    "sp": "",
-                    "text": "được bổ sức tại bàn tiệc của Đức Kitô, mai ngày, xin Chúa cũng đón"
-                  },
-                  {
-                    "sp": "",
-                    "text": "nhận chúng con vào dự tiệc muôn đời trong Nước Chúa. Chúng con"
-                  },
-                  {
-                    "sp": "",
-                    "text": "cầu xin..."
                   }
                 ]
               }
@@ -118220,13 +111173,6 @@ globalThis.countrySpecialLiturgies = {
           ],
           "passionGospel": true,
           "mergeDaily": true,
-          "editableParts": [
-            "entrance",
-            "collect",
-            "prayer_offerings",
-            "communion",
-            "prayer_after"
-          ],
           "riteData": {
             "VN": {
               "friday_intro": {
@@ -118461,35 +111407,6 @@ globalThis.countrySpecialLiturgies = {
                   {
                     "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa hằng an ủi kẻ ưu phiền, ban sức mạnh cho người vất vả lầm than. Xin nghe tiếng nhân loại khổ đau nài van Chúa, và ban cho những người lâm cơn hoạn nạn được vui mừng cảm thấy Chúa nhân hậu phù trì. Chúng con cầu xin…",
                     "sp": "CT."
-                  }
-                ]
-              }
-            }
-          },
-          "data": {
-            "VN": {
-              "prayer_after": {
-                "text": "Lạy Thiên Chúa toàn năng hằng hữu, nhờ mầu nhiệm Đức\nGiêsu Kitô chịu chết và sống lại, Chúa đã thương đổi mới chúng\ncon. Xin tiếp tục công trình Chúa đã thực hiện mà làm cho chúng\ncon tích cực thông phần vào mầu nhiệm cao cả này, để suốt đời\nchúng con hăng say phụng sự Chúa. Chúng con cầu xin…",
-                "lines": [
-                  {
-                    "sp": "",
-                    "text": "Lạy Thiên Chúa toàn năng hằng hữu, nhờ mầu nhiệm Đức"
-                  },
-                  {
-                    "sp": "",
-                    "text": "Giêsu Kitô chịu chết và sống lại, Chúa đã thương đổi mới chúng"
-                  },
-                  {
-                    "sp": "",
-                    "text": "con. Xin tiếp tục công trình Chúa đã thực hiện mà làm cho chúng"
-                  },
-                  {
-                    "sp": "",
-                    "text": "con tích cực thông phần vào mầu nhiệm cao cả này, để suốt đời"
-                  },
-                  {
-                    "sp": "",
-                    "text": "chúng con hăng say phụng sự Chúa. Chúng con cầu xin…"
                   }
                 ]
               }

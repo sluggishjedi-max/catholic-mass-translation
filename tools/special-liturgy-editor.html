@@ -6,51 +6,61 @@
   <title>특수미사 편집기</title>
   <link rel="stylesheet" href="/editor-layout.css">
   <style>
+    :root{--blue:#315ee8;--line:#d8deea;--muted:#687188}
     *{box-sizing:border-box}
     body{margin:0;background:#f3f5fa;color:#172033;font:15px/1.5 Inter,"Noto Sans KR","Malgun Gothic",sans-serif}
     main{max-width:1500px;margin:auto;padding:20px}
     h2{font-size:18px;margin:0 0 12px}
-    label{display:grid;gap:6px;color:#687188;font-size:12px;font-weight:700;min-width:0}
+    label{display:grid;gap:6px;color:var(--muted);font-size:12px;font-weight:700;min-width:0}
     button,input,select,textarea{font:inherit}
     input,select,textarea{width:100%;min-width:0;border:1px solid #cbd3e2;border-radius:10px;padding:8px;background:#fff;color:#172033}
-    textarea{min-height:95px;resize:vertical}
-    button{border:0;border-radius:10px;padding:8px 12px;cursor:pointer;color:#263451;background:#e9edf5;font-weight:700}
-    button:disabled{opacity:.5;cursor:default}
-    button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid #315ee8;outline-offset:2px}
-    .primary{background:#315ee8;color:white}
+    textarea{min-height:116px;resize:vertical}
+    button{border:0;border-radius:10px;padding:8px 12px;cursor:pointer;color:#263451;background:#e9edf5;font-weight:800}
+    button:disabled{opacity:.45;cursor:default}
+    :is(button,select,textarea,input):focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+    .primary{background:var(--blue);color:white}
+    .translate{color:#2349b8;background:#eef3ff;font-size:12px}
     .delete{color:#ad2434;background:#fff0f2}
-    .controls,.row-card,.card{background:white;border:1px solid #d8deea;border-radius:16px;padding:14px;box-shadow:0 8px 24px #1720330b}
-    .controls{display:grid;grid-template-columns:2fr 1fr 2fr 1fr;gap:10px}
+    .controls,.row-card,.card{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 24px #1720330b}
+    .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
     .section-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-column:1/-1}
-    .columns-head,.row-card,.comparison-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-    .columns-head{padding:0 14px;margin:18px 0 8px;font-weight:800}
+    .columns-head,.row-card,.comparison-tools,.savebar{display:grid;grid-template-columns:minmax(0,1fr) 118px minmax(0,1fr);gap:12px}
+    .columns-head{padding:0 14px;margin:18px 0 8px;font-weight:900}
+    .columns-head span:last-child{text-align:right}
     .row-card,.card{margin-bottom:12px}
     .editor{min-width:0}
     .editor-meta,.row-actions{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
-    .editor-meta > *{flex:1;min-width:85px}
+    .editor-meta select,.editor-meta input{width:auto;flex:1;min-width:85px}
     .row-actions button{padding:6px 9px;font-size:12px}
+    .translate-stack{display:flex;flex-direction:column;justify-content:center;gap:7px}
     .blank{background:#fafbfc;border:1px dashed #cbd3e2;border-radius:10px;padding:12px}
     .order-list{list-style:none;padding:0}
-    .order-list li{border:1px solid #d8deea;border-radius:10px;margin:5px 0;padding:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .order-list li{border:1px solid var(--line);border-radius:10px;margin:5px 0;padding:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;overflow-wrap:anywhere}
     .order-list .anchor{background:#f3f5fa;color:#48536c}
     .order-list .rite{background:#eef3ff;cursor:grab}
-    .order-list .over{border-color:#315ee8;box-shadow:0 0 0 2px #315ee833}
-    .order-list .move-controls{margin-left:auto;display:flex;gap:5px}
-    .order-list select{width:auto;max-width:100%}
+    .order-list .over-before{box-shadow:inset 0 3px var(--blue)}
+    .order-list .over-after{box-shadow:inset 0 -3px var(--blue)}
+    .order-list .move-controls{margin-left:auto;display:flex;flex-wrap:wrap;gap:5px}
+    .order-title{flex:1 1 165px}
+    .savebar{position:sticky;bottom:12px;z-index:4;margin:16px 0}
+    .translator-fields{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:end;margin-bottom:10px}
+    .translator-boxes,.title-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
+    dialog{width:min(550px,calc(100% - 24px));border:1px solid var(--line);border-radius:16px;padding:18px;color:inherit}
+    dialog::backdrop{background:#17203355}
     #definition{min-height:300px;font-family:monospace;margin:10px 0}
     #status{min-height:1.5em;color:#16845b;overflow-wrap:anywhere}
     #status.error{color:#ad2434}
     #editor[hidden]{display:none}
-    .editor-footer{flex-wrap:wrap}
-    @media(max-width:850px){main{padding:12px}.editor-controls{position:static}.row-card{padding:8px;gap:8px}.order-list .move-controls{margin-left:0}}
-    @media(max-width:540px){
-      .row-card,.comparison-tools{grid-template-columns:minmax(0,1fr)}
+    @media(max-width:850px){
+      main{padding:12px}.editor-controls{position:static}
+      .row-card{grid-template-columns:minmax(0,1fr);padding:10px}
+      .translate-stack{flex-direction:row;flex-wrap:wrap;justify-content:start}
       .columns-head{display:none}
-      .row-card .editor::before{display:block;margin-bottom:6px;color:#687188;font-size:12px;font-weight:700}
-      .row-card .editor:first-child::before{content:'편집 본문'}
-      .row-card .editor:last-child::before{content:'대조 본문'}
-      .order-list li{overflow-wrap:anywhere}
+      .comparison-tools,.savebar{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .comparison-tools>span,.savebar>span{display:none}
+      .row-card .editor::before{content:attr(data-label);display:block;margin-bottom:6px;color:var(--muted);font-size:12px;font-weight:800}
     }
+    @media(max-width:470px){.translator-boxes,.title-fields{grid-template-columns:minmax(0,1fr)}}
   </style>
   <script defer src="/editor-layout.js"></script>
   <script defer src="/firebase-upload-client.js"></script>
@@ -63,27 +73,56 @@
 </header>
 <main>
   <section class="controls editor-controls" aria-label="편집 전례">
-    <label>전례<select id="entry"></select></label>
-    <label>편집 국가<select id="country"></select></label>
-    <label>구절·예식<select id="part"></select></label>
-    <label>양식<select id="variant"></select></label>
     <div class="section-tools">
-      <label>편집 언어<select id="language"></select></label>
-      <label>대조 언어<select id="compare-language"></select></label>
-      <label>대조 국가<select id="compare-country"></select></label>
+      <label>원문 국가<select id="country"></select></label>
+      <label>번역문 국가<select id="compare-country"></select></label>
+      <label>원문 언어<select id="language"></select></label>
+      <label>번역문 언어<select id="compare-language"></select></label>
+      <label>전례<select id="entry"></select></label>
+      <label>구절·예식<select id="part"></select></label>
+      <label>양식<select id="variant"></select></label>
       <label>전례명<input id="name" type="text"></label>
     </div>
+    <div class="control-actions"><button id="upload" type="button" disabled>Firebase에 업로드</button></div>
   </section>
   <p id="status" role="status">불러오는 중…</p>
   <div id="editor" hidden>
-    <div class="columns-head"><span>편집 본문</span><span>대조 본문</span></div>
-    <div id="rows"></div>
+    <div class="editor-workspace">
+    <div class="editor-passage">
+    <div class="columns-head"><span>원문</span><span aria-hidden="true"></span><span>번역문</span></div>
+    <section id="rows" aria-label="원문과 번역문 편집"></section>
     <div class="comparison-tools">
       <div><button id="add-text" type="button">＋ 기도문 줄</button> <button id="add-rubric" type="button">＋ 지시문 줄</button></div>
+      <span aria-hidden="true"></span>
+      <div><button id="add-text-right" type="button">＋ 기도문 줄</button> <button id="add-rubric-right" type="button">＋ 지시문 줄</button></div>
     </div>
-    <section class="card" style="margin-top:16px">
+    <div class="savebar">
+      <button id="save" type="button" class="primary" disabled>왼쪽 로컬 저장</button><span aria-hidden="true"></span>
+      <button id="save-right" type="button" class="primary" disabled>오른쪽 로컬 저장</button>
+    </div>
+    </div>
+    <aside class="card editor-sidebar" aria-label="자동 번역기">
+      <h2>자동 번역기</h2>
+      <div class="translator-fields">
+        <label>원문 언어<select id="translator-source-language"></select></label>
+        <button id="translator-swap" type="button" aria-label="언어와 문장 바꾸기">⇄</button>
+        <label>번역 언어<select id="translator-target-language"></select></label>
+      </div>
+      <div class="translator-boxes">
+        <textarea id="translator-source" aria-label="번역할 원문" placeholder="번역할 문장을 입력하세요."></textarea>
+        <textarea id="translator-output" aria-label="번역 결과" readonly></textarea>
+      </div>
+      <div class="row-actions">
+        <button id="translator-google" type="button" class="translate">Google 번역</button>
+        <button id="translator-ai" type="button" class="translate">AI로 다시 번역</button>
+        <button id="translator-copy" type="button">결과 복사</button>
+      </div>
+      <small id="translator-status" role="status"></small>
+    </aside>
+    </div>
+    <section class="card">
       <h2>전례 순서</h2>
-      <p id="order-help">특수 예식을 끌어 놓거나 위치를 선택하세요.</p>
+      <p id="order-help">항목 위쪽에 놓으면 그 앞에, 아래쪽에 놓으면 그 뒤에 놓입니다. ↑ ↓ 버튼으로도 이동할 수 있습니다.</p>
       <ol id="order" class="order-list" aria-describedby="order-help"></ol>
     </section>
     <section class="card">
@@ -95,9 +134,18 @@
     </section>
   </div>
 </main>
-<footer class="editor-footer">
-  <button id="save" type="button" class="primary" disabled>국가별 로컬 저장</button>
-  <button id="upload" type="button" disabled>Firebase에 업로드</button>
-</footer>
+<dialog id="title-dialog" aria-labelledby="title-dialog-heading">
+  <form method="dialog">
+    <h2 id="title-dialog-heading">전례 제목 편집</h2>
+    <div class="title-fields">
+      <label>원문 제목<input id="title-left" type="text" maxlength="180"></label>
+      <label>번역문 제목<input id="title-right" type="text" maxlength="180"></label>
+    </div>
+    <div class="row-actions">
+      <button id="title-apply" class="primary" value="apply">적용</button>
+      <button value="cancel">취소</button>
+    </div>
+  </form>
+</dialog>
 </body>
 </html>

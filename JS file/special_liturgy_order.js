@@ -34,7 +34,7 @@
       }
     }
     if (/^(?:palm_gospel|vigil_reading_\d)$/.test(key) && data.variants) data.__scriptureChoices = true;
-    if (key === 'vigil_blessing' && !(data.lines || []).some(line => line.text)) {
+    if (key === 'vigil_blessing' && !data.edited && !(data.lines || []).some(line => line.text)) {
       const approved = global.missalBlessingData?.[lang]?.solemnBlessings?.easter_vigil;
       if (approved) data.lines = approved.lines.map(raw => ({
         sp: /^R\./.test(raw) ? peopleSpeakerByLang[lang.toLowerCase()] : celebrantSpeakerByLang[lang.toLowerCase()],
@@ -57,8 +57,16 @@
     const result = [];
     const insertions = activeRecord.insertRites || [];
     const order = insertions.filter(node => node.at === 'start');
-    for (const raw of activeRecord.order || ordinary.map((item, index) => ({ordinaryIndex: index}))) {
-      const key = typeof raw === 'string' ? raw : raw.use || raw.rite || getBaseId(ordinary[raw.ordinaryIndex]?.id || '');
+    const slots = ordinary.map((item, index) => ({
+      ordinaryIndex:index,
+      key:item.type === 'section' ? 'ordinary-section:' + item.id.match(/^(\d+)\./)?.[1] : getBaseId(item.id)
+    }));
+    const positions = new Map((activeRecord.ordinaryOrder || []).map((key,index) => [key,index]));
+    const arranged = slots.filter(slot => positions.has(slot.key)).sort((a,b) => positions.get(a.key) - positions.get(b.key));
+    let sortedIndex = 0;
+    const implicit = slots.map(slot => positions.has(slot.key) ? arranged[sortedIndex++] : slot);
+    for (const raw of activeRecord.order || implicit) {
+      const key = typeof raw === 'string' ? raw : raw.use || raw.rite || raw.key;
       if (!activeRecord.omit?.includes(key)) order.push(raw);
       order.push(...insertions.filter(node => node.after === key));
     }
@@ -67,6 +75,12 @@
       if (Number.isInteger(node.ordinaryIndex)) {
         const item = clone(ordinary[node.ordinaryIndex]);
         const key = getBaseId(item.id);
+        if (item.type === 'section') {
+          const number = item.id.match(/^(\d+)\./)?.[1];
+          Object.assign(item, titleOverrides('ordinary-section:' + number));
+        } else {
+          item.__specialTitles = titleOverrides('part:' + key);
+        }
         if (activeRecord.include?.includes(key)) delete item.if;
         item.__specialOmitWhen = activeRecord.omitWhen?.[key];
         if ((activeRecord.insertRites || []).some(rite => rite.after === getBaseId(item.id) && rite.replaceAnchorConclusion)) {
@@ -85,12 +99,16 @@
         }
         result.push(item); continue;
       }
-      if (node.section) { result.push({id:`special_section_${node.section}`, type:'section', ...header(node.names)}); continue; }
+      if (node.section) {
+        result.push({id:`special_section_${node.section}`, type:'section', ...header(node.names), ...titleOverrides('section:' + node.section)});
+        continue;
+      }
       if (node.use) {
         const template = templates.get(node.use);
         if (!template) continue;
         const item = clone(template); delete item.if;
         item.__specialWhen = node.when;
+        item.__specialTitles = titleOverrides('part:' + node.use);
         if (node.use === 'gospel' && activeRecord.passionGospel) item.__passionGospel = true;
         if (node.use === 'eucharist') {
           if (activeRecord.allowedForms) {
@@ -105,11 +123,14 @@
               const notice = Object.fromEntries(SUPPORTED_LANGS.map(lang => [`rubric_${lang.toLowerCase()}`, missingText(lang)]));
               item.songs = {[key]:{title:header(activeRecord.prefaceNames || namesForRecord(activeRecord)), content:[notice]}};
             }
-            const supplied = Object.fromEntries(SUPPORTED_LANGS.map(lang => [lang, records[lang]?.prefaceText?.[lang]?.lines || []]));
-            if (Object.values(supplied).some(lines => lines.length)) {
+            const supplied = Object.fromEntries(SUPPORTED_LANGS.flatMap(lang => {
+              const value = records[lang]?.prefaceText?.[lang];
+              return value?.edited || value?.lines?.length ? [[lang,value.lines || []]] : [];
+            }));
+            if (Object.keys(supplied).length) {
               const original = item.songs[key].content || [];
               item.songs[key].content = Array.from({length:Math.max(original.length,...Object.values(supplied).map(lines => lines.length))},(_,index)=>Object.fromEntries(SUPPORTED_LANGS.flatMap(lang=>{
-                if (!supplied[lang].length) return Object.entries(original[index] || {}).filter(([field])=>field.endsWith(`_${lang.toLowerCase()}`));
+                if (!Object.hasOwn(supplied,lang)) return Object.entries(original[index] || {}).filter(([field])=>field.endsWith(`_${lang.toLowerCase()}`));
                 return ['text','sp','rubric','role'].filter(field=>supplied[lang][index]?.[field] !== undefined).map(field=>[`${field}_${lang.toLowerCase()}`,supplied[lang][index][field]]);
               })));
             }
@@ -124,15 +145,16 @@
       const scriptureChoices = Object.values(perLanguage).some(data=>data.__scriptureChoices);
       const toLines = choice => {
         const bodies = Object.fromEntries(SUPPORTED_LANGS.map(lang => {
-          let lines = choice ? perLanguage[lang].variants?.[choice]?.lines || perLanguage[lang].lines || [] : perLanguage[lang].lines || [];
+          const selected = (choice && perLanguage[lang].variants?.[choice]) || perLanguage[lang];
+          let lines = selected.lines || [];
           if (choice && scriptureChoices && !perLanguage[lang].variants?.[choice] && choice !== 'A') lines = [];
-          if (!node.sourceOnly && !node.choices && !Array.isArray(perLanguage[lang].lines) && !lines.length) lines = [{rubric:missingText(lang)}];
+          if (!node.sourceOnly && !node.choices && !Array.isArray(selected.lines) && !lines.length) lines = [{rubric:missingText(lang)}];
           return [lang,lines];
         }));
         const length = Math.max(1, ...Object.entries(bodies).filter(([lang])=>activeLanguages.has(lang)).map(([,lines])=>lines.length));
         return Array.from({length}, (_, index) => Object.assign(node.sourceOnly ? {__sourceOnlyOriginal:true} : {}, Object.fromEntries(SUPPORTED_LANGS.flatMap(lang => {
           let line = bodies[lang][index] || {};
-          if (line.text === 'Or:') line = {rubric:localized({KR:'또는',EN:'Or:',VN:'Hoặc:',JP:'または',LA:'Vel:',ZH:'或',IT:'Oppure:',PT:'Ou:',ES:'O bien:',DE:'Oder:'},lang)};
+          if (!perLanguage[lang].edited && !perLanguage[lang].variants?.[choice]?.edited && line.text === 'Or:') line = {rubric:localized({KR:'또는',EN:'Or:',VN:'Hoặc:',JP:'または',LA:'Vel:',ZH:'或',IT:'Oppure:',PT:'Ou:',ES:'O bien:',DE:'Oder:'},lang)};
           const lower = lang.toLowerCase();
           return ['text','sp','rubric','role'].filter(field => line[field] !== undefined).map(field => [`${field}_${lower}`, line[field]]);
         }))));
@@ -143,7 +165,7 @@
         return citation ? [[`cit_${lang.toLowerCase()}`,citation]] : [];
       }));
       const cit = citationFor();
-      const item = {id:key, type:choices ? 'selectable' : 'part', header:header(node.names), cit, lines:toLines(), __countrySpecialRite:true, __specialWhen:node.when};
+      const item = {id:key, type:choices ? 'selectable' : 'part', header:header(node.names), cit, lines:toLines(), __countrySpecialRite:true, __specialWhen:node.when, __specialTitles:titleOverrides('rite:' + key)};
       if (choices) {
         item.variants = Object.fromEntries(Object.entries(choices).map(([choice,names]) => [choice,{label:header(names), header:item.header, cit:citationFor(choice), lines:toLines(choice)}]));
         if (!item.variants[state.options[key]]) state.options[key] = node.default || Object.keys(choices)[0];
@@ -151,6 +173,12 @@
       result.push(item);
     }
     return result;
+  }
+  function titleOverrides(key) {
+    return Object.fromEntries(SUPPORTED_LANGS.flatMap(lang => {
+      const title = activeCountryRecords[lang]?.titles?.[key]?.[lang];
+      return typeof title === 'string' && title.length ? [[lang.toLowerCase(),title]] : [];
+    }));
   }
   function namesForRecord(record) { return record.names || {EN:'Proper Preface'}; }
   function visible(item) {

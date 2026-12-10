@@ -55,3 +55,73 @@ CHRISTMAS_CRIB = {
         for lang, rubric in CRIB_RUBRICS.items()
     },
 }
+
+
+US_CRIB_BLESSING = {
+    "source": {"title": "Blessing of a Christmas Manger or Nativity Scene", "authority": "USCCB", "pdfPages": [1],
+               "url": "https://www.usccb.org/prayers/blessing-christmas-manger-or-nativity-scene"},
+    "lines": [
+        {"rubric": "The blessing of the Christmas manger or nativity scene may take place on the Vigil of Christmas or at another suitable time."},
+        {"rubric": "All make the sign of the cross as the leader says:"},
+        {"sp": "Leader", "text": "Our help is in the name of the Lord."},
+        {"sp": "R.", "text": "Who made heaven and earth."},
+        {"rubric": "One of those present or the leader reads a text of sacred Scripture, for example, Luke 2:1–8 or Isaiah 7:10–15."},
+        {"sp": "Reader", "text": "The Gospel of the Lord."},
+        {"sp": "R.", "text": "Praise to you, Lord Jesus Christ."},
+        {"rubric": "The leader prays with hands joined:"},
+        {"sp": "Leader", "text": """God of every nation and people,
+from the very beginning of creation
+you have made manifest your love:
+when our need for a Savior was great
+you sent your Son to be born of the Virgin Mary.
+To our lives he brings joy and peace,
+justice, mercy, and love.
+Lord,
+bless all who look upon this manger;
+may it remind us of the humble birth of Jesus,
+and raise our thoughts to him,
+who is God-with-us and Savior of all,
+and who lives and reigns forever and ever."""},
+        {"sp": "R.", "text": "Amen."},
+    ],
+}
+
+ES_CRIB_BLESSING = {
+    "source": {"title": "Bendicional, XXXVIII, 1264–1270", "authority": "Conferencia Episcopal Española",
+               "pdfPages": [283, 284],
+               "url": "https://diocesisdesololachimaltenango.com/wp-content/uploads/2024/01/Bendicional.pdf#page=283"},
+    "lines": [
+        {"rubric": "Si la bendición se hace al comienzo de la Misa, se hace después del canto de entrada y del saludo inicial. Si se hace al final, después de la oración de la comunión."},
+        {"sp": "Celebrante", "text": """Hermanos: Con la celebración de la Eucaristía vamos a dar comienzo (hemos dado comienzo) a las solemnes fiestas de Navidad de este año.
+La imagen de Jesús en el pesebre nos ayudará a recordar los misterios que celebramos estos días en la liturgia. Pidamos, pues, a Dios Padre, que la contemplación de este Belén o nacimiento avive nuestra fe en su Hijo, que se ha hecho hombre para hacernos partícipes de su Pascua."""},
+        {"rubric": "Terminada esta monición se hace un breve silencio. Luego el celebrante bendice el pesebre con una de las siguientes oraciones:"},
+        {"sp": "Celebrante", "text": "Oremos."},
+        {"sp": "Celebrante", "text": """Señor Dios, Padre nuestro,
+que tanto amaste al mundo
+que nos entregaste a tu Hijo único
+nacido de María, la Virgen,
+dígnate bendecir ✠ este nacimiento
+y a la comunidad cristiana que está aquí presente,
+para que las imágenes de este Belén
+ayuden a profundizar en la fe
+a los adultos y a los niños.
+Te lo pedimos por Jesús, tu Hijo amado,
+que vive y reina por los siglos de los siglos."""},
+        {"sp": "R.", "text": "Amén."},
+        {"rubric": "O bien:"},
+        {"sp": "Celebrante", "text": """Oh Dios, Padre nuestro,
+que tanto amaste al mundo
+que nos has entregado a tu único Hijo Jesús,
+nacido de la Virgen María,
+para salvarnos y llevarnos de nuevo a ti,
+te pedimos que con tu bendición ✠
+estas imágenes del nacimiento
+nos ayuden a celebrar la Navidad con alegría
+y a ver a Cristo presente
+en todos los que necesitan nuestro amor.
+Te lo pedimos en el nombre de Jesús,
+tu Hijo amado,
+que vive y reina por los siglos de los siglos."""},
+        {"sp": "R.", "text": "Amén."},
+    ],
+}

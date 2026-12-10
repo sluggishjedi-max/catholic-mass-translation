@@ -636,98 +636,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "ES": "Vigilia Pascual en la Noche Santa",
         "DE": "Die Feier der Osternacht"
       },
-      "data": {
-        "VN": {
-          "collect": {
-            "text": "Lạy Chúa, Chúa đã dùng ánh vinh quang của Đức Ki-tô sống\nlại, làm cho đêm thánh này rực sáng. Xin cử Thánh Thần đến đổi\nmới, và làm cho chúng con thêm lòng hiếu thảo để phục vụ Chúa\ntận tình. Chúng con cầu xin...",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, Chúa đã dùng ánh vinh quang của Đức Ki-tô sống"
-              },
-              {
-                "sp": "",
-                "text": "lại, làm cho đêm thánh này rực sáng. Xin cử Thánh Thần đến đổi"
-              },
-              {
-                "sp": "",
-                "text": "mới, và làm cho chúng con thêm lòng hiếu thảo để phục vụ Chúa"
-              },
-              {
-                "sp": "",
-                "text": "tận tình. Chúng con cầu xin..."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "Lạy Chúa, xin thương nhận lời cầu và của lễ chúng con dâng\ntiến Chúa, để lễ tế này, khơi nguồn từ mầu nhiệm Vượt Qua, trở nên\nthần dược đem lại cho chúng con sức sống muôn đời. Chúng con\ncầu xin…",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, xin thương nhận lời cầu và của lễ chúng con dâng"
-              },
-              {
-                "sp": "",
-                "text": "tiến Chúa, để lễ tế này, khơi nguồn từ mầu nhiệm Vượt Qua, trở nên"
-              },
-              {
-                "sp": "",
-                "text": "thần dược đem lại cho chúng con sức sống muôn đời. Chúng con"
-              },
-              {
-                "sp": "",
-                "text": "cầu xin…"
-              }
-            ]
-          },
-          "communion": {
-            "text": "Đức Kitô đã chịu sát tế\nLàm Chiên lễ Vượt Qua của chúng ta.\nVậy chúng ta hãy dùng bánh không men\nLà lòng chân thật và tinh tuyền\nĐể ăn mừng đại lễ. Hallêluia.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Đức Kitô đã chịu sát tế"
-              },
-              {
-                "sp": "",
-                "text": "Làm Chiên lễ Vượt Qua của chúng ta."
-              },
-              {
-                "sp": "",
-                "text": "Vậy chúng ta hãy dùng bánh không men"
-              },
-              {
-                "sp": "",
-                "text": "Là lòng chân thật và tinh tuyền"
-              },
-              {
-                "sp": "",
-                "text": "Để ăn mừng đại lễ. Hallêluia."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Lạy Chúa, Chúa đã dùng những bí tích Vượt Qua để nuôi\ndưỡng chúng con; xin cũng ban Thánh Thần là nguồn mạch tình\nyêu, giúp chúng con biết tâm đầu ý hợp, và chân thành yêu thương\nnhau. Chúng con cầu xin…",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, Chúa đã dùng những bí tích Vượt Qua để nuôi"
-              },
-              {
-                "sp": "",
-                "text": "dưỡng chúng con; xin cũng ban Thánh Thần là nguồn mạch tình"
-              },
-              {
-                "sp": "",
-                "text": "yêu, giúp chúng con biết tâm đầu ý hợp, và chân thành yêu thương"
-              },
-              {
-                "sp": "",
-                "text": "nhau. Chúng con cầu xin…"
-              }
-            ]
-          }
-        }
-      },
       "order": [
         {
           "section": "light",
@@ -1102,13 +1010,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "1",
         "2",
         "3"
-      ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
       ],
       "riteData": {
         "VN": {
@@ -2318,13 +2219,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "VN": {
           "palm_form": {
@@ -2483,106 +2377,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
           }
         }
       },
-      "data": {
-        "VN": {
-          "collect": {
-            "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa đã muốn cho Ðấng\ncứu chuộc loài người phải sống kiếp phàm nhân và chịu khổ hình\nthập giá để nêu gương khiêm nhường cho thiên hạ noi theo. Xin cho\nchúng con biết đón nhận bài học Người để lại trong cuộc thương\nkhó, và được thông phần vinh quang phục sinh với Người. Người là\nThiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa\nThánh Thần đến muôn thuở muôn đời.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa đã muốn cho Ðấng"
-              },
-              {
-                "sp": "",
-                "text": "cứu chuộc loài người phải sống kiếp phàm nhân và chịu khổ hình"
-              },
-              {
-                "sp": "",
-                "text": "thập giá để nêu gương khiêm nhường cho thiên hạ noi theo. Xin cho"
-              },
-              {
-                "sp": "",
-                "text": "chúng con biết đón nhận bài học Người để lại trong cuộc thương"
-              },
-              {
-                "sp": "",
-                "text": "khó, và được thông phần vinh quang phục sinh với Người. Người là"
-              },
-              {
-                "sp": "",
-                "text": "Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa"
-              },
-              {
-                "sp": "",
-                "text": "Thánh Thần đến muôn thuở muôn đời."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "Lạy Thiên Chúa toàn năng, cúi xin Chúa nhớ lại cuộc khổ hình\ncủa Ðức Ki-tô và cho chúng con được làm hoà cùng Chúa. Thật\nchúng con chẳng làm gì nên công trạng, nhưng chúng con tin sẽ\nđược Chúa mở lượng khoan hồng tha thứ, nhờ hiến lễ độc nhất vô\nsong của Người. Người hằng sống và hiển trị muôn đời.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Thiên Chúa toàn năng, cúi xin Chúa nhớ lại cuộc khổ hình"
-              },
-              {
-                "sp": "",
-                "text": "của Ðức Ki-tô và cho chúng con được làm hoà cùng Chúa. Thật"
-              },
-              {
-                "sp": "",
-                "text": "chúng con chẳng làm gì nên công trạng, nhưng chúng con tin sẽ"
-              },
-              {
-                "sp": "",
-                "text": "được Chúa mở lượng khoan hồng tha thứ, nhờ hiến lễ độc nhất vô"
-              },
-              {
-                "sp": "",
-                "text": "song của Người. Người hằng sống và hiển trị muôn đời."
-              }
-            ]
-          },
-          "communion": {
-            "text": "Lạy Cha, chén đắng này, nếu con phải uống, không sao tránh\nđược, thì xin vâng ý Cha.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Cha, chén đắng này, nếu con phải uống, không sao tránh"
-              },
-              {
-                "sp": "",
-                "text": "được, thì xin vâng ý Cha."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Lạy Chúa, tại bàn tiệc Thánh Thể, Chúa cho chúng con được\nthoả chí toại lòng. Nhờ Con Một Chúa chịu khổ hình thập giá, Chúa\nlàm cho chúng con tin tưởng vững vàng sẽ được ơn cứu độ, thì nhờ\nmầu nhiệm Người đã phục sinh, xin cho chúng con đạt tới quê trời\nnhư lòng hằng mong ước. Người hằng sống và hiển trị muôn đời.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, tại bàn tiệc Thánh Thể, Chúa cho chúng con được"
-              },
-              {
-                "sp": "",
-                "text": "thoả chí toại lòng. Nhờ Con Một Chúa chịu khổ hình thập giá, Chúa"
-              },
-              {
-                "sp": "",
-                "text": "làm cho chúng con tin tưởng vững vàng sẽ được ơn cứu độ, thì nhờ"
-              },
-              {
-                "sp": "",
-                "text": "mầu nhiệm Người đã phục sinh, xin cho chúng con đạt tới quê trời"
-              },
-              {
-                "sp": "",
-                "text": "như lòng hằng mong ước. Người hằng sống và hiển trị muôn đời."
-              }
-            ]
-          }
-        }
-      },
       "missalTextRegistered": true,
       "prefaceText": {
         "VN": {
@@ -2734,13 +2528,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "VN": {
           "thursday_intro": {
@@ -2861,139 +2648,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
             "lines": [
               {
                 "rubric": "Nếu không cử hành cuộc Thương Khó của Chúa trong cùng nhà thờ vào ngày hôm sau, kết thúc Thánh Lễ như thường lệ."
-              }
-            ]
-          }
-        }
-      },
-      "data": {
-        "VN": {
-          "entrance": {
-            "text": "Chúng ta phải hãnh diện\nVề thập giá Đức Giêsu Kitô, Chúa chúng ta.\nNơi Người, ta được giải thoát,\nĐược sống và được sống lại;\nChính Người giải thoát và cứu độ ta.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Chúng ta phải hãnh diện"
-              },
-              {
-                "sp": "",
-                "text": "Về thập giá Đức Giêsu Kitô, Chúa chúng ta."
-              },
-              {
-                "sp": "",
-                "text": "Nơi Người, ta được giải thoát,"
-              },
-              {
-                "sp": "",
-                "text": "Được sống và được sống lại;"
-              },
-              {
-                "sp": "",
-                "text": "Chính Người giải thoát và cứu độ ta."
-              }
-            ]
-          },
-          "collect": {
-            "text": "Lạy Chúa, trong bữa tiệc ly trọng đại, trước ngày tự hiến thân\nchịu khổ hình, Đức Giêsu đã trối cho Hội thánh một hy lễ mới muôn\nđời tồn tại làm bằng chứng tình thương của Người. Chiều nay,\nchúng con đến tham dự yến tiệc cực thánh, như lời Người truyền\ndạy, xin Chúa cho tất cả chúng con được tràn đầy tình yêu và sức\nsống viên mãn của Người. Người là Thiên Chúa hằng sống và hiển\ntrị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở\nmuôn đời.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, trong bữa tiệc ly trọng đại, trước ngày tự hiến thân"
-              },
-              {
-                "sp": "",
-                "text": "chịu khổ hình, Đức Giêsu đã trối cho Hội thánh một hy lễ mới muôn"
-              },
-              {
-                "sp": "",
-                "text": "đời tồn tại làm bằng chứng tình thương của Người. Chiều nay,"
-              },
-              {
-                "sp": "",
-                "text": "chúng con đến tham dự yến tiệc cực thánh, như lời Người truyền"
-              },
-              {
-                "sp": "",
-                "text": "dạy, xin Chúa cho tất cả chúng con được tràn đầy tình yêu và sức"
-              },
-              {
-                "sp": "",
-                "text": "sống viên mãn của Người. Người là Thiên Chúa hằng sống và hiển"
-              },
-              {
-                "sp": "",
-                "text": "trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở"
-              },
-              {
-                "sp": "",
-                "text": "muôn đời."
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "Lạy Chúa, xin thương giúp cộng đoàn tín hữu chúng con, cử\nhành thánh lễ này cho xứng đáng. Vì mỗi khi chúng con dâng lễ\ntưởng niệm cuộc khổ hình của Đức Kitô, là chúng con được hưởng\nơn cứu chuộc của Người. Người hằng sống và hiển trị muôn đời.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Chúa, xin thương giúp cộng đoàn tín hữu chúng con, cử"
-              },
-              {
-                "sp": "",
-                "text": "hành thánh lễ này cho xứng đáng. Vì mỗi khi chúng con dâng lễ"
-              },
-              {
-                "sp": "",
-                "text": "tưởng niệm cuộc khổ hình của Đức Kitô, là chúng con được hưởng"
-              },
-              {
-                "sp": "",
-                "text": "ơn cứu chuộc của Người. Người hằng sống và hiển trị muôn đời."
-              }
-            ]
-          },
-          "communion": {
-            "text": "Chúa nói:\n“Đây chính là Mình Thầy hiến tế vì anh em.\nĐây là chén Máu Thầy, Máu của giao ước mới,\nMỗi khi ăn và uống, anh em hãy làm việc này\nĐể tuởng nhớ đến Thầy.",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Chúa nói:"
-              },
-              {
-                "sp": "",
-                "text": "“Đây chính là Mình Thầy hiến tế vì anh em."
-              },
-              {
-                "sp": "",
-                "text": "Đây là chén Máu Thầy, Máu của giao ước mới,"
-              },
-              {
-                "sp": "",
-                "text": "Mỗi khi ăn và uống, anh em hãy làm việc này"
-              },
-              {
-                "sp": "",
-                "text": "Để tuởng nhớ đến Thầy."
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "Lạy Thiên Chúa toàn năng và nhân hậu, chiều nay chúng con đã\nđược bổ sức tại bàn tiệc của Đức Kitô, mai ngày, xin Chúa cũng đón\nnhận chúng con vào dự tiệc muôn đời trong Nước Chúa. Chúng con\ncầu xin...",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Thiên Chúa toàn năng và nhân hậu, chiều nay chúng con đã"
-              },
-              {
-                "sp": "",
-                "text": "được bổ sức tại bàn tiệc của Đức Kitô, mai ngày, xin Chúa cũng đón"
-              },
-              {
-                "sp": "",
-                "text": "nhận chúng con vào dự tiệc muôn đời trong Nước Chúa. Chúng con"
-              },
-              {
-                "sp": "",
-                "text": "cầu xin..."
               }
             ]
           }
@@ -3179,13 +2833,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "VN": {
           "friday_intro": {
@@ -3420,35 +3067,6 @@ globalThis.countrySpecialLiturgies.countries["VN"] = {
               {
                 "text": "Lạy Thiên Chúa toàn năng hằng hữu, Chúa hằng an ủi kẻ ưu phiền, ban sức mạnh cho người vất vả lầm than. Xin nghe tiếng nhân loại khổ đau nài van Chúa, và ban cho những người lâm cơn hoạn nạn được vui mừng cảm thấy Chúa nhân hậu phù trì. Chúng con cầu xin…",
                 "sp": "CT."
-              }
-            ]
-          }
-        }
-      },
-      "data": {
-        "VN": {
-          "prayer_after": {
-            "text": "Lạy Thiên Chúa toàn năng hằng hữu, nhờ mầu nhiệm Đức\nGiêsu Kitô chịu chết và sống lại, Chúa đã thương đổi mới chúng\ncon. Xin tiếp tục công trình Chúa đã thực hiện mà làm cho chúng\ncon tích cực thông phần vào mầu nhiệm cao cả này, để suốt đời\nchúng con hăng say phụng sự Chúa. Chúng con cầu xin…",
-            "lines": [
-              {
-                "sp": "",
-                "text": "Lạy Thiên Chúa toàn năng hằng hữu, nhờ mầu nhiệm Đức"
-              },
-              {
-                "sp": "",
-                "text": "Giêsu Kitô chịu chết và sống lại, Chúa đã thương đổi mới chúng"
-              },
-              {
-                "sp": "",
-                "text": "con. Xin tiếp tục công trình Chúa đã thực hiện mà làm cho chúng"
-              },
-              {
-                "sp": "",
-                "text": "con tích cực thông phần vào mầu nhiệm cao cả này, để suốt đời"
-              },
-              {
-                "sp": "",
-                "text": "chúng con hăng say phụng sự Chúa. Chúng con cầu xin…"
               }
             ]
           }

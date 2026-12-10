@@ -77,7 +77,7 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..'), coun
   function state() {
     const data = registry();
     const codes = [...new Set(['KR', ...countryIds, ...Object.keys(data.countries)])];
-    return { countries: codes.map(code => ({ code })), languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
+    return { countries: codes.map(code => ({ code, draftGroup: data.countries[code]?.definitionFile || code })), languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
   }
   function firebaseExport() {
     const directory = path.join(root, 'tools', 'special_liturgies', 'editor_overrides');
@@ -85,8 +85,9 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..'), coun
     const items = fs.existsSync(directory) ? fs.readdirSync(directory).filter(file => file.endsWith('.json')).flatMap(file => {
       const patch = JSON.parse(fs.readFileSync(path.join(directory, file), 'utf8'));
       const jurisdictions = Array.isArray(patch.jurisdiction) ? patch.jurisdiction : [patch.jurisdiction];
-      const vigils = (patch.vigils || []).filter(entry => ids.has(entry.id));
-      const celebrations = (patch.celebrations || []).filter(entry => ids.has(entry.id));
+      const orderOnly = ({data, sourceTextFallbacks, ...entry}) => entry;
+      const vigils = (patch.vigils || []).filter(entry => ids.has(entry.id)).map(orderOnly);
+      const celebrations = (patch.celebrations || []).filter(entry => ids.has(entry.id)).map(orderOnly);
       return jurisdictions.map(jurisdiction => ({ jurisdiction, vigils, celebrations, __firebaseDocId: jurisdiction }));
     }) : [];
     return buildFirebaseUploadPayload({ collectionName: 'country_special_liturgies', label: '특수미사', items, idPrefix: 'special' });

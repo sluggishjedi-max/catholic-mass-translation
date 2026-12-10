@@ -749,66 +749,6 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "ES": "Vigilia Pascual en la Noche Santa",
         "DE": "Die Feier der Osternacht"
       },
-      "data": {
-        "ZH": {
-          "collect": {
-            "text": "請大家祈禱：天主，祢以復活之基督的光輝，照亮了這至聖之夜，求祢在教會內激\n起義子的精神，使我們洗心革面，好能以純潔的身心侍奉祢。以上所求，是因祢的子、\n我們的主天主、耶穌基督，祂和祢及聖神，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "請大家祈禱：天主，祢以復活之基督的光輝，照亮了這至聖之夜，求祢在教會內激"
-              },
-              {
-                "sp": "",
-                "text": "起義子的精神，使我們洗心革面，好能以純潔的身心侍奉祢。以上所求，是因祢的子、"
-              },
-              {
-                "sp": "",
-                "text": "我們的主天主、耶穌基督，祂和祢及聖神，永生永王。"
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "天主，求祢收納我們的祈禱和奉獻，使這由逾越奧蹟而開始的祭祀，靠祢的助祐，\n成為我們永生的神藥。以上所求，是因我們的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，求祢收納我們的祈禱和奉獻，使這由逾越奧蹟而開始的祭祀，靠祢的助祐，"
-              },
-              {
-                "sp": "",
-                "text": "成為我們永生的神藥。以上所求，是因我們的主基督。"
-              }
-            ]
-          },
-          "communion": {
-            "text": "我們的逾越節羔羊──基督，已為我們作了犧牲；因此我們該用純潔和真誠的無酵\n麵餅來慶祝佳節。阿肋路亞。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "我們的逾越節羔羊──基督，已為我們作了犧牲；因此我們該用純潔和真誠的無酵"
-              },
-              {
-                "sp": "",
-                "text": "麵餅來慶祝佳節。阿肋路亞。"
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "天主，祢以逾越節聖事滋養了我們，求祢將聖愛之神，傾注在我們心中，使我們藉\n祢的愛常能和平相處。以上所求，是因我們的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，祢以逾越節聖事滋養了我們，求祢將聖愛之神，傾注在我們心中，使我們藉"
-              },
-              {
-                "sp": "",
-                "text": "祢的愛常能和平相處。以上所求，是因我們的主基督。"
-              }
-            ]
-          }
-        }
-      },
       "order": [
         {
           "section": "light",
@@ -1184,13 +1124,6 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "ZH": {
           "vigil_prayer_1": {
@@ -1534,118 +1467,9 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
           "labelPattern": "전야\\s*미사"
         }
       },
-      "data": {
-        "VN": {
-          "entrance": {
-            "text": "Hôm nay, anh em sẽ được biết, Chúa đến và cứu độ chúng ta. Ngày mai, anh em sẽ được thấy vinh quang của Người.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "collect": {
-            "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng. Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "prayer_offerings": {
-            "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người. Người hằng sống và hiển trị muôn đời.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "communion": {
-            "text": "Vinh quang Đức Chúa sẽ tỏ hiện, và mọi người phàm sẽ được thấy, ơn cứu độ của Thiên Chúa chúng ta.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          },
-          "prayer_after": {
-            "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-            "source": {
-              "file": "참고자료/미사/전문/베트남어 (일부).pdf",
-              "pdfPage": 719
-            }
-          }
-        },
-        "ZH": {
-          "entrance": {
-            "text": "今晚你們要知道，上主要降來救贖我們，明天早晨，你們將要看見上主的榮耀。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "今晚你們要知道，上主要降來救贖我們，明天早晨，你們將要看見上主的榮耀。"
-              }
-            ]
-          },
-          "collect": {
-            "text": "天主，祢使我們每年因期待救恩而喜樂。求祢賞賜我們：今天既歡欣鼓舞地迎接祢\n唯一聖子作我們的救主；日後也能無憂無懼地、瞻仰祂自天降下，來審判我們。祂是天\n主，和祢及聖神，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，祢使我們每年因期待救恩而喜樂。求祢賞賜我們：今天既歡欣鼓舞地迎接祢"
-              },
-              {
-                "sp": "",
-                "text": "唯一聖子作我們的救主；日後也能無憂無懼地、瞻仰祂自天降下，來審判我們。祂是天"
-              },
-              {
-                "sp": "",
-                "text": "主，和祢及聖神，永生永王。"
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "上主，祢聖子的降生成人是人類得救的開始；求祢悅納我們獻上的禮品，使我們藉\n這感恩聖祭，準備我們的心靈，慶祝聖誕夜的奧蹟：我們得救的根源。以上所求，是因\n我們的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "上主，祢聖子的降生成人是人類得救的開始；求祢悅納我們獻上的禮品，使我們藉"
-              },
-              {
-                "sp": "",
-                "text": "這感恩聖祭，準備我們的心靈，慶祝聖誕夜的奧蹟：我們得救的根源。以上所求，是因"
-              },
-              {
-                "sp": "",
-                "text": "我們的主基督。"
-              }
-            ]
-          },
-          "communion": {
-            "text": "上主的榮耀就要顯示出來，所有生靈，都要看見我們天主的救援。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "上主的榮耀就要顯示出來，所有生靈，都要看見我們天主的救援。"
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "上主，我們以祢唯一聖子的聖體聖血為飲食；求祢使我們因再度慶祝祂的誕辰，而\n獲得新生與力量。祂是天主，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "上主，我們以祢唯一聖子的聖體聖血為飲食；求祢使我們因再度慶祝祂的誕辰，而"
-              },
-              {
-                "sp": "",
-                "text": "獲得新生與力量。祂是天主，永生永王。"
-              }
-            ]
-          }
-        }
-      },
       "source": {
         "kind": "missal-fixed-formulary",
         "calendarInvariant": true
-      },
-      "sourceTextFallbacks": {
-        "VN": "Title: Lễ Vọng Giáng Sinh\nMarkdown Content:\nBài đọc I Is 62, 1-5\n\n“Ngươi đẹp lòng Chúa”.\n\nBài trích sách Tiên tri Isaia.\n\nVì Sion, tôi sẽ không im tiếng, và vì Giêrusalem, tôi sẽ không \n\nnghỉ ngơi cho đến khi Ðấng công chính xuất hiện như ánh sáng, \n\nÐấng Cứu độ Sion đến như ngọn đuốc sáng ngời. Mọi dân tộc sẽ \n\nthấy Người là Ðấng công chính của ngươi, và mọi đế vương sẽ thấy \n\nvinh hiển Người. Chính Chúa sẽ đặt cho ngươi một tên mới. \n\nNgươi sẽ là triều thiên vinh hiển trong tay Chúa, và vương miện \n\nquyền bính trong tay Thiên Chúa ngươi. ngươi sẽ không còn gọi là \n\nkẻ bị ruồng bỏ, và đất ngươi sẽ không còn gọi là chốn hoang vu. \n\nNgươi sẽ được gọi là “kẻ Ta ưa thích”, và đất ngươi sẽ được gọi là \n\nđất có dân cư, vì ngươi đẹp lòng Thiên Chúa và đất ngươi sẽ có dân \n\ncư. \n\n(Như) thanh niên sẽ ở cùng trinh nữ, con cái ngươi sẽ ở trong \n\nngươi; (như) người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi \n\ncũng sẽ vui mừng vì ngươi.\n\nÐó là lời Chúa.\nĐáp ca Tv 88, 4-5. 16-17. 27 và 29\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n1) Ta đã ký minh ước cùng người Ta tuyển lựa, Ta đã thề cùng \n\nÐavít là tôi tớ của Ta rằng: “Cho tới muôn đời Ta bảo tồn miêu duệ \n\ncủa ngươi, và Ta thiết lập ngai báu ngươi qua muôn thế hệ”.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n2) Phúc thay dân tộc biết hân hoan, lạy Chúa, họ tiến thân trong \n\nánh sáng nhan Ngài. Họ luôn luôn mừng rỡ vì danh Chúa, và tự hào \n\nvì đức công minh Ngài.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\n\n3) Chính người sẽ thưa cùng Ta: “Chúa là Cha con, là Thiên \n\nChúa và Ðá Tảng cứu độ của con”. Ðời đời Ta sẽ dành cho người \n\nlòng sủng ái, và lời ước Ta ký với người sẽ được mãi mãi duy trì.\n\nÐ. Lạy Chúa, con sẽ ca ngợi tình thương của Chúa tới muôn \n\nđời (x. c. 2a).\nBài đọc II Cv 13, 16-17. 22-25\n\n“Thánh Phaolô làm chứng về Chúa Kitô, con vua Ðavít”.\n\nBài trích sách Tông đồ Công vụ.\n\nPhaolô đến Antiôkia thuộc Pisiđia, vào hội đường, đứng lên, \n\ngiơ tay ra hiệu cho mọi người yên lặng rồi nói: “Hỡi người Israel và \n\nnhững kẻ kính sợ Thiên Chúa, hãy nghe đây. Thiên Chúa Israel đã \n\nchọn Tổ phụ chúng ta, Người đã thăng tiến dân Người khi họ còn cư \n\nngụ trong nước Ai-cập, và Người ra tay mạnh mẽ đưa cha ông \n\nchúng ta ra khỏi nước ấy. “Sau khi loại bỏ Saolê, Chúa đã đặt Ðavít \n\nlên làm vua dân Người, để chứng nhận điều đó, chính Người đã \n\nphán: “Ta đã gặp được Ðavít, con của Giêsê, người vừa ý Ta, người \n\nsẽ thi hành mọi ý muốn của Ta”. “Bởi dòng dõi Ðavít, theo lời hứa, \n\nThiên Chúa ban cho Israel Ðức Giêsu làm Ðấng Cứu Ðộ, Ðấng mà \n\nGioan đã báo trước, khi ông đến rao giảng phép rửa thống hối cho \n\ntoàn dân Israel. Khi Gioan hoàn tất hành trình, ông tuyên bố: “Tôi \n\nkhông phải là người mà anh em lầm tưởng; nhưng đây, Người sẽ \n\nđến sau tôi mà tôi không đáng cởi dây giày dưới chân Người”.\n\nÐó là lời Chúa.\n\nAlleluia\n\nAll. All. - Ngày mai tội lỗi trần gian sẽ được xoá bỏ, và Ðấng \n\nCứu Thế sẽ ngự trị trên chúng ta. - All.\nPhúc âm Mt 1, 1-25\n\n“Dòng dõi Chúa Giêsu Kitô, con vua Ðavít”.\n\nTin Mừng Chúa Giêsu Kitô theo Thánh Matthêu.\n\nSách gia phả của Chúa Giêsu Kitô, con vua Ðavít, con của \n\nAbraham. Abraham sinh Isaac; Isaac sinh Giacóp; Giacóp sinh \n\nGiuđa ; Phares sinh (bởi bà Thamar) và các anh em người. Giuđa \n\nsinh Phares và Zara Esrom; Esrom sinh Aram; Aram sinh \n\nAminadab; Aminadab sinh Naasson; Naasson sinh Salmon; Salmon \n\nsinh Booz do bà Rahab; Booz sinh Giobed do bà Rút. Giobed sinh \n\nGiêsê; Giêsê sinh vua Ðavít. Ðavít sinh Salomon do bà vợ của Uria; \n\nSalomon sinh Robo-am; Roboam sinh Abia; Abia sinh Asa; Asa \n\nsinh Giosaphát; Giosaphát sinh Gioram; Gioram sinh Ozia; Ozia \n\nsinh Gioatham; Gioatham sinh Achaz; Achaz sinh Ezekia; Ezekia \n\nsinh Manas-se; Manasse sinh Amos; Amos sinh Giosia; Giosia sinh \n\nGiêconia và các em trong thời lưu đày ở Babylon. Sau thời lưu đày \n\nở Babylon, Giêconia sinh Salathiel; Salathiel sinh Zorababel; \n\nZorababel sinh Abiud; Abiud sinh Eliakim; Eliakim sinh Azor; \n\nAzor sinh Sađoc; Sađoc sinh Akim; Akim sinh Eliud; Eliud sinh \n\nEleazar; Eleazar sinh Mathan; Mathan sinh Giacóp; Giacóp sinh \n\nGiuse, là bạn của Maria, mẹ của Chúa Giêsu gọi là Ðức Kitô.\n\nVậy, từ Abraham đến Ðavít có tất cả mười bốn đời, từ Ðavít \n\nđến cuộc lưu đày ở Babylon có mười bốn đời, và từ cuộc lưu đày ở \n\nBabylon cho đến Chúa Kitô có mười bốn đời.\n\nChúa Kitô giáng sinh trong hoàn cảnh sau đây: Mẹ Người là \n\nMaria đính hôn với Giuse, trước khi về chung sống với nhau, bà đã \n\nthụ thai bởi phép Chúa Thánh Thần. Giuse, bạn của bà là người \n\ncông chính, không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín \n\nđáo. Nhưng đang khi định tâm như vậy, thì thiên thần hiện đến cùng \n\nông trong giấc mơ và bảo: “Hỡi Giuse con vua Ðavít, đừng ngại \n\nnhận Maria về nhà làm bạn mình, vì Maria mang thai là bởi phép \n\nChúa Thánh Thần; bà sẽ hạ sinh một con trai mà ông đặt tên là \nGiêsu, vì chính Người sẽ cứu dân mình khỏi tội”. Tất cả sự kiện này \n\nđã được thực hiện để làm trọn lời Chúa dùng miệng tiên tri phán \n\nxưa rằng: “Này đây một trinh nữ sẽ thụ thai, hạ sinh một con trai, \n\nngười ta sẽ gọi tên con trẻ là Emmanuel, nghĩa là Thiên Chúa-ở￾cùng-chúng-ta”. \n\nKhi tỉnh dậy, Giuse đã thực hiện như lời thiên thần Chúa \n\ntruyền. Ông tiếp nhận bạn mình, nhưng không ăn ở với nhau, cho \n\nđến khi Maria sinh con trai đầu lòng, thì Giuse đặt tên con trẻ là \n\nGiêsu.\n\nÐó là lời Chúa."
       },
       "fallbackSource": {
         "file": "참고자료/미사/전문/베트남어 (일부).pdf",
@@ -1783,13 +1607,6 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
           }
         }
       },
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "missalTextRegistered": true
     }
   ],
@@ -1995,75 +1812,8 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "ZH": {}
-      },
-      "data": {
-        "ZH": {
-          "collect": {
-            "text": "全能永生的天主，祢為使人取法謙遜的榜樣，令我們的救主取了人性，接受十字\n架的苦刑，求祢使我們服膺基督堅忍的教訓，分享祂復活的恩惠。祂是天主，和祢及\n聖神，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "全能永生的天主，祢為使人取法謙遜的榜樣，令我們的救主取了人性，接受十字"
-              },
-              {
-                "sp": "",
-                "text": "架的苦刑，求祢使我們服膺基督堅忍的教訓，分享祂復活的恩惠。祂是天主，和祢及"
-              },
-              {
-                "sp": "",
-                "text": "聖神，永生永王。"
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "天主，求祢因祢聖子的苦難，寬恕我們的罪過；我們的行為雖然不配，但願我們\n依靠祢的仁慈，並藉祢聖子的祭獻，能與祢重歸於好。祂是天主，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，求祢因祢聖子的苦難，寬恕我們的罪過；我們的行為雖然不配，但願我們"
-              },
-              {
-                "sp": "",
-                "text": "依靠祢的仁慈，並藉祢聖子的祭獻，能與祢重歸於好。祂是天主，永生永王。"
-              }
-            ]
-          },
-          "communion": {
-            "text": "聖父，如果非要我喝這杯不可，願祢的旨意成就吧！",
-            "lines": [
-              {
-                "sp": "",
-                "text": "聖父，如果非要我喝這杯不可，願祢的旨意成就吧！"
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "天主，我們飽饗了祢的聖筵，祢藉祢聖子的死亡，已使我們對所相信的永生有了\n確切的希望，懇求祢賞賜我們：因祂的復活，也能到達我們嚮往的天鄉。祂是天主，\n永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，我們飽饗了祢的聖筵，祢藉祢聖子的死亡，已使我們對所相信的永生有了"
-              },
-              {
-                "sp": "",
-                "text": "確切的希望，懇求祢賞賜我們：因祂的復活，也能到達我們嚮往的天鄉。祂是天主，"
-              },
-              {
-                "sp": "",
-                "text": "永生永王。"
-              }
-            ]
-          }
-        }
       },
       "missalTextRegistered": true
     },
@@ -2200,92 +1950,8 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
         "2",
         "3"
       ],
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "ZH": {}
-      },
-      "data": {
-        "ZH": {
-          "entrance": {
-            "text": "我們要以主耶穌基督的十字架而誇耀，靠着它，我們才能得到救援，生命和復活。\n藉着它，我們獲得了解救和自由。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "我們要以主耶穌基督的十字架而誇耀，靠着它，我們才能得到救援，生命和復活。"
-              },
-              {
-                "sp": "",
-                "text": "藉着它，我們獲得了解救和自由。"
-              }
-            ]
-          },
-          "collect": {
-            "text": "全能的天主父，我們今晚參與祢的唯一聖子在死亡前夕，留給我們的至聖晚餐；祂\n在此晚餐中，建立了萬古常新的祭祀，也是愛的聖筵，而把它託付給教會；我們懇求祢，\n使我們從這偉大的聖事中，獲取完美的愛德和豐富的生命。以上所求，是因祢的子，我\n們的主天主、耶穌基督，祂和祢及聖神，永生永王。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "全能的天主父，我們今晚參與祢的唯一聖子在死亡前夕，留給我們的至聖晚餐；祂"
-              },
-              {
-                "sp": "",
-                "text": "在此晚餐中，建立了萬古常新的祭祀，也是愛的聖筵，而把它託付給教會；我們懇求祢，"
-              },
-              {
-                "sp": "",
-                "text": "使我們從這偉大的聖事中，獲取完美的愛德和豐富的生命。以上所求，是因祢的子，我"
-              },
-              {
-                "sp": "",
-                "text": "們的主天主、耶穌基督，祂和祢及聖神，永生永王。"
-              }
-            ]
-          },
-          "prayer_offerings": {
-            "text": "天主，我們每次獻祭、以紀念救主的犧牲，就是在實行祢拯救人類的工程；求祢使\n我們相稱地參與這神聖的感恩祭。以上所求，是因我們的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "天主，我們每次獻祭、以紀念救主的犧牲，就是在實行祢拯救人類的工程；求祢使"
-              },
-              {
-                "sp": "",
-                "text": "我們相稱地參與這神聖的感恩祭。以上所求，是因我們的主基督。"
-              }
-            ]
-          },
-          "communion": {
-            "text": "主說：這就是我的身體，將為你們而犧牲；這一杯是用我的血所訂立的新約。你們\n每次喝這血時，要為了紀念我，而照樣去作。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "主說：這就是我的身體，將為你們而犧牲；這一杯是用我的血所訂立的新約。你們"
-              },
-              {
-                "sp": "",
-                "text": "每次喝這血時，要為了紀念我，而照樣去作。"
-              }
-            ]
-          },
-          "prayer_after": {
-            "text": "全能的天主，我們今天飽饗了祢聖子暫世的晚餐；求祢賞賜我們、將來在天上得享\n祢永恆的聖筵。以上所求，是因我們的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "全能的天主，我們今天飽饗了祢聖子暫世的晚餐；求祢賞賜我們、將來在天上得享"
-              },
-              {
-                "sp": "",
-                "text": "祢永恆的聖筵。以上所求，是因我們的主基督。"
-              }
-            ]
-          }
-        }
       },
       "missalTextRegistered": true
     },
@@ -2457,13 +2123,6 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
       ],
       "passionGospel": true,
       "mergeDaily": true,
-      "editableParts": [
-        "entrance",
-        "collect",
-        "prayer_offerings",
-        "communion",
-        "prayer_after"
-      ],
       "riteData": {
         "ZH": {
           "friday_opening": {
@@ -3547,27 +3206,6 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
             "lines": [
               {
                 "rubric": "全體在靜默中離去。"
-              }
-            ]
-          }
-        }
-      },
-      "data": {
-        "ZH": {
-          "prayer_after": {
-            "text": "全能永生的天主，祢藉基督的聖死和復活，賜給了我們新生命。求祢在我們身上保\n持祢仁慈的工程，使我們因參與這奧蹟，而能常常虔誠的侍奉祢。以上所求，是因我們\n的主基督。",
-            "lines": [
-              {
-                "sp": "",
-                "text": "全能永生的天主，祢藉基督的聖死和復活，賜給了我們新生命。求祢在我們身上保"
-              },
-              {
-                "sp": "",
-                "text": "持祢仁慈的工程，使我們因參與這奧蹟，而能常常虔誠的侍奉祢。以上所求，是因我們"
-              },
-              {
-                "sp": "",
-                "text": "的主基督。"
               }
             ]
           }

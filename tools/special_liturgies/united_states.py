@@ -1,3 +1,4 @@
+from _christmas import US_CRIB_BLESSING
 # Edit this country's special Masses here, then run tools/build-special-liturgies.py.
 from common import country_profile
 
@@ -3963,3 +3964,5 @@ He had no relations with her until she bore a son,
 and he named him Jesus.'''
 CHRISTMAS_VIGIL['fallbackSource'] = {'authority': 'USCCB', 'calendarInvariant': True}
 CHRISTMAS_VIGIL.setdefault('requiredSourceSections', {})['EN'] = ['reading1', 'psalm', 'reading2', 'gospel_accl', 'gospel']
+
+CHRISTMAS_VIGIL.setdefault('riteData', {}).setdefault('EN', {})['christmas_crib'] = US_CRIB_BLESSING

@@ -1261,6 +1261,8 @@ const INDEX_HTML = String.raw`<!doctype html>
       <div class="control-actions"><button id="reload" class="secondary" type="button">새로고침</button><button id="firebase-upload" class="secondary" type="button">Firebase에 업로드</button></div>
     </section>
     <div id="status" class="status">데이터를 불러오는 중입니다.</div>
+    <div class="editor-workspace">
+    <div class="editor-passage">
     <div class="columns-head"><span id="left-title">원문</span><span aria-hidden="true"></span><span id="right-title">번역문</span></div>
     <p class="edit-help">각 문장 아래에서 앞·뒤 삽입, 위·아래 이동, 삭제를 할 수 있습니다. 변경한 쪽의 로컬 저장을 누르면 적용됩니다.</p>
     <section id="rows"></section>
@@ -1268,7 +1270,8 @@ const INDEX_HTML = String.raw`<!doctype html>
       <button id="save-left" class="primary" type="button">왼쪽 로컬 저장</button><span></span>
       <button id="save-right" class="primary" type="button">오른쪽 로컬 저장</button>
     </div>
-    <section class="translator" aria-label="자동 번역기">
+    </div>
+    <aside class="translator editor-sidebar" aria-label="자동 번역기">
       <div class="translator-head"><div><h2>자동 번역기</h2><p>문장을 입력하면 언어를 자동으로 감지해 선택한 언어로 번역합니다.</p></div><button id="translator-ai" class="translate" type="button">AI로 다시 번역</button></div>
       <div class="translator-languages">
         <label>원문 언어<select id="translator-source-language"></select></label>
@@ -1280,7 +1283,8 @@ const INDEX_HTML = String.raw`<!doctype html>
         <textarea id="translator-output" aria-label="번역 결과" placeholder="번역 결과" readonly></textarea>
       </div>
       <div class="translator-foot"><span id="translator-status">원문 언어는 자동으로 감지됩니다.</span><button id="translator-copy" class="secondary" type="button">결과 복사</button></div>
-    </section>
+    </aside>
+    </div>
   </main>
   <script>
     const state = { countries:[], blocks:[], visibleBlocks:[], block:null, drafts:{left:[],right:[]}, saving:false, rowSequence:0, translationSequence:0, translationTimer:null, statusTimer:null };

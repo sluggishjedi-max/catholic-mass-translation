@@ -27,12 +27,6 @@ UNIVERSAL = {
 }
 
 
-FIXED_PROPERS = ("entrance", "collect", "prayer_offerings", "communion", "prayer_after")
-for entry in [*UNIVERSAL["celebrations"], *UNIVERSAL["vigils"]]:
-    if entry["id"] in SPECIAL_MASS_IDS:
-        entry["editableParts"] = [*FIXED_PROPERS, *entry.get("editableParts", [])]
-
-
 def country_profile(jurisdiction):
     # Overrides and additional vigils belong to the individual country file.
     return {"jurisdiction": jurisdiction, "vigils": [], "allSouls": {}, "celebrations": []}

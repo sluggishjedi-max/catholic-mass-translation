@@ -1,12 +1,21 @@
 'use strict';
 
 const $ = id => document.getElementById(id);
-const drafts = new Map();
 const countries = new Map();
-let currentEntries = [];
-let comparedEntries = [];
-let current;
-let loading = false;
+const groups = new Map();
+const drafts = new Map();
+const revisions = new WeakMap();
+const sideControls = {
+  left:{country:'country', language:'language', save:'save', label:'원문'},
+  right:{country:'compare-country', language:'compare-language', save:'save-right', label:'번역문'}
+};
+let entries = {left:[], right:[]};
+let requestId = 0;
+let saving = false;
+let loading = true;
+let titleEdit;
+let translatorRequest = 0;
+let translatorTimer;
 
 const ordinary = {
   entrance:'입당송', greeting:'십자 성호와 인사', penitential:'참회 예식', kyrie:'자비송',
@@ -17,14 +26,20 @@ const ordinary = {
   communion:'영성체송', prayer_after:'영성체 후 기도', announcement:'공지', blessing:'강복',
   dismissal:'파견', final_song:'마침 성가'
 };
+const sections = {
+  entrance:{number:1, names:{KR:'시작 예식',EN:'Introductory Rites'}},
+  reading1:{number:2, names:{KR:'말씀 전례',EN:'Liturgy of the Word'}},
+  offertory:{number:3, names:{KR:'성찬 전례',EN:'Liturgy of the Eucharist'}},
+  announcement:{number:4, names:{KR:'마침 예식',EN:'Concluding Rites'}}
+};
 const languages = {KR:'한국어', EN:'English', VN:'Tiếng Việt', JP:'日本語', LA:'Latina',
   ZH:'繁體中文', IT:'Italiano', PT:'Português', ES:'Español', DE:'Deutsch'};
 const locale = {KR:'ko', EN:'en', VN:'vi', JP:'ja', LA:'la', ZH:'zh-TW', IT:'it', PT:'pt', ES:'es', DE:'de'};
-const localized = (names, language = $('language').value) => names?.[language] || names?.KR || names?.EN || '';
 const nodeId = node => typeof node === 'string' ? node : node.use || node.rite || node.section;
-const nodeName = node => localized(node.names) || ordinary[nodeId(node)] || nodeId(node);
-const draftKey = (country, id) => country + ':' + id;
-const editLanguage = () => $('language').value;
+const titleKey = node => node.number ? 'ordinary-section:' + node.number
+  : (node.section ? 'section:' : node.rite ? 'rite:' : 'part:') + nodeId(node);
+const localized = (names, language = $('language').value) => names?.[language] || names?.KR || names?.EN || '';
+const defaultTitle = (node, lang) => localized(node.names, lang) || ordinary[nodeId(node)] || nodeId(node);
 
 function status(message, error = false) {
   $('status').textContent = message;
@@ -49,111 +64,151 @@ function action(label, onClick, className = '', description = label) {
   button.onclick = () => Promise.resolve().then(onClick).catch(error => status(error.message, true));
   return button;
 }
+const run = fn => () => Promise.resolve().then(fn).catch(error => status(error.message, true));
 
-function orderedNodes(entry) {
-  const inserts = entry.insertRites || [];
-  return [
-    ...inserts.filter(node => node.at === 'start'),
-    ...(entry.order || Object.keys(ordinary)).flatMap(node => [
-      node, ...inserts.filter(rite => rite.after === nodeId(node))
-    ])
-  ];
+function binding(side) {
+  const config = sideControls[side];
+  const country = $(config.country).value;
+  const id = $('entry').value;
+  const key = (groups.get(country) || country) + ':' + id;
+  const saved = entries[side].find(item => item.id === id);
+  if (saved && !drafts.has(key)) drafts.set(key, structuredClone(saved));
+  return {side, country, lang:$(config.language).value, draft:drafts.get(key)};
 }
-function partChoices(entry) {
+const changed = draft => revisions.set(draft, (revisions.get(draft) || 0) + 1);
+function nodeName(node, selected = binding('left')) {
+  return selected.draft?.entry.titles?.[titleKey(node)]?.[selected.lang] || defaultTitle(node, selected.lang);
+}
+
+function implicitRows(entry) {
+  const ordinarySlots = Object.keys(ordinary).flatMap(key => sections[key] ? [sections[key],key] : [key]);
+  const slots = new Map(ordinarySlots.map(node => [node.number ? titleKey(node) : nodeId(node),node]));
+  const keys = new Set([...(entry.ordinaryOrder || []).filter(key => slots.has(key)),...slots.keys()]);
+  const inserts = entry.insertRites || [];
+  const after = key => {
+    const groups = new Map();
+    for (const node of inserts.filter(item => (item.at || item.after) === key)) {
+      const id = nodeId(node);
+      if (!groups.has(id)) groups.set(id,[]);
+      groups.get(id).push(node);
+    }
+    return [...groups].map(([id,nodes]) => ({id,nodes,anchor:key}));
+  };
+  return [...after('start'),...[...keys].flatMap(key => [
+    {id:key,nodes:[slots.get(key)],ordinary:true}, ...after(key)
+  ])];
+}
+function orderedNodes(entry) {
+  return entry.order || implicitRows(entry).flatMap(row => row.nodes);
+}
+function partChoices(left, right) {
   const choices = new Map();
-  const has = (kind, id) => Object.values(entry[kind] || {}).some(parts => Object.hasOwn(parts, id));
-  for (const node of orderedNodes(entry)) {
-    const id = nodeId(node);
-    if (node.rite) choices.set('riteData:' + id, nodeName(node));
-    if (has('data', id) || entry.editableParts?.includes(id)) {
-      const label = ordinary[id] || id;
-      choices.set('data:' + id, entry.editableParts?.includes(id) && id !== 'Sequence' ? '고유 ' + label : label);
-    }
-    if (id === 'eucharist' && !node.section) {
-      if (entry.prefaceText || entry.prefaceKey) choices.set('prefaceText:', '고유 감사송');
-      if (has('data', 'preface')) choices.set('data:preface', '감사송 원문');
-    }
-  }
-  for (const parts of Object.values(entry.data || {})) {
-    for (const id of Object.keys(parts)) {
-      if (!choices.has('data:' + id)) choices.set('data:' + id, id === 'preface' ? '감사송' : ordinary[id] || id);
+  const parsed = new Set([left,right].flatMap(side => Object.values(side.draft?.entry.sourceParts || {}).flatMap(Object.keys)));
+  for (const side of [left,right]) {
+    const entry = side.draft?.entry;
+    if (!entry) continue;
+    for (const node of orderedNodes(entry)) {
+      if (node.rite && !parsed.has(node.rite) && !choices.has('riteData:' + node.rite)) {
+        choices.set('riteData:' + node.rite, nodeName(node, left));
+      }
+      if (nodeId(node) === 'eucharist' && !node.section && entry.prefaceKey && !choices.has('prefaceText:')) {
+        choices.set('prefaceText:', '고유 감사송');
+      }
     }
   }
   return [...choices];
 }
-function getPart(entry, language, create = false) {
+function getPart({draft,lang}, create = false) {
   const [kind, id] = $('part').value.split(':');
-  if (!entry || !kind) return undefined;
-  if (!create) return id ? entry[kind]?.[language]?.[id] : entry[kind]?.[language];
-  const languageData = entry[kind] ||= {};
-  if (!id) return languageData[language] ||= {lines:[]};
-  const parts = languageData[language] ||= {};
-  if (typeof parts[id] === 'string') parts[id] = {text:parts[id]};
-  return parts[id] ||= {lines:[]};
+  if (!draft || !kind) return undefined;
+  const {entry} = draft;
+  if (kind === 'riteData' && !orderedNodes(entry).some(node => node.rite === id)) return undefined;
+  if (kind === 'prefaceText' && !entry.prefaceKey) return undefined;
+  if (!create) return id ? entry[kind]?.[lang]?.[id] : entry[kind]?.[lang];
+  if (id) {
+    const parts = ((entry[kind] ||= {})[lang] ||= {});
+    if (typeof parts[id] === 'string') parts[id] = {text:parts[id]};
+    return parts[id] ||= {lines:[]};
+  }
+  const parts = entry[kind] ||= {};
+  if (typeof parts[lang] === 'string') parts[lang] = {text:parts[lang]};
+  return parts[lang] ||= {lines:[]};
 }
-function selectedPart(entry, language, create = false) {
-  const part = getPart(entry, language, create);
+function selectedPart(side, create = false) {
+  const part = getPart(side, create);
+  if (!part) return undefined;
   const [cycle, variant] = $('variant').value.split(':');
   let value = part;
-  if (cycle) value = create ? ((part.byCycle ||= {})[cycle] ||= {lines:[]}) : part?.byCycle?.[cycle] || part;
-  if (variant) value = create ? ((value.variants ||= {})[variant] ||= {lines:[]}) : value?.variants?.[variant];
+  if (cycle) value = create ? ((part.byCycle ||= {})[cycle] ||= {lines:structuredClone(storedLines(part))}) : part.byCycle?.[cycle] || part;
+  if (variant) value = create ? ((value.variants ||= {})[variant] ||= {lines:structuredClone(storedLines(value))}) : value?.variants?.[variant] || value;
   return value;
 }
 function storedLines(value) {
   if (typeof value === 'string') return [{text:value}];
   return value?.lines || (value?.text ? [{text:value.text}] : []);
 }
-function editLines(update) {
-  const part = selectedPart(current.entry, editLanguage(), true);
-  part.lines = structuredClone(storedLines(part));
+function editLines(side, update) {
+  const part = selectedPart(side, true);
+  if (!part) return;
+  part.lines ||= storedLines(part);
   update(part.lines);
+  part.edited = true;
   delete part.text;
+  changed(side.draft);
 }
 function renderVariants() {
-  const base = getPart(current.entry, editLanguage());
-  const reference = getPart(referenceEntry(), $('compare-language').value);
+  const source = binding('left'), translation = binding('right');
+  const base = getPart(source), reference = getPart(translation);
+  const partId = $('part').value.split(':')[1];
+  const optionNames = [translation,source].flatMap(side => (side.draft ? orderedNodes(side.draft.entry) : []))
+    .filter(node => node.rite === partId).reduce((all,node) => ({...all,...node.choices}),{});
   const variants = [];
   for (const cycle of ['', 'A', 'B', 'C']) {
     const left = cycle ? base?.byCycle?.[cycle] : base;
     const right = cycle ? reference?.byCycle?.[cycle] : reference;
     if (cycle && !left && !right) continue;
-    const names = {...right?.choices, ...left?.choices};
+    const names = {...optionNames, ...right?.choices, ...left?.choices};
     const keys = [...new Set([...Object.keys(left?.variants || {}), ...Object.keys(right?.variants || {})])];
     for (const key of keys.length ? keys : ['']) {
-      variants.push([cycle + ':' + key, [cycle && cycle + '해', localized(names[key]) || key || '기본'].filter(Boolean).join(' · ')]);
+      const label = [cycle && cycle + '해', localized(names[key]) || key || '기본'].filter(Boolean).join(' · ');
+      variants.push([cycle + ':' + key,label]);
     }
   }
   options($('variant'), variants);
   renderRows();
 }
-function referenceEntry() {
-  const country = $('compare-country').value;
-  return drafts.get(draftKey(country, current.id))?.entry
-    || comparedEntries.find(item => item.id === current.id)?.entry;
-}
+
 function renderRows() {
-  const own = storedLines(selectedPart(current.entry, editLanguage()));
-  const other = storedLines(selectedPart(referenceEntry(), $('compare-language').value));
+  const left = binding('left'), right = binding('right');
+  const own = storedLines(selectedPart(left)), other = storedLines(selectedPart(right));
   const rows = Array.from({length:Math.max(own.length, other.length)}, (_, index) => {
-    const row = document.createElement('div');
+    const row = document.createElement('article');
     row.className = 'row-card';
-    row.append(editableRow(own[index], index), referenceRow(other[index], index));
+    row.append(editableRow(left,own,index), translationButtons(left,right,own,other,index), editableRow(right,other,index));
     return row;
   });
   $('rows').replaceChildren(...rows);
-  $('add-text').disabled = $('add-rubric').disabled = !$('part').value;
+  for (const id of ['add-text','add-rubric','add-text-right','add-rubric-right']) $(id).disabled = !$('part').value;
 }
-function editableRow(line, index) {
+function editableRow(side, lines, index) {
   const box = document.createElement('div');
   box.className = 'editor';
+  box.dataset.side = side.side;
+  box.dataset.label = sideControls[side.side].label;
+  const line = lines[index];
   if (!line) {
-    box.append(action('＋ 이 줄에 추가', () => insertRow(index, {text:''})));
+    box.classList.add('blank');
+    const [kind,id] = $('part').value.split(':');
+    const entry = side.draft?.entry;
+    const available = kind === 'prefaceText' ? entry?.prefaceKey : entry && orderedNodes(entry).some(node => node.rite === id);
+    if (available) box.append(action('＋ 이 줄에 추가', () => insertRow(side,index,{text:''})));
+    else box.textContent = '이 국가의 전례 순서에 없는 예식입니다.';
     return box;
   }
   const meta = document.createElement('div');
   meta.className = 'editor-meta';
   const kind = document.createElement('select');
-  options(kind, [['text','기도문'], ['rubric','지시문']], Object.hasOwn(line, 'rubric') ? 'rubric' : 'text');
+  options(kind, [['text','본문'], ['rubric','지시문']], Object.hasOwn(line, 'rubric') ? 'rubric' : 'text');
   kind.setAttribute('aria-label', '줄 종류');
   const speaker = document.createElement('input');
   speaker.value = line.sp || '';
@@ -162,9 +217,9 @@ function editableRow(line, index) {
   speaker.disabled = kind.value === 'rubric';
   const text = document.createElement('textarea');
   text.value = line[kind.value] || '';
-  text.setAttribute('aria-label', '편집 본문 ' + (index + 1));
-  const update = () => editLines(lines => {
-    const row = lines[index];
+  text.setAttribute('aria-label', box.dataset.label + ' ' + (index + 1));
+  const update = () => editLines(side, rows => {
+    const row = rows[index];
     if (kind.value === 'rubric') {
       row.rubric = text.value;
       delete row.text;
@@ -177,225 +232,364 @@ function editableRow(line, index) {
   });
   kind.onchange = () => { update(); renderRows(); };
   speaker.oninput = text.oninput = update;
-  meta.append(kind, speaker);
+  const speak = action('듣기', () => {
+    const utterance = new SpeechSynthesisUtterance(text.value);
+    utterance.lang = locale[side.lang];
+    speechSynthesis.cancel();
+    speechSynthesis.speak(utterance);
+  });
+  speak.disabled = !('speechSynthesis' in window);
+  meta.append(kind, speaker, speak);
+  const move = offset => {
+    editLines(side, rows => {
+      const [moved] = rows.splice(index,1);
+      rows.splice(index + offset,0,moved);
+    });
+    renderRows();
+  };
+  const up = action('↑', () => move(-1), '', '문장 위로');
+  const down = action('↓', () => move(1), '', '문장 아래로');
+  up.disabled = index === 0;
+  down.disabled = index === lines.length - 1;
   const buttons = document.createElement('div');
   buttons.className = 'row-actions';
-  buttons.append(action('＋ 위에 줄 추가', () => insertRow(index, {text:''})),
-    action('＋ 아래에 줄 추가', () => insertRow(index + 1, {text:''})),
+  buttons.append(action('＋ 앞에 삽입', () => insertRow(side,index,{text:''})),
+    action('＋ 뒤에 삽입', () => insertRow(side,index + 1,{text:''})), up, down,
     action('문장 나누기', () => {
-      const segments = [...new Intl.Segmenter(locale[editLanguage()], {granularity:'sentence'}).segment(text.value)];
+      const segments = [...new Intl.Segmenter(locale[side.lang], {granularity:'sentence'}).segment(text.value)];
       if (segments.length < 2) return;
-      editLines(lines => lines.splice(index, 1, ...segments.map(({segment}) => ({...lines[index], [kind.value]:segment.trim()}))));
+      editLines(side, rows => rows.splice(index,1,...segments.map(({segment}) => ({...rows[index],[kind.value]:segment.trim()}))));
       renderRows();
     }),
-    action('삭제', () => { editLines(lines => lines.splice(index, 1)); renderRows(); }, 'delete'));
+    action('삭제', () => { editLines(side,rows => rows.splice(index,1)); renderRows(); }, 'delete'));
   box.append(meta, text, buttons);
   return box;
 }
-function referenceRow(line, index) {
-  const box = document.createElement('div');
-  box.className = 'editor';
-  if (!line) {
-    box.classList.add('blank');
-    box.textContent = '대조 구절 없음';
-    return box;
-  }
-  const description = document.createElement('div');
-  description.className = 'editor-meta';
-  description.textContent = line.rubric !== undefined ? '지시문' : line.sp || '기도문';
-  const textarea = document.createElement('textarea');
-  textarea.readOnly = true;
-  textarea.setAttribute('aria-label', '대조 본문 ' + (index + 1));
-  textarea.value = line.rubric ?? line.text ?? '';
-  const translate = action('대조 본문 번역', async () => {
-    const target = current, part = $('part').value, variant = $('variant').value, language = editLanguage();
-    const data = await api('/api/translate', {mode:'literal', text:textarea.value, sourceLanguage:$('compare-language').value, targetLanguage:language});
-    if (current !== target || $('part').value !== part || $('variant').value !== variant || editLanguage() !== language) return;
-    editLines(lines => {
-      if (!lines[index]) lines.push({text:data.text});
-      else lines[index][Object.hasOwn(lines[index], 'rubric') ? 'rubric' : 'text'] = data.text;
-    });
-    renderRows();
-  });
-  translate.disabled = !textarea.value;
-  box.append(description, textarea, translate);
-  return box;
-}
-function insertRow(index, line) {
-  editLines(lines => lines.splice(index, 0, line));
+function insertRow(side, index, line) {
+  editLines(side, lines => lines.splice(index,0,line));
   renderRows();
 }
+
+function translationButtons(left,right,own,other,index) {
+  const stack = document.createElement('div');
+  stack.className = 'translate-stack';
+  for (const [from,to,source,target,arrow] of [[left,right,own[index],other[index],'→'],[right,left,other[index],own[index],'←']]) {
+    if (!source || !to.draft || (from.draft === to.draft && from.lang === to.lang)) continue;
+    for (const [mode,name] of [['ai','AI'],['google','Google']]) {
+      const label = from.side === 'left' ? name + ' ' + arrow : arrow + ' ' + name;
+      const button = action(label, () => translateRow(button,mode,from,to,source,target,index), 'translate');
+      stack.append(button);
+    }
+  }
+  return stack;
+}
+async function translateRow(button,mode,from,to,source,target,index) {
+  const part = $('part').value, variant = $('variant').value;
+  const sourceVersion = revisions.get(from.draft), targetVersion = revisions.get(to.draft);
+  source = storedLines(selectedPart(from))[index] || source;
+  target = storedLines(selectedPart(to))[index] || target;
+  const text = source.rubric ?? source.text;
+  if (!text?.trim()) return;
+  button.disabled = true;
+  try {
+    const data = await api('/api/translate',{mode,text,sourceLanguage:from.lang,targetLanguage:to.lang});
+    if (part !== $('part').value || variant !== $('variant').value
+        || [from,to].some(side => binding(side.side).draft !== side.draft || binding(side.side).lang !== side.lang)
+        || revisions.get(from.draft) !== sourceVersion || revisions.get(to.draft) !== targetVersion) {
+      status('편집 위치가 바뀌어 번역 결과를 번역기에 표시했습니다.');
+    } else {
+      editLines(to,rows => {
+        const kind = Object.hasOwn(target || source,'rubric') ? 'rubric' : 'text';
+        if (!rows[index]) rows.splice(index,0,{[kind]:data.text});
+        else rows[index][kind] = data.text;
+      });
+      renderRows();
+      status('반대쪽 편집창에 번역 초안을 넣었습니다.');
+    }
+    clearTimeout(translatorTimer);
+    ++translatorRequest;
+    $('translator-source-language').value = from.lang;
+    $('translator-target-language').value = to.lang;
+    $('translator-source').value = text;
+    $('translator-output').value = data.text;
+  } finally { button.disabled = false; }
+}
+
 function refreshParts() {
-  options($('part'), partChoices(current.entry));
-  $('name').value = current.entry.names?.[editLanguage()] || '';
+  const left = binding('left'), right = binding('right');
+  options($('part'), partChoices(left,right));
+  $('name').value = left.draft?.entry.names?.[left.lang] || '';
   renderVariants();
   renderOrder();
 }
-
+function editTitle(node) {
+  const key = titleKey(node);
+  const left = binding('left'), right = binding('right');
+  const dialog = $('title-dialog');
+  titleEdit = {key,left,right};
+  $('title-left').value = left.draft?.entry.titles?.[key]?.[left.lang] || '';
+  $('title-right').value = right.draft?.entry.titles?.[key]?.[right.lang] || '';
+  $('title-left').placeholder = defaultTitle(node,left.lang);
+  $('title-right').placeholder = defaultTitle(node,right.lang);
+  $('title-right').disabled = left.draft === right.draft && left.lang === right.lang;
+  dialog.returnValue = '';
+  dialog.showModal();
+  $('title-left').focus();
+}
+$('title-dialog').onclose = () => {
+  if (!titleEdit || $('title-dialog').returnValue !== 'apply') return;
+  const {key,left,right} = titleEdit;
+  for (const [side,input] of [[left,$('title-left')],[right,$('title-right')]]) {
+    if (input.disabled || !side.draft) continue;
+    const titles = side.draft.entry.titles ||= {};
+    (titles[key] ||= {})[side.lang] = input.value.trim();
+    changed(side.draft);
+  }
+  refreshParts();
+};
 function renderOrder() {
-  const {entry} = current;
-  const explicit = entry.order;
-  const anchors = explicit || Object.keys(ordinary);
-  const inserts = entry.insertRites || [];
+  const left = binding('left');
+  const entry = left.draft?.entry;
   const list = $('order');
   list.replaceChildren();
-  $('order-help').textContent = explicit
-    ? '특수 예식을 이동할 위치에 끌어 놓거나 ↑ ↓ 버튼을 누르세요.'
-    : '특수 예식을 놓을 항목으로 끌어 놓거나 위치 목록에서 선택하세요.';
-  if (explicit) {
-    explicit.forEach((node, index) => {
-      const move = destination => {
-        const [value] = explicit.splice(index, 1);
-        explicit.splice(destination, 0, value);
-        refreshParts();
+  if (!entry) return;
+  const refresh = () => { changed(left.draft); refreshParts(); };
+  if (entry.order) {
+    const items = entry.order;
+    items.forEach((node,index) => {
+      const row = orderRow(node,true);
+      row.dataset.orderIndex = index;
+      const move = (source,target,after) => {
+        if (!Number.isInteger(source) || !items[source] || source === target) return;
+        const [value] = items.splice(source,1);
+        items.splice(target + Number(after) - Number(source < target),0,value);
+        refresh();
       };
-      const item = orderRow(nodeName(node), node.rite ? 'rite' : 'anchor');
-      item.dataset.orderIndex = index;
-      dropTarget(item, payload => {
-        const sourceIndex = Number(payload);
-        if (!Number.isInteger(sourceIndex) || !explicit[sourceIndex]?.rite || sourceIndex === index) return;
-        const [moved] = explicit.splice(sourceIndex, 1);
-        explicit.splice(index, 0, moved);
-        refreshParts();
+      dropTarget(row,(payload,after) => {
+        if (/^\d+$/.test(payload)) move(Number(payload),index,after);
       });
-      if (node.rite) {
-        draggable(item, index);
-        const controls = document.createElement('div');
-        controls.className = 'move-controls';
-        const up = action('↑', () => move(index - 1), '', nodeName(node) + ' 위로');
-        const down = action('↓', () => move(index + 1), '', nodeName(node) + ' 아래로');
-        up.disabled = index === 0;
-        down.disabled = index === explicit.length - 1;
-        controls.append(up, down);
-        item.append(controls);
-      }
-      list.append(item);
+      draggable(row,index);
+      addMoves(row,node,() => move(index,index-1,false),() => move(index,index+1,true),index === 0,index === items.length-1);
+      list.append(row);
     });
     return;
   }
-  const places = [['start', '입당송 전'], ...anchors.map(node => [nodeId(node), nodeName(node) + ' 뒤'])];
-  const move = (id, anchor) => {
-    for (const node of inserts.filter(item => nodeId(item) === id)) {
-      delete node.after;
-      delete node.at;
-      if (anchor === 'start') node.at = 'start';
-      else node.after = anchor;
-    }
-    refreshParts();
-  };
-  for (const [anchor, label] of places) {
-    const target = orderRow(label, 'anchor');
-    target.dataset.anchor = anchor;
-    dropTarget(target, payload => { if (inserts.some(node => node.rite === payload)) move(payload, anchor); });
-    if (entry.omit?.includes(anchor)) target.append(' · 생략');
-    list.append(target);
-    for (const node of inserts.filter(item => item.rite && (item.at || item.after) === anchor)) {
-      const row = orderRow(nodeName(node), 'rite');
-      row.dataset.rite = node.rite;
-      draggable(row, node.rite);
-      const select = document.createElement('select');
-      select.setAttribute('aria-label', nodeName(node) + ' 위치');
-      options(select, places, anchor);
-      select.onchange = () => move(node.rite, select.value);
-      row.append(select);
+
+  const rows = implicitRows(entry);
+  function move(source,target,after) {
+    if (!Number.isInteger(source) || !rows[source] || source === target) return;
+    const [row] = rows.splice(source,1);
+    rows.splice(target + Number(after) - Number(source < target),0,row);
+    entry.ordinaryOrder = rows.filter(item => item.ordinary).map(item => item.id);
+    let previous = 'start';
+    entry.insertRites = rows.flatMap(item => {
+      if (item.ordinary) { previous = item.id; return []; }
+      return item.nodes.map(node => {
+        const copy = {...node};
+        delete copy.at;
+        delete copy.after;
+        if (previous === 'start') copy.at = 'start';
+        else copy.after = previous;
+        return copy;
+      });
+    });
+    refresh();
+  }
+
+  rows.forEach(({id,nodes,ordinary:reference,anchor},index) => {
+    for (const node of nodes) {
+      const movable = reference || !!node.rite;
+      const row = orderRow(node,movable);
+      if (reference) {
+        row.dataset.anchor = id;
+        if (entry.omit?.includes(id)) row.firstChild.append(' · 생략');
+      }
+      if (node.rite) {
+        row.dataset.rite = id;
+        row.dataset.anchorPosition = anchor;
+      }
+      dropTarget(row,(payload,after) => {
+        if (/^\d+$/.test(payload)) move(Number(payload),index,after);
+      });
+      if (movable) {
+        draggable(row,index);
+        addMoves(row,node,() => move(index,index-1,false),() => move(index,index+1,true),index === 0,index === rows.length-1);
+      }
       list.append(row);
     }
-  }
+  });
 }
-function orderRow(label, className) {
+function orderRow(node,movable) {
   const item = document.createElement('li');
-  item.textContent = label;
-  item.className = className;
+  item.className = movable ? 'rite' : 'anchor';
+  item.dataset.titleKey = titleKey(node);
+  const label = document.createElement('span');
+  label.className = 'order-title';
+  label.textContent = nodeName(node);
+  item.append(label,action('편집',() => editTitle(node),'',nodeName(node) + ' 제목 편집'));
   return item;
 }
-function draggable(item, value) {
+function addMoves(row,node,up,down,isFirst,isLast) {
+  const controls = document.createElement('div');
+  controls.className = 'move-controls';
+  const above = action('↑',up,'',nodeName(node) + ' 위로');
+  const below = action('↓',down,'',nodeName(node) + ' 아래로');
+  above.disabled = isFirst;
+  below.disabled = isLast;
+  controls.append(above,below);
+  row.append(controls);
+}
+function draggable(item,value) {
   item.draggable = true;
   item.ondragstart = event => {
-    if (event.target instanceof Element && event.target.closest('select,button')) { event.preventDefault(); return; }
+    if (event.target instanceof Element && event.target.closest('button,input')) { event.preventDefault(); return; }
     event.dataTransfer.effectAllowed = 'move';
-    event.dataTransfer.setData('text/plain', String(value));
+    event.dataTransfer.setData('text/plain',String(value));
   };
 }
-function dropTarget(item, drop) {
-  item.ondragover = event => { event.preventDefault(); item.classList.add('over'); };
-  item.ondragleave = () => item.classList.remove('over');
+function dropTarget(item,drop) {
+  const after = event => {
+    const rect = item.getBoundingClientRect();
+    return event.clientY >= rect.top + rect.height / 2;
+  };
+  const clear = () => item.classList.remove('over-before','over-after');
+  item.ondragover = event => {
+    event.preventDefault();
+    clear();
+    item.classList.add(after(event) ? 'over-after' : 'over-before');
+  };
+  item.ondragleave = clear;
   item.ondrop = event => {
     event.preventDefault();
-    item.classList.remove('over');
-    drop(event.dataTransfer.getData('text/plain'));
+    clear();
+    drop(event.dataTransfer.getData('text/plain'),after(event));
   };
 }
-
 async function loadEntries(country) {
-  if (!countries.has(country)) countries.set(country, api('/api/special/entries?country=' + encodeURIComponent(country))
-    .then(data => data.entries)
-    .catch(error => { countries.delete(country); throw error; }));
+  if (!countries.has(country)) countries.set(country,api('/api/special/entries?country=' + encodeURIComponent(country))
+    .then(data => data.entries).catch(error => { countries.delete(country); throw error; }));
   return countries.get(country);
 }
 function selectEntry() {
-  const saved = currentEntries.find(item => item.id === $('entry').value);
-  if (!saved) return;
-  const key = draftKey($('country').value, saved.id);
-  if (!drafts.has(key)) drafts.set(key, structuredClone(saved));
-  current = drafts.get(key);
   refreshParts();
-  if ($('advanced').open) $('definition').value = JSON.stringify(current.entry, null, 2);
+  if ($('advanced').open) $('definition').value = JSON.stringify(binding('left').draft.entry,null,2);
+}
+function saveButtons() {
+  $('save').disabled = $('save-right').disabled = saving || loading;
 }
 async function reload() {
-  const left = $('country').value, right = $('compare-country').value;
+  const request = ++requestId;
   loading = true;
   $('editor').hidden = true;
-  $('save').disabled = true;
-  const [entries, compare] = await Promise.all([loadEntries(left), loadEntries(right)]);
-  if (left !== $('country').value || right !== $('compare-country').value) return;
-  currentEntries = entries;
-  comparedEntries = compare;
-  options($('entry'), entries.map(item => [item.id, localized(item.entry.names, 'KR') || item.id]));
+  saveButtons();
+  const [left,right] = await Promise.all([loadEntries($('country').value),loadEntries($('compare-country').value)]);
+  if (request !== requestId) return;
+  entries = {left,right};
+  options($('entry'),left.map(item => [item.id,localized(item.entry.names,'KR') || item.id]));
   selectEntry();
-  $('editor').hidden = $('save').disabled = loading = false;
+  $('editor').hidden = loading = false;
+  saveButtons();
   status('');
 }
+async function save(sideName) {
+  if (saving) return;
+  const {country,draft} = binding(sideName);
+  if (!draft) return;
+  saving = true;
+  saveButtons();
+  try {
+    const data = await api('/api/special/save',{country,...draft});
+    countries.clear();
+    status('저장 완료 · ' + country + ' · ' + data.file);
+  } finally {
+    saving = false;
+    saveButtons();
+  }
+}
 
-const run = fn => () => Promise.resolve().then(fn).catch(error => status(error.message, true));
 $('country').onchange = $('compare-country').onchange = run(reload);
 $('entry').onchange = selectEntry;
-$('language').onchange = refreshParts;
-$('compare-language').onchange = $('part').onchange = renderVariants;
+$('language').onchange = $('compare-language').onchange = refreshParts;
+$('part').onchange = renderVariants;
 $('variant').onchange = renderRows;
-$('name').oninput = () => { (current.entry.names ||= {})[editLanguage()] = $('name').value; };
-$('add-text').onclick = () => insertRow(Infinity, {text:''});
-$('add-rubric').onclick = () => insertRow(Infinity, {rubric:''});
+$('name').oninput = () => {
+  const {draft,lang} = binding('left');
+  (draft.entry.names ||= {})[lang] = $('name').value;
+  changed(draft);
+};
+for (const [side,suffix] of [['left',''],['right','-right']]) {
+  $('add-text' + suffix).onclick = () => insertRow(binding(side),Infinity,{text:''});
+  $('add-rubric' + suffix).onclick = () => insertRow(binding(side),Infinity,{rubric:''});
+}
 $('advanced').ontoggle = () => {
-  if ($('advanced').open) $('definition').value = JSON.stringify(current.entry, null, 2);
+  if ($('advanced').open) $('definition').value = JSON.stringify(binding('left').draft.entry,null,2);
 };
 $('apply-definition').onclick = run(() => {
+  const {draft} = binding('left');
   const entry = JSON.parse($('definition').value);
-  if (entry?.id !== current.id) throw Error('전례 ID가 일치하지 않습니다.');
-  current.entry = entry;
+  if (entry?.id !== draft.id) throw Error('전례 ID가 일치하지 않습니다.');
+  draft.entry = entry;
+  changed(draft);
   refreshParts();
 });
-$('save').onclick = run(async () => {
-  const country = $('country').value;
-  $('save').disabled = true;
-  try {
-    const data = await api('/api/special/save', {country, ...current});
-    countries.clear();
-    status('저장 완료 · ' + data.file);
-  } finally {
-    $('save').disabled = loading;
-  }
-});
+$('save').onclick = run(() => save('left'));
+$('save-right').onclick = run(() => save('right'));
 $('upload').onclick = run(() => window.ordoFirebaseUploader.upload({
   endpoint:'/api/special/firebase-export', button:$('upload'), setStatus:status
 }));
+
+async function translateStandalone(mode) {
+  clearTimeout(translatorTimer);
+  const request = ++translatorRequest;
+  const text = $('translator-source').value.trim();
+  const sourceLanguage = $('translator-source-language').value;
+  const targetLanguage = $('translator-target-language').value;
+  if (!text) {
+    $('translator-output').value = '';
+    $('translator-status').textContent = '';
+    return;
+  }
+  $('translator-status').textContent = '번역 중…';
+  try {
+    const data = await api('/api/translate',{mode,text,sourceLanguage,targetLanguage});
+    if (request === translatorRequest) {
+      $('translator-output').value = data.text;
+      $('translator-status').textContent = mode === 'ai' ? 'AI 번역 완료' : 'Google 번역 완료';
+    }
+  } catch (error) {
+    if (request === translatorRequest) $('translator-status').textContent = error.message;
+  }
+}
+$('translator-google').onclick = run(() => translateStandalone('google'));
+$('translator-ai').onclick = run(() => translateStandalone('ai'));
+$('translator-copy').onclick = run(() => navigator.clipboard.writeText($('translator-output').value));
+$('translator-swap').onclick = () => {
+  clearTimeout(translatorTimer);
+  ++translatorRequest;
+  const source = $('translator-source-language'), target = $('translator-target-language');
+  const previous = source.value;
+  source.value = target.value;
+  if (previous !== 'AUTO') target.value = previous;
+  [$('translator-source').value,$('translator-output').value] = [$('translator-output').value,$('translator-source').value];
+};
+for (const id of ['translator-source','translator-source-language','translator-target-language']) {
+  $(id).oninput = () => {
+    ++translatorRequest;
+    clearTimeout(translatorTimer);
+    translatorTimer = setTimeout(() => translateStandalone('google'),500);
+  };
+}
 run(async () => {
   const data = await api('/api/special/state');
-  const countryOptions = data.countries.map(item => [item.code, item.code]);
-  const languageOptions = data.languages.map(key => [key, languages[key] || key]);
-  options($('country'), countryOptions, 'KR');
-  options($('compare-country'), countryOptions, 'US');
-  options($('language'), languageOptions, 'KR');
-  options($('compare-language'), languageOptions, 'EN');
+  data.countries.forEach(item => groups.set(item.code,item.draftGroup));
+  const countryOptions = data.countries.map(item => [item.code,item.code]);
+  const languageOptions = data.languages.map(key => [key,languages[key] || key]);
+  options($('country'),countryOptions,'KR');
+  options($('compare-country'),countryOptions,'US');
+  options($('language'),languageOptions,'KR');
+  options($('compare-language'),languageOptions,'EN');
+  options($('translator-source-language'),[['AUTO','자동 감지'],...languageOptions],'AUTO');
+  options($('translator-target-language'),languageOptions,'EN');
   $('upload').disabled = false;
   await reload();
 })();

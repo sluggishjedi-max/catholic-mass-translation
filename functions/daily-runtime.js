@@ -25,6 +25,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
   const deadline=Date.now()+150000;
   let requests=0;
   window.ordoPrayerEditorPreview=true;window.ordoServerCollector=true;
+  window.ordoSpecialDailyFormularies=require('./special-daily-formularies.json');
   window.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
   window.Headers=Headers;window.Request=Request;window.Response=Response;window.AbortController=AbortController;window.AbortSignal=AbortSignal;
   window.uploadedCountryMassMetadata=metadata;
@@ -114,7 +115,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
     async fetch(url,options){return window.fetch(url,options);},
     legacyChoice(mass){window.__mass=mass;return JSON.parse(JSON.stringify(run('kpvMassCandidateAsLegacyChoice(__mass,getActiveLiturgicalSourceDate())')));},
     normalizeLegacy(payload){window.__legacy=payload;return JSON.parse(JSON.stringify(run('normalizeKpvMassReadingPayload(__legacy,getActiveLiturgicalSourceDate())')));},
-    variantChoices(){const choices=sourceDocuments?.length?sourceDocuments.map(document=>({id:document.id,label:document.label})):JSON.parse(JSON.stringify(run(`(()=>{const date=getActiveLiturgicalSourceDate(),profile=specialLiturgyProfile(__collectorInput.country);if(isAllSoulsDate(date))return ['first','second','third'].map((id,index)=>({id,label:profile.allSouls[id]?.names?.[__collectorInput.lang]||profile.allSouls[id]?.names?.KR||'위령의 날 '+(index+1)+'미사'}));return [{id:'day',label:'당일 미사'},...profile.vigils.filter(entry=>entry.enabled!==false&&specialDefinitionMatchesDate(entry,date,__collectorInput.country)).map(entry=>({id:entry.id,label:entry.names?.[__collectorInput.lang]||entry.names?.KR||entry.id}))];})()`)));return choices.concat([...nativeChoices.values()].filter(choice=>!choices.some(existing=>existing.id===choice.id)));},
+    variantChoices(){const choices=sourceDocuments?.length?sourceDocuments.map(document=>({id:document.id,label:document.label})):JSON.parse(JSON.stringify(run(`(()=>{const date=getActiveLiturgicalSourceDate(),profile=specialLiturgyProfile(__collectorInput.country);if(isAllSoulsDate(date))return ['first','second','third'].map((id,index)=>({id,label:profile.allSouls?.[id]?.names?.[__collectorInput.lang]||profile.allSouls?.[id]?.names?.KR||'위령의 날 '+(index+1)+'미사'}));return [{id:'day',label:'당일 미사'},...profile.vigils.filter(entry=>entry.enabled!==false&&specialDefinitionMatchesDate(entry,date,__collectorInput.country)).map(entry=>({id:entry.id,label:entry.names?.[__collectorInput.lang]||entry.names?.KR||entry.id}))];})()`)));return choices.concat([...nativeChoices.values()].filter(choice=>!choices.some(existing=>existing.id===choice.id)));},
     refreshVariantChoices(){
       const native=collectedMasses.get('day')?.parsed;
       const identity=parsed=>digest({title:parsed.title,data:Object.fromEntries(['reading1','reading2','gospel'].map(key=>[key,parsed.data?.[key]||null]))});
