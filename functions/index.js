@@ -230,7 +230,7 @@ exports.mapsConfig = onRequest(
   {
     region: "us-central1",
     timeoutSeconds: 15,
-    memory: "128MiB",
+    memory: "256MiB",
     secrets: [GOOGLE_MAPS_BROWSER_KEY],
   },
   async (req, res) => {

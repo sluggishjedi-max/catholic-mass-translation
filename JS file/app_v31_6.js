@@ -11343,7 +11343,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         EN: [
             ['entrance', /^Entrance Antiphon(?:\s|$|[:：])/i],
             ['collect', /^Collect(?:\s|$|[:：])/i],
-            ['reading1', /^(Reading\s*(?:1|I)|First Reading)(?:\s|$|[:：])/i],
+            ['reading1', /^(?:At the Mass\s*[-–—]\s*)?(Reading\s*(?:1|I)|First Reading)(?:\s|$|[:：])/i],
             ['psalm', /^Responsorial Psalm(?:\s|$|[:：])/i],
             ['reading2', /^(Reading\s*(?:2|II)|Second Reading)(?:\s|$|[:：])/i],
             ['reading1', /^Reading\s*[:：]?\s*$/i],

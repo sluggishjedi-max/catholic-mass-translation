@@ -1,5 +1,32 @@
 const assert=require('node:assert/strict');
 const {createRuntime}=require('../functions/daily-runtime');
+const vigil=createRuntime({country:'US',date:'2026-04-04',source:'official'});
+try {
+  const words=['creation','blessing','deliverance','covenant','promise','wisdom','renewal'];
+  vigil.window.__vigilSource='Title: Holy Saturday At the Easter Vigil in the Holy Night of Easter\nMarkdown Content:\n'
+    + ['I','II','III','IV','V','VI','VII'].map((num,index)=>
+      ['### Reading '+num,'Genesis 1:1','A passage about '+words[index]+'.','### Responsorial Psalm',
+        'Psalm 104:1','R. Praise the Lord.','The heavens tell of God.'].join('\n')).join('\n')
+    + '\n### Epistle\nRomans 6:3-11\nReading from the letter.\n### Alleluia\nPsalm 118:1\nR. Alleluia.\n### Gospel\nMatthew 28:1-10\nThe Gospel ended.';
+  const parsed=vigil.run(`ordoSpecialOrder.parseParts(
+    specialLiturgyProfile('US').vigils.find(item=>item.id==='easter_vigil'),'EN',__vigilSource,getActiveLiturgicalSourceDate())`);
+  for (let n=1;n<=7;n++) {
+    const reading=parsed['vigil_reading_'+n]?.text || '';
+    assert(reading.includes('A passage about '+words[n-1]+'.'), 'Missing USCCB vigil reading '+n);
+    assert(!reading.includes('Praise the Lord'), 'Archived reading absorbed the following psalm');
+    assert(parsed['vigil_psalm_'+n]?.text.includes('The heavens tell of God.'), 'Missing USCCB vigil psalm '+n);
+  }
+  assert(parsed.vigil_epistle?.text.includes('Reading from the letter.'));
+  assert.equal(vigil.run("strictIdentifySection('At the Mass - Reading I','EN')?.key"),'reading1');
+} finally {vigil.close();}
+const thursday=createRuntime({country:'US',date:'2026-04-02',source:'official'});
+try {
+  thursday.window.__usccbIndex='Markdown Content:\n'
+    +'[Chrism Mass](https://bible.usccb.org/bible/readings/040226-Chrism.cfm)\n'
+    +'[Evening Mass of the Lord’s Supper](https://bible.usccb.org/bible/readings/040226-Supper.cfm)';
+  assert.equal(thursday.run(`strictChooseMassLink('EN',__usccbIndex,'https://bible.usccb.org/bible/readings/040226.cfm',
+    getActiveLiturgicalSourceDate(),{slot:'day'},'US')?.href`),'https://bible.usccb.org/bible/readings/040226-Supper.cfm');
+} finally {thursday.close();}
 const runtime=createRuntime({country:'DE',date:'2026-10-30',source:'official'});
 try{
  runtime.window.__mexicanIntro={heading:'PRIMERA LECTURA',lines:['Por amor a Cristo.','De la carta del apóstol san Pablo a los filipenses: 3, 3-8','Hermanos: Original approved passage.']};

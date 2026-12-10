@@ -4106,80 +4106,80 @@ globalThis.countrySpecialLiturgies.countries["US"] = {
       "sourceParts": {
         "EN": {
           "vigil_reading_1": {
-            "start": "^Reading\\s*1\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:1|I)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_2": {
-            "start": "^Reading\\s*2\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:2|II)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_3": {
-            "start": "^Reading\\s*3\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:3|III)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_4": {
-            "start": "^Reading\\s*4\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:4|IV)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_5": {
-            "start": "^Reading\\s*5\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:5|V)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_6": {
-            "start": "^Reading\\s*6\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:6|VI)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_reading_7": {
-            "start": "^Reading\\s*7\\b",
-            "stop": "^(?:Responsorial Psalm|Reading\\s*\\d|Epistle|Alleluia)",
+            "start": "^Reading\\s*(?:7|VII)\\b",
+            "stop": "^(?:Responsorial Psalm|Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "reading"
           },
           "vigil_psalm_1": {
-            "after": "^Reading\\s*1\\b",
+            "after": "^Reading\\s*(?:1|I)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_2": {
-            "after": "^Reading\\s*2\\b",
+            "after": "^Reading\\s*(?:2|II)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_3": {
-            "after": "^Reading\\s*3\\b",
+            "after": "^Reading\\s*(?:3|III)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_4": {
-            "after": "^Reading\\s*4\\b",
+            "after": "^Reading\\s*(?:4|IV)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_5": {
-            "after": "^Reading\\s*5\\b",
+            "after": "^Reading\\s*(?:5|V)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_6": {
-            "after": "^Reading\\s*6\\b",
+            "after": "^Reading\\s*(?:6|VI)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_psalm_7": {
-            "after": "^Reading\\s*7\\b",
+            "after": "^Reading\\s*(?:7|VII)\\b",
             "start": "^Responsorial Psalm",
-            "stop": "^(?:Reading\\s*\\d|Epistle|Alleluia)",
+            "stop": "^(?:Reading\\s*(?:[1-7]|VII|VI|IV|III|II|V|I)\\b|Epistle|Alleluia)",
             "kind": "psalm"
           },
           "vigil_epistle": {
@@ -5927,6 +5927,11 @@ globalThis.countrySpecialLiturgies.countries["US"] = {
             "to": "On the day before he was to suffer\nfor our salvation and the salvation of all,\nthat is today,"
           }
         ]
+      },
+      "sourceSelectors": {
+        "EN": {
+          "labelPattern": "evening\\s+mass|lord[’']s\\s+supper"
+        }
       }
     },
     {

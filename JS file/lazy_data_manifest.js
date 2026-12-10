@@ -82,7 +82,7 @@ globalThis.ordoLazyDataManifest = {
     "GB-SCT": "lazy/special-GB-SCT.js?v=2eae375c30d8",
     "ES": "lazy/special-ES.js?v=b46eb7ea4b8a",
     "TW": "lazy/special-TW.js?v=da49946888b9",
-    "US": "lazy/special-US.js?v=f1d763a6ee00",
+    "US": "lazy/special-US.js?v=5a1be387f922",
     "VA": "lazy/special-VA.js?v=c8e1573b37f1",
     "VN": "lazy/special-VN.js?v=0fbf8b418ccb"
   },
