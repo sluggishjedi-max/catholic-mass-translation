@@ -84,6 +84,10 @@ async function checkEditor(browser, base, backend, fixture) {
   const parts = await page.locator('#part option').evaluateAll(options => options.map(option => option.value));
   assert(parts.includes('riteData:blessing_and_distribution_of_ashes'));
   assert(!parts.includes('data:penitential') && !parts.includes('data:creed'));
+  await page.selectOption('#entry', 'holy_thursday');
+  const thursdayParts = await page.locator('#part option').evaluateAll(options => options.map(option => option.value));
+  assert(thursdayParts.includes('prefaceText:'));
+  assert(thursdayParts.indexOf('data:prayer_offerings') < thursdayParts.indexOf('prefaceText:'));
   await page.screenshot({path:path.join(fixture, 'editor-mobile.png'), fullPage:true});
   await page.close();
 }

@@ -69,7 +69,10 @@ function partChoices(entry) {
       const label = ordinary[id] || id;
       choices.set('data:' + id, entry.editableParts?.includes(id) && id !== 'Sequence' ? '고유 ' + label : label);
     }
-    if (id === 'eucharist' && (entry.prefaceText || entry.prefaceKey)) choices.set('prefaceText:', '고유 감사송');
+    if (id === 'eucharist' && !node.section) {
+      if (entry.prefaceText || entry.prefaceKey) choices.set('prefaceText:', '고유 감사송');
+      if (has('data', 'preface')) choices.set('data:preface', '감사송 원문');
+    }
   }
   for (const parts of Object.values(entry.data || {})) {
     for (const id of Object.keys(parts)) {
