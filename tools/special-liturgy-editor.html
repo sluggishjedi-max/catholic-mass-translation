@@ -55,6 +55,10 @@
     .translator-boxes,.title-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
     dialog{width:min(550px,calc(100% - 24px));border:1px solid var(--line);border-radius:16px;padding:18px;color:inherit}
     dialog::backdrop{background:#17203355}
+    .delete-options{margin:0 0 12px;border:0;padding:0}
+    .delete-options label{display:flex;align-items:center;font-size:14px;margin:6px 0}
+    .delete-options input{width:auto}
+    .delete-options[hidden]{display:none}
     #category-type{margin-bottom:10px}
     #category-type[hidden]{display:none}
     #definition{min-height:300px;font-family:monospace;margin:10px 0}
@@ -101,7 +105,6 @@
         </div>
         <label for="variant">양식<select id="variant"></select></label>
       </div>
-      <label>전례명<input id="name" type="text"></label>
     </div>
     <div class="control-actions"><button id="upload" type="button" disabled>Firebase에 업로드</button></div>
   </section>
@@ -165,6 +168,21 @@
     <div class="row-actions">
       <button id="title-apply" class="primary" value="apply">적용</button>
       <button value="cancel" formnovalidate>취소</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="delete-category-dialog" aria-labelledby="delete-category-heading" aria-describedby="delete-category-description">
+  <form method="dialog">
+    <h2 id="delete-category-heading">분류 삭제</h2>
+    <p id="delete-category-description"></p>
+    <fieldset class="delete-options" id="delete-category-options" hidden>
+      <legend>하위 소분류</legend>
+      <label><input type="radio" name="delete-children" value="keep" checked> 추가한 소분류 남겨두기</label>
+      <label><input type="radio" name="delete-children" value="remove"> 추가한 소분류도 함께 삭제</label>
+    </fieldset>
+    <div class="row-actions">
+      <button value="cancel" autofocus>취소</button>
+      <button id="delete-category-apply" class="delete" value="delete">삭제</button>
     </div>
   </form>
 </dialog>

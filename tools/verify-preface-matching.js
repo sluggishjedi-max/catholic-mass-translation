@@ -40,4 +40,15 @@ for(const [lower,full] of Object.entries(catalog.advent_1a.title)){
  }
 }
 for(const[value,number]of [['卅一',31],['三一',31],['XIV',14],['二',2],['12',12]])assert.equal(matcher.ordinal(value),number);
-console.log(JSON.stringify({chineseTitles:titles,languages:10,bodyAndTitleMatching:true,ambiguousPrefacesPreserved:true}));
+const massEditor=require('./mass-data-editor');
+const nativeEnglish=['AU','GB-ENG','GB-SCT','GB-WLS','IE','NZ','PH','US'];
+const countryRegistry=massEditor.runCountryMassSources(massEditor.readCountryMassSources()).registry;
+for(const country of nativeEnglish){
+ const eucharist=countryRegistry[country].ordinary.find(item=>item.id==='3.3 eucharist');
+ for(const [key,preface] of Object.entries(eucharist.songs)){
+  const label=preface.title?.en || '';
+  const [heading,subtitle]=label.split(/ [-–—] /u,2);
+  assert(heading===heading.toUpperCase()&&subtitle?.trim(),country+' '+key+' needs an uppercase English title and a subtitle');
+ }
+}
+console.log(JSON.stringify({chineseTitles:titles,languages:10,bodyAndTitleMatching:true,ambiguousPrefacesPreserved:true,englishCatalogues:nativeEnglish.length}));

@@ -54,7 +54,7 @@ async function checkEditor(browser, base, backend, fixture) {
   await page.locator('a[href="/special-liturgies"]').click();
   await page.waitForFunction(() => document.querySelector('#entry').options.length === 9);
   assert.deepEqual(await page.locator('#entry option').evaluateAll(options => options.map(option => option.value)), ids);
-  assert.equal(await page.locator('#language,#compare-language').count(),0);
+  assert.equal(await page.locator('#language,#compare-language,#name').count(),0);
   assert.equal(await page.locator('#country option:checked').textContent(),'대한민국');
   assert.equal(await page.locator('#compare-country option:checked').textContent(),'미국');
   const oneLine = () => page.evaluate(() =>
@@ -184,6 +184,35 @@ async function checkEditor(browser, base, backend, fixture) {
   await newHeading.getByRole('button',{name:/아래로$/}).click();
   assert.equal(await newHeading.getAttribute('data-anchor-position'),'prayer_offerings');
   assert.equal(await newRite.getAttribute('data-anchor-position'),'prayer_offerings');
+  assert.equal(await heading.getByRole('button',{name:/분류 삭제/}).count(),0);
+  const removeCategory = async (key, choice, cancel = false) => {
+    const row = page.locator('[data-title-key="' + key + '"]');
+    await row.getByRole('button',{name:/분류 삭제/}).click();
+    const dialog = page.locator('#delete-category-dialog');
+    assert(await dialog.isVisible());
+    if (choice) await dialog.locator('input[value="' + choice + '"]').check();
+    else assert(await dialog.locator('#delete-category-options').isHidden());
+    await (cancel ? dialog.getByRole('button',{name:'취소'}) : dialog.getByRole('button',{name:'삭제',exact:true})).click();
+    assert.equal(await row.count(),cancel ? 1 : 0);
+  };
+  const keepHeading = await addCategory('section','분류만 지울 예식','Heading to remove only');
+  const keepChild = await addCategory('rite','남길 기도','Prayer to retain');
+  await page.click('#add-text');
+  await left.locator('textarea').fill('분류를 지운 뒤 남는 본문입니다.');
+  await removeCategory('section:' + keepHeading,'keep',true);
+  await removeCategory('section:' + keepHeading,'keep');
+  assert.equal(await page.locator('[data-rite="' + keepChild + '"]').count(),1);
+  assert.equal(await left.locator('textarea').inputValue(),'분류를 지운 뒤 남는 본문입니다.');
+  await removeCategory('rite:' + keepChild);
+  const cascadeHeading = await addCategory('section','하위 항목과 함께 지울 예식','Heading to remove with children');
+  const cascadeChild = await addCategory('rite','함께 삭제할 기도','Prayer to remove with heading');
+  await page.click('#add-text-right');
+  await right.locator('textarea').fill('Removed with the heading.');
+  await page.setViewportSize({width:320,height:844});
+  await removeCategory('section:' + cascadeHeading,'remove');
+  assert.equal(await page.locator('[data-rite="' + cascadeChild + '"]').count(),0);
+  await page.setViewportSize({width:1280,height:1900});
+  const removedIds = [keepHeading,keepChild,cascadeHeading,cascadeChild];
   await save('#save','KR');
   await save('#save-right','US');
   const saved = backend.entries('KR').find(item => item.id === 'christmas_vigil').entry;
@@ -194,6 +223,11 @@ async function checkEditor(browser, base, backend, fixture) {
   ]);
   assert.equal(saved.ordinaryOrder,undefined);
   const translated = backend.entries('US').find(item => item.id === 'christmas_vigil').entry;
+  for (const entry of [saved,translated]) {
+    assert(entry.insertRites.every(node => !removedIds.includes(node.section || node.rite)));
+    assert(Object.keys(entry.titles).every(key => !removedIds.includes(key.split(':')[1])));
+    for (const parts of Object.values(entry.riteData)) assert(Object.keys(parts).every(key => !removedIds.includes(key)));
+  }
   const englishCrib = translated.riteData.EN.christmas_crib;
   assert.deepEqual(englishCrib.lines[0],{sp:'C.',text:'Edited English crib prayer.'});
   assert.deepEqual(englishCrib.lines.at(-1),{rubric:'Edited English stage direction.'});
@@ -248,6 +282,9 @@ async function checkEditor(browser, base, backend, fixture) {
   const newOrder = backend.entries('KR').find(item => item.id === 'holy_thursday').entry.order;
   assert(newOrder.some(node => node.rite === addedExplicit));
   assert.deepEqual(newOrder.filter(node => node.rite !== addedExplicit),previousOrder);
+  await removeCategory('rite:' + addedExplicit);
+  await save('#save','KR');
+  assert.deepEqual(backend.entries('KR').find(item => item.id === 'holy_thursday').entry.order,previousOrder);
   await page.selectOption('#entry','ash_wednesday');
   await page.selectOption('#compare-country','TW');
   await page.waitForFunction(() => !document.getElementById('editor').hidden);

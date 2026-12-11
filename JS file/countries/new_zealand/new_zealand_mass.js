@@ -10148,7 +10148,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF THE BAPTISM OF THE LORD"
+        "rows": "PREFACE OF THE BAPTISM OF THE LORD - The revelation of Christ’s mission"
       }
     },
     {
@@ -10208,7 +10208,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF THE ANNUNCIATION OF THE LORD"
+        "rows": "PREFACE OF THE ANNUNCIATION OF THE LORD - The mystery of the Incarnation"
       }
     },
     {
@@ -10220,7 +10220,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF ALL SAINTS"
+        "rows": "PREFACE OF ALL SAINTS - The glory of Jerusalem, our mother"
       }
     },
     {
@@ -10256,7 +10256,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF EUCHARISTIC PRAYER II"
+        "rows": "PREFACE OF EUCHARISTIC PRAYER II - Salvation through Christ’s Death and Resurrection"
       }
     },
     {
@@ -10268,7 +10268,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF MARRIAGE I"
+        "rows": "PREFACE I OF MARRIAGE - The dignity of the marriage covenant"
       }
     },
     {
@@ -10280,7 +10280,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF MARRIAGE II"
+        "rows": "PREFACE II OF MARRIAGE - The great Sacrament of Matrimony"
       }
     },
     {
@@ -10292,7 +10292,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF MARRIAGE III"
+        "rows": "PREFACE III OF MARRIAGE - Matrimony as a sign of divine love"
       }
     },
     {
@@ -10304,7 +10304,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF HOLY ORDERS"
+        "rows": "PREFACE OF HOLY ORDERS - The Priesthood of Christ and the ministry of Priests"
       }
     },
     {
@@ -10316,7 +10316,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF THE ANOINTING OF THE SICK"
+        "rows": "PREFACE OF THE ANOINTING OF THE SICK - The grace of Christ in sickness"
       }
     },
     {
@@ -10328,7 +10328,7 @@
           "title",
           "en"
         ],
-        "rows": "PREFACE OF RELIGIOUS PROFESSION"
+        "rows": "PREFACE OF RELIGIOUS PROFESSION - Religious life as service of God through the imitation of Christ"
       }
     },
     {
@@ -10695,6 +10695,186 @@
             "pdfPage": 1344
           }
         }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "peter_and_paul",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF SAINTS PETER AND PAUL, APOSTLES - The twofold mission of Peter and Paul in the Church"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_1",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE I - The faith of our ancestors"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_2_lunar_new_year",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE II - God of creation and salvation"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_3_chuseok",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE III - Salvation history and the praise of the Korean people"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "kr_proper_4_unification",
+          "title",
+          "en"
+        ],
+        "rows": "KOREAN PROPER PREFACE IV - God who brings about national reconciliation and reunification"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "vn_martyrs",
+          "title",
+          "en"
+        ],
+        "rows": "VIETNAMESE PROPER PREFACE - The Martyrs of Vietnam"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_thanksgiving",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR THANKSGIVING DAY - Thanksgiving for the gifts of creation"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_independence",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR INDEPENDENCE DAY I - Christ’s message of peace and unity"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "us_guadalupe",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF OUR LADY OF GUADALUPE - Mary, Mother of the peoples of this continent"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_26_martyrs",
+          "title",
+          "en"
+        ],
+        "rows": "JAPANESE PROPER PREFACE - The Twenty-Six Martyrs of Japan"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "jp_discovery_of_christians",
+          "title",
+          "en"
+        ],
+        "rows": "JAPANESE PROPER PREFACE - Our Lady and the Discovery of the Hidden Christians"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "martyrs_2",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE II OF HOLY MARTYRS - The wonders of God in the victory of the Martyrs"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "holy_orders_deacons",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR THE ORDINATION OF DEACONS - Christ, source of all ministry in the Church"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "dedication_of_an_altar",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE FOR THE DEDICATION OF AN ALTAR - Christ himself is the altar"
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.3 eucharist",
+        "relativePath": [
+          "songs",
+          "mary_mother_of_church",
+          "title",
+          "en"
+        ],
+        "rows": "PREFACE OF MARY, MOTHER OF THE CHURCH - Mary, Model and Mother of the Church"
       }
     }
   ];

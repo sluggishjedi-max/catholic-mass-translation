@@ -14,6 +14,7 @@ let requestId = 0;
 let saving = false;
 let loading = true;
 let titleEdit;
+let categoryDeletion;
 let translatorRequest = 0;
 let translatorTimer;
 
@@ -355,7 +356,6 @@ function refreshParts(preferred = $('part').value) {
     preferred = choices.find(([key]) => !key.startsWith('section:'))?.[0];
   }
   options($('part'), choices, preferred);
-  $('name').value = left.draft?.entry.names?.[left.lang] || '';
   renderVariants();
   renderOrder();
 }
@@ -427,6 +427,55 @@ $('title-dialog').querySelector('form').onsubmit = event => {
   }
   refreshParts();
 };
+const isAddedCategory = node => !!(node.section || node.rite) && nodeId(node).startsWith('editor_');
+
+function openDeleteCategory(node) {
+  const left = binding('left'), right = binding('right');
+  const key = titleKey(node);
+  const rows = orderedNodes(left.draft.entry);
+  const children = [];
+  if (node.section) {
+    for (const child of rows.slice(rows.findIndex(row => titleKey(row) === key) + 1)) {
+      if (child.section || child.number) break;
+      if (child.rite && isAddedCategory(child)) children.push(child);
+    }
+  }
+  const sides = [left,right].filter(side => side.draft &&
+    orderedNodes(side.draft.entry).some(row => titleKey(row) === key));
+  categoryDeletion = {node,children,sides};
+  const dialog = $('delete-category-dialog');
+  const form = dialog.querySelector('form');
+  form.reset();
+  const destinations = sides.map(side => countrySettings.get(side.country).name);
+  $('delete-category-heading').textContent = node.section ? '대분류 삭제' : '소분류 삭제';
+  $('delete-category-description').textContent =
+    '“' + nodeName(node,left) + '” 항목을 ' + [...new Set(destinations)].join('·') + ' 초안에서 삭제합니다.'
+    + (children.length ? ' 추가한 하위 소분류가 ' + children.length + '개 있습니다.' : '');
+  $('delete-category-options').hidden = !children.length;
+  dialog.showModal();
+}
+
+$('delete-category-dialog').querySelector('form').onsubmit = event => {
+  if (!categoryDeletion || event.submitter?.value !== 'delete') return;
+  const {node,children,sides} = categoryDeletion;
+  const selected = event.currentTarget.elements['delete-children'].value;
+  const removed = [node,...(selected === 'remove' ? children : [])];
+  const keys = new Set(removed.map(titleKey));
+  for (const draft of new Set(sides.map(side => side.draft))) {
+    const entry = draft.entry;
+    for (const field of ['order','insertRites']) {
+      if (entry[field]) entry[field] = entry[field].filter(item => !keys.has(titleKey(item)));
+    }
+    for (const item of removed) {
+      if (entry.titles) delete entry.titles[titleKey(item)];
+      if (item.rite) for (const parts of Object.values(entry.riteData || {})) delete parts[item.rite];
+    }
+    changed(draft);
+  }
+  refreshParts();
+  status(removed.length + '개 분류를 초안에서 삭제했습니다.');
+};
+
 function renderOrder() {
   const left = binding('left'), right = binding('right');
   const entry = left.draft?.entry;
@@ -491,6 +540,9 @@ function orderRow(node,movable) {
   label.textContent = nodeName(node);
   item.append(label);
   if (movable) item.append(action('편집',() => openTitleDialog(node),'title-edit',nodeName(node) + ' 제목 편집'));
+  if (movable && isAddedCategory(node)) {
+    item.append(action('삭제',() => openDeleteCategory(node),'delete',nodeName(node) + ' 분류 삭제'));
+  }
   return item;
 }
 function addMoves(row,node,up,down,isFirst,isLast) {
@@ -578,11 +630,6 @@ $('entry').onchange = selectEntry;
 $('add-part').onclick = () => openTitleDialog();
 $('part').onchange = renderVariants;
 $('variant').onchange = renderRows;
-$('name').oninput = () => {
-  const {draft,lang} = binding('left');
-  (draft.entry.names ||= {})[lang] = $('name').value;
-  changed(draft);
-};
 for (const [side,suffix] of [['left',''],['right','-right']]) {
   $('add-text' + suffix).onclick = () => insertRow(binding(side),Infinity,{text:''});
   $('add-rubric' + suffix).onclick = () => insertRow(binding(side),Infinity,{rubric:''});

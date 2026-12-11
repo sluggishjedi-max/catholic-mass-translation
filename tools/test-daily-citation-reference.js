@@ -1,6 +1,24 @@
 'use strict';
 const assert=require('assert/strict'),{createRuntime}=require('../functions/daily-runtime'),r=createRuntime({country:'KR',date:'2026-11-17',source:'official'});
-try{let cases=0;for(const key of ['entrance','communion'])for(const marker of ['참조','참고'])for(const lines of [[`마태 25,34.36.40 ${marker} 주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.`],[`마태 25,34.36.40 ${marker}`,'주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.']]){r.window.__section={lines};r.window.__key=key;const part=r.run("ordoDailyContent.normalizeSection(strictFormatSection('KR',__key,__section))");assert.equal(part.cit_kr,'마태 25,34.36.40 '+marker);assert.equal(part.lines[0].text,'주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.');assert(!part.text.includes(marker));cases++;}
+try {
+const exactPsalm = "passageCitationsEquivalent('psalm','시편 1,1-2.3.4와 6(◎ 요한 8,12 참조)','Psalm 1:1-2, 3, 4 and 6 (see John 8:12)','KR','EN')";
+assert(r.run(exactPsalm),'A colon-style Psalm reference treated a list comma as a chapter boundary');
+assert(r.run("passageCitationsConflict('psalm','시편 1,1-2.3.4와 6','Psalm 110:1, 2, 3, 4','KR','EN')"));
+const groupedReference = 'Luke 2:22-40 or 2:22-32';
+r.window.__legacyGospel = {
+ cit_en:groupedReference,
+ options:[
+  {cit_en:groupedReference,lines:[{text:'Long proclamation.'}]},
+  {cit_en:'',lines:[{text:'Short proclamation.'}]}
+ ]
+};
+const legacy=r.run("ordoDailyContent.normalizeSection(__legacyGospel)");
+assert.deepEqual(Array.from(legacy.options,option=>option.cit_en),['Luke 2:22-40','Luke 2:22-32']);
+assert.deepEqual(Array.from(legacy.options,option=>option.text),['Long proclamation.','Short proclamation.']);
+assert(r.run("passageCitationsConflict('gospel','루카 2,22-40','Luke 2:22-32','KR','EN')"));
+r.window.__legacyGospel.options[1].cit_en='Luke 2:22-30';
+assert.equal(r.run("ordoDailyContent.normalizeSection(__legacyGospel).options[1].cit_en"),'Luke 2:22-30');
+let cases=0;for(const key of ['entrance','communion'])for(const marker of ['참조','참고'])for(const lines of [[`마태 25,34.36.40 ${marker} 주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.`],[`마태 25,34.36.40 ${marker}`,'주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.']]){r.window.__section={lines};r.window.__key=key;const part=r.run("ordoDailyContent.normalizeSection(strictFormatSection('KR',__key,__section))");assert.equal(part.cit_kr,'마태 25,34.36.40 '+marker);assert.equal(part.lines[0].text,'주님이 말씀하신다. 내 아버지께 복을 받은 이들아, 오너라.');assert(!part.text.includes(marker));cases++;}
 r.window.__section={lines:['마태 25,34.36.40 참조 주님이 말씀하신다. 첫째 본문입니다.','또는','시편 112(111),9 그는 가난한 이에게 넉넉히 나누어 주니.']};const alternatives=r.run("ordoDailyContent.normalizeSection(strictFormatSection('KR','entrance',__section))");assert.equal(alternatives.options.length,2);assert(alternatives.options[0].cit_kr.endsWith('참조'));assert(!alternatives.options[1].cit_kr.includes('참조'));assert(!alternatives.options.some(option=>option.text.includes('참조')));
 assert.equal(r.run("strictFormatSection('KR','entrance',{lines:['주님은 말씀하신다. 이 본문 중간의 참조 표현은 그대로 둔다.']}).text"),'주님은 말씀하신다. 이 본문 중간의 참조 표현은 그대로 둔다.');
 for(const [name,book,reference] of [['마태오','마태','28,16-20'],['마르코','마르','16,15-20ㄴ'],['루카','루카','24,46-53']]){

@@ -99,17 +99,18 @@
       const chapter = hanNumber(match[1]);
       if (!Number.isInteger(chapter) || chapter < 1) return null;
       const rawVerses = code === 'EN' ? match[4] : match[4].replace(/[—―─](\d+),(\d+)/g,'-$1:$2');
+      const commaChapter = entry.id !== 'PSA' && /[,・、]$/u.test(tail.slice(0, -match[4].length));
       const verses = rawVerses.replace(/[ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ]/g,c => subverses[c])
         // Printed Chinese references can delimit the next chapter with a
         // comma too: "默一 1-4, 2,1-5". Keep that boundary as a chapter.
         .replace(/(\d+[a-z]*)-(\d+)[,、](\d+),(\d+)/g,(all,start,end,next,verse)=>
-          Number(next)===chapter+1 && (Number(next)<Number(end) || Number(verse)<Number(next)) ? start+'-'+end+';'+next+':'+verse : all)
+          commaChapter && Number(next)===chapter+1 && (Number(next)<Number(end) || Number(verse)<Number(next)) ? start+'-'+end+';'+next+':'+verse : all)
         .replace(/[;、](\d+)[,・](\d+)/g,';$1:$2')
         // Dots separate verses. In comma-style notation a descending endpoint
         // followed by a comma denotes a chapter boundary: 5,20-6,2.
         .replace(/[–—―−~～]/g,'-')
         .replace(/(\d+)([a-z]*)-(\d+)[,・](\d+)/g, (all,start,suffix,end,verse) =>
-          Number(end) < Number(start) || Number(end) === chapter+1 ? start+suffix+'-'+end+':'+verse : all)
+          commaChapter && (Number(end) < Number(start) || Number(end) === chapter+1) ? start+suffix+'-'+end+':'+verse : all)
         .replace(/[,、]/g,'.').replace(/[。.]$/,'');
       if (!/^[0-9a-z.:;+-]+$/i.test(verses)) return null;
       const reference = chapter + (match[2] || '') + (match[3] ? '('+match[3]+')' : '') + ':' + verses;
@@ -214,6 +215,17 @@
     const rightKeys=new Set(comparisonKeys(right,rightLang,options));
     return leftKeys.length>0 && leftKeys.some(key => rightKeys.has(key));
   }
+  function splitAlternatives(value, lang) {
+    const parts = String(value || '').trim()
+      .split(/\s+(?:or|ou|oppure|o\s+bien|oder|vel|hoặc)\s+|\s*(?:또는|または|又は|或)\s*/iu);
+    if (parts.length < 2) return [];
+    const prefix = parts[0].match(/^(.+?)(?=[0-9〇零一二三四五六七八九十百]+(?:\([0-9-]+\))?\s*[,.:・、])/u)?.[1];
+    const references = parts.map(part => {
+      if (parse(part,lang)) return part;
+      return prefix && /^[0-9〇零一二三四五六七八九十百]/u.test(part) ? prefix + part : '';
+    });
+    return references.every(ref => comparisonKeys(ref,lang,{ignoreSubverses:true}).length) ? references : [];
+  }
   function key(value,lang) {
     if (!String(value || '').trim()) return '';
     const parsed=parse(value,lang);
@@ -303,7 +315,7 @@
     });
     return recognized ? output.join('; ') : '';
   }
-  root.bibleCitation = Object.freeze({language, entries, resolve, parse, key, format, hanNumber, wholeVerseCoverage, comparisonKeys, equivalent,
+  root.bibleCitation = Object.freeze({language, entries, resolve, parse, key, format, splitAlternatives, hanNumber, wholeVerseCoverage, comparisonKeys, equivalent,
     psalmNumbering, psalmCoverage, psalmsShareChapter});
   if (typeof module !== 'undefined' && module.exports) module.exports = root.bibleCitation;
 })(globalThis);
