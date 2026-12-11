@@ -8162,7 +8162,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         ['에제키엘서', '에제'], ['다니엘서', '다니'], ['호세아서', '호세'],
         ['요엘서', '요엘'], ['아모스서', '아모'], ['오바드야서', '오바'],
         ['요나서', '요나'], ['미카서', '미카'], ['나훔서', '나훔'],
-        ['하바쿡서', '하바'], ['스바니야서', '스파'], ['하까이서', '학개'],
+        ['하바쿡서', '하바'], ['스바니야', '스파'], ['하까이서', '학개'],
         ['즈카르야서', '즈카'], ['말라키서', '말라']
     ];
 
@@ -8176,9 +8176,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return keys.find(key => normalized.includes(key)) || '';
     }
 
+    const koreanReadingProclamationEnding = /(?:말씀|복음(?:의\s*(?:시작|끝))?|수난기|시작)입니다\.?$/u;
+
     function buildKoreanCitation(intro, citation) {
         const cleaned = cleanCitation(citation);
-        if (!cleaned) return '';
+        if (!cleaned || bibleCitation.parse(cleaned, 'KR')) return cleaned;
         const book = koreanBookKeyFromIntro(intro);
         return book ? `${book} ${cleaned}` : cleaned;
     }
@@ -9481,6 +9483,77 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }};
     }
 
+    function restoreKoreanReadingReference(option) {
+        if (!/^\d/u.test(option?.cit_kr || '')) return option;
+        const proclamation = option.lines?.find(row => row.role === 'intro')?.text
+            || option.lines?.filter(row => row.role === 'body').flatMap(row => String(row.text || '').split('\n')).slice(0, 4)
+                .find(line => koreanReadingProclamationEnding.test(line.trim()));
+        if (!proclamation || !koreanBookKeyFromIntro(proclamation)) return option;
+        const citation = buildKoreanCitation(proclamation, option.cit_kr);
+        return citation === option.cit_kr ? option : {...option, cit_kr:citation};
+    }
+
+    function collapseRepeatedPsalmStanzas(options, lang) {
+        const response = psalmResponseSpeakers[lang];
+        const versicle = psalmVersicleSpeakers[lang];
+        const cite = 'cit_' + lang.toLowerCase();
+        const normalizedText = row => String(row.text || '').replace(/\s+/gu, ' ').trim();
+        const rowsOf = option => option.lines || [];
+        const stanzaText = option => JSON.stringify(rowsOf(option).filter(row => row.sp !== response)
+            .map(row => [row.sp || '', row.role || '', row.rubric || '', normalizedText(row)]));
+        const result = [];
+        for (const option of options) {
+            const body = stanzaText(option);
+            const responses = rowsOf(option).filter(row => row.sp === response && normalizedText(row));
+            const hasVerses = rowsOf(option).some(row => row.sp === versicle && normalizedText(row));
+            const group = hasVerses && responses.length && result.find(row => row.body === body
+                && passageCitationsEquivalent('psalm', row.option[cite], option[cite], lang, lang)
+                && rowsOf(row.option).some(line => line.sp === response && normalizedText(line)));
+            if (!group) {
+                result.push({body, option});
+                continue;
+            }
+            const lines = group.option.lines.slice();
+            const index = lines.findIndex(row => row.sp === versicle);
+            const alternatives = responses.filter(row => !lines.some(line => line.sp === response && normalizedText(line) === normalizedText(row)));
+            if (alternatives.length) {
+                const joiner = {KR:'또는:', EN:'or:', JP:'または', VN:'Hoặc:', LA:'Vel:', ZH:'或', IT:'Oppure:', PT:'Ou:', ES:'O bien:', DE:'Oder:'}[lang];
+                lines.splice(index, 0, ...alternatives.flatMap(row => [strictParsedLine('', '', 'rubric', '', joiner), row]));
+                group.option = {...group.option, lines, text:parsedLinesToText(lines)};
+            }
+        }
+        return result.length === options.length ? options : result.map(group => group.option);
+    }
+
+    function withoutStoredAshBlessingOptions(options) {
+        if (!options.some(option => bibleCitation.equivalent(option.cit_kr, 'KR', '마태 6,1-6.16-18', 'KR'))) return options;
+        const blessing = /^(?:\+\s*)?(?:하느님,\s*죄인들의 죽음을 바라지 않으시고|사람아,\s*너는 먼지이니)/u;
+        return options.filter(option => option.cit_kr || !option.lines?.some(row => row.role === 'body' && blessing.test(row.text)));
+    }
+
+    function normalizeDailyScriptureOptions(parsed, lang) {
+        if (!parsed?.data || parsed.serverRecord?.kind === 'edited') return parsed;
+        const data = {...parsed.data};
+        for (const key of ['reading1', 'reading2', 'gospel', 'psalm']) {
+            if (key !== 'psalm' && lang !== 'KR') continue;
+            const section = globalThis.ordoDailyContent.normalizeSection(data[key]);
+            if (!section || typeof section !== 'object') continue;
+            const original = section.options || [section];
+            const options = key === 'psalm' ? collapseRepeatedPsalmStanzas(original, lang)
+                : (key === 'gospel' ? withoutStoredAshBlessingOptions(original) : original).map(restoreKoreanReadingReference);
+            if (options.length === original.length && options.every((option,index) => option === original[index])) continue;
+            data[key] = {...section, ...options[0]};
+            if (section.options) {
+                data[key].options = options;
+                data[key].optionCits = options.map(option => Object.fromEntries(Object.entries(option).filter(([name]) => /^cit_/u.test(name))));
+                for (const [field, attr] of [['optionLabels', 'label'], ['optionKinds', 'kind']]) {
+                    if (section[field]) data[key][field] = options.map(option => option[attr] || '');
+                }
+            }
+        }
+        return {...parsed, data, ...(parsed.sourceMasses && {sourceMasses:parsed.sourceMasses.map(mass => normalizeDailyScriptureOptions(mass, lang))})};
+    }
+
     function mergeSourceData(target, parsed, lang, options = {}) {
         if (!parsed) return;
         const date = getActiveLiturgicalSourceDate(), primaryLang = normalizeSelectableLang(state.currentLoc, 'KR');
@@ -9490,7 +9563,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             dailyPrimaryCalendarSources.set(target, context);
         }
         const source = lang === 'ZH' ? withoutStoredChinesePsalmStanzaNumbers(parsed) : parsed;
-        context.sources.set(lang, {parsed:cloneData(sanitizeDailyAcclamationReferences(source,lang)), options});
+        context.sources.set(lang, {parsed:cloneData(normalizeDailyScriptureOptions(sanitizeDailyAcclamationReferences(source, lang), lang)), options});
         Object.keys(target).forEach(key => delete target[key]);
         state.liturgyInfo = cloneData(context.info);
         const original = context.sources.get(primaryLang);
@@ -11451,7 +11524,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     };
 
     const strictTerminalSectionPatterns = {
-        KR: [/^감사송/u, /^오늘의 묵상/u, /^영성체 후 묵상/u, /^보편\s*지향\s*기도/u, /^강론/u],
+        KR: [/^감사송/u, /^오늘의 묵상/u, /^영성체 후 묵상/u, /^보편\s*지향\s*기도/u, /^강론/u, /^재의\s*축복과\s*재를\s*머리에\s*얹는\s*예식/u],
         EN: [
             /^Preface/i,
             /^Reflection/i,
@@ -11912,7 +11985,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function strictExtractIntro(blocks, lang, baseId) {
         const introPatterns = {
-            KR: [/말씀입니다\.?$/u, /복음(?:의\s*(?:시작|끝))?입니다\.?$/u, /시작입니다\.?$/u],
+            KR: [koreanReadingProclamationEnding],
             EN: [/^A reading from/i, /^A Reading from/i],
             JP: [/^.{1,60}による福音[。.]?$/u, /^.{1,60}(?:の手紙|の朗読)[。.]?$/u],
             VN: [/^Trích/iu, /^Tin Mừng Chúa/iu, /Chúa Giêsu Kitô theo/iu],
@@ -11976,7 +12049,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     function englishPsalmResponseParts(value) {
         const text = strictCleanLine(value);
         const match = text.match(/^\(\s*([^()]+?)\s*\)\s*(.+)$/u);
-        if (!match || (!/^(?:(?:cf\.|see)\s+)?\d+[a-z]?(?:\s*[-–]\s*\d+[a-z]?)?$/iu.test(match[1])
+        if (!match || (!/^(?:(?:cf\.|see)\s+)?\d+[a-z]?(?:\s*[-–,]\s*\d+[a-z]?)*$/iu.test(match[1])
             && !globalThis.bibleCitation?.parse(match[1], 'EN'))) return {text, reference:''};
         return {text:strictCleanLine(match[2]), reference:match[1]};
     }
@@ -12651,7 +12724,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const sourceBlocks = strictSplitBlocks(section.lines).flatMap(line => {
             // CBCK sometimes prints the chapter/verses on the proclamation's
             // line. Split before detecting the intro, preserving the whole body.
-            const inline = lang === 'KR' && line.match(/^(.*?(?:말씀입니다|복음(?:의\s*(?:시작|끝))?입니다)\.?)\s*(\d+\s*[,.:]\s*\d[\d\s,.;:ㄱ-ㅎ\-–—―]*)(?:\s*<또는\s*[^>]+>)?$/u);
+            const inline = lang === 'KR' && line.match(/^(.*?(?:말씀|복음(?:의\s*(?:시작|끝))?|수난기|시작)입니다\.?)\s*(\d+\s*[,.:]\s*\d[\d\s,.;:ㄱ-ㅎ\-–—―─]*)(?:\s*<또는\s*[^>]+>)?$/u);
             if (inline) return [inline[1], inline[2]];
             // CEM prints the reference after the proclamation on the same
             // line. Resolve its real book name before separating the field.
@@ -13903,7 +13976,36 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }, lang);
     }
 
+    function strictSplitDifferentPsalmPassages(section, lang) {
+        const blocks = strictSplitBlocks(section.lines);
+        let citation = strictExtractCitation(section, blocks, lang, {preserveParentheses:true}).citation;
+        const groups = [];
+        let current = [];
+        for (let index = 0; index < blocks.length; index += 1) {
+            const line = blocks[index];
+            const marker = strictAlternativeMatch(line);
+            const candidate = marker && (marker.rest || blocks[index + 1]);
+            const parsed = candidate && bibleCitation.parse(scripturePassageReference('psalm', candidate, lang), lang);
+            if (!current.length || !parsed || parsed.chapterOnly
+                || passageCitationsEquivalent('psalm', citation, candidate, lang, lang)) {
+                current.push(line);
+                continue;
+            }
+            groups.push(current);
+            current = [candidate];
+            citation = candidate;
+            if (!marker.rest) index += 1;
+        }
+        return groups.length ? groups.concat([current]) : [];
+    }
+
     function strictFormatSection(lang, key, section) {
+        if (key === 'psalm' && !section.repeated?.length) {
+            const [first, ...alternatives] = strictSplitDifferentPsalmPassages(section, lang);
+            if (alternatives.length) {
+                section = {...section, lines:first, repeated:alternatives.map(lines => ({heading:'', lines}))};
+            }
+        }
         if (section.repeated?.length) {
             const sourceSections = [{heading:section.heading,lines:section.lines}, ...section.repeated];
             const options = [], seen = new Set();
@@ -17423,7 +17525,16 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return [...parsedCitationChapters(left)].some(chapter => rightChapters.has(chapter));
     }
 
+    function scripturePassageReference(baseId, citation, lang) {
+        if (baseId !== 'psalm') return citation;
+        const note = String(citation || '').match(/^(.+?)\s*\(([^()]+)\)\s*$/u);
+        return note && bibleCitation.parse(note[2], lang) && bibleCitation.parse(note[1], lang)
+            ? note[1] : citation;
+    }
+
     function passageCitationsEquivalent(baseId, leftCitation, rightCitation, leftLang, rightLang) {
+        leftCitation = scripturePassageReference(baseId, leftCitation, leftLang);
+        rightCitation = scripturePassageReference(baseId, rightCitation, rightLang);
         if (globalThis.bibleCitation.equivalent(
             leftCitation,
             leftLang,
@@ -17455,6 +17566,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     ? ['16-17.19.64:2-7','16-17.19.64:3-7','16-17.64:1.3-8'] : null;
             if (reviewed?.includes(bibleCitation.wholeVerseCoverage(left)) && reviewed.includes(bibleCitation.wholeVerseCoverage(right))) return true;
         }
+        // CBCK omits Mt 10:5a from the citation but prints the same sending formula as USCCB.
+        if (baseId === 'gospel' && left?.id === 'MAT' && right?.id === 'MAT'
+            && left.chapter === 9 && right.chapter === 9
+            && new Set([leftLang,rightLang].map(bibleCitation.language)).size === 2
+            && [left,right].every(row => ['KR','EN'].includes(row.language)
+                && ['35-10:1.6-8','35-10:1.5.6-8'].includes(bibleCitation.wholeVerseCoverage(row)))) return true;
         // The approved "If today you hear his voice" acclamation is cited as
         // Ps 95:8 or 95:7-8 (Greek 94). Only this acclamation is equivalent.
         if (baseId === 'gospel_accl' && left?.id === 'PSA' && right?.id === 'PSA') {
@@ -17476,8 +17593,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     // Keep different passages separate, including unresolved numeric references.
     // Only explicitly reviewed source discrepancies can override that boundary.
     function passageCitationsConflict(baseId, leftCitation, rightCitation, leftLang, rightLang, evidence = {}) {
-        const left = globalThis.bibleCitation.parse(leftCitation, leftLang);
-        const right = globalThis.bibleCitation.parse(rightCitation, rightLang);
+        const left = bibleCitation.parse(scripturePassageReference(baseId, leftCitation, leftLang), leftLang);
+        const right = bibleCitation.parse(scripturePassageReference(baseId, rightCitation, rightLang), rightLang);
         const languages = new Set([leftLang,rightLang].map(lang=>globalThis.bibleCitation.language(lang)));
         const sameTruthText = evidence.leftSemanticKey === 'father_word_truth_sanctify'
             && evidence.rightSemanticKey === 'father_word_truth_sanctify';
@@ -17583,7 +17700,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         lowers.forEach(lower => {
             optionMap[lower].forEach((_, index) => {
                 const citation = strictReadingOptionCitation(section, lower, index);
-                if (!globalThis.bibleCitation.parse(citation, lower)) return;
+                if (!bibleCitation.parse(scripturePassageReference(baseId, citation, lower), lower)) return;
                 const candidates = groups.filter(group => !Number.isInteger(group.mapping[lower]) && group.records.some(record =>
                     passageCitationsEquivalent(baseId, citation, record.citation, lower, record.lower)
                 ));

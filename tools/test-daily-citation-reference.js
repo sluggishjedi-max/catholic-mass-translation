@@ -4,6 +4,45 @@ try {
 const exactPsalm = "passageCitationsEquivalent('psalm','시편 1,1-2.3.4와 6(◎ 요한 8,12 참조)','Psalm 1:1-2, 3, 4 and 6 (see John 8:12)','KR','EN')";
 assert(r.run(exactPsalm),'A colon-style Psalm reference treated a list comma as a chapter boundary');
 assert(r.run("passageCitationsConflict('psalm','시편 1,1-2.3.4와 6','Psalm 110:1, 2, 3, 4','KR','EN')"));
+const pairedReferences = [
+ ['gospel','마태 26,14─27.66','Matthew 26:14—27:66'],
+ ['gospel','요한 18,1―19,42','John 18:1—19:42'],
+ ['gospel','마태 9,35─10,1.6-8','Matthew 9:35–10:1, 5a, 6-8'],
+ ['psalm','시편 85(84),9-14','Psalm 85:9-10-11-12, 13-14 (8)'],
+ ['psalm','루카 1,46ㄴ-48.49-50.53-54(◎ 이사 61,10ㄱ 참조)','Luke 1:46-48, 49-50, 53-54 (Is 61:10b)']
+];
+for (const [section,kr,en] of pairedReferences) {
+ assert(r.run('passageCitationsEquivalent('+[section,kr,en,'KR','EN'].map(JSON.stringify).join(',')+')'),kr+' / '+en);
+}
+assert(r.run("passageCitationsConflict('gospel','마태 26,14─27.66','Matthew 27:11-54','KR','EN')"));
+assert(r.run("passageCitationsConflict('gospel','마태 1,18-24','Matthew 1:18–25','KR','EN')"));
+for (const [key,citation,proclamation,expected] of [
+ ['gospel','26,14─27.66','○ 마태오가 전한 우리 주 예수 그리스도의 수난기입니다.','마태 26,14─27.66'],
+ ['reading1','1,1-11','▥ 사도 바오로의 필리피서 시작입니다.','필리 1,1-11'],
+ ['reading1','3,14-18ㄱ','▥ 스바니야 예언서의 말씀입니다.','스파 3,14-18ㄱ']
+]) {
+ r.window.__legacyReading = {data:{[key]:{cit_kr:citation,
+   lines:[{role:'summary',text:'제목'},{role:'body',text:proclamation+'\n독서 본문입니다.'}]
+ }}};
+ assert.equal(r.run('normalizeDailyScriptureOptions(__legacyReading,"KR").data.'+key+'.cit_kr'),expected);
+}
+r.window.__repeatedPsalm = {data:{psalm:{options:[
+ {cit_en:'Psalm 146:7, 8-9a',lines:[{sp:'R.',text:'Praise the Lord.'},{sp:'Versicle',text:'A shared stanza.'}]},
+ {cit_en:'Psalm 146:7, 8-9a (5a)',lines:[{sp:'R.',text:'Alleluia.'},{sp:'Versicle',text:'A shared stanza.'}]},
+ {cit_en:'Psalm 146:7, 8-9a',lines:[{sp:'R.',text:'Praise the Lord.'},{sp:'Versicle',text:'A shared stanza.'}]},
+ {cit_en:'Psalm 146:7, 8-9a',lines:[{sp:'R.',text:'Another refrain.'},{sp:'Versicle',text:'A different stanza.'}]}
+]}}};
+const reducedPsalm = r.run('normalizeDailyScriptureOptions(__repeatedPsalm,"EN").data.psalm');
+assert.equal(reducedPsalm.options.length,2);
+assert.deepEqual(Array.from(reducedPsalm.options[0].lines.filter(row=>row.sp==='R.'),row=>row.text),['Praise the Lord.','Alleluia.']);
+assert.equal(reducedPsalm.options[1].lines[1].text,'A different stanza.');
+
+r.window.__ashOptions = {data:{gospel:{options:[
+ {cit_kr:'마태 6,1-6.16-18',lines:[{role:'body',text:'복음 본문입니다.'}]},
+ {lines:[{role:'body',text:'+ 하느님, 죄인들의 죽음을 바라지 않으시고 오직 회개를 바라시니'}]},
+ {lines:[{role:'body',text:'+ 사람아, 너는 먼지이니, 먼지로 돌아갈 것을 생각하여라.'}]}
+]}}};
+assert.equal(r.run('normalizeDailyScriptureOptions(__ashOptions,"KR").data.gospel.options.length'),1);
 const groupedReference = 'Luke 2:22-40 or 2:22-32';
 r.window.__legacyGospel = {
  cit_en:groupedReference,

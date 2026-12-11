@@ -17,6 +17,7 @@ let titleEdit;
 let categoryDeletion;
 let translatorRequest = 0;
 let translatorTimer;
+let uploadToastTimer;
 
 const ordinary = {
   entrance:'입당송', greeting:'십자 성호와 인사', penitential:'참회 예식', kyrie:'자비송',
@@ -359,15 +360,16 @@ function refreshParts(preferred = $('part').value) {
   renderVariants();
   renderOrder();
 }
-function openTitleDialog(node) {
+function openTitleDialog(node, kind) {
   const key = node && titleKey(node);
   const left = binding('left'), right = binding('right');
   const dialog = $('title-dialog');
   titleEdit = {key,left,right};
-  $('title-dialog-heading').textContent = node ? '전례 제목 편집' : '분류 추가';
-  $('category-type').hidden = !!node;
+  $('title-dialog-heading').textContent = node ? '전례 제목 편집'
+    : ({section:'대제목 추가', rite:'소제목 추가'}[kind] || '분류 추가');
+  $('category-type').hidden = !!(node || kind);
   $('title-apply').textContent = node ? '적용' : '추가';
-  $('category-kind').value = $('part').value ? 'rite' : 'section';
+  $('category-kind').value = kind || ($('part').value ? 'rite' : 'section');
   for (const [side,input] of [[left,$('title-left')],[right,$('title-right')]]) {
     input.value = node ? side.draft?.entry.titles?.[key]?.[side.lang] || '' : '';
     input.placeholder = node ? defaultTitle(node,side.lang) : '';
@@ -593,7 +595,7 @@ function selectEntry() {
   if ($('advanced').open) $('definition').value = JSON.stringify(binding('left').draft.entry,null,2);
 }
 function saveButtons() {
-  $('save').disabled = $('save-right').disabled = $('add-part').disabled = saving || loading;
+  for (const id of ['save','save-right','add-part','add-major-heading','add-minor-heading']) $(id).disabled = saving || loading;
 }
 async function reload() {
   const request = ++requestId;
@@ -628,6 +630,8 @@ async function save(sideName) {
 $('country').onchange = $('compare-country').onchange = run(reload);
 $('entry').onchange = selectEntry;
 $('add-part').onclick = () => openTitleDialog();
+$('add-major-heading').onclick = () => openTitleDialog(null,'section');
+$('add-minor-heading').onclick = () => openTitleDialog(null,'rite');
 $('part').onchange = renderVariants;
 $('variant').onchange = renderRows;
 for (const [side,suffix] of [['left',''],['right','-right']]) {
@@ -647,9 +651,36 @@ $('apply-definition').onclick = run(() => {
 });
 $('save').onclick = run(() => save('left'));
 $('save-right').onclick = run(() => save('right'));
-$('upload').onclick = run(() => window.ordoFirebaseUploader.upload({
-  endpoint:'/api/special/firebase-export', button:$('upload'), setStatus:status
-}));
+function closeUploadToast() {
+  clearTimeout(uploadToastTimer);
+  $('upload-toast').hidden = true;
+  $('upload-toast-message').textContent = '';
+}
+function showUploadToast(message, kind = '') {
+  clearTimeout(uploadToastTimer);
+  const toast = $('upload-toast');
+  toast.dataset.kind = kind;
+  toast.hidden = false;
+  $('upload-toast-message').textContent = message;
+  if (kind === 'ok') uploadToastTimer = setTimeout(closeUploadToast,6500);
+}
+$('upload-toast-close').onclick = closeUploadToast;
+$('upload').onclick = async () => {
+  const button = $('upload');
+  if (button.disabled) return;
+  button.disabled = true;
+  showUploadToast('Firebase 업로드를 준비하는 중…');
+  try {
+    const result = await window.ordoFirebaseUploader.upload({
+      endpoint:'/api/special/firebase-export', setStatus:showUploadToast
+    });
+    if (result.cancelled) closeUploadToast();
+  } catch (error) {
+    showUploadToast(error.message,'error');
+  } finally {
+    button.disabled = false;
+  }
+};
 
 async function translateStandalone(mode) {
   clearTimeout(translatorTimer);

@@ -39,6 +39,8 @@
     .row-actions button{padding:6px 9px;font-size:12px}
     .translate-stack{display:flex;flex-direction:column;justify-content:center;gap:7px}
     .blank{background:#fafbfc;border:1px dashed #cbd3e2;border-radius:10px;padding:12px}
+    .order-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+    .order-toolbar h2,.order-toolbar .row-actions{margin:0}
     .order-list{list-style:none;padding:0}
     .order-list li{border:1px solid var(--line);border-radius:10px;margin:5px 0;padding:8px;display:flex;gap:7px;align-items:center;overflow-wrap:anywhere}
     .order-list .order-heading{font-weight:800;margin-top:12px}
@@ -64,6 +66,13 @@
     #definition{min-height:300px;font-family:monospace;margin:10px 0}
     #status{min-height:1.5em;color:#16845b;overflow-wrap:anywhere}
     #status.error{color:#ad2434}
+    .upload-toast{position:fixed;z-index:10;inset-inline:12px;bottom:max(16px,env(safe-area-inset-bottom));max-width:480px;margin-inline:auto;
+      display:flex;align-items:center;gap:12px;padding:12px 14px;background:#253451;color:#fff;border-radius:12px;box-shadow:0 6px 24px #17203355}
+    .upload-toast[hidden]{display:none}
+    .upload-toast[data-kind="ok"]{background:#126349}
+    .upload-toast[data-kind="error"]{background:#9b263b}
+    .upload-toast span{flex:1;min-width:0;overflow-wrap:anywhere}
+    .upload-toast button{padding:4px 8px;color:inherit;background:#ffffff25}
     #editor[hidden]{display:none}
     @media(max-width:850px){
       main{padding:12px}.editor-controls{position:static}
@@ -144,7 +153,13 @@
     </aside>
     </div>
     <section class="card">
-      <h2>전례 순서</h2>
+      <div class="order-toolbar">
+        <h2>전례 순서</h2>
+        <div class="row-actions">
+          <button id="add-major-heading" type="button">대제목 추가</button>
+          <button id="add-minor-heading" type="button">소제목 추가</button>
+        </div>
+      </div>
       <p id="order-help">특수 전례 항목을 끌거나 ↑·↓ 버튼으로 이동할 수 있습니다.</p>
       <ol id="order" class="order-list" aria-describedby="order-help"></ol>
     </section>
@@ -186,5 +201,9 @@
     </div>
   </form>
 </dialog>
+<div id="upload-toast" class="upload-toast" hidden>
+  <span id="upload-toast-message" role="status" aria-atomic="true"></span>
+  <button id="upload-toast-close" type="button" aria-label="업로드 알림 닫기">×</button>
+</div>
 </body>
 </html>

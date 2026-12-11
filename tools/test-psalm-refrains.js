@@ -25,6 +25,24 @@ try {
     assert.equal(psalm.lines.filter(line => line.rubric === 'or:').length, 1);
     assert.ok(!psalm.text.includes('John 6:63'));
     assert.equal(stAndrew.run("englishPsalmResponseParts('(In prayer) we wait for the Lord.').text"), '(In prayer) we wait for the Lord.');
+    stAndrew.window.__twoPsalmPassages = [
+        'Psalm 128:1-2, 3, 4-5.',
+        'R. (cf. 1) Praise the Lord.',
+        'The first Psalm has its own stanza.',
+        'R. Praise the Lord.',
+        'or',
+        'Psalm 105:1-2, 3-4, 5-6, 8-9',
+        'R. (7a , 8a) Remember his covenant.',
+        'The second Psalm has a different stanza.',
+        'R. Remember his covenant.'
+    ];
+    const distinct = stAndrew.run("ordoDailyContent.options(strictFormatSection('EN','psalm',{lines:__twoPsalmPassages}))");
+    assert.deepEqual(Array.from(distinct,row=>row.cit_en),[
+        'Psalm 128:1-2, 3, 4-5. (cf. 1)','Psalm 105:1-2, 3-4, 5-6, 8-9 (7a , 8a)'
+    ]);
+    assert.deepEqual(Array.from(distinct,row=>row.lines.filter(line=>line.sp==='Versicle').length),[1,1]);
+    assert(!distinct[0].text.includes('different stanza'));
+    assert(!distinct[1].text.includes('own stanza'));
 } finally { stAndrew.close(); }
 const hanoi = createRuntime({country:'VN',date:'2026-12-06',source:'hanoi'});
 try {

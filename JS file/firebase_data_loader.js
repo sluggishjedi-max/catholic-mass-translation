@@ -17,7 +17,8 @@
   });
 
   async function readCollection(db, name, jurisdiction) {
-    const snapshot = await db.collection(name).where('jurisdiction', '==', jurisdiction).get();
+    const query = db.collection(name).where('jurisdiction', '==', jurisdiction);
+    const snapshot = name === 'country_special_liturgies' ? await query.get({source:'server'}) : await query.get();
     return snapshot.docs.map(doc => {
       const data = Object.assign({}, doc.data() || {});
       data.__firebaseOrder = Number(data.order || 0);
@@ -93,8 +94,8 @@
       });
     } catch { return null; }
   }
-  function publish(name, items) {
-    if (!items.length) return;
+  function publish(name, items, code) {
+    if (!items.length && name !== 'country_special_liturgies') return;
     const definition = {
       prayer_data:['uploadedCountryPrayerData','entries','prayerCount'],
       hymn_data:['uploadedCountryHymnData','entries','hymnCount'],
@@ -104,7 +105,9 @@
     }[name];
     const [registryName, field, countName] = definition;
     const registry = field ? groupByJurisdiction(items,field) : metadataByJurisdiction(items);
-    global[registryName] = Object.assign(global[registryName] || {},registry);
+    const published = global[registryName] || {};
+    if (name === 'country_special_liturgies') delete published[code];
+    global[registryName] = Object.assign(published,registry);
     counts[countName] = field
       ? Object.values(global[registryName]).reduce((sum,module)=>sum+(module[field] || []).length,0)
       : Object.keys(global[registryName]).length;
@@ -121,10 +124,11 @@
     if (requests.has(key)) return requests.get(key);
     const request = (async () => {
       const previous = await cached(key);
-      // A normal reload must see an editor's newly published ordinary. Its
-      // cached copy is an offline fallback, while auxiliary data keeps its TTL.
-      if (name !== 'order_of_mass' && !force && previous && Date.now()-previous.savedAt < cacheAge) {
-        publish(name,previous.items); complete.add(key); return;
+      // The previous missal publication is the offline fallback. Revalidate
+      // the ordinary and special liturgies on a normal page reload.
+      const missal = name === 'order_of_mass' || name === 'country_special_liturgies';
+      if (!missal && !force && previous && Date.now()-previous.savedAt < cacheAge) {
+        publish(name,previous.items,code); complete.add(key); return;
       }
       let timer;
       try {
@@ -133,11 +137,11 @@
           readCollection(database(),name,code),
           new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Firebase country data timed out')),timeoutMs);})
         ]);
-        publish(name,items);
+        publish(name,items,code);
         complete.add(key);
         void cached(key,{savedAt:Date.now(),items});
       } catch (error) {
-        if (previous) { publish(name,previous.items); complete.add(key); }
+        if (previous) { publish(name,previous.items,code); complete.add(key); }
         else console.warn('Firebase country data unavailable:',name,code,error.message);
       } finally { clearTimeout(timer); }
     })().finally(()=>requests.delete(key));

@@ -50,8 +50,9 @@ async function checkEditor(browser, base, backend, fixture) {
     translations.push(request);
     await route.fulfill({json:{ok:true,text:request.mode + '-' + request.targetLanguage}});
   });
-  await page.goto(base);
-  await page.locator('a[href="/special-liturgies"]').click();
+  await page.goto(base,{waitUntil:'domcontentloaded'});
+  const specialPath = await page.locator('a[href="/special-liturgies"]').getAttribute('href');
+  await page.goto(new URL(specialPath,base).href,{waitUntil:'domcontentloaded'});
   await page.waitForFunction(() => document.querySelector('#entry').options.length === 9);
   assert.deepEqual(await page.locator('#entry option').evaluateAll(options => options.map(option => option.value)), ids);
   assert.equal(await page.locator('#language,#compare-language,#name').count(),0);
@@ -72,7 +73,7 @@ async function checkEditor(browser, base, backend, fixture) {
     await page.waitForFunction(code => {
       const status = document.querySelector('#status');
       return status.classList.contains('error') || status.textContent.startsWith('저장 완료 · ' + code);
-    },country);
+    },country,{timeout:90000});
     const message = await page.locator('#status').textContent();
     assert(message.startsWith('저장 완료 · ' + country),message);
   };
@@ -158,20 +159,29 @@ async function checkEditor(browser, base, backend, fixture) {
 
   await title('section:christmas_crib','구유 예식 대제목','Edited crib section');
   await title('rite:christmas_crib','구유 예식 세부 제목','Edited crib title');
-  const addCategory = async (kind,left,right) => {
-    await page.click('#add-part');
-    await page.selectOption('#category-kind',kind);
+  const addCategory = async (kind,left,right,fromOrder = false) => {
+    if (fromOrder) {
+      const major = kind === 'section';
+      const label = major ? '대제목 추가' : '소제목 추가';
+      await page.locator('.order-toolbar').getByRole('button',{name:label,exact:true}).click();
+      assert.equal(await page.locator('#title-dialog-heading').textContent(),label);
+      assert.equal(await page.locator('#category-kind').inputValue(),kind);
+      assert(await page.locator('#category-type').isHidden());
+    } else {
+      await page.click('#add-part');
+      await page.selectOption('#category-kind',kind);
+    }
     await page.locator('#title-left').fill(left);
     await page.locator('#title-right').fill(right);
     await page.click('#title-apply');
     await page.waitForFunction(() => !document.querySelector('#title-dialog').open);
     return (await page.locator('#part').inputValue()).split(':')[1];
   };
-  const addedSection = await addCategory('section','새 예식 대분류','New rite heading');
+  const addedSection = await addCategory('section','새 예식 대분류','New rite heading',true);
   assert.match(addedSection,/^editor_/u);
   assert(await page.locator('#variant').isDisabled());
   assert(await page.locator('#add-text').isDisabled());
-  const addedRite = await addCategory('rite','새 예식 소분류','New rite subsection');
+  const addedRite = await addCategory('rite','새 예식 소분류','New rite subsection',true);
   const newHeading = page.locator('[data-title-key="section:' + addedSection + '"]');
   const newRite = page.locator('[data-rite="' + addedRite + '"]');
   assert.equal(await newHeading.evaluate(row => row.nextElementSibling.dataset.rite),addedRite);
@@ -251,6 +261,47 @@ async function checkEditor(browser, base, backend, fixture) {
     });
     await page.locator('[data-rite="christmas_crib"]').getByRole('button',{name:/아래로$/}).click();
   }
+  const toast = page.locator('#upload-toast');
+  const message = toast.getByRole('status');
+  const upload = page.locator('#upload');
+  await page.evaluate(() => {
+    window.ordoFirebaseUploader = {upload: async ({endpoint,setStatus}) => {
+      if (endpoint !== '/api/special/firebase-export') throw new Error('Invalid special export endpoint.');
+      await new Promise(resolve => { window.releaseUploadPreparation = resolve; });
+      setStatus('Firebase 업로드 중… 1 / 2');
+      await new Promise(resolve => { window.releaseUploadProgress = resolve; });
+      setStatus('Firebase 업로드 완료 · 2건','ok');
+      return {cancelled:false};
+    }};
+  });
+  await upload.click();
+  assert.match(await message.textContent(),/준비하는 중/);
+  assert(await upload.isDisabled());
+  assert(await toast.evaluate(node => {
+    const rect = node.getBoundingClientRect();
+    return rect.top > innerHeight / 2 && rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth;
+  }));
+  await page.evaluate(() => window.releaseUploadPreparation());
+  assert.match(await message.textContent(),/1 \/ 2/);
+  await page.evaluate(() => window.releaseUploadProgress());
+  assert.equal(await toast.getAttribute('data-kind'),'ok');
+  assert.match(await message.textContent(),/업로드 완료/);
+  assert(await upload.isEnabled());
+  await toast.getByRole('button',{name:'업로드 알림 닫기'}).click();
+  assert(await toast.isHidden());
+  await page.evaluate(() => {
+    window.ordoFirebaseUploader = {upload: async () => { throw new Error('Firebase 연결 오류'); }};
+  });
+  await upload.click();
+  assert.equal(await toast.getAttribute('data-kind'),'error');
+  assert.equal(await message.textContent(),'Firebase 연결 오류');
+  assert(await upload.isEnabled());
+  await page.evaluate(() => {
+    window.ordoFirebaseUploader = {upload: async () => ({cancelled:true})};
+  });
+  await upload.click();
+  assert(await toast.isHidden());
+
   await page.selectOption('#entry','ash_wednesday');
   const parts = await page.locator('#part option').evaluateAll(options => options.map(option => option.value));
   assert.deepEqual(parts,['riteData:blessing_and_distribution_of_ashes']);

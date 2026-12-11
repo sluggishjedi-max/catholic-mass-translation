@@ -98,7 +98,7 @@
       }
       const chapter = hanNumber(match[1]);
       if (!Number.isInteger(chapter) || chapter < 1) return null;
-      const rawVerses = code === 'EN' ? match[4] : match[4].replace(/[—―─](\d+),(\d+)/g,'-$1:$2');
+      const rawVerses = code === 'EN' ? match[4] : match[4].replace(code === 'KR' ? /[—―─](\d+)[,.](\d+)/g : /[—―─](\d+),(\d+)/g,'-$1:$2');
       const commaChapter = entry.id !== 'PSA' && /[,・、]$/u.test(tail.slice(0, -match[4].length));
       const verses = rawVerses.replace(/[ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ]/g,c => subverses[c])
         // Printed Chinese references can delimit the next chapter with a
@@ -111,7 +111,12 @@
         .replace(/[–—―−~～]/g,'-')
         .replace(/(\d+)([a-z]*)-(\d+)[,・](\d+)/g, (all,start,suffix,end,verse) =>
           commaChapter && (Number(end) < Number(start) || Number(end) === chapter+1) ? start+suffix+'-'+end+':'+verse : all)
-        .replace(/[,、]/g,'.').replace(/[。.]$/,'');
+        .replace(/[,、]/g,'.').replace(/[。.]$/,'')
+        .replace(entry.id === 'PSA' ? /(?<![\d-])\d+(?:-\d+){2,}(?![\d-])/gu : /$a/u, chain => {
+          const numbers = chain.split('-').map(Number);
+          return numbers.every((number,index) => index === 0 || number === numbers[index-1] + 1)
+            ? numbers[0] + '-' + numbers.at(-1) : chain;
+        });
       if (!/^[0-9a-z.:;+-]+$/i.test(verses)) return null;
       const reference = chapter + (match[2] || '') + (match[3] ? '('+match[3]+')' : '') + ':' + verses;
       return {id:entry.id, kr:entry.kr, chapter, chapterPart:match[2] || '', language:code,
