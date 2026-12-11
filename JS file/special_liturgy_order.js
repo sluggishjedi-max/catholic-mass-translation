@@ -172,7 +172,10 @@
       const cit = citationFor();
       const item = {id:key, type:choices && !inline ? 'selectable' : 'part', header:header(node.names), cit, lines:toLines(), __countrySpecialRite:true, __specialWhen:node.when, __specialTitles:titleOverrides('rite:' + key)};
       if (inline) {
-        const options = Object.fromEntries(Object.entries(choices).map(([choice,names]) => [choice, {label:header(names), lines:toLines(choice)}]));
+        const choiceKeys = Object.keys(choices).sort();
+        const defaultIndex = choiceKeys.indexOf(node.default);
+        if (defaultIndex > 0) choiceKeys.unshift(...choiceKeys.splice(defaultIndex, 1));
+        const options = Object.fromEntries(choiceKeys.map(choice => [choice, {label:header(choices[choice]), lines:toLines(choice)}]));
         item.lines.push({type:'optionBlock', optionKey:key, defaultOption:node.default, label:item.header,
           showControl:Object.keys(options).length > 1, options});
       } else if (choices) {

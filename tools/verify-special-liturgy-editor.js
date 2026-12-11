@@ -419,6 +419,10 @@ async function checkApp(browser, base, published, width) {
       .insertRites.find(node => node.rite?.startsWith('editor_')).rite;
     christmas.customRite = customRite;
     christmas.customText = document.querySelector('[data-part-id="' + customRite + '"]')?.textContent;
+    // Firestore maps do not preserve the choice order from the source file.
+    const openingData = globalThis.countrySpecialLiturgies.universal.celebrations
+      .find(row => row.id === 'presentation_of_the_lord').insertRites.find(node => node.rite === 'blessing_of_candles');
+    openingData.choices = Object.fromEntries(Object.entries(openingData.choices).reverse());
     const presentation = await select(2,2);
     const gathering = 'blessing_of_candles';
     const blessing = 'candle_blessing_prayer';
