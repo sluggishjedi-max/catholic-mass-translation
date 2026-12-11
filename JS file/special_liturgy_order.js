@@ -141,14 +141,17 @@
       }
       const key = node.rite;
       const perLanguage = Object.fromEntries(SUPPORTED_LANGS.map(lang => [lang, riteData(records[lang], lang, key, date)]));
-      const choices = node.choices || perLanguage[state.currentLoc]?.choices || Object.values(perLanguage).find(data => data.choices)?.choices;
+      const visibleData = [...activeLanguages].map(lang => perLanguage[lang]).filter(Boolean);
+      if (node.optionalText && visibleData.every(data => !data.lines?.length && !Object.keys(data.variants || {}).length)) continue;
+      const availableChoices = Object.assign({}, ...visibleData.slice().reverse().map(data => data.choices));
+      const choices = node.choices || (Object.keys(availableChoices).length ? availableChoices : undefined);
       const scriptureChoices = Object.values(perLanguage).some(data=>data.__scriptureChoices);
       const toLines = choice => {
         const bodies = Object.fromEntries(SUPPORTED_LANGS.map(lang => {
           const selected = (choice && perLanguage[lang].variants?.[choice]) || perLanguage[lang];
           let lines = selected.lines || [];
           if (choice && scriptureChoices && !perLanguage[lang].variants?.[choice] && choice !== 'A') lines = [];
-          if (!node.sourceOnly && !node.choices && !Array.isArray(selected.lines) && !lines.length) lines = [{rubric:missingText(lang)}];
+          if (!node.sourceOnly && !choices && !Array.isArray(selected.lines) && !lines.length) lines = [{rubric:missingText(lang)}];
           return [lang,lines];
         }));
         const length = Math.max(1, ...Object.entries(bodies).filter(([lang])=>activeLanguages.has(lang)).map(([,lines])=>lines.length));

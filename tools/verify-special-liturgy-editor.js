@@ -45,6 +45,7 @@ function staticServer() {
 async function checkEditor(browser, base, backend, fixture) {
   const page = await browser.newPage({viewport:{width:1280,height:1900}});
   const translations = [];
+  await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' ? route.continue() : route.abort());
   await page.route('**/api/translate', async route => {
     const request = route.request().postDataJSON();
     translations.push(request);
@@ -307,9 +308,25 @@ async function checkEditor(browser, base, backend, fixture) {
   assert.deepEqual(parts,['riteData:blessing_and_distribution_of_ashes']);
   for (const language of ['KR','EN','LA','IT','VN']) {
     const ash = backend.entries('KR').find(item => item.id === 'ash_wednesday').entry.riteData[language].blessing_and_distribution_of_ashes;
-    const candle = backend.entries('KR').find(item => item.id === 'presentation_of_the_lord').entry.riteData[language].blessing_of_candles;
+    const parts = backend.entries('KR').find(item => item.id === 'presentation_of_the_lord').entry.riteData[language];
     assert(ash.source.pdfPages.length && ash.lines[3].text && ash.lines[6].text);
-    for (const variant of Object.values(candle.variants)) assert(variant.lines.some(line => line.text?.length > 160));
+    assert(parts.blessing_of_candles.source.pdfPages.length);
+    for (const variant of Object.values(parts.blessing_of_candles.variants)) {
+      assert.equal(variant.lines.length,1);
+      assert(variant.lines[0].rubric);
+    }
+    const prayers = parts.candle_blessing_prayer.variants;
+    assert.deepEqual(Object.keys(prayers),language === 'VN' ? ['first'] : ['first','second']);
+    for (const variant of Object.values(prayers)) assert(variant.lines.some(line => line.text?.length > 80));
+  }
+  await page.selectOption('#entry','presentation_of_the_lord');
+  for (const [part, variants] of [
+    ['blessing_of_candles',[':procession',':solemn_entrance']],
+    ['candle_blessing_prayer',[':first',':second']],
+    ['candle_processional_chant',[':canticum',':sion']]
+  ]) {
+    await page.selectOption('#part','riteData:' + part);
+    assert.deepEqual(await page.locator('#variant option').evaluateAll(rows=>rows.map(row=>row.value)),variants);
   }
   await page.selectOption('#entry','holy_thursday');
   const thursdayParts = await page.locator('#part option').evaluateAll(options => options.map(option => option.value));
@@ -399,11 +416,28 @@ async function checkApp(browser, base, published, width) {
     christmas.customRite = customRite;
     christmas.customText = document.querySelector('[data-part-id="' + customRite + '"]')?.textContent;
     const presentation = await select(2,2);
-    for (const form of ['procession','solemn_entrance']) {
-      state.options.blessing_of_candles = form;
-      render();
-      presentation[form] = document.querySelector('[data-part-id="blessing_of_candles"]').textContent;
-    }
+    const gathering = 'blessing_of_candles';
+    const blessing = 'candle_blessing_prayer';
+    const chant = 'candle_processional_chant';
+    const presentationParts = [gathering,'candle_address',blessing,'candle_procession_invitation',chant];
+    const candlePart = id => document.querySelector('[data-part-id="' + id + '"]');
+    const selectCandleOption = (id, value) => {
+      const control = candlePart(id).querySelector('select');
+      control.value = value;
+      control.dispatchEvent(new Event('change',{bubbles:true}));
+    };
+    const candleSnapshot = () => Object.fromEntries(presentationParts.map(id => {
+      const part = candlePart(id).cloneNode(true);
+      part.querySelectorAll('select').forEach(select => select.remove());
+      return [id,part.textContent];
+    }));
+    presentation.first = candleSnapshot();
+    selectCandleOption(blessing,'second');
+    presentation.secondBlessing = candleSnapshot();
+    selectCandleOption(chant,'sion');
+    presentation.secondChant = candleSnapshot();
+    selectCandleOption(gathering,'solemn_entrance');
+    presentation.solemnEntrance = candleSnapshot();
     const ash = await select(2,18);
     ash.blessing = document.querySelector('[data-part-id="blessing_and_distribution_of_ashes"]').textContent;
     const part = massData.find(item => getBaseId(item.id) === 'gospel_accl');
@@ -446,11 +480,27 @@ async function checkApp(browser, base, published, width) {
   before(result.christmas,'prayer_offerings',result.christmas.customRite);
   assert(result.christmas.sectionTitles.some(title => title.includes('시작 예식')));
   assert(result.christmas.prayerTitle.includes('영성체 후 기도'));
-  for (const form of ['procession','solemn_entrance']) {
-    const blessing = result.presentation[form];
-    assert(blessing.includes('모든 빛의 샘이시며 근원이신 하느님') && blessing.includes('참빛이신 하느님'));
-    assert(blessing.includes('O God, source and origin of all light') && blessing.includes('O God, true light'));
+  const {first,secondBlessing,secondChant,solemnEntrance} = result.presentation;
+  assert(first.blessing_of_candles.includes('불을 켜지 않은 초'));
+  assert(solemnEntrance.blessing_of_candles.includes('행렬할 수 없는 곳'));
+  assert(!solemnEntrance.blessing_of_candles.includes('불을 켜지 않은 초'));
+  assert(first.candle_blessing_prayer.includes('모든 빛의 샘이시며') && first.candle_blessing_prayer.includes('O God, source and origin of all light'));
+  assert(!first.candle_blessing_prayer.includes('참빛이신 하느님'));
+  assert(secondBlessing.candle_blessing_prayer.includes('참빛이신 하느님') && secondBlessing.candle_blessing_prayer.includes('O God, true light'));
+  assert(!secondBlessing.candle_blessing_prayer.includes('모든 빛의 샘이시며'));
+  assert(first.candle_processional_chant.includes('제 눈으로 당신 구원을 보았나이다'));
+  assert(!first.candle_processional_chant.includes('시온아'));
+  assert(secondChant.candle_processional_chant.includes('시온아, 너의 신방을') && secondChant.candle_processional_chant.includes('Sion, adorn'));
+  assert(!secondChant.candle_processional_chant.includes('제 눈으로 당신 구원을 보았나이다'));
+  assert.equal(first.candle_processional_chant,secondBlessing.candle_processional_chant);
+  assert.equal(secondBlessing.candle_blessing_prayer,secondChant.candle_blessing_prayer);
+  for (const part of Object.keys(first).filter(id => id !== 'blessing_of_candles')) {
+    assert.equal(secondChant[part],solemnEntrance[part],part);
   }
+  assert(first.candle_procession_invitation.includes('평화의 행렬을 합시다'));
+  before(result.presentation,'blessing_of_candles','candle_blessing_prayer');
+  before(result.presentation,'candle_blessing_prayer','candle_processional_chant');
+  before(result.presentation,'candle_processional_chant','entrance');
   assert(result.ash.blessing.includes('비천한 사람을 굽어보시고') && result.ash.blessing.includes('죄인들의 죽음을 바라지 않으시고'));
   before(result.presentation,'blessing_of_candles','entrance');
   assert(result.presentation.parts.includes('gloria') && !result.presentation.parts.includes('penitential'));

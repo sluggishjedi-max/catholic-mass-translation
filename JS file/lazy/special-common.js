@@ -978,20 +978,54 @@ globalThis.countrySpecialLiturgies = {
             },
             "choices": {
               "procession": {
-                "KR": "제1양식: 행렬",
+                "KR": "제1양식 (1항) · 행렬",
                 "EN": "First Form: Procession",
                 "IT": "Prima forma: Processione",
                 "LA": "Forma prima: Processio",
                 "VN": "Hình thức 1: Kiệu nến"
               },
               "solemn_entrance": {
-                "KR": "제2양식: 성대한 입당",
+                "KR": "제2양식 (9항) · 성대한 입당",
                 "EN": "Second Form: Solemn Entrance",
                 "IT": "Seconda forma: Ingresso solenne",
                 "LA": "Forma secunda: Introitus sollemnis",
                 "VN": "Hình thức 2: Nghi thức nhập lễ trọng thể"
               }
             }
+          },
+          {
+            "rite": "candle_address",
+            "names": {
+              "KR": "촛불 점화와 권고",
+              "EN": "Lighting the Candles and Address"
+            },
+            "at": "start",
+            "optionalText": true
+          },
+          {
+            "rite": "candle_blessing_prayer",
+            "names": {
+              "KR": "5. 초 축복 기도",
+              "EN": "5. Blessing Prayer"
+            },
+            "at": "start"
+          },
+          {
+            "rite": "candle_procession_invitation",
+            "names": {
+              "KR": "6. 행렬 시작",
+              "EN": "6. Beginning the Procession"
+            },
+            "at": "start"
+          },
+          {
+            "rite": "candle_processional_chant",
+            "names": {
+              "KR": "7. 행렬 노래",
+              "EN": "7. Processional Chant"
+            },
+            "at": "start",
+            "optionalText": true
           }
         ],
         "riteData": {
@@ -1011,66 +1045,84 @@ globalThis.countrySpecialLiturgies = {
                 "procession": {
                   "lines": [
                     {
-                      "rubric": "정해진 시간에 신자들은 행렬하여 들어갈 성당 바깥의 적당한 장소나 소성당에 모인다. 초에 불을 켜고 따름 노래를 부른다. 사제는 십자 성호를 긋고 신자들에게 인사한다."
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
-                    },
-                    {
-                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "기도합시다.\n모든 빛의 샘이시며 근원이신 하느님,\n오늘 모든 민족들을 비추시는 계시의 빛을\n의로운 시메온에게 보여 주셨으니\n저희의 간절한 기도를 들으시어\n이 초에 ✠ 강복하시고 거룩하게 하시며\n이 초를 손에 들고 하느님의 이름을 찬미하는 백성의 정성을 굽어보시어\n현세에서 덕을 닦아 마침내 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
-                    },
-                    {
-                      "sp": "◎",
-                      "text": "아멘."
-                    },
-                    {
-                      "rubric": "또는"
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "참빛이신 하느님,\n하느님께서는 영원한 빛을 창조하시고 온 누리를 비추시니\n신자들의 마음을 밝혀 주시고\n성전에서 저희가 바치는 이 초의 광채로\n마침내 모든 이가 하느님의 영원한 빛에 이르게 하소서.\n우리 주 그리스도를 통하여 비나이다."
-                    },
-                    {
-                      "sp": "◎",
-                      "text": "아멘."
-                    },
-                    {
-                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
-                    },
-                    {
-                      "rubric": "또는"
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "평화의 행렬을 합시다."
-                    },
-                    {
-                      "sp": "◎",
-                      "text": "그리스도의 이름으로. 아멘."
-                    },
-                    {
-                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
+                      "rubric": "정해진 시간에 신자들은 행렬하여 들어갈 성당 바깥의 적당한 장소나 소성당에 모인다. 신자들은 불을 켜지 않은 초를 손에 들고 있는다."
                     }
                   ]
                 },
                 "solemn_entrance": {
                   "lines": [
                     {
-                      "rubric": "행렬할 수 없는 곳에서는 신자들은 손에 초를 들고 성당 안에 모인다. 사제가 초 축복을 위하여 정해 놓은 자리에 도착하면 신자들은 초에 불을 켜고 따름 노래를 부른다. 이어서 사제는 인사한다."
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
-                    },
+                      "rubric": "행렬할 수 없는 곳에서는, 신자들은 손에 초를 들고 성당 안에 모인다. 사제는 흰색 제의를 입고 봉사자들과 몇몇 신자들과 함께 문간이나 신자들이 예식에 잘 참여할 수 있는 알맞은 자리로 나온다."
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_address": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "신자들은 초에 불을 켜고 그동안 아래의 따름 노래나 다른 알맞은 노래를 부른다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "보라, 우리 주님이 권능을 떨치며 오시어\n당신 종들의 눈을 밝혀 주시리라. 알렐루야."
+                },
+                {
+                  "rubric": "노래가 끝나면 사제는 교우들을 바라보며 십자 성호를 긋고 보통 때와 같이 인사한다."
+                },
+                {
+                  "sp": "✚",
+                  "text": "성부와 성자와 성령의 이름으로."
+                },
+                {
+                  "sp": "◎",
+                  "text": "아멘."
+                },
+                {
+                  "sp": "✚",
+                  "text": "사랑하는 형제 여러분,\n사십 일 전에 우리는 주님의 성탄 축제를 기쁘게 지냈습니다.\n오늘은 마리아와 요셉이 예수님을 성전에서 봉헌한 거룩한 날입니다.\n예수님께서는 이 예식으로 율법의 규정을 지키시고\n당신을 믿는 백성을 만나셨습니다.\n성령의 인도를 받은 한나와 시메온 두 노인은 성전에 나와서\n성령의 비추심으로 주님을 알아보고 기쁨에 넘쳐 증언하였습니다.\n우리도 성령의 이끄심으로 이 자리에 모여 왔으니\n그리스도를 맞이하러 하느님의 집으로 나아갑시다.\n그리스도께서 영광스럽게 오실 때까지는\n파스카 신비를 거행하며 빵을 나눌 때\n우리는 그분을 만나고 알아 뵈올 것입니다."
+                }
+              ]
+            },
+            "candle_blessing_prayer": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
+              },
+              "choices": {
+                "first": {
+                  "KR": "모든 빛의 샘",
+                  "EN": "Source of all light",
+                  "LA": "Omnis luminis fons",
+                  "IT": "Fonte e principio di ogni luce",
+                  "VN": "Nguồn ánh sáng thật"
+                },
+                "second": {
+                  "KR": "참빛이신 하느님",
+                  "EN": "O God, true light",
+                  "LA": "Deus, lumen verum",
+                  "IT": "O Dio, vera luce"
+                }
+              },
+              "variants": {
+                "first": {
+                  "lines": [
                     {
                       "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
                     },
@@ -1081,9 +1133,13 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "◎",
                       "text": "아멘."
-                    },
+                    }
+                  ]
+                },
+                "second": {
+                  "lines": [
                     {
-                      "rubric": "또는"
+                      "rubric": "이 권고 다음에 사제는 팔을 벌리고 아래의 기도를 바치며 초를 축복한다."
                     },
                     {
                       "sp": "✚",
@@ -1092,27 +1148,106 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "◎",
                       "text": "아멘."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_procession_invitation": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
+                },
+                {
+                  "rubric": "사제는 부제나 봉사자에게서 준비된 촛불을 받아 들고 행렬을 시작한다. 부제는(부제가 없으면 사제가) 다음과 같이 외친다."
+                },
+                {
+                  "sp": "✚",
+                  "text": "평화의 행렬로 주님을 맞이하러 갑시다."
+                },
+                {
+                  "rubric": "또는"
+                },
+                {
+                  "sp": "✚",
+                  "text": "평화의 행렬을 합시다."
+                },
+                {
+                  "rubric": "경우에 따라 모두 응답한다."
+                },
+                {
+                  "sp": "◎",
+                  "text": "그리스도의 이름으로. 아멘."
+                }
+              ]
+            },
+            "candle_processional_chant": {
+              "source": {
+                "edition": "한국천주교주교회의 『로마 미사 경본』",
+                "pdfPages": [
+                  664,
+                  665,
+                  666,
+                  667,
+                  668
+                ]
+              },
+              "choices": {
+                "canticum": {
+                  "KR": "다른 민족들에게는 (루카 2,29-32)",
+                  "EN": "A light for revelation (Luke 2:29–32)",
+                  "LA": "Lumen ad revelationem (Lc 2,29-32)",
+                  "IT": "Luce per rivelarti (Lc 2,29-32)"
+                },
+                "sion": {
+                  "KR": "시온아, 너의 신방을",
+                  "EN": "Sion, adorn your bridal chamber",
+                  "LA": "Adorna thalamum tuum",
+                  "IT": "Adorna il tuo talamo"
+                }
+              },
+              "variants": {
+                "canticum": {
+                  "lines": [
                     {
-                      "rubric": "사제는 말없이 초에 성수를 뿌린다. 그리고 행렬을 하기 전에 향로에 향을 넣는다."
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "평화의 행렬로 주님을 맞이하러 갑시다."
-                    },
-                    {
-                      "rubric": "또는"
-                    },
-                    {
-                      "sp": "✚",
-                      "text": "평화의 행렬을 합시다."
+                      "rubric": "모두 촛불을 들고 행렬한다. 후렴과 찬가, 따름 노래 또는 다른 알맞은 노래를 부른다."
                     },
                     {
                       "sp": "◎",
-                      "text": "그리스도의 이름으로. 아멘."
+                      "text": "다른 민족들에게는 계시의 빛이요, 당신 백성 이스라엘에게는 영광이옵니다."
                     },
                     {
-                      "rubric": "모두 촛불을 들고 행렬하며 후렴과 찬가나 다른 알맞은 노래를 부른다."
+                      "sp": "○",
+                      "text": "주님, 당신 말씀대로 이제는 당신 종을 평화로이 떠나게 하소서. ◎"
+                    },
+                    {
+                      "sp": "○",
+                      "text": "제 눈으로 당신 구원을 보았나이다. ◎"
+                    },
+                    {
+                      "sp": "○",
+                      "text": "당신이 모든 민족들 앞에 마련하신 구원이니 ◎"
+                    }
+                  ]
+                },
+                "sion": {
+                  "lines": [
+                    {
+                      "rubric": "모두 촛불을 들고 행렬한다. 후렴과 찬가, 따름 노래 또는 다른 알맞은 노래를 부른다."
+                    },
+                    {
+                      "sp": "◎",
+                      "text": "시온아, 너의 신방을 꾸미고 임금님 그리스도를 모셔라.\n하늘의 문이신 마리아를 맞이하여라.\n마리아가 새로운 빛, 영광의 임금님을 데려오셨네.\n샛별이 뜨기 전에 동정녀가 아드님을 품에 안고 오셨네.\n시메온은 아드님을 두 팔로 받아들고 백성에게 외쳤네.\n이 아기는 삶과 죽음의 주님이시며 세상의 구원자시다."
                     }
                   ]
                 }
@@ -1135,38 +1270,6 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "The faithful gather outside the church. When the Priest arrives for the blessing, the candles are lit and the antiphon or another appropriate chant is sung. The Priest makes the Sign of the Cross and greets the people."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
-                    },
-                    {
-                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Let us pray.\nO God, source and origin of all light,\nwho on this day showed to the just man Simeon\nthe Light for revelation to the Gentiles,\nwe humbly ask that,\nin answer to your people’s prayers,\nyou may be pleased to sanctify with your blessing ✠ these candles,\nwhich we are eager to carry in praise of your name,\nso that, treading the path of virtue,\nwe may reach that light which never fails.\nThrough Christ our Lord."
-                    },
-                    {
-                      "sp": "ALL",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "Or:"
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "O God, true light, who create light eternal,\nspreading it far and wide,\npour, we pray, into the hearts of the faithful\nthe brilliance of perpetual light,\nso that all who are brightened in your holy temple\nby the splendor of these candles\nmay happily reach the light of your glory.\nThrough Christ our Lord."
-                    },
-                    {
-                      "sp": "ALL",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
-                    },
-                    {
-                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
                     }
                   ]
                 },
@@ -1174,11 +1277,56 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "The faithful gather in the church holding candles. At the place of blessing the candles are lit and the antiphon or another appropriate chant is sung. The Priest greets the people."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_address": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
+              "lines": [
+                {
+                  "sp": "C.",
+                  "text": "Dear brethren (brothers and sisters),\nforty days have passed since we celebrated the joyful feast\nof the Nativity of the Lord.\nToday is the blessed day\nwhen Jesus was presented in the Temple by Mary and Joseph.\nOutwardly he was fulfilling the Law,\nbut in reality he was coming to meet his believing people.\nPrompted by the Holy Spirit,\nSimeon and Anna came to the Temple.\nEnlightened by the same Spirit,\nthey recognized the Lord\nand confessed him with exultation.\nSo let us also, gathered together by the Holy Spirit,\nproceed to the house of God to encounter Christ.\nThere we shall find him\nand recognize him in the breaking of the bread,\nuntil he comes again, revealed in glory."
+                }
+              ]
+            },
+            "candle_blessing_prayer": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
+              "choices": {
+                "first": {
+                  "KR": "모든 빛의 샘",
+                  "EN": "Source of all light",
+                  "LA": "Omnis luminis fons",
+                  "IT": "Fonte e principio di ogni luce",
+                  "VN": "Nguồn ánh sáng thật"
+                },
+                "second": {
+                  "KR": "참빛이신 하느님",
+                  "EN": "O God, true light",
+                  "LA": "Deus, lumen verum",
+                  "IT": "O Dio, vera luce"
+                }
+              },
+              "variants": {
+                "first": {
+                  "lines": [
                     {
                       "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
                     },
@@ -1189,9 +1337,13 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "ALL",
                       "text": "Amen."
-                    },
+                    }
+                  ]
+                },
+                "second": {
+                  "lines": [
                     {
-                      "rubric": "Or:"
+                      "rubric": "After the address the Priest blesses the candles, saying, with hands extended:"
                     },
                     {
                       "sp": "C.",
@@ -1200,12 +1352,83 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "ALL",
                       "text": "Amen."
-                    },
-                    {
-                      "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_procession_invitation": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "He sprinkles the candles with holy water without saying anything, and puts incense into the thurible for the procession."
+                }
+              ]
+            },
+            "candle_processional_chant": {
+              "source": {
+                "edition": "The Roman Missal, Third Edition",
+                "pdfPages": [
+                  814,
+                  815,
+                  816,
+                  817
+                ]
+              },
+              "choices": {
+                "canticum": {
+                  "KR": "다른 민족들에게는 (루카 2,29-32)",
+                  "EN": "A light for revelation (Luke 2:29–32)",
+                  "LA": "Lumen ad revelationem (Lc 2,29-32)",
+                  "IT": "Luce per rivelarti (Lc 2,29-32)"
+                },
+                "sion": {
+                  "KR": "시온아, 너의 신방을",
+                  "EN": "Sion, adorn your bridal chamber",
+                  "LA": "Adorna thalamum tuum",
+                  "IT": "Adorna il tuo talamo"
+                }
+              },
+              "variants": {
+                "canticum": {
+                  "lines": [
                     {
                       "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
+                    },
+                    {
+                      "sp": "Ant.",
+                      "text": "A light for revelation to the Gentiles\nand the glory of your people Israel."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Lord, now you let your servant go in peace,\nin accordance with your word."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "For my eyes have seen your salvation."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Which you have prepared in the sight of all peoples."
+                    }
+                  ]
+                },
+                "sion": {
+                  "lines": [
+                    {
+                      "rubric": "All carry lighted candles. As the procession moves forward, one of the antiphons and canticle or another appropriate chant is sung."
+                    },
+                    {
+                      "sp": "Ant.",
+                      "text": "Sion, adorn your bridal chamber and welcome Christ the King; take Mary in your arms, who is the gate of heaven, for she herself is carrying the King of glory and new light. A Virgin she remains, though bringing in her hands the Son before the morning star begotten, whom Simeon, taking in his arms announced to the peoples as Lord of life and death and Savior of the world."
                     }
                   ]
                 }
@@ -1227,32 +1450,6 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "Fideles congregantur extra ecclesiam. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
-                    },
-                    {
-                      "sp": "P.",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "Vel:"
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
-                    },
-                    {
-                      "sp": "P.",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
                     }
                   ]
                 },
@@ -1260,11 +1457,54 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "Fideles congregantur in ecclesia candelas manibus tenentes. Accenduntur candelæ, cantatur antiphona, et sacerdos populum salutat."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_address": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "lines": [
+                {
+                  "sp": "C.",
+                  "text": "Fratres caríssimi: Ante dies quadragínta celebrávimus cum gáudio festum Nativitátis Dómini. Hódie vero occúrrit dies ille beátus, quo Iesus a María et Ioseph præsentátus est in templo, extérius quidem legem implens, rerum veritáte autem occúrrens pópulo suo credénti. Spíritu Sancto impúlsi, in templum venérunt beáti illi senes et cognovérunt Dóminum eódem Spíritu illumináti, et conféssi sunt eum in exsultatióne. Ita et nos, congregáti in unum per Spíritum Sanctum, procedámus ad domum Dei óbviam Christo. Inveniémus eum et cognoscémus in fractióne panis, donec véniat maniféstus in glória."
+                }
+              ]
+            },
+            "candle_blessing_prayer": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "choices": {
+                "first": {
+                  "KR": "모든 빛의 샘",
+                  "EN": "Source of all light",
+                  "LA": "Omnis luminis fons",
+                  "IT": "Fonte e principio di ogni luce",
+                  "VN": "Nguồn ánh sáng thật"
+                },
+                "second": {
+                  "KR": "참빛이신 하느님",
+                  "EN": "O God, true light",
+                  "LA": "Deus, lumen verum",
+                  "IT": "O Dio, vera luce"
+                }
+              },
+              "variants": {
+                "first": {
+                  "lines": [
                     {
                       "sp": "C.",
                       "text": "Orémus.\nDeus, omnis lúminis fons et orígo,\nqui iusto Simeóni Lumen ad revelatiónem géntium\nhódie demonstrásti,\nte súpplices deprecámur,\nut hos céreos sanctificáre tua ✠ benedictióne dignéris,\ntuæ plebis vota suscípiens,\nquæ ad tui nóminis laudem eos gestatúra concúrrit,\nquátenus per virtútum sémitam\nad lucem indeficiéntem perveníre mereátur.\nPer Christum Dóminum nostrum."
@@ -1272,10 +1512,11 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "P.",
                       "text": "Amen."
-                    },
-                    {
-                      "rubric": "Vel:"
-                    },
+                    }
+                  ]
+                },
+                "second": {
+                  "lines": [
                     {
                       "sp": "C.",
                       "text": "Deus, lumen verum, ætérnæ lucis propagátor et auctor,\ncórdibus infúnde fidélium perpétui lúminis claritátem,\nut, quicúmque in templo sancto tuo\nsplendóre præséntium lúminum adornántur,\nad lumen glóriæ tuæ felíciter váleant perveníre.\nPer Christum Dóminum nostrum."
@@ -1283,9 +1524,81 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "P.",
                       "text": "Amen."
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_procession_invitation": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                }
+              ]
+            },
+            "candle_processional_chant": {
+              "source": {
+                "edition": "Missale Romanum, editio typica tertia",
+                "pdfPages": [
+                  422,
+                  423,
+                  424
+                ]
+              },
+              "choices": {
+                "canticum": {
+                  "KR": "다른 민족들에게는 (루카 2,29-32)",
+                  "EN": "A light for revelation (Luke 2:29–32)",
+                  "LA": "Lumen ad revelationem (Lc 2,29-32)",
+                  "IT": "Luce per rivelarti (Lc 2,29-32)"
+                },
+                "sion": {
+                  "KR": "시온아, 너의 신방을",
+                  "EN": "Sion, adorn your bridal chamber",
+                  "LA": "Adorna thalamum tuum",
+                  "IT": "Adorna il tuo talamo"
+                }
+              },
+              "variants": {
+                "canticum": {
+                  "lines": [
+                    {
+                      "rubric": "Omnes, candelas accensas gestant. Progrediente processione cantatur una alterave ex antiphonis quæ sequuntur, scilicet antiphona Lumen ad revelatiónem cum cantico (Lc 2,29-32), vel antiphona Adórna vel alius cantus aptus."
                     },
                     {
-                      "rubric": "Et aspergit candelas aqua benedicta, nihil dicens, incensum imponit ad processionem."
+                      "sp": "Ant.",
+                      "text": "Lumen ad revelatiónem géntium,\net glóriam plebis tuæ Israel."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Nunc dimíttis servum tuum, Dómine,\nsecúndum verbum tuum in pace."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Quia vidérunt óculi mei salutáre tuum."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Quod parásti ante fáciem ómnium populórum."
+                    }
+                  ]
+                },
+                "sion": {
+                  "lines": [
+                    {
+                      "rubric": "Omnes, candelas accensas gestant. Progrediente processione cantatur una alterave ex antiphonis quæ sequuntur, scilicet antiphona Lumen ad revelatiónem cum cantico (Lc 2,29-32), vel antiphona Adórna vel alius cantus aptus."
+                    },
+                    {
+                      "sp": "Ant.",
+                      "text": "Adórna thálamum tuum, Sion, et súscipe Regem Christum: ampléctere Maríam, quæ est cæléstis porta: ipsa enim portat Regem glóriæ novi lúminis: subsístit Virgo, addúcens mánibus Fílium ante lucíferum génitum: quem accípiens Símeon in ulnas suas, prædicávit pópulis, Dóminum eum esse vitæ et mortis, et Salvatórem mundi."
                     }
                   ]
                 }
@@ -1307,35 +1620,6 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "I fedeli si radunano fuori della chiesa. Si accendono le candele e si canta l’antifona. Il sacerdote saluta il popolo."
-                    },
-                    {
-                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Preghiamo.\nO Dio, fonte e principio di ogni luce,\nche oggi hai manifestato al giusto Simeone\nil Cristo, luce per rivelarti alle genti,\nti supplichiamo di benedire ✠ questi ceri\ne di ascoltare le preghiere del tuo popolo\nche viene incontro a te con questi segni luminosi\ne con inni di lode;\nguidalo sulla via del bene,\nperché giunga alla luce che non ha fine.\nPer Cristo nostro Signore."
-                    },
-                    {
-                      "sp": "Tutti",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "Oppure:"
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Preghiamo.\nO Dio, vera luce, che crei e diffondi la luce eterna,\nriempi i cuori dei fedeli del fulgore della luce perenne,\nperché quanti nel tuo santo tempio sono illuminati\ndalla fiamma di questi ceri\ngiungano felicemente allo splendore della tua gloria.\nPer Cristo nostro Signore."
-                    },
-                    {
-                      "sp": "Tutti",
-                      "text": "Amen."
-                    },
-                    {
-                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
-                    },
-                    {
-                      "sp": "C.",
-                      "text": "Andiamo in pace incontro al Signore."
                     }
                   ]
                 },
@@ -1343,7 +1627,49 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "I fedeli si radunano nella chiesa. Si accendono le candele mentre si canta l’antifona. Il sacerdote saluta il popolo."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_address": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "lines": []
+            },
+            "candle_blessing_prayer": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "choices": {
+                "first": {
+                  "KR": "모든 빛의 샘",
+                  "EN": "Source of all light",
+                  "LA": "Omnis luminis fons",
+                  "IT": "Fonte e principio di ogni luce",
+                  "VN": "Nguồn ánh sáng thật"
+                },
+                "second": {
+                  "KR": "참빛이신 하느님",
+                  "EN": "O God, true light",
+                  "LA": "Deus, lumen verum",
+                  "IT": "O Dio, vera luce"
+                }
+              },
+              "variants": {
+                "first": {
+                  "lines": [
                     {
                       "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
                     },
@@ -1354,9 +1680,13 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "Tutti",
                       "text": "Amen."
-                    },
+                    }
+                  ]
+                },
+                "second": {
+                  "lines": [
                     {
-                      "rubric": "Oppure:"
+                      "rubric": "Dopo la monizione il sacerdote benedice le candele dicendo, a braccia allargate:"
                     },
                     {
                       "sp": "C.",
@@ -1365,13 +1695,85 @@ globalThis.countrySpecialLiturgies = {
                     {
                       "sp": "Tutti",
                       "text": "Amen."
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_procession_invitation": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                },
+                {
+                  "sp": "C.",
+                  "text": "Andiamo in pace incontro al Signore."
+                }
+              ]
+            },
+            "candle_processional_chant": {
+              "source": {
+                "edition": "Messale Romano, terza edizione italiana",
+                "pdfPages": [
+                  610,
+                  611,
+                  612
+                ]
+              },
+              "choices": {
+                "canticum": {
+                  "KR": "다른 민족들에게는 (루카 2,29-32)",
+                  "EN": "A light for revelation (Luke 2:29–32)",
+                  "LA": "Lumen ad revelationem (Lc 2,29-32)",
+                  "IT": "Luce per rivelarti (Lc 2,29-32)"
+                },
+                "sion": {
+                  "KR": "시온아, 너의 신방을",
+                  "EN": "Sion, adorn your bridal chamber",
+                  "LA": "Adorna thalamum tuum",
+                  "IT": "Adorna il tuo talamo"
+                }
+              },
+              "variants": {
+                "canticum": {
+                  "lines": [
+                    {
+                      "rubric": "Tutti portano le candele accese. Durante la processione si può cantare l’antifona con il cantico (Lc 2,29-32), l’antifona Adorna il tuo talamo o un altro canto adatto."
                     },
                     {
-                      "rubric": "Il sacerdote asperge le candele con l’acqua benedetta e senza dire nulla infonde l’incenso per la processione."
+                      "sp": "Ant.",
+                      "text": "Luce per rivelarti alle genti\ne gloria del tuo popolo, Israele."
                     },
                     {
-                      "sp": "C.",
-                      "text": "Andiamo in pace incontro al Signore."
+                      "sp": "V.",
+                      "text": "Ora puoi lasciare, o Signore,\nche il tuo servo vada in pace,\nsecondo la tua parola."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Perché i miei occhi hanno visto la tua salvezza."
+                    },
+                    {
+                      "sp": "V.",
+                      "text": "Preparata da te davanti a tutti i popoli."
+                    }
+                  ]
+                },
+                "sion": {
+                  "lines": [
+                    {
+                      "rubric": "Tutti portano le candele accese. Durante la processione si può cantare l’antifona con il cantico (Lc 2,29-32), l’antifona Adorna il tuo talamo o un altro canto adatto."
+                    },
+                    {
+                      "sp": "Ant.",
+                      "text": "Adorna il tuo talamo, o Sion,\ne accogli Cristo Re;\nabbraccia Maria, vera porta del cielo:\nlei porta il Re della gloria,\nla vera luce nuova.\nVergine ella rimane\npur porgendo con le mani il Figlio,\ngenerato prima dell’aurora.\nSimeone lo accoglie tra le braccia\ne annuncia ai popoli:\n«Egli è il Signore della vita e della morte,\ne il Salvatore del mondo»."
                     }
                   ]
                 }
@@ -1392,24 +1794,6 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "Hình thức 1: Kiệu nến; giáo dân tụ họp ngoài nhà thờ chính. Chủ tế chào giáo dân như thường lệ và đọc:"
-                    },
-                    {
-                      "sp": "CT.",
-                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
-                    },
-                    {
-                      "rubric": "Làm phép nến:"
-                    },
-                    {
-                      "sp": "CT.",
-                      "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
-                    },
-                    {
-                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
-                    },
-                    {
-                      "sp": "CT.",
-                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
                     }
                   ]
                 },
@@ -1417,28 +1801,74 @@ globalThis.countrySpecialLiturgies = {
                   "lines": [
                     {
                       "rubric": "Hình thức 2: Nghi thức nhập lễ trọng thể; giáo dân tụ họp trong nhà thờ. Chủ tế đến nơi đã định ngoài cung thánh."
-                    },
-                    {
-                      "sp": "CT.",
-                      "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
-                    },
+                    }
+                  ]
+                }
+              }
+            },
+            "candle_address": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  1055,
+                  1056
+                ]
+              },
+              "lines": [
+                {
+                  "sp": "CT.",
+                  "text": "Anh chị em thân mến, cách đây bốn mươi ngày, chúng ta đã hân hoan cử hành lễ Chúa Cứu Thế giáng sinh. Hôm nay chúng ta mừng ngày Chúa Cứu Thế được Thân Mẫu và thánh Giu-se dâng cho Thiên Chúa Cha trong đền thánh.\nNhìn từ bên ngoài, ta thấy Người làm theo luật dạy, nhưng thực ra, qua biến cố này, Người đến gặp dân Người. Quả vậy, cụ già Si-mê-on và nữ ngôn sứ An-na, được Chúa Thánh Thần thúc đẩy, đã tới đền thánh. Cũng chính nhờ Chúa Thánh Thần soi sáng mà các ngài đã nhận ra em bé Giêsu chính là Chúa của mình và hoan hỷ loan báo cho những người khác.\nPhần chúng ta hôm nay cũng vậy, chúng ta đã được Chúa Thánh Thần quy tụ nơi đây, và chúng ta sẽ cùng nhau tiến về nhà Chúa gặp Ðức Ki-tô. Chắc chắn chúng ta sẽ gặp Người, sẽ nhận ra Người khi bẻ bánh, trong lúc đợi chờ Người trở lại vinh quang."
+                }
+              ]
+            },
+            "candle_blessing_prayer": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  1055,
+                  1056
+                ]
+              },
+              "choices": {
+                "first": {
+                  "KR": "모든 빛의 샘",
+                  "EN": "Source of all light",
+                  "LA": "Omnis luminis fons",
+                  "IT": "Fonte e principio di ogni luce",
+                  "VN": "Nguồn ánh sáng thật"
+                }
+              },
+              "variants": {
+                "first": {
+                  "lines": [
                     {
                       "rubric": "Làm phép nến:"
                     },
                     {
                       "sp": "CT.",
                       "text": "Lạy Chúa là nguồn ánh sáng thật và là Ðấng tạo thành ánh sáng. Chúa đã chỉ cho cụ già Si-mê-on nhận ra Ðức Ki-tô chính là ánh sáng soi đường cho dân ngoại. Chúng con tha thiết nài xin Chúa ban phúc lành mà ✠ thánh hoá những cây nến này. Xin nhận lời dân Chúa đang tụ họp, miệng ca mừng Thánh Danh, tay cầm đèn cháy sáng: Ước gì chúng con luôn thẳng đường ngay lối tiến đến cùng Ðức Ki-tô là ánh sáng chẳng bao giờ tàn lụi. Người hằng sống và hiển trị muôn đời."
-                    },
-                    {
-                      "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
-                    },
-                    {
-                      "sp": "CT.",
-                      "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
                     }
                   ]
                 }
               }
+            },
+            "candle_procession_invitation": {
+              "source": {
+                "edition": "Sách lễ Rôma, ấn bản tiếng Việt lưu trong dự án",
+                "pdfPages": [
+                  1055,
+                  1056
+                ]
+              },
+              "lines": [
+                {
+                  "rubric": "Chủ tế thinh lặng rảy nước thánh. Chủ tế nhận nến và bắt đầu đi kiệu, ngài nói:"
+                },
+                {
+                  "sp": "CT.",
+                  "text": "Chúng ta cùng an vui tiến bước để chào đón Chúa Ki-tô."
+                }
+              ]
             }
           }
         }
