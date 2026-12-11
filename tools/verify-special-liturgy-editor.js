@@ -54,6 +54,12 @@ async function checkEditor(browser, base, backend, fixture) {
   await page.locator('a[href="/special-liturgies"]').click();
   await page.waitForFunction(() => document.querySelector('#entry').options.length === 9);
   assert.deepEqual(await page.locator('#entry option').evaluateAll(options => options.map(option => option.value)), ids);
+  assert.equal(await page.locator('#language,#compare-language').count(),0);
+  assert.equal(await page.locator('#country option:checked').textContent(),'대한민국');
+  assert.equal(await page.locator('#compare-country option:checked').textContent(),'미국');
+  const oneLine = () => page.evaluate(() =>
+    new Set(['entry','part','variant'].map(id => Math.round(document.getElementById(id).getBoundingClientRect().top))).size === 1);
+  assert(await oneLine());
   const title = async (key,left,right) => {
     await page.locator('[data-title-key="' + key + '"]').getByRole('button', {name:/제목 편집/}).click();
     await page.locator('#title-left').fill(left);
@@ -107,37 +113,86 @@ async function checkEditor(browser, base, backend, fixture) {
   await right.getByRole('button',{name:'삭제',exact:true}).last().click();
 
   const crib = page.locator('[data-rite="christmas_crib"]');
+  const heading = page.locator('[data-title-key="section:christmas_crib"]');
+  const intro = page.locator('[data-anchor="ordinary-section:1"]');
   const entrance = page.locator('[data-anchor="entrance"]');
   assert.equal(await entrance.locator('.order-title').textContent(),'입당송');
   assert.equal(await page.locator('[data-anchor="kyrie"] .order-title').textContent(),'자비송');
   assert.equal(await page.locator('[data-anchor="gloria"] .order-title').textContent(),'대영광송');
-  await crib.dragTo(entrance,{targetPosition:{x:12,y:5}});
-  assert.equal(await crib.getAttribute('data-anchor-position'),'ordinary-section:1');
-  await crib.getByRole('button',{name:/아래로$/}).click();
+  assert.equal(await heading.evaluate(row => row.nextElementSibling.dataset.rite),'christmas_crib');
+  assert.equal(await crib.evaluate(row => row.nextElementSibling.dataset.anchor),'ordinary-section:1');
+  assert(await crib.evaluate(row => row.getBoundingClientRect().left > row.previousElementSibling.getBoundingClientRect().left));
+  assert(await intro.evaluate(row => row.getBoundingClientRect().left < row.nextElementSibling.getBoundingClientRect().left));
+  for (const anchor of [intro,entrance]) {
+    assert.equal(await anchor.locator('button').count(),0);
+    assert.equal(await anchor.getAttribute('draggable'),null);
+  }
+  const drop = async (source,target,after) => {
+    const payload = await page.evaluateHandle(() => new DataTransfer());
+    await source.dispatchEvent('dragstart',{dataTransfer:payload});
+    await target.dispatchEvent('drop',{
+      dataTransfer:payload,
+      clientY:await target.evaluate((node,after) => {
+        const rect = node.getBoundingClientRect();
+        return after ? rect.bottom - 5 : rect.top + 5;
+      },after)
+    });
+    await payload.dispose();
+  };
+  await heading.dragTo(entrance,{sourcePosition:{x:8,y:8},targetPosition:{x:12,y:25}});
+  assert.equal(await heading.getAttribute('data-anchor-position'),'entrance');
   assert.equal(await crib.getAttribute('data-anchor-position'),'entrance');
   await crib.getByRole('button',{name:/위로$/}).click();
-  assert.equal(await crib.getAttribute('data-anchor-position'),'ordinary-section:1');
-  await crib.dragTo(entrance,{targetPosition:{x:12,y:30}});
-  assert.equal(await crib.getAttribute('data-anchor-position'),'entrance');
+  assert.equal(await crib.evaluate(row => row.nextElementSibling.dataset.titleKey),'section:christmas_crib');
+  await crib.getByRole('button',{name:/아래로$/}).click();
+  assert.equal(await heading.evaluate(row => row.nextElementSibling.dataset.rite),'christmas_crib');
   const offertory = page.locator('[data-anchor="offertory"]');
-  const payload = await page.evaluateHandle(() => new DataTransfer());
-  await crib.dispatchEvent('dragstart',{dataTransfer:payload});
-  await offertory.dispatchEvent('drop',{
-    dataTransfer:payload,
-    clientY:await offertory.evaluate(node => node.getBoundingClientRect().bottom - 5)
-  });
-  await payload.dispose();
+  await drop(heading,offertory,true);
+  assert.equal(await heading.getAttribute('data-anchor-position'),'offertory');
   assert.equal(await crib.getAttribute('data-anchor-position'),'offertory');
+  await drop(crib,offertory,false);
+  assert.equal(await crib.getAttribute('data-anchor-position'),'ordinary-section:3');
+  await drop(crib,heading,true);
+  assert.equal(await crib.getAttribute('data-anchor-position'),'offertory');
+  assert.equal(await heading.evaluate(row => row.nextElementSibling.dataset.rite),'christmas_crib');
 
   await title('section:christmas_crib','구유 예식 대제목','Edited crib section');
   await title('rite:christmas_crib','구유 예식 세부 제목','Edited crib title');
-  await title('ordinary-section:1','특수 시작 예식','Edited introductory rites');
-  await title('part:prayer_after','특수 영성체 후 기도','Edited prayer after communion');
+  const addCategory = async (kind,left,right) => {
+    await page.click('#add-part');
+    await page.selectOption('#category-kind',kind);
+    await page.locator('#title-left').fill(left);
+    await page.locator('#title-right').fill(right);
+    await page.click('#title-apply');
+    await page.waitForFunction(() => !document.querySelector('#title-dialog').open);
+    return (await page.locator('#part').inputValue()).split(':')[1];
+  };
+  const addedSection = await addCategory('section','새 예식 대분류','New rite heading');
+  assert.match(addedSection,/^editor_/u);
+  assert(await page.locator('#variant').isDisabled());
+  assert(await page.locator('#add-text').isDisabled());
+  const addedRite = await addCategory('rite','새 예식 소분류','New rite subsection');
+  const newHeading = page.locator('[data-title-key="section:' + addedSection + '"]');
+  const newRite = page.locator('[data-rite="' + addedRite + '"]');
+  assert.equal(await newHeading.evaluate(row => row.nextElementSibling.dataset.rite),addedRite);
+  assert(await newRite.evaluate(row => row.getBoundingClientRect().left > row.previousElementSibling.getBoundingClientRect().left));
+  await page.click('#add-text');
+  await left.locator('textarea').fill('추가한 특수 기도문입니다.');
+  await page.click('#add-text-right');
+  await right.locator('textarea').fill('New special prayer from the editor.');
+  await title('rite:' + addedRite,'수정한 새 소분류','Renamed rite subsection');
+  await newHeading.getByRole('button',{name:/아래로$/}).click();
+  assert.equal(await newHeading.getAttribute('data-anchor-position'),'prayer_offerings');
+  assert.equal(await newRite.getAttribute('data-anchor-position'),'prayer_offerings');
   await save('#save','KR');
   await save('#save-right','US');
   const saved = backend.entries('KR').find(item => item.id === 'christmas_vigil').entry;
   assert.deepEqual(saved.riteData.KR.christmas_crib.lines,[{rubric:changed},{sp:'',text:'첫 문장입니다.'}]);
-  assert(saved.insertRites.every(node => node.after === 'offertory'));
+  assert.deepEqual(saved.insertRites.map(node => [node.section || node.rite,node.after]),[
+    ['christmas_crib','offertory'],['christmas_crib','offertory'],
+    [addedSection,'prayer_offerings'],[addedRite,'prayer_offerings']
+  ]);
+  assert.equal(saved.ordinaryOrder,undefined);
   const translated = backend.entries('US').find(item => item.id === 'christmas_vigil').entry;
   const englishCrib = translated.riteData.EN.christmas_crib;
   assert.deepEqual(englishCrib.lines[0],{sp:'C.',text:'Edited English crib prayer.'});
@@ -147,17 +202,18 @@ async function checkEditor(browser, base, backend, fixture) {
   assert(spanishCrib.lines.some(row => row.text?.startsWith('Señor Dios, Padre nuestro')));
   assert(spanishCrib.lines.some(row => row.text?.startsWith('Oh Dios, Padre nuestro')));
   assert.equal(translated.titles['section:christmas_crib'].EN,'Edited crib section');
-  assert.equal(saved.titles['part:prayer_after'].KR,'특수 영성체 후 기도');
+  assert.equal(translated.titles['rite:' + addedRite].EN,'Renamed rite subsection');
 
   for (const width of [390,320]) {
     await page.setViewportSize({width,height:844});
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth,null,{timeout:5000});
+    assert(await oneLine());
     assert(await page.evaluate(() => document.querySelector('.editor-sidebar').getBoundingClientRect().top
       >= document.querySelector('.editor-passage').getBoundingClientRect().bottom));
     await page.locator('[data-rite="christmas_crib"]').getByRole('button',{name:/위로$/}).click();
     await page.waitForFunction(() => {
       const row = document.querySelector('[data-rite="christmas_crib"]');
-      return row.dataset.anchorPosition === 'ordinary-section:3';
+      return row.nextElementSibling.dataset.titleKey === 'section:christmas_crib';
     });
     await page.locator('[data-rite="christmas_crib"]').getByRole('button',{name:/아래로$/}).click();
   }
@@ -179,14 +235,25 @@ async function checkEditor(browser, base, backend, fixture) {
   for (const id of ids) {
     await page.selectOption('#entry',id);
     const movable = page.locator('#order [draggable=true]');
-    assert(await movable.count() > 1, id);
     assert.equal(await page.locator('#order .move-controls').count(),await movable.count(),id);
+    assert.equal(await page.locator('#order .anchor button, #order .anchor[draggable=true]').count(),0,id);
+    assert(await page.locator('#add-part').isEnabled());
   }
-  await page.selectOption('#entry','pentecost');
-  await page.locator('[data-anchor="Sequence"]').getByRole('button',{name:/아래로$/}).click();
+  await page.selectOption('#entry','easter_vigil');
+  assert.equal(await page.locator('[data-rite="vigil_reading_1"] button').count(),0);
+  await page.selectOption('#entry','holy_thursday');
+  const previousOrder = backend.entries('KR').find(item => item.id === 'holy_thursday').entry.order;
+  const addedExplicit = await addCategory('rite','성목요일에 추가한 예식','Additional Holy Thursday rite');
   await save('#save','KR');
-  const order = backend.entries('KR').find(item => item.id === 'pentecost').entry.ordinaryOrder;
-  assert(order.indexOf('Sequence') > order.indexOf('gospel_accl'));
+  const newOrder = backend.entries('KR').find(item => item.id === 'holy_thursday').entry.order;
+  assert(newOrder.some(node => node.rite === addedExplicit));
+  assert.deepEqual(newOrder.filter(node => node.rite !== addedExplicit),previousOrder);
+  await page.selectOption('#entry','ash_wednesday');
+  await page.selectOption('#compare-country','TW');
+  await page.waitForFunction(() => !document.getElementById('editor').hidden);
+  await page.getByRole('button',{name:'Google →',exact:true}).first().click();
+  await page.waitForFunction(() => document.querySelector('#translator-output').value === 'google-ZH');
+  assert.equal(translations.at(-1).targetLanguage,'ZH');
   await page.screenshot({path:path.join(fixture,'editor-mobile.png'), fullPage:true});
   await page.close();
 }
@@ -239,6 +306,10 @@ async function checkApp(browser, base, published, width) {
     christmas.riteText = document.querySelector('[data-part-id="christmas_crib"]')?.textContent;
     christmas.sectionTitles = [...document.querySelectorAll('#missal-root .section-bar')].map(node => node.textContent);
     christmas.prayerTitle = document.querySelector('[data-part-id="prayer_after"] .pc-header-row')?.textContent;
+    const customRite = window.uploadedCountrySpecialLiturgies.KR.vigils.find(item => item.id === 'christmas_vigil')
+      .insertRites.find(node => node.rite?.startsWith('editor_')).rite;
+    christmas.customRite = customRite;
+    christmas.customText = document.querySelector('[data-part-id="' + customRite + '"]')?.textContent;
     const presentation = await select(2,2);
     for (const form of ['procession','solemn_entrance']) {
       state.options.blessing_of_candles = form;
@@ -281,8 +352,12 @@ async function checkApp(browser, base, published, width) {
   assert(result.christmas.riteText.includes('Edited English stage direction.'));
   assert(result.christmas.riteText.includes('구유 예식 세부 제목') && result.christmas.riteText.includes('Edited crib title'));
   assert(result.christmas.sectionTitles.some(title => title.includes('구유 예식 대제목') && title.includes('Edited crib section')));
-  assert(result.christmas.sectionTitles.some(title => title.includes('특수 시작 예식') && title.includes('Edited introductory rites')));
-  assert(result.christmas.prayerTitle.includes('특수 영성체 후 기도') && result.christmas.prayerTitle.includes('Edited prayer after communion'));
+  assert(result.christmas.sectionTitles.some(title => title.includes('새 예식 대분류') && title.includes('New rite heading')));
+  assert(result.christmas.customText.includes('수정한 새 소분류') && result.christmas.customText.includes('Renamed rite subsection'));
+  assert(result.christmas.customText.includes('추가한 특수 기도문입니다.') && result.christmas.customText.includes('New special prayer from the editor.'));
+  before(result.christmas,'prayer_offerings',result.christmas.customRite);
+  assert(result.christmas.sectionTitles.some(title => title.includes('시작 예식')));
+  assert(result.christmas.prayerTitle.includes('영성체 후 기도'));
   for (const form of ['procession','solemn_entrance']) {
     const blessing = result.presentation[form];
     assert(blessing.includes('모든 빛의 샘이시며 근원이신 하느님') && blessing.includes('참빛이신 하느님'));
@@ -296,7 +371,7 @@ async function checkApp(browser, base, published, width) {
   assert(!result.ash.parts.some(id => ['gloria','creed','penitential'].includes(id)));
   assert(!result.friday.parts.includes('eucharist') && result.friday.parts.includes('lords_prayer'));
   assert(result.easter.parts.includes('vigil_reading_7'));
-  before(result.pentecost,'gospel_accl','Sequence');
+  before(result.pentecost,'Sequence','gospel_accl');
   for (const [index,left,right] of [
     [0,'天主教會台灣地區主教團','Fondazione di Religione'],
     [1,'Secretariado Nacional de Liturgia','Edições CNBB'],

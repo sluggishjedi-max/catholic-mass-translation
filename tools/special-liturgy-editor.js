@@ -3,6 +3,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const { spawnSync } = require('node:child_process');
 const { buildFirebaseUploadPayload } = require('./firebase-upload-support');
+const { COUNTRIES } = require('../functions/daily-schema');
 
 const clone = value => JSON.parse(JSON.stringify(value));
 function merge(base = {}, override = {}) {
@@ -17,13 +18,14 @@ function merge(base = {}, override = {}) {
 function createSpecialEditorBackend({ root = path.resolve(__dirname, '..'), countryIds = [] } = {}) {
   const registryPath = path.join(root, 'JS file', 'country_special_liturgies_v29.js');
   const compiler = path.join(root, 'tools', 'build-special-liturgies.py');
+  const supportedCountries = new Set([...countryIds, ...Object.keys(COUNTRIES)]);
   function registry() {
     const context = {};
     vm.runInNewContext(fs.readFileSync(registryPath, 'utf8'), context);
     return context.countrySpecialLiturgies;
   }
   function countryFiles(country) {
-    const profile = registry().countries[country] || (countryIds.includes(country) && { jurisdiction: country, allSouls: {} });
+    const profile = registry().countries[country] || (supportedCountries.has(country) && { jurisdiction: country, allSouls: {} });
     if (!profile || !/^[A-Z]{2,4}(?:-[A-Z]{2,3})?$/.test(country)) throw new Error('지원하지 않는 국가입니다.');
     const file = profile.definitionFile ? path.basename(profile.definitionFile, '.py') : country.toLowerCase().replaceAll('-', '_');
     if (!/^[a-z_]+$/.test(file)) throw new Error('국가 전례 파일이 없습니다.');
@@ -76,8 +78,12 @@ function createSpecialEditorBackend({ root = path.resolve(__dirname, '..'), coun
   }
   function state() {
     const data = registry();
-    const codes = [...new Set(['KR', ...countryIds, ...Object.keys(data.countries)])];
-    return { countries: codes.map(code => ({ code, draftGroup: data.countries[code]?.definitionFile || code })), languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
+    const codes = [...new Set(['KR', ...supportedCountries, ...Object.keys(data.countries)])];
+    const countries = codes.map(code => {
+      const [name, language] = COUNTRIES[code] || (code === 'INTL' ? ['공통 전례','EN'] : [code,code]);
+      return { code, name, language, draftGroup: data.countries[code]?.definitionFile || code };
+    });
+    return { countries, languages: ['KR','VN','EN','JP','LA','ZH','IT','PT','ES','DE'] };
   }
   function firebaseExport() {
     const directory = path.join(root, 'tools', 'special_liturgies', 'editor_overrides');

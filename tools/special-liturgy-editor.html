@@ -24,6 +24,11 @@
     .controls,.row-card,.card{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 24px #1720330b}
     .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
     .section-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;grid-column:1/-1}
+    .liturgy-fields{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.35fr .85fr;gap:8px;align-items:end}
+    .liturgy-fields>*{min-width:0}
+    .liturgy-fields select{font-size:14px;min-height:36px}
+    .part-heading{display:flex;gap:4px;align-items:center;justify-content:space-between;margin-bottom:4px}
+    .part-heading button{padding:2px 7px;font-size:12px;white-space:nowrap}
     .columns-head,.row-card,.comparison-tools,.savebar{display:grid;grid-template-columns:minmax(0,1fr) 118px minmax(0,1fr);gap:12px}
     .columns-head{padding:0 14px;margin:18px 0 8px;font-weight:900}
     .columns-head span:last-child{text-align:right}
@@ -35,18 +40,23 @@
     .translate-stack{display:flex;flex-direction:column;justify-content:center;gap:7px}
     .blank{background:#fafbfc;border:1px dashed #cbd3e2;border-radius:10px;padding:12px}
     .order-list{list-style:none;padding:0}
-    .order-list li{border:1px solid var(--line);border-radius:10px;margin:5px 0;padding:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;overflow-wrap:anywhere}
+    .order-list li{border:1px solid var(--line);border-radius:10px;margin:5px 0;padding:8px;display:flex;gap:7px;align-items:center;overflow-wrap:anywhere}
+    .order-list .order-heading{font-weight:800;margin-top:12px}
+    .order-list .order-child{margin-inline-start:clamp(12px,3vw,28px)}
+    .order-list button{padding:5px 8px;white-space:nowrap}
     .order-list .anchor{background:#f3f5fa;color:#48536c}
     .order-list .rite{background:#eef3ff;cursor:grab}
     .order-list .over-before{box-shadow:inset 0 3px var(--blue)}
     .order-list .over-after{box-shadow:inset 0 -3px var(--blue)}
-    .order-list .move-controls{margin-left:auto;display:flex;flex-wrap:wrap;gap:5px}
-    .order-title{flex:1 1 165px}
+    .order-list .move-controls{display:flex;gap:4px}
+    .order-title{flex:1;min-width:0}
     .savebar{position:sticky;bottom:12px;z-index:4;margin:16px 0}
     .translator-fields{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:end;margin-bottom:10px}
     .translator-boxes,.title-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
     dialog{width:min(550px,calc(100% - 24px));border:1px solid var(--line);border-radius:16px;padding:18px;color:inherit}
     dialog::backdrop{background:#17203355}
+    #category-type{margin-bottom:10px}
+    #category-type[hidden]{display:none}
     #definition{min-height:300px;font-family:monospace;margin:10px 0}
     #status{min-height:1.5em;color:#16845b;overflow-wrap:anywhere}
     #status.error{color:#ad2434}
@@ -60,7 +70,11 @@
       .comparison-tools>span,.savebar>span{display:none}
       .row-card .editor::before{content:attr(data-label);display:block;margin-bottom:6px;color:var(--muted);font-size:12px;font-weight:800}
     }
-    @media(max-width:470px){.translator-boxes,.title-fields{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:470px){
+      .translator-boxes,.title-fields{grid-template-columns:minmax(0,1fr)}
+      .liturgy-fields{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,.8fr);gap:5px}
+      .liturgy-fields select{padding-inline:5px}
+    }
   </style>
   <script defer src="/editor-layout.js"></script>
   <script defer src="/firebase-upload-client.js"></script>
@@ -76,11 +90,17 @@
     <div class="section-tools">
       <label>원문 국가<select id="country"></select></label>
       <label>번역문 국가<select id="compare-country"></select></label>
-      <label>원문 언어<select id="language"></select></label>
-      <label>번역문 언어<select id="compare-language"></select></label>
-      <label>전례<select id="entry"></select></label>
-      <label>구절·예식<select id="part"></select></label>
-      <label>양식<select id="variant"></select></label>
+      <div class="liturgy-fields">
+        <label for="entry">전례<select id="entry"></select></label>
+        <div>
+          <div class="part-heading">
+            <label for="part">구절·예식</label>
+            <button id="add-part" type="button" aria-label="구절·예식에 분류 추가" disabled>＋ 추가</button>
+          </div>
+          <select id="part"></select>
+        </div>
+        <label for="variant">양식<select id="variant"></select></label>
+      </div>
       <label>전례명<input id="name" type="text"></label>
     </div>
     <div class="control-actions"><button id="upload" type="button" disabled>Firebase에 업로드</button></div>
@@ -122,7 +142,7 @@
     </div>
     <section class="card">
       <h2>전례 순서</h2>
-      <p id="order-help">항목 위쪽에 놓으면 그 앞에, 아래쪽에 놓으면 그 뒤에 놓입니다. ↑ ↓ 버튼으로도 이동할 수 있습니다.</p>
+      <p id="order-help">특수 전례 항목을 끌거나 ↑·↓ 버튼으로 이동할 수 있습니다.</p>
       <ol id="order" class="order-list" aria-describedby="order-help"></ol>
     </section>
     <section class="card">
@@ -137,13 +157,14 @@
 <dialog id="title-dialog" aria-labelledby="title-dialog-heading">
   <form method="dialog">
     <h2 id="title-dialog-heading">전례 제목 편집</h2>
+    <label id="category-type" hidden>분류<select id="category-kind"><option value="section">대분류</option><option value="rite">소분류</option></select></label>
     <div class="title-fields">
       <label>원문 제목<input id="title-left" type="text" maxlength="180"></label>
       <label>번역문 제목<input id="title-right" type="text" maxlength="180"></label>
     </div>
     <div class="row-actions">
       <button id="title-apply" class="primary" value="apply">적용</button>
-      <button value="cancel">취소</button>
+      <button value="cancel" formnovalidate>취소</button>
     </div>
   </form>
 </dialog>
