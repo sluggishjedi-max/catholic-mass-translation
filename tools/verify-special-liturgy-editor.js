@@ -320,10 +320,14 @@ async function checkEditor(browser, base, backend, fixture) {
     for (const variant of Object.values(prayers)) assert(variant.lines.some(line => line.text?.length > 80));
   }
   await page.selectOption('#entry','presentation_of_the_lord');
+  assert.equal(await page.locator('#part option[value="section:candle_rites"]').textContent(), '초 축복과 행렬');
+  assert.equal((await page.locator('#part option[value="riteData:blessing_of_candles"]').textContent()).trim(), '예식 시작');
+  assert.equal((await page.locator('#part option[value="riteData:candle_processional_chant"]').textContent()).trim(), '행렬');
+  assert.equal(await page.locator('#part option[value="riteData:candle_procession_invitation"]').count(), 0);
   for (const [part, variants] of [
     ['blessing_of_candles',[':procession',':solemn_entrance']],
-    ['candle_blessing_prayer',[':first',':second']],
-    ['candle_processional_chant',[':canticum',':sion']]
+    ['candle_blessing_prayer',[':',':first',':second']],
+    ['candle_processional_chant',[':',':canticum',':sion']]
   ]) {
     await page.selectOption('#part','riteData:' + part);
     assert.deepEqual(await page.locator('#variant option').evaluateAll(rows=>rows.map(row=>row.value)),variants);
@@ -419,10 +423,10 @@ async function checkApp(browser, base, published, width) {
     const gathering = 'blessing_of_candles';
     const blessing = 'candle_blessing_prayer';
     const chant = 'candle_processional_chant';
-    const presentationParts = [gathering,'candle_address',blessing,'candle_procession_invitation',chant];
+    const presentationParts = [gathering,'candle_address',blessing,chant];
     const candlePart = id => document.querySelector('[data-part-id="' + id + '"]');
     const selectCandleOption = (id, value) => {
-      const control = candlePart(id).querySelector('select');
+      const control = candlePart(id).querySelector('.inline-option-control-row select');
       control.value = value;
       control.dispatchEvent(new Event('change',{bubbles:true}));
     };
@@ -431,6 +435,18 @@ async function checkApp(browser, base, published, width) {
       part.querySelectorAll('select').forEach(select => select.remove());
       return [id,part.textContent];
     }));
+    const major = [...document.querySelectorAll('#missal-root .section-bar-primary')].filter(node => node.textContent === '초 축복과 행렬');
+    presentation.majorCount = major.length;
+    presentation.majorPrecedesOpening = major[0]?.parentElement.nextElementSibling === candlePart(gathering);
+    presentation.formLabels = [...candlePart(gathering).querySelector('.inline-option-control-row select').options].map(option => option.textContent);
+    presentation.headerHasMenu = presentationParts.some(id => candlePart(id).querySelector('.pc-header-row select'));
+    presentation.candleHeadings = presentationParts.map(id => candlePart(id).querySelector('.pc-header-row').textContent);
+    const optionAfterText = (id, text) => {
+      const control = candlePart(id).querySelector('.eucharist-inline-options');
+      return !!control && [...candlePart(id).children].slice(0,[...candlePart(id).children].indexOf(control)).some(row => row.textContent.includes(text));
+    };
+    presentation.blessingMenuAfterRubric = optionAfterText(blessing,'초를 축복한다');
+    presentation.chantMenuAfterRubric = optionAfterText(chant,'모두 촛불을 들고 행렬한다');
     presentation.first = candleSnapshot();
     selectCandleOption(blessing,'second');
     presentation.secondBlessing = candleSnapshot();
@@ -438,6 +454,29 @@ async function checkApp(browser, base, published, width) {
     presentation.secondChant = candleSnapshot();
     selectCandleOption(gathering,'solemn_entrance');
     presentation.solemnEntrance = candleSnapshot();
+    const gospel = {
+      cit_kr:'루카 2,22-40', cit_en:'Luke 2:22-40 or 2:22-32',
+      optionCits_kr:[{cit_kr:'루카 2,22-40'},{cit_kr:'루카 2,22-32'}],
+      optionCits_en:[{cit_en:'Luke 2:22-40 or 2:22-32'},{cit_en:''}],
+      kr_lines:[parsedLine('','시메온은 아기를 두 팔에 받아 안고 하느님을 찬미하였다. 이어 시메온과 한나 이야기가 계속되었다.','body'),parsedLine('','또는:'),parsedLine('','시메온은 아기를 두 팔에 받아 안고 하느님을 찬미하였다.','body')],
+      en_lines:[parsedLine('','Simeon took the child in his arms and blessed God. Afterwards Simeon and Anna spoke to the family about the child.','body'),parsedLine('','Or:'),parsedLine('','Simeon took the child in his arms and blessed God.','body')]
+    };
+    const readings = {gospel};
+    applyCachedVariantAlignments(readings, new Date(2026,1,2,12));
+    applyDailyReadingsToMassData(readings);
+    render();
+    const gospelPart = candlePart('gospel');
+    presentation.gospelOptions = [...gospelPart.querySelector('select').options].map(option => option.textContent);
+    presentation.gospelCitations = Object.values(massData.find(item => getBaseId(item.id) === 'gospel').variants)
+      .map(variant => [variant.cit.cit_kr, variant.cit.cit_en]);
+    const selectGospel = value => {
+      const control = candlePart('gospel').querySelector('select');
+      control.value = value;
+      control.dispatchEvent(new Event('change',{bubbles:true}));
+      return candlePart('gospel').textContent;
+    };
+    presentation.gospelLong = selectGospel('A');
+    presentation.gospelShort = selectGospel('B');
     const ash = await select(2,18);
     ash.blessing = document.querySelector('[data-part-id="blessing_and_distribution_of_ashes"]').textContent;
     const part = massData.find(item => getBaseId(item.id) === 'gospel_accl');
@@ -497,7 +536,24 @@ async function checkApp(browser, base, published, width) {
   for (const part of Object.keys(first).filter(id => id !== 'blessing_of_candles')) {
     assert.equal(secondChant[part],solemnEntrance[part],part);
   }
-  assert(first.candle_procession_invitation.includes('평화의 행렬을 합시다'));
+  assert.equal(result.presentation.majorCount,1);
+  assert(result.presentation.majorPrecedesOpening);
+  assert.deepEqual(result.presentation.formLabels,['제1양식: 행렬','제2양식: 성대한 입당']);
+  assert(!result.presentation.headerHasMenu);
+  for (const [index, title] of ['예식 시작','촛불 점화와 권고','초 축복 기도','행렬'].entries()) {
+    assert(result.presentation.candleHeadings[index].includes(title));
+  }
+  assert(!result.presentation.candleHeadings.some(heading => /[567]\.\s|행렬 시작|행렬 노래/u.test(heading)));
+  assert(result.presentation.blessingMenuAfterRubric);
+  assert(result.presentation.chantMenuAfterRubric);
+  assert(!result.presentation.parts.includes('candle_procession_invitation'));
+  assert.deepEqual(result.presentation.gospelCitations,[['루카 2,22-40','Luke 2:22-40'],['루카 2,22-32','Luke 2:22-32']]);
+  assert.deepEqual(result.presentation.gospelOptions,['고유 복음 (긴 복음)','고유 복음 (짧은 복음)']);
+  assert(result.presentation.gospelLong.includes('시메온과 한나') && result.presentation.gospelLong.includes('Simeon and Anna'),result.presentation.gospelLong);
+  assert(result.presentation.gospelShort.includes('시메온은 아기를 두 팔에') && result.presentation.gospelShort.includes('Simeon took the child'));
+  assert(!result.presentation.gospelShort.includes('시메온과 한나'));
+  assert(first.candle_processional_chant.includes('평화의 행렬을 합시다'));
+  assert(secondChant.candle_processional_chant.includes('평화의 행렬을 합시다'));
   before(result.presentation,'blessing_of_candles','candle_blessing_prayer');
   before(result.presentation,'candle_blessing_prayer','candle_processional_chant');
   before(result.presentation,'candle_processional_chant','entrance');

@@ -17326,6 +17326,23 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     const commonDailyVariantSectionIds = new Set(['entrance', 'collect', 'gospel_accl', 'prayer_offerings', 'communion', 'prayer_after']);
     const aiAlignedVariantSectionIds = new Set(['psalm', ...commonDailyVariantSectionIds]);
 
+    function expandCombinedReadingOptionCitations(section, lower, optionCount) {
+        if (optionCount < 2) return;
+        const field = 'cit_' + lower;
+        const existing = section['optionCits_' + lower] || [];
+        if (existing.slice(1).some(entry => cleanNodeText(entry?.[field]))) return;
+        const combined = strictReadingOptionCitation(section, lower, 0);
+        const options = combined.split(/\s+(?:또는|hoặc|hoac|o bien|oppure|ou|oder|or|vel)\s+|\s*(?:或いは|または|又は|或)\s*/iu);
+        if (options.length !== optionCount || !bibleCitation.parse(options[0], lower)) return;
+        const bookPrefix = options[0].match(/^(.*?)\d+\s*[:.,・、]/u)?.[1] || '';
+        const citations = options.map((reference, index) => {
+            if (index && /^\d+\s*[:.,・、]\s*\d/u.test(reference)) return bookPrefix + reference;
+            return reference;
+        });
+        if (!citations.every(reference => bibleCitation.parse(reference, lower))) return;
+        section['optionCits_' + lower] = citations.map((citation, index) => ({...existing[index], [field]:citation}));
+    }
+
     function selectableOptionMapFromData(newData, baseId = '') {
         const optionMap = {};
         let maxOptions = 1;
@@ -17336,6 +17353,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             const options = dedupeParsedAlternatives(baseId, splitParsedAlternatives(normalized))
                 .filter(option => Array.isArray(option) && option.length);
             if (!options.length) return;
+            if (citedVariantSectionIds.has(baseId)) expandCombinedReadingOptionCitations(newData, lower, options.length);
             optionMap[lower] = options;
             maxOptions = Math.max(maxOptions, options.length);
         });
@@ -23191,10 +23209,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 data.lines = item.lines ? JSON.parse(JSON.stringify(item.lines)) : [];
             }
 
+            const inlineOptionContext = { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() };
+            if (item.__countrySpecialRite) data.lines = expandEucharistInlineOptions(data.lines, inlineOptionContext);
             if (baseId === 'eucharist' || item.isEucharist) {
                 const selectedForm = state.options.eucharist || '2';
                 const songChoice = getSelectedEucharistSongKey(item);
-                const inlineOptionContext = { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() };
                 let compiledLines = markEucharistLines(item.common_dialogue, 'dialogue');
                 const frame = item.formFrames?.[selectedForm];
                 if (selectedForm === '1') {
@@ -23295,10 +23314,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     return;
                 }
                 if (line && line.type === 'inlineOptionControl') {
-                    const context = { isStacked, leftKey: leftL.toLowerCase(), rightKey: rightL.toLowerCase() };
-                    const original = genEucharistInlineOptionControl(line, leftL, context);
+                    const original = genEucharistInlineOptionControl(line, leftL, inlineOptionContext);
                     if (leftL !== rightL) {
-                        const translated = genEucharistInlineOptionControl(line, rightL, context);
+                        const translated = genEucharistInlineOptionControl(line, rightL, inlineOptionContext);
                         appendWholeTextRow(partContainer, original, translated, 'eucharist-inline-options', isStacked);
                     } else if (original) {
                         partContainer.insertAdjacentHTML('beforeend', original);

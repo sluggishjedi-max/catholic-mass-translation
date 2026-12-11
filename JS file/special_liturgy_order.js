@@ -145,16 +145,18 @@
       if (node.optionalText && visibleData.every(data => !data.lines?.length && !Object.keys(data.variants || {}).length)) continue;
       const availableChoices = Object.assign({}, ...visibleData.slice().reverse().map(data => data.choices));
       const choices = node.choices || (Object.keys(availableChoices).length ? availableChoices : undefined);
+      const inline = Boolean(choices && node.inlineChoices);
       const scriptureChoices = Object.values(perLanguage).some(data=>data.__scriptureChoices);
       const toLines = choice => {
         const bodies = Object.fromEntries(SUPPORTED_LANGS.map(lang => {
-          const selected = (choice && perLanguage[lang].variants?.[choice]) || perLanguage[lang];
+          const base = perLanguage[lang];
+          const selected = choice ? base.variants?.[choice] || (inline ? {} : base) : base;
           let lines = selected.lines || [];
           if (choice && scriptureChoices && !perLanguage[lang].variants?.[choice] && choice !== 'A') lines = [];
           if (!node.sourceOnly && !choices && !Array.isArray(selected.lines) && !lines.length) lines = [{rubric:missingText(lang)}];
           return [lang,lines];
         }));
-        const length = Math.max(1, ...Object.entries(bodies).filter(([lang])=>activeLanguages.has(lang)).map(([,lines])=>lines.length));
+        const length = Math.max(inline ? 0 : 1, ...Object.entries(bodies).filter(([lang])=>activeLanguages.has(lang)).map(([,lines])=>lines.length));
         return Array.from({length}, (_, index) => Object.assign(node.sourceOnly ? {__sourceOnlyOriginal:true} : {}, Object.fromEntries(SUPPORTED_LANGS.flatMap(lang => {
           let line = bodies[lang][index] || {};
           if (!perLanguage[lang].edited && !perLanguage[lang].variants?.[choice]?.edited && line.text === 'Or:') line = {rubric:localized({KR:'또는',EN:'Or:',VN:'Hoặc:',JP:'または',LA:'Vel:',ZH:'或',IT:'Oppure:',PT:'Ou:',ES:'O bien:',DE:'Oder:'},lang)};
@@ -168,8 +170,12 @@
         return citation ? [[`cit_${lang.toLowerCase()}`,citation]] : [];
       }));
       const cit = citationFor();
-      const item = {id:key, type:choices ? 'selectable' : 'part', header:header(node.names), cit, lines:toLines(), __countrySpecialRite:true, __specialWhen:node.when, __specialTitles:titleOverrides('rite:' + key)};
-      if (choices) {
+      const item = {id:key, type:choices && !inline ? 'selectable' : 'part', header:header(node.names), cit, lines:toLines(), __countrySpecialRite:true, __specialWhen:node.when, __specialTitles:titleOverrides('rite:' + key)};
+      if (inline) {
+        const options = Object.fromEntries(Object.entries(choices).map(([choice,names]) => [choice, {label:header(names), lines:toLines(choice)}]));
+        item.lines.push({type:'optionBlock', optionKey:key, defaultOption:node.default, label:item.header,
+          showControl:Object.keys(options).length > 1, options});
+      } else if (choices) {
         item.variants = Object.fromEntries(Object.entries(choices).map(([choice,names]) => [choice,{label:header(names), header:item.header, cit:citationFor(choice), lines:toLines(choice)}]));
         if (!item.variants[state.options[key]]) state.options[key] = node.default || Object.keys(choices)[0];
       }

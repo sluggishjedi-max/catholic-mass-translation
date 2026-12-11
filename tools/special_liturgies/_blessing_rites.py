@@ -148,11 +148,12 @@ CANDLE_CHANTS = {
 }
 
 
-def candle_options(source, labels, variants, introduction=()):
+def candle_options(source, labels, variants, introduction):
     return {
         "source": source,
         "choices": {key: labels[key] for key in variants},
-        "variants": {key: {"lines": [*introduction, *lines]} for key, lines in variants.items()},
+        "lines": introduction,
+        "variants": {key: {"lines": lines} for key, lines in variants.items()},
     }
 
 
@@ -169,10 +170,9 @@ def candles(edition, pages, procession, solemn_entrance, *, address, prayers,
         },
         "candle_address": {"source": source, "lines": address},
         "candle_blessing_prayer": candle_options(source, CANDLE_PRAYERS, prayers, invocation),
-        "candle_procession_invitation": {"source": source, "lines": invitation},
+        "candle_processional_chant": candle_options(source, CANDLE_CHANTS, chants, [*invitation, chant_intro])
+        if chants else {"source": source, "lines": invitation},
     }
-    if chants:
-        parts["candle_processional_chant"] = candle_options(source, CANDLE_CHANTS, chants, [chant_intro])
     return parts
 
 

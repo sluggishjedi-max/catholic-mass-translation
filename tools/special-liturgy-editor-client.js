@@ -163,8 +163,10 @@ function selectedPart(side, create = false) {
   const [cycle, variant] = $('variant').value.split(':');
   let value = part;
   if (cycle) value = create ? ((part.byCycle ||= {})[cycle] ||= {lines:structuredClone(storedLines(part))}) : part.byCycle?.[cycle] || part;
-  if (variant) value = create ? ((value.variants ||= {})[variant] ||= {lines:structuredClone(storedLines(value))}) : value?.variants?.[variant] || value;
-  return value;
+  if (!variant) return value;
+  const inline = selectedRiteNodes([side]).some(node => node.inlineChoices);
+  if (create) return (value.variants ||= {})[variant] ||= {lines:inline ? [] : structuredClone(storedLines(value))};
+  return value.variants?.[variant] || (inline ? undefined : value);
 }
 function storedLines(value) {
   if (typeof value === 'string') return [{text:value}];
@@ -179,18 +181,22 @@ function editLines(side, update) {
   delete part.text;
   changed(side.draft);
 }
+function selectedRiteNodes(sides) {
+  const partId = $('part').value.split(':')[1];
+  return sides.flatMap(side => side.draft ? orderedNodes(side.draft.entry) : []).filter(node => node.rite === partId);
+}
 function renderVariants() {
   const source = binding('left'), translation = binding('right');
   const base = getPart(source), reference = getPart(translation);
-  const partId = $('part').value.split(':')[1];
   $('variant').disabled = !hasBodySelection();
   if ($('variant').disabled) {
     options($('variant'),[]);
     renderRows();
     return;
   }
-  const optionNames = [translation,source].flatMap(side => (side.draft ? orderedNodes(side.draft.entry) : []))
-    .filter(node => node.rite === partId).reduce((all,node) => ({...all,...node.choices}),{});
+  const nodes = selectedRiteNodes([translation,source]);
+  const optionNames = Object.assign({}, ...nodes.map(node => node.choices));
+  const inline = nodes.some(node => node.inlineChoices);
   const variants = [];
   for (const cycle of ['', 'A', 'B', 'C']) {
     const left = cycle ? base?.byCycle?.[cycle] : base;
@@ -198,8 +204,9 @@ function renderVariants() {
     if (cycle && !left && !right) continue;
     const names = {...optionNames, ...right?.choices, ...left?.choices};
     const keys = [...new Set([...Object.keys(left?.variants || {}), ...Object.keys(right?.variants || {})])];
+    if (keys.length && inline && (Array.isArray(left?.lines) || Array.isArray(right?.lines))) keys.unshift('');
     for (const key of keys.length ? keys : ['']) {
-      const label = [cycle && cycle + '해', localized(names[key],source.lang) || key || '기본'].filter(Boolean).join(' · ');
+      const label = [cycle && cycle + '해', localized(names[key],source.lang) || key || (keys.length > 1 ? '공통' : '기본')].filter(Boolean).join(' · ');
       variants.push([cycle + ':' + key,label]);
     }
   }

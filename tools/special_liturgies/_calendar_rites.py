@@ -27,22 +27,26 @@ PRESENTATION = {
     "include": ["gloria"],
     "insertRites": [
         {
-            "rite": "blessing_of_candles", "at": "start", "default": "procession",
+            "section": "candle_rites", "at": "start",
             "names": {"KR": "초 축복과 행렬", "EN": "Blessing of Candles and Procession",
                       "LA": "Benedictio candelarum et processio", "IT": "Benedizione delle candele e processione",
                       "VN": "Làm phép và kiệu nến"},
+        },
+        {
+            "rite": "blessing_of_candles", "at": "start", "default": "procession", "inlineChoices": True,
+            "names": {"KR": "예식 시작", "EN": "Beginning of the Rite",
+                      "LA": "Initium ritus", "IT": "Inizio del rito", "VN": "Bắt đầu nghi thức"},
             "choices": {
-                "procession": {"KR": "제1양식 (1항) · 행렬", "EN": "First Form: Procession", "IT": "Prima forma: Processione",
+                "procession": {"KR": "제1양식: 행렬", "EN": "First Form: Procession", "IT": "Prima forma: Processione",
                                "LA": "Forma prima: Processio", "VN": "Hình thức 1: Kiệu nến"},
-                "solemn_entrance": {"KR": "제2양식 (9항) · 성대한 입당", "EN": "Second Form: Solemn Entrance",
+                "solemn_entrance": {"KR": "제2양식: 성대한 입당", "EN": "Second Form: Solemn Entrance",
                                     "IT": "Seconda forma: Ingresso solenne", "LA": "Forma secunda: Introitus sollemnis",
                                     "VN": "Hình thức 2: Nghi thức nhập lễ trọng thể"},
             },
         },
         rite("candle_address", "촛불 점화와 권고", "Lighting the Candles and Address", at="start", optionalText=True),
-        rite("candle_blessing_prayer", "5. 초 축복 기도", "5. Blessing Prayer", at="start"),
-        rite("candle_procession_invitation", "6. 행렬 시작", "6. Beginning the Procession", at="start"),
-        rite("candle_processional_chant", "7. 행렬 노래", "7. Processional Chant", at="start", optionalText=True),
+        rite("candle_blessing_prayer", "초 축복 기도", "Blessing of the Candles", at="start", inlineChoices=True),
+        rite("candle_processional_chant", "행렬", "Procession", at="start", inlineChoices=True),
     ],
     "riteData": CANDLES,
 }
