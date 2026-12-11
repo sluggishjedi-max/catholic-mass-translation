@@ -89,7 +89,7 @@
     "REV": "Bài trích sách Khải huyền của thánh Gio-an tông đồ."
   },
   "books": {
-    "GEN": {"koreanName":"창세기","name":"St","aliases":["St"],"koreanKey":"창세"},
+    "GEN": {"koreanName":"창세기","name":"St","aliases":["St","Sáng thế"],"koreanKey":"창세"},
     "EXO": {"koreanName":"탈출기","name":"Xh","aliases":["Xh"],"koreanKey":"탈출"},
     "LEV": {"koreanName":"레위기","name":"Lv","aliases":["Lv"],"koreanKey":"레위"},
     "NUM": {"koreanName":"민수기","name":"Ds","aliases":["Ds"],"koreanKey":"민수"},
@@ -137,7 +137,7 @@
     "MAL": {"koreanName":"말라키서","name":"Ml","aliases":["Ml"],"koreanKey":"말라"},
     "MAT": {"koreanName":"마태오 복음","name":"Mt","aliases":["Mt"],"koreanKey":"마태"},
     "MRK": {"koreanName":"마르코 복음","name":"Mc","aliases":["Mc"],"koreanKey":"마르"},
-    "LUK": {"koreanName":"루카 복음","name":"Lc","aliases":["Lc"],"koreanKey":"루카"},
+    "LUK": {"koreanName":"루카 복음","name":"Lc","aliases":["Lc","Luca","Lu-ca"],"koreanKey":"루카"},
     "JHN": {"koreanName":"요한 복음","name":"Ga","aliases":["Ga"],"koreanKey":"요한"},
     "ACT": {"koreanName":"사도행전","name":"Cv","aliases":["Cv"],"koreanKey":"사도"},
     "ROM": {"koreanName":"로마서","name":"Rm","aliases":["Rm"],"koreanKey":"로마"},
@@ -153,7 +153,7 @@
     "2TI": {"koreanName":"티모테오 2서","name":"2 Tm","aliases":["2 Tm"],"koreanKey":"2티모"},
     "TIT": {"koreanName":"티토서","name":"Tt","aliases":["Tt"],"koreanKey":"티토"},
     "PHM": {"koreanName":"필레몬서","name":"Plm","aliases":["Plm"],"koreanKey":"필레"},
-    "HEB": {"koreanName":"히브리서","name":"Hr","aliases":["Hr"],"koreanKey":"히브"},
+    "HEB": {"koreanName":"히브리서","name":"Hr","aliases":["Hr","Dt"],"koreanKey":"히브"},
     "JAS": {"koreanName":"야고보서","name":"Gc","aliases":["Gc"],"koreanKey":"야고"},
     "1PE": {"koreanName":"베드로 1서","name":"1 Pr","aliases":["1 Pr"],"koreanKey":"1베드"},
     "2PE": {"koreanName":"베드로 2서","name":"2 Pr","aliases":["2 Pr"],"koreanKey":"2베드"},

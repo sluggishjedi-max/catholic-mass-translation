@@ -64,7 +64,8 @@
       // verse of this Psalm. The explicit response marker ends the main range.
       .replace(/\s+(?:đ|dap|r(?:esp)?|response|refrain)[.:：]\s*[^\n]*$/iu,'')
       .replace(/\s+(?:đ|dap|r(?:esp)?|response|refrain)\.?\s*(?:x\.?\s*)?(?:c\.?\s*)?\d+[a-z]?(?:\s*[-–—.]\s*\d+[a-z]?)?\s*$/iu,'')
-      .replace(/\s*[℟◎]\.?\s*\d[^\n]*$/u,'')
+      .replace(/\s*[℟◎]\.?\s*(?:(?:cf\.|see)\s*)?\d[^\n]*$/iu,'')
+      .replace(code === 'IT' ? /\s+nv\s*\[gr\.[^\]]+\]\s*$/iu : /$a/u,'')
       .replace(/\s*[℟◎]\s+[^\n]*$/u,'')
       .replace(/\s*[(（]\s*(?:kv|r\.|℟|◎)\s*[:：]?[^\n]*$/iu,'')
       .replace(/\s*(?:참고|참조|参照|參照|參閱)$/u,'')

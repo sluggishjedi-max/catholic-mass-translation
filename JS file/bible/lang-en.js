@@ -36,7 +36,7 @@
     "ECC": {"koreanName":"코헬렛","name":"Ecclesiastes","aliases":["Eccl","Ecclesiastes"],"koreanKey":"코헬"},
     "SNG": {"koreanName":"아가","name":"Song of Songs","aliases":["Song","Song of Songs"],"koreanKey":"아가"},
     "WIS": {"koreanName":"지혜서","name":"Wisdom","aliases":["Wis","Wisdom"],"koreanKey":"지혜"},
-    "SIR": {"koreanName":"집회서","name":"Sirach","aliases":["Sir","Sirach"],"koreanKey":"집회"},
+    "SIR": {"koreanName":"집회서","name":"Sirach","aliases":["Sir","Sirach","Ecclesiasticus"],"koreanKey":"집회"},
     "ISA": {"koreanName":"이사야서","name":"Isaiah","aliases":["Is","Isaiah"],"koreanKey":"이사"},
     "JER": {"koreanName":"예레미야서","name":"Jeremiah","aliases":["Jer","Jeremiah"],"koreanKey":"예레"},
     "LAM": {"koreanName":"애가","name":"Lamentations","aliases":["Lam","Lamentations"],"koreanKey":"애가"},

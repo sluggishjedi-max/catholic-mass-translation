@@ -11658,7 +11658,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return (lines || []).map(line => strictCleanLine(line)
             .replace(/^([A-ZÄÖÜ])\s+(?=[a-zäöüß]{2})/u, '$1')
             // Schott's inline citation span touches its heading in textContent.
-            .replace(/^((?:ERSTE|ZWEITE)\s+LESUNG|ANTWORTPSALM|RUF VOR DEM EVANGELIUM|EVANGELIUM|KOMMUNIONVERS)(?=\S)/iu, '$1 '));
+            .replace(/^((?:ERSTE|ZWEITE)\s+LESUNG|ANTWORTPSALM|RUF VOR DEM EVANGELIUM|EVANGELIUM|KOMMUNIONVERS)(?=\S)/iu, '$1 ')
+            // Schott prints the current verse numbering after the former numbering in parentheses.
+            .replace(/^((?:(?:ERSTE|ZWEITE)\s+LESUNG|EVANGELIUM)\s+(?:[1-3]\s+)?[\p{L}.]+\s+\d+\s*[,.:]\s*)\d[\da-z.,;\s–-]*\s+\((\d[\da-z.,;\s–-]+)\)$/iu, '$1$2'));
     }
 
     function strictJapaneseSourceLines(source) {
@@ -12475,7 +12477,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             responseDone = true;
             responseParts = [];
         };
-        (blocks || []).forEach(rawLine => {
+        const source = blocks || [];
+        const trailingAlternative = strictAlternativeMatch(source.at(-1));
+        const content = trailingAlternative?.rest === '' ? source.slice(0,-1) : source;
+        content.forEach(rawLine => {
             if (strictLooksLikeCitation(rawLine, 'DE')) return;
             const cleaned = strictCleanLine(rawLine);
             if (!cleaned) return;
@@ -14396,7 +14401,26 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             : lang==='JP'&&!isJinaMarkdownSource(scopedSource)?strictJapaneseSourceLines(scopedSource):strictSourceLines(scopedSource);
         if (lang === 'DE' && !isJinaMarkdownSource(scopedSource)) {
             const schott = parseHtml(scopedSource).querySelector('#schott');
-            if (schott) { schott.querySelectorAll("span.vers").forEach(marker=>{const next=marker.nextSibling;if(next?.nodeType===3)next.textContent=next.textContent.replace(/^[a-d](?=[A-ZÄÖÜ])/u,"");marker.remove();}); schott.querySelectorAll('h1,h2,h3,h4').forEach(heading=>{heading.querySelectorAll('span').forEach(span=>span.before(' '));heading.querySelectorAll('br').forEach(br=>br.replaceWith(' '));}); lines = strictSourceLines(schott.outerHTML); }
+            if (schott) {
+                schott.querySelectorAll('h1,h2,h3,h4').forEach(heading => {
+                    const commentary = heading.previousElementSibling;
+                    const marker = commentary?.previousElementSibling;
+                    if (/^(?:(?:Erste|Zweite)\s+Lesung|Evangelium)/iu.test(heading.textContent.trim())
+                        && commentary?.matches('p.lb_tx') && !commentary.querySelector('.vers')
+                        && /^Oder\s*:?$/iu.test(marker?.textContent.trim() || '')) {
+                        commentary.remove();
+                        marker.remove();
+                    }
+                    heading.querySelectorAll('span').forEach(span => span.before(' '));
+                    heading.querySelectorAll('br').forEach(br => br.replaceWith(' '));
+                });
+                schott.querySelectorAll('span.vers').forEach(marker => {
+                    const next = marker.nextSibling;
+                    if (next?.nodeType === 3) next.textContent = next.textContent.replace(/^[a-d](?=[A-ZÄÖÜ])/u, '');
+                    marker.remove();
+                });
+                lines = strictSourceLines(schott.outerHTML);
+            }
         }
         if (lang === 'ZH') lines = strictExpandTraditionalChineseLines(lines);
         if (lang === 'DE') lines = strictScopeGermanSchottCycle(strictNormalizeGermanSchottLines(lines), date);
@@ -17527,9 +17551,23 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function scripturePassageReference(baseId, citation, lang) {
         if (baseId !== 'psalm') return citation;
+        if (bibleCitation.language(lang) === 'ZH') {
+            // In this Taiwan responsorial heading, Isaiah names the refrain and Luke names the verses.
+            const canticle = String(citation || '').match(/^(.+?),\s*(路\S*.+)$/u);
+            const refrain = canticle && bibleCitation.parse(canticle[1], lang);
+            const verses = canticle && bibleCitation.parse(canticle[2], lang);
+            if (refrain?.id === 'ISA' && refrain.chapter === 61 && verses?.id === 'LUK' && verses.chapter === 1) {
+                return canticle[2];
+            }
+            // The published Psalm 1 has three stanzas (1–2, 3, 4 and 6), skipping verse 5.
+            if (/^詠一\s+1-4-6$/u.test(String(citation || ''))) return '詠一 1-4, 6';
+        }
         const note = String(citation || '').match(/^(.+?)\s*\(([^()]+)\)\s*$/u);
-        return note && bibleCitation.parse(note[2], lang) && bibleCitation.parse(note[1], lang)
-            ? note[1] : citation;
+        if (!note) return citation;
+        const main = bibleCitation.parse(note[1], lang);
+        const refrain = bibleCitation.parse(note[2], lang)
+            || /^(?:(?:cf\.|see)\s*)?\d+[a-z]?(?:\s*[-–,]\s*\d+[a-z]?)*$/iu.test(note[2]);
+        return main?.verses && refrain ? note[1] : citation;
     }
 
     function passageCitationsEquivalent(baseId, leftCitation, rightCitation, leftLang, rightLang) {

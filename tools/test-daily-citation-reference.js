@@ -43,6 +43,30 @@ r.window.__ashOptions = {data:{gospel:{options:[
  {lines:[{role:'body',text:'+ 사람아, 너는 먼지이니, 먼지로 돌아갈 것을 생각하여라.'}]}
 ]}}};
 assert.equal(r.run('normalizeDailyScriptureOptions(__ashOptions,"KR").data.gospel.options.length'),1);
+const internationalPassages = [
+ ['reading1','創世記3・9-15、20','JP','Gen 3, 9-15. 20','ES'],
+ ['reading1','民数記24・2-7、15-17','JP','Num 24, 2-7.15-17a','PT'],
+ ['reading1','サムエル下7・1-5、8b-12、14a、16','JP','2 Sam 7, 1-5.8b-12.14a.16','PT'],
+ ['reading2','エフェソ1・3-6、11-12','JP','Ephesians 1:3-6,11-12','EN'],
+ ['reading2','②ペトロ3・8-14','JP','2 Petr 3, 8-14','LA'],
+ ['reading2','聖伯鐸後書 3,8-14','ZH','②ペトロ3・8-14','JP'],
+ ['reading2','Dt 2, 14-18','VN','ヘブライ2・14-18','JP'],
+ ['reading2','ガラテヤ4・4-7','JP','Gal 4, 4-7','ES'],
+ ['reading2','Hechos 13, 16-17. 22-25','ES','Acts 13:16-17, 22-25','EN'],
+ ['gospel','Luca 1:26-38','VN','Lucas 1,26-38','ES'],
+ ['reading1','シラ書48・1-4、9-11','JP','Sir 48,1-4.9-11 NV [gr. 48,1-4.9-11b]','IT'],
+ ['psalm','依六一 10b, 路一 46-50, 53-54','ZH','Luke 1:46-48, 49-50, 53-54 (Is 61:10b)','EN'],
+ ['psalm','詠一 1-4-6','ZH','Psalm 1:1-2, 3, 4 and 6','EN'],
+ ['psalm','Ps 34(33):2-3. 6-7. 17-18. 19, 23. ℟cf.7a','EN','시편 34(33),2-3.6-7.17-18.19.23','KR']
+];
+for (const [key,left,leftLang,right,rightLang] of internationalPassages) {
+ const args=[key,left,right,leftLang,rightLang].map(JSON.stringify).join(',');
+ assert(r.run('passageCitationsEquivalent('+args+')'),leftLang+' '+left+' / '+rightLang+' '+right);
+}
+assert(r.run("passageCitationsConflict('gospel','ルカ2・22-40','Lucas 2,22-32','JP','ES')"));
+assert.equal(r.run("bibleCitation.resolve('Ecclesiasticus','EN').id"),'SIR');
+assert.equal(r.run("bibleCitation.resolve('Jo','PT').id"),'JHN');
+assert.equal(r.run("bibleCitation.resolve('Jó','PT').id"),'JOB');
 const groupedReference = 'Luke 2:22-40 or 2:22-32';
 r.window.__legacyGospel = {
  cit_en:groupedReference,
@@ -94,6 +118,18 @@ const conoReadingFixture = '<p>Antífona de entrada</p><p>Alaben al Señor todas
 r.window.__conoReadingFixture=conoReadingFixture;
 const conoReadings=r.run("ordoConoSurDaily.parse({document:parseHtml(__conoReadingFixture),plan:{url:'fixture',title:'Día',requireTwo:true},date:new Date(2026,10,25),formatSection:strictFormatSection,summarized:strictEnsureReadingSummarySlots}).data");
 assert.equal(conoReadings.entrance.text,'Alaben al Señor todas las naciones.');
+r.window.__chileForms = '<div class="titulos">Eucaristía del Domingo 3 de enero de 2027</div>'
+  + '<p>Misa de la Vigilia</p><p>Antífona de entrada</p><p>Antífona de la vigilia.</p>'
+  + '<p>Misa del día</p><p>Antífona de entrada</p><p>Antífona del día.</p>'
+  + '<p>Liturgia de la Palabra</p><p>Misa de la Vigilia</p>'
+  + '<p>Lectura del libro del Génesis 1, 1-2</p><p>Lectura reservada a la vigilia.</p><p>Palabra de Dios.</p>'
+  + '<p>Misa del día</p>'+conoReadingFixture.replace(/^<p>Antífona de entrada<\/p><p>[^<]+<\/p>/u,'');
+const chileForms=r.run("ordoConoSurDaily.parse({document:parseHtml(__chileForms),iso:'2027-01-03',plan:{url:'fixture',scope:'dated',title:'Epifanía',requireTwo:true},date:new Date(2027,0,3),formatSection:strictFormatSection,summarized:strictEnsureReadingSummarySlots})").data;
+assert.equal(chileForms.entrance.text,'Antífona del día.');
+assert.equal(chileForms.reading1.cit_es,'Isaías 40, 1-5');
+assert(!chileForms.reading1.options);
+assert.equal(chileForms.reading2.cit_es,'2 Pedro 3, 8-14');
+
 for(const [key,summary,intro,body,citation] of [
  ['reading1','El pueblo escucha. La palabra de Dios','Lectura del libro de Isaías','Consuelen a mi pueblo.','Isaías 40, 1-5'],
  ['reading2',undefined,'Lectura de la segunda carta del apóstol san Pedro','Esperamos cielos nuevos.','2 Pedro 3, 8-14']

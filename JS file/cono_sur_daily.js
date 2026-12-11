@@ -104,8 +104,25 @@
             const title=fold(document.querySelector('.titulos')?.textContent);
             const suffix=' de '+months[date.getMonth()]+' de '+date.getFullYear();
             if(!title.includes(date.getDate()+suffix)) throw Error('Chile daily source is not dated '+iso);
-            const first=lines.findIndex(({text})=>/^antifona de entrada\b/u.test(fold(text)));
-            return first>=0 ? lines.slice(first) : lines;
+            // Dated pages can repeat the vigil/day headings for each part of Mass.
+            const forms=lines.flatMap(({text},index)=>{
+                const label=fold(text);
+                if (/^misa (?:de la vigilia|vespertina(?: de la vigilia)?)$/u.test(label)) return [{index,vigil:true}];
+                if (label==='misa del dia') return [{index,vigil:false}];
+                return [];
+            });
+            const day=[];
+            let start=0;
+            for(let index=0;index<forms.length-1;index+=1){
+                const form=forms[index], next=forms[index+1];
+                if(!form.vigil||next.vigil) continue;
+                day.push(...lines.slice(start,form.index));
+                start=next.index+1;
+                index+=1;
+            }
+            day.push(...lines.slice(start));
+            const first=day.findIndex(({text})=>/^antifona de entrada\b/u.test(fold(text)));
+            return first>=0 ? day.slice(first) : day;
         }
         if(!['date','weekday'].includes(scope)) return lines;
         const heading = scope==='date'

@@ -42,6 +42,18 @@ try{
  runtime.window.__malformedSchott='<html><body><h2>Erste Lesung<span class="lb_right">Jes 63,16</span></h2><p>Original first reading.</p><p>ZUR 2. LESUNG Commentary.&newpage;<LB_u1>Zweite Lesung<span class="lb_right">1 Kor 1,3–9</span></p><p>Lesung aus dem ersten Brief an die Korinther.</p><p>Original approved second reading.</p><h2>Evangelium<span class="lb_right">Mk 13,33–37</span></h2><p>Original Gospel.</p></body></html>';
  const malformedSchott=runtime.run("strictParseDailyMass('DE',__malformedSchott,getActiveLiturgicalSourceDate(),'DE')");
  assert(malformedSchott.data.reading2?.text.includes('Original approved second reading.'),'Malformed source heading hid the Sunday second reading');assert.match(malformedSchott.data.reading2.cit_de,/1 Kor 1,3–9/u);assert(!malformedSchott.data.reading2.text.includes('Commentary'));
+ runtime.window.__alternateSchott = '<div id="schott">'
+   + '<h2>Erste Lesung<span>Hld 2, 8–14</span></h2><p>Lesung aus dem Hohelied.</p><p>Erster Lesungstext.</p>'
+   + '<p class="lb_tx">Oder:</p><p class="lb_tx">Ein Kommentar zur zweiten Wahl.</p>'
+   + '<h2>Erste Lesung<span>Zef 3, 14–17 (14–18a)</span></h2><p>Lesung aus dem Buch Zefánja.</p><p>Zweiter Lesungstext.</p>'
+   + '<h2>Evangelium<span>Lk 1,39–45</span></h2><p>Aus dem heiligen Evangelium nach Lukas.</p><p>Evangeliumstext.</p></div>';
+ const alternateSchott=runtime.run("ordoDailyContent.normalizeParsed(strictParseDailyMass('DE',__alternateSchott,getActiveLiturgicalSourceDate(),'DE')).data.reading1");
+ assert.deepEqual(Array.from(alternateSchott.options,row=>row.cit_de),['Hld 2, 8–14','Zef 3, 14–18a']);
+ assert(alternateSchott.options.every(row=>!row.text.includes('Kommentar')));
+ const schottPsalm=runtime.run("ordoDailyContent.normalizeSection(strictParseGermanPsalm('Ps 128, 1-2',['Kv Selig die Menschen. – Kv','1 Erster Vers. – Kv','Oder:']))");
+ assert(!schottPsalm.options);
+ assert(!schottPsalm.text.includes('Oder'));
+
  runtime.window.__bareReading='Title: Memorial\nMarkdown Content:\n### Reading\nRevelation 11:4-12\nFirst original passage.\n### Responsorial Psalm\nPsalm 144:1-2\nR. Praise the Lord.\n### Alleluia\nJohn 1:1\nAlleluia.\nA proper acclamation.\nAlleluia.\n### Gospel\nLuke 20:27-40\nThe original Gospel.';
  const bareReading=runtime.run("strictParseDailyMass('EN',__bareReading,getActiveLiturgicalSourceDate(),'US')");
  assert(bareReading.data.reading1?.lines.some(line=>line.text.includes('First original passage.')),'An unnumbered Reading heading lost the first reading');
