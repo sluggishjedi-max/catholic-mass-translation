@@ -23165,12 +23165,25 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const root = document.createDocumentFragment();
         const isStacked = state.layoutStacked || window.innerWidth < 600;
         liveRoot.classList.toggle('stacked-mode', isStacked);
+        const date = getActiveLiturgicalSourceDate();
+        const calendarSeason = getSeasonMeta(date).season;
+        const penitentialSeason = calendarSeason === 'advent' || calendarSeason === 'lent';
+        // An Advent or Lent Sunday takes precedence over feast ranks from daily sources.
+        const penitentialSunday = penitentialSeason && date.getDay() === 0;
+        const feastGloria = !penitentialSunday
+            && ['solemnity', 'feast', 'feastOfLord'].includes(primaryCalendarRank(state.liturgyInfo));
+        const specialMass = penitentialSeason && countrySpecialMassRecord(date, state.selectedLocationCode || leftL);
+        const specialGloria = specialMass?.include?.includes('gloria')
+            || specialMass?.order?.some(node => node === 'gloria' || node?.use === 'gloria');
 
         massData.forEach(item => {
             const baseId = getBaseId(item.id);
             if (globalThis.ordoSpecialOrder && !globalThis.ordoSpecialOrder.visible(item)) return;
             selectStoredBlessingForActiveDate(item, baseId);
-            if (item.if === 'sunday' && !state.isSunday && !(baseId === 'reading2' && item.__dailyHasSecondReading)) return;
+            if (baseId === 'gloria' && penitentialSeason && !feastGloria && !specialGloria) return;
+            if (item.if === 'sunday' && !state.isSunday
+                && !(baseId === 'reading2' && item.__dailyHasSecondReading)
+                && !(baseId === 'gloria' && (feastGloria || specialGloria))) return;
             if (item.if === 'easter_or_pentecost' && !item.__dailyHasSequence && !isEasterOrPentecost(getTargetDate())) return;
             if (item.if === 'not_penitential_C' && state.options.penitential === 'C') return;
 
