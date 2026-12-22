@@ -8,7 +8,7 @@ const metadata = require('./country-metadata-upload-tool');
 const root = path.resolve(__dirname, '..');
 const registry = mass.runCountryMassSources(mass.readCountryMassSources()).registry;
 const countries = Object.fromEntries(metadata.countryMetadataItems().map(item => [item.jurisdiction, item]));
-const filename = process.env.ORDO_CHECK_HTML || 'V31.2.html';
+const filename = process.env.ORDO_CHECK_HTML || require('./app-release').html;
 
 (async () => {
   const server = http.createServer((req, res) => {
@@ -82,6 +82,38 @@ const filename = process.env.ORDO_CHECK_HTML || 'V31.2.html';
       });
       assert.equal(geometry.count, 1);
       assert(geometry.legendTop >= geometry.bannerBottom - 1, 'Floating liturgy and notice overlap');
+      const quickTab = tab => '#quick-home-menu button[data-home-tab="' + tab + '"]';
+      const topTab = tab => 'nav button[data-tab="' + tab + '"]';
+      const painted = () => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+      for (const tab of ['prayers','hymns','churches']) {
+        for (const leave of [quickTab,topTab]) {
+          for (const back of [quickTab,topTab]) {
+            const saved = await page.evaluate(() => {
+              const section = document.querySelector('#missal-root [data-part-id="eucharist"]');
+              scrollTo(0,scrollY + section.getBoundingClientRect().top - 220);
+              return section.getBoundingClientRect().top;
+            });
+            await painted();
+            if (leave === topTab) {
+              await page.waitForFunction(() => lastMassReadingY === scrollY);
+              await page.evaluate(() => scrollBy(0,-600));
+              await painted();
+              await page.evaluate(() => scrollTo(0,0));
+              await painted();
+            }
+            await page.locator(leave(tab)).click();
+            await page.waitForFunction(tab => state.activeTab === tab,tab);
+            await painted();
+            await page.locator(back('mass')).click();
+            await page.waitForFunction(() => state.activeTab === 'mass');
+            await painted();
+            const restored = await page.locator('#missal-root [data-part-id="eucharist"]')
+              .evaluate(section => section.getBoundingClientRect().top);
+            assert(Math.abs(saved - restored) < 4,
+              tab + ' moved the reading position using ' + leave.name + ' and ' + back.name);
+          }
+        }
+      }
       const cache = await page.evaluate(async () => {
         const date = getActiveLiturgicalSourceDate();
         const parsed = version => ({ title: 'Cached liturgy', data: Object.fromEntries(['entrance', 'collect', 'reading1', 'psalm', 'gospel_accl', 'gospel', 'communion', 'prayer_offerings', 'prayer_after'].map(key => [key, { text: 'Cached daily passage version ' + version, lines: [parsedLine('', 'Cached daily passage version ' + version)] }])), serverRecord: { version, kind: 'edited' } });

@@ -5431,11 +5431,12 @@
     }
 
     window.goAppHome = function(tab) {
-        if (tab === 'mass') state.massScrollSnapshot = null;
         showAppTab(tab);
-        requestAnimationFrame(() => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
+        if (tab !== 'mass') {
+            requestAnimationFrame(() => {
+                if (state.activeTab === tab) window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
     };
 
     function setSelectIfAvailable(id, value) {
@@ -5505,42 +5506,77 @@
         );
     }
 
-    function captureMassTabScroll() {
-        const selector = '#missal-root .part-container, #missal-root .section-bar, #missal-root .pair-block, #missal-root .pc-line-row:not(.pc-header-row)';
-        const anchors = Array.from(document.querySelectorAll(selector));
-        const probeY = Math.max(70, Math.min(window.innerHeight - 80, Math.round(window.innerHeight * 0.35)));
+    const massTabLineSelector = '.pair-block, .pc-line-row:not(.pc-header-row)';
+    let renderedMassScrollKey = '';
+    let lastMassReadingY = 0;
+    let massReadingScrollTimer = null;
+
+    function massScrollKey(context) {
+        return [formatDateIso(context.date), context.specialVigil || '', context.allSoulsChoice || ''].join('|');
+    }
+
+    window.addEventListener('scroll', () => {
+        clearTimeout(massReadingScrollTimer);
+        if (state.activeTab !== 'mass') return;
+        const missal = document.getElementById('missal-root');
+        if (!missal || missal.hidden || missal.getBoundingClientRect().top > 0) return;
+        const y = window.scrollY;
+        if (!lastMassReadingY) lastMassReadingY = y;
+        // Keep the last reading position when the user scrolls through the body to reach the top menu.
+        massReadingScrollTimer = setTimeout(() => { lastMassReadingY = y; }, 150);
+    }, { passive: true });
+
+    function captureMassTabScroll(y = window.scrollY) {
+        const missal = document.getElementById('missal-root');
+        if (!missal || missal.hidden) return null;
+        const anchors = Array.from(missal.querySelectorAll('.part-container, .section-bar, ' + massTabLineSelector));
+        const scrollDelta = y - window.scrollY;
+        const probeY = scrollDelta + Math.round(window.innerHeight * 0.35);
         const visible = anchors
             .map((anchor, index) => ({ anchor, index, rect: anchor.getBoundingClientRect() }))
-            .filter(item => item.rect.height > 0 && item.rect.bottom >= 0 && item.rect.top <= window.innerHeight)
+            .filter(item => item.rect.height > 0 && item.rect.bottom >= scrollDelta
+                && item.rect.top <= scrollDelta + window.innerHeight)
             .sort((left, right) => Math.abs(left.rect.top - probeY) - Math.abs(right.rect.top - probeY))[0];
+        const part = visible?.anchor.closest('[data-part-id]');
+        const lineIndex = part ? [...part.querySelectorAll(massTabLineSelector)].indexOf(visible.anchor) : -1;
         return {
-            y: window.scrollY || document.documentElement.scrollTop || 0,
-            index: visible ? visible.index : -1,
-            offset: visible ? visible.rect.top : 0
+            y,
+            index: visible?.index ?? -1,
+            offset: visible ? visible.rect.top - scrollDelta : 0,
+            partId: part?.dataset.partId,
+            lineIndex,
+            lineText: lineIndex >= 0 ? cleanNodeText(visible.anchor.textContent) : '',
+            key: renderedMassScrollKey
         };
     }
 
     function restoreMassTabScroll(snapshot) {
-        if (!snapshot) return;
-        const selector = '#missal-root .part-container, #missal-root .section-bar, #missal-root .pair-block, #missal-root .pc-line-row:not(.pc-header-row)';
-        const anchors = Array.from(document.querySelectorAll(selector));
-        const anchor = snapshot.index >= 0 ? anchors[snapshot.index] : null;
-        if (anchor) {
-            window.scrollBy({ top: anchor.getBoundingClientRect().top - snapshot.offset, left: 0, behavior: 'auto' });
-        } else {
-            window.scrollTo({ top: snapshot.y || 0, left: 0, behavior: 'auto' });
+        if (!snapshot || snapshot.key !== renderedMassScrollKey || state.activeTab !== 'mass') return;
+        const missal = document.getElementById('missal-root');
+        if (!missal || missal.hidden) return;
+        const part = [...missal.querySelectorAll('[data-part-id]')].find(node => node.dataset.partId === snapshot.partId);
+        let anchor = part;
+        if (part && snapshot.lineIndex >= 0) {
+            const lines = [...part.querySelectorAll(massTabLineSelector)];
+            // A daily reading can add or remove rows before the saved text while a different tab is open.
+            const savedLine = lines[snapshot.lineIndex];
+            const hasSavedText = line => line && cleanNodeText(line.textContent) === snapshot.lineText;
+            anchor = (hasSavedText(savedLine) ? savedLine : lines.find(hasSavedText)) || savedLine || part;
         }
-    }
-
-    function scheduleMassTabScrollRestore(snapshot) {
-        requestAnimationFrame(() => restoreMassTabScroll(snapshot));
-        [80, 240, 600].forEach(delay => setTimeout(() => restoreMassTabScroll(snapshot), delay));
+        const top = anchor ? window.scrollY + anchor.getBoundingClientRect().top - snapshot.offset : snapshot.y;
+        window.scrollTo({ top, left: 0, behavior: 'auto' });
+        if (missal.getBoundingClientRect().top <= 0) lastMassReadingY = window.scrollY;
     }
 
     function showAppTab(tab) {
         const previousTab = state.activeTab || 'mass';
         const nextTab = ['mass', 'prayers', 'hymns', 'churches'].includes(tab) ? tab : 'mass';
-        if (previousTab === 'mass' && nextTab !== 'mass') state.massScrollSnapshot = captureMassTabScroll();
+        if (previousTab === 'mass' && nextTab !== 'mass') {
+            clearTimeout(massReadingScrollTimer);
+            const menuVisible = document.querySelector('nav .nav-inner')?.getBoundingClientRect().bottom > 0;
+            const y = menuVisible && lastMassReadingY > 0 ? lastMassReadingY : window.scrollY;
+            state.massScrollSnapshot = captureMassTabScroll(y);
+        }
         state.activeTab = nextTab;
         if (state.activeTab === 'hymns') {
             setSelectIfAvailable('hymn-country', normalizeSelectableLang(state.currentLoc || 'KR', 'KR'));
@@ -5549,7 +5585,10 @@
             state.churchCountry = churchCountryFromLocation(state.selectedLocationCode || state.currentLoc || 'KR');
         }
         applyActiveTabState();
-        if (previousTab !== 'mass' && state.activeTab === 'mass') scheduleMassTabScrollRestore(state.massScrollSnapshot);
+        if (previousTab !== 'mass' && state.activeTab === 'mass') {
+            if (state.massScrollSnapshot) restoreMassTabScroll(state.massScrollSnapshot);
+            else window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+        }
     }
 
     const pullRefreshUiLabels = {
@@ -23124,6 +23163,17 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     // 화면 렌더링
     function render() {
         if (state.startupConsentDeclined) return;
+        const dateContext = getActiveLiturgicalDateContext();
+        const scrollKey = massScrollKey(dateContext);
+        const sameMass = renderedMassScrollKey === scrollKey;
+        const scrollSnapshot = sameMass && state.activeTab === 'mass' && window.scrollY > 0
+            ? captureMassTabScroll() : null;
+        if (!sameMass) {
+            clearTimeout(massReadingScrollTimer);
+            renderedMassScrollKey = scrollKey;
+            lastMassReadingY = 0;
+            state.massScrollSnapshot = null;
+        }
         syncTargetLanguageOptions();
         const colorTheme = liturgyColorVisualTheme(state.liturgyInfo.color);
         document.documentElement.style.setProperty('--primary-color', colorTheme.accent);
@@ -23150,7 +23200,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         ensureDefaultCreedForLocation(leftL);
         const uiL = normalizeSelectableLang(state.uiLang || 'KR', 'KR');
         document.getElementById('header-main-title').textContent = localizedHeaderMainTitle(uiL);
-        document.getElementById('header-date').textContent = localizedHeaderDate(getActiveLiturgicalDateContext(), uiL, state.liturgyInfo.dateStr);
+        document.getElementById('header-date').textContent = localizedHeaderDate(dateContext, uiL, state.liturgyInfo.dateStr);
         updateRoleLegend(leftL, rightL);
         const appNames = { 'KR': '가톨릭 매일미사', 'VN': 'Lời Chúa Mỗi Ngày', 'EN': 'Daily Mass', 'JP': '毎日のミサ', 'IT': 'Messa quotidiana', 'PT': 'Missa diária', 'ES': 'Misa diaria', 'LA': 'Daily Mass in Latin' };
         document.title = `${appNames[leftL] || 'Ordo Missae'} | ${appNames[rightL] || 'Ordo Missae'} - Ordo Missae`;
@@ -23408,6 +23458,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         liveRoot.querySelectorAll('select[data-preface-lang]').forEach(select => { void refreshEucharistPrefaceSelect(select); });
         restoreVoiceHighlightAfterRender();
         applyActiveTabState();
+        restoreMassTabScroll(scrollSnapshot);
         // Release the startup screen after actual Mass content reaches the DOM.
         // Daily readings continue loading through the existing progress bar.
         if (startupNoticeDecision === true && liveRoot.querySelector('.part-container')) {
