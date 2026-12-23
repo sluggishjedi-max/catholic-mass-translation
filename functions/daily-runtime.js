@@ -97,6 +97,17 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
     window.__ktcgProvider=async requestedDate=>ktcgProvider(requestedDate.toISOString().slice(0,10),input.profile||'VIETNAM_SOUTH',runtime);
     run('fetchKtcgkpvMassReadingJson = date => __ktcgProvider(date);');
   }
+  const christmasDate=date.endsWith('-12-25');
+  function christmasVariantId(kind){
+    if(!christmasDate)return '';
+    if(kind==='day')return 'day';
+    return ['night','dawn'].includes(kind)?'christmas_'+kind:'';
+  }
+  function isChristmasFormulary(title){
+    if(!christmasDate)return false;
+    window.__sourceLabel=title;
+    return !!christmasVariantId(run('strictVariantKind(__sourceLabel)'));
+  }
   function prepareDocuments(documents){
     if(!documents)return documents;
     return documents.flatMap(document=>{
@@ -104,7 +115,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
       window.__documentLines=document.text.split(/\r?\n/u);
       const markers=JSON.parse(JSON.stringify(run(`(()=>{const markers=__documentLines.flatMap((line,index)=>{const label=strictCleanLine(line);if(!label||label.length>140||/^[<〈]/u.test(label))return [];const kind=strictVariantKind(label);return kind?[{index,kind,label}]:[];});const hasCore=lines=>{const keys=lines.map(line=>strictIdentifySection(line,__collectorInput.lang)?.key);return keys.includes('reading1')&&keys.includes('gospel');};if(markers.length&&hasCore(__documentLines.slice(0,markers[0].index)))markers.unshift({index:0,kind:'day',label:''});return markers.filter((marker,index)=>hasCore(__documentLines.slice(marker.index+1,markers[index+1]?.index||__documentLines.length))).map(marker=>({...marker,end:markers.find(next=>next.index>marker.index)?.index||__documentLines.length}));})()`)));
       if(markers.length<2)return [document];
-      return markers.map((marker,index)=>({...document,id:['first','second','third'].includes(marker.kind)?marker.kind:index===0?document.id:'pdf-'+digest({parent:document.id,label:marker.label}).slice(0,20),label:marker.label||document.label,text:window.__documentLines.slice(marker.index,marker.end).join('\n')}));
+      return markers.map((marker,index)=>({...document,id:christmasVariantId(marker.kind)||(['first','second','third'].includes(marker.kind)?marker.kind:index===0?document.id:'pdf-'+digest({parent:document.id,label:marker.label}).slice(0,20)),label:marker.label||document.label,text:window.__documentLines.slice(marker.index,marker.end).join('\n')}));
     });
   }
   sourceDocuments=prepareDocuments(sourceDocuments);
@@ -120,7 +131,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
       const native=collectedMasses.get('day')?.parsed;
       const identity=parsed=>digest({title:parsed.title,data:Object.fromEntries(['reading1','reading2','gospel'].map(key=>[key,parsed.data?.[key]||null]))});
       const addParsed=(mass,originals)=>{
-        if(!mass?.id||!mass.data||native&&identity(mass)===identity(native))return;
+        if(!mass?.id||!mass.data||isChristmasFormulary(mass.title)||native&&identity(mass)===identity(native))return;
         const id=mass.id==='day'?'source-day':mass.id;
         if(!/^[a-z][a-z0-9_-]{0,70}$/u.test(id))throw Error('invalid-publisher-mass-id');
         const {sourceMasses,...parsed}=mass;
@@ -144,7 +155,9 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
           window.__inventoryHtml=country==='MX'?date+' 00:00:00'+html:html;
           return JSON.parse(JSON.stringify(run(`(()=>{const saved=getStrictMassSelector;try{getStrictMassSelector=()=>({slot:'day'});return ordoDailyContent.normalizeParsed(sanitizeDailyAcclamationReferences(strictParseDailyMass(__collectorInput.lang,__inventoryHtml,getActiveLiturgicalSourceDate(),__collectorInput.country)));}finally{getStrictMassSelector=saved;}})()`)));
         }});
-        for(const choice of discovered.links)if(!nativeChoices.has(choice.id))nativeChoices.set(choice.id,choice);
+        for(const choice of discovered.links){
+          if(!isChristmasFormulary(choice.label)&&!christmasVariantId(choice.id)&&!nativeChoices.has(choice.id))nativeChoices.set(choice.id,choice);
+        }
         for(const mass of discovered.masses)addParsed(mass,[source]);
       }
       return runtime.variantChoices();
@@ -178,7 +191,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
         }
       }
       window.__parsed=parsed;
-      parsed=run('completeMissingDailyProperSections(__parsed,__collectorInput.lang,getActiveLiturgicalSourceDate())');
+      parsed=run('completeMissingDailyProperSections(enforceChristmasGospelVariant(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang),__collectorInput.lang,getActiveLiturgicalSourceDate())');
       window.__parsed=parsed;
       const validation=run(`({missing:missingCoreDailyReadingSections(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang,__collectorInput.country),fixed:countrySpecialMassRecord(getActiveLiturgicalSourceDate(),__collectorInput.country)?.fetchDaily===false})`);
       if(validation.missing.length&&!validation.fixed&&!Object.keys(parsed.data||{}).length)throw Error('incomplete-source:'+validation.missing.join(','));

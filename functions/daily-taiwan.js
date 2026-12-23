@@ -14,7 +14,16 @@ async function officialTaiwanFiles(date,fetchImpl=fetch){
   const files=[...new Map(entries.filter(item=>item.link).map(item=>{const url=new URL(item.link);if(url.hostname!=='drive.google.com')throw Error('taiwan-unexpected-file-host');const id=url.pathname.match(/\/d\/([\w-]+)/)?.[1]||url.searchParams.get('id');if(!id||!/^[\w-]{10,100}$/.test(id))throw Error('taiwan-invalid-file-id');return [id,{id,title:String(item.text||''),url:url.href}];})).values()];
   if(!files.length)throw Error('taiwan-date-files-not-published');if(files.length>12)throw Error('taiwan-file-count-exceeded');return files;
 }
-function documentVariant(file,index,date){const title=file.title;if(/追思|諸靈/.test(title)&&date.endsWith('-11-02'))return /第三|三台/.test(title)?'third':/第二|二台/.test(title)?'second':'first';if(/前夕|守夜/.test(title))return 'pdf-'+file.id.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,45);return index===0?'day':'pdf-'+file.id.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,45);}
+function documentVariant(file,index,date){
+  const title=file.title;
+  if(date.endsWith('-11-02')&&/追思|諸靈/u.test(title))return /第三|三台/u.test(title)?'third':/第二|二台/u.test(title)?'second':'first';
+  if(date.endsWith('-12-25')){
+    if(/子夜|聖誕夜|夜間/u.test(title))return 'christmas_night';
+    if(/黎明|拂曉|晨曦/u.test(title))return 'christmas_dawn';
+    if(/日間|日中|白天/u.test(title))return 'day';
+  }
+  return index===0&&!/前夕|守夜/u.test(title)?'day':'pdf-'+file.id.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,45);
+}
 async function collectTaiwanDocuments({date,db,fetchImpl=fetch}){
   const entries=await officialTaiwanFiles(date,fetchImpl),documents=[];
   for(let index=0;index<entries.length;index++){

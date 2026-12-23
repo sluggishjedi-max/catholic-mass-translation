@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('@playwright/test');
 const prayerTool = require('./prayer-data-insert-tool');
+const release = require('./app-release');
 const root = path.resolve(__dirname, '..');
 
 function copyFileToFixture(fixture, file) {
@@ -73,8 +74,9 @@ async function verifyLegacy(fixture) {
   let browser;
   try {
     for (const relative of [
-      'index.html', 'JS file/app_v28.js', 'JS file/app_v29.js', 'JS file/prayer_editor_preview.js', 'assets/app-logo.svg',
-      'tools/prayer-data-insert-tool.js', 'tools/prayer-data-editor.html', 'tools/firebase-upload-support.js'
+      'index.html', release.runtime, 'JS file/prayer_data_api.js', 'JS file/prayer_editor_preview.js', 'assets/app-logo.svg',
+      'tools/prayer-data-insert-tool.js', 'tools/prayer-data-editor.html', 'tools/firebase-upload-support.js',
+      'tools/country-aux-sources.js', 'tools/app-release.js'
     ]) copyFileToFixture(fixture, path.join(root, relative));
     for (const module of prayerTool.countryPrayerModules) copyFileToFixture(fixture, module.path);
     const fixtureToolPath = path.join(fixture, 'tools', 'prayer-data-insert-tool.js');

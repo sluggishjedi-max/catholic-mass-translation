@@ -1,7 +1,7 @@
 'use strict';
 module.exports = Object.freeze({
-  version: 'V31.6',
-  html: 'V31.6.html',
-  source: 'JS file/app_v31_6.js',
-  runtime: 'JS file/app_v31_6.min.js'
+  version: 'V32.1',
+  html: 'V32.1.html',
+  source: 'JS file/app_v32_1.js',
+  runtime: 'JS file/app_v32_1.min.js'
 });

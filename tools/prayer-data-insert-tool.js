@@ -1141,6 +1141,11 @@ function prepareCountryModuleSources(data, sources = readCountryModuleSources())
           throw new Error(`Cannot choose a country prayer module for ${prayer.id} ${field}.${language}`);
         }
         assignmentFor(jurisdiction, prayer)[field][language] = value;
+        for (const other of existingJurisdictionsById.get(prayer.id) || []) {
+          if (other === jurisdiction) continue;
+          const alternate = existingEntries.get(other).get(prayer.id)[field]?.[language];
+          if (alternate !== undefined) assignmentFor(other, prayer)[field][language] = alternate;
+        }
         assigned = true;
       }
     }
@@ -1173,7 +1178,8 @@ function prepareCountryModuleSources(data, sources = readCountryModuleSources())
         category: prayer.category,
         titles: assignment.titles,
         texts: assignment.texts,
-        sourceCategory: assignment.sourceCategory,
+        ...(existing.sourceCategory || Object.keys(assignment.sourceCategory).length
+          ? { sourceCategory: assignment.sourceCategory } : {}),
         tags: sameStringSet(current.data.prayers.find(item => item.id === prayer.id)?.tags, prayer.tags) || sameStringSet(existing.tags, prayer.tags)
           ? existing.tags
           : (Array.isArray(prayer.tags) ? prayer.tags.slice() : [])
@@ -1192,14 +1198,15 @@ function prepareCountryModuleSources(data, sources = readCountryModuleSources())
   if (roundTrip.prayers.length !== data.prayers.length) {
     throw new Error(`Country module round-trip changed the prayer count (${data.prayers.length} -> ${roundTrip.prayers.length})`);
   }
+  const ordered = value => JSON.stringify(Object.entries(value || {}).sort(([left], [right]) => left.localeCompare(right)));
   for (const prayer of data.prayers) {
     const saved = roundTrip.prayers.find(candidate => candidate.id === prayer.id);
     if (!saved || saved.category !== prayer.category) {
       throw new Error(`Country module round-trip changed prayer ${prayer.id}`);
     }
     for (const field of localizedFields) {
-      const before = JSON.stringify(prayer[field] || {});
-      const after = JSON.stringify(saved[field] || {});
+      const before = ordered(prayer[field]);
+      const after = ordered(saved[field]);
       if (before !== after) {
         throw new Error(`Country module round-trip changed ${prayer.id} ${field}`);
       }

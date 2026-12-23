@@ -3,6 +3,8 @@ globalThis.countrySpecialLiturgies = {
   "schemaVersion": 3,
   "specialMassIds": [
     "christmas_vigil",
+    "christmas_night",
+    "christmas_dawn",
     "presentation_of_the_lord",
     "ash_wednesday",
     "palm_sunday",
@@ -2454,7 +2456,7 @@ globalThis.countrySpecialLiturgies = {
       {
         "id": "christmas_vigil",
         "monthDay": "12-24",
-        "hour": 19,
+        "hour": 16,
         "color": "gold",
         "names": {
           "KR": "주님 성탄 대축일 전야미사",
@@ -2614,6 +2616,169 @@ globalThis.countrySpecialLiturgies = {
               ]
             }
           }
+        }
+      },
+      {
+        "id": "christmas_night",
+        "monthDay": "12-25",
+        "hour": 19,
+        "color": "gold",
+        "names": {
+          "KR": "주님 성탄 대축일 - 밤 미사",
+          "VN": "Lễ Giáng Sinh – Lễ ban đêm",
+          "EN": "The Nativity of the Lord – Mass during the Night",
+          "JP": "主の降誕 夜半のミサ",
+          "LA": "In Nativitate Domini – Ad Missam in nocte",
+          "ZH": "耶穌聖誕節 – 子夜彌撒",
+          "IT": "Natale del Signore – Messa della notte",
+          "PT": "Natal do Senhor – Missa da noite",
+          "ES": "Natividad del Señor – Misa de medianoche",
+          "DE": "Weihnachten – Messe in der Heiligen Nacht"
+        },
+        "insertRites": [
+          {
+            "at": "start",
+            "section": "christmas_crib",
+            "names": {
+              "KR": "구유경배예식",
+              "EN": "Rite of Veneration at the Crib",
+              "VN": "Nghi thức kính viếng máng cỏ",
+              "JP": "飼い葉桶の礼拝式",
+              "LA": "Ritus adorationis ad praesepium",
+              "ZH": "朝拜馬槽禮",
+              "IT": "Rito di adorazione al presepe",
+              "PT": "Rito de adoração do presépio",
+              "ES": "Rito de adoración del pesebre",
+              "DE": "Ritus der Anbetung an der Krippe"
+            }
+          },
+          {
+            "at": "start",
+            "rite": "christmas_crib",
+            "sourceOnly": true,
+            "names": {
+              "KR": "구유 안치 예식 및 경배",
+              "EN": "Placing the Infant Jesus in the Crib and Veneration",
+              "VN": "Nghi thức đặt Hài Nhi Giêsu vào máng cỏ và kính viếng",
+              "JP": "幼子イエスを飼い葉桶に安置する式と礼拝",
+              "LA": "Depositio Infantis Iesu in praesepio et adoratio",
+              "ZH": "安放耶穌聖嬰及朝拜馬槽禮",
+              "IT": "Deposizione di Gesù Bambino nella mangiatoia e adorazione",
+              "PT": "Colocação do Menino Jesus na manjedoura e adoração",
+              "ES": "Colocación del Niño Jesús en el pesebre y adoración",
+              "DE": "Einlegen des Jesuskindes in die Krippe und Anbetung"
+            }
+          }
+        ],
+        "riteData": {
+          "KR": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "전야미사가 없거나 전야미사때 구유경배를 하지 않은 본당에서는, 지역에따라 미사 전 혹은 미사 후에 아기예수님을 구유에 모시는 행렬과 신자들의 구유경배를 실시한다."
+                }
+              ]
+            }
+          },
+          "EN": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "In parishes where no Vigil Mass is celebrated or the crib was not venerated at the Vigil Mass, according to local custom, a procession to place the Infant Jesus in the crib and the veneration of the crib by the faithful take place before or after Mass."
+                }
+              ]
+            }
+          },
+          "VN": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "Tại các giáo xứ không cử hành lễ vọng hoặc chưa kính viếng máng cỏ trong lễ vọng, tùy theo tập quán địa phương, trước hoặc sau Thánh lễ, cử hành cuộc rước đặt Hài Nhi Giêsu vào máng cỏ và để các tín hữu kính viếng máng cỏ."
+                }
+              ]
+            }
+          },
+          "JP": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "前晩のミサがない、または前晩のミサで飼い葉桶の礼拝を行わなかった小教区では、地域の慣習に従い、ミサの前または後に、幼子イエスを飼い葉桶に安置する行列と、信者による飼い葉桶の礼拝を行う。"
+                }
+              ]
+            }
+          },
+          "LA": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "In paroeciis in quibus Missa in vigilia non celebratur aut praesepium in ea non adoratur, pro locorum consuetudine, ante vel post Missam fit processio ad Infantem Iesum in praesepio deponendum et adoratio praesepii a fidelibus."
+                }
+              ]
+            }
+          },
+          "ZH": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "若堂區沒有舉行前夕彌撒，或在前夕彌撒未舉行朝拜馬槽禮，按照當地習慣，在彌撒前或彌撒後，舉行恭迎耶穌聖嬰安放於馬槽的遊行，並由信友朝拜馬槽。"
+                }
+              ]
+            }
+          },
+          "IT": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "Nelle parrocchie in cui non si celebra la Messa della vigilia o non si è svolta l’adorazione al presepe durante la vigilia, secondo l’uso locale, prima o dopo la Messa si svolgono la processione per deporre Gesù Bambino nella mangiatoia e l’adorazione del presepe da parte dei fedeli."
+                }
+              ]
+            }
+          },
+          "PT": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "Nas paróquias onde não se celebra a Missa da vigília ou não se realizou nela a adoração do presépio, conforme o costume local, antes ou depois da Missa, realizam-se a procissão para colocar o Menino Jesus na manjedoura e a adoração do presépio pelos fiéis."
+                }
+              ]
+            }
+          },
+          "ES": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "En las parroquias donde no se celebra la Misa de la vigilia o no se realizó en ella la adoración del pesebre, según la costumbre local, antes o después de la Misa se realizan la procesión para colocar al Niño Jesús en el pesebre y la adoración del pesebre por los fieles."
+                }
+              ]
+            }
+          },
+          "DE": {
+            "christmas_crib": {
+              "lines": [
+                {
+                  "rubric": "In Gemeinden, in denen keine Vigilmesse gefeiert wird oder bei ihr keine Anbetung an der Krippe stattfand, je nach örtlichem Brauch finden vor oder nach der Messe die Prozession zum Einlegen des Jesuskindes in die Krippe und die Anbetung an der Krippe durch die Gläubigen statt."
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "christmas_dawn",
+        "monthDay": "12-25",
+        "hour": 4,
+        "color": "gold",
+        "names": {
+          "KR": "주님 성탄 대축일 - 새벽 미사",
+          "VN": "Lễ Giáng Sinh – Lễ rạng đông",
+          "EN": "The Nativity of the Lord – Mass at Dawn",
+          "JP": "主の降誕 早朝のミサ",
+          "LA": "In Nativitate Domini – Ad Missam in aurora",
+          "ZH": "耶穌聖誕節 – 黎明彌撒",
+          "IT": "Natale del Signore – Messa dell’aurora",
+          "PT": "Natal do Senhor – Missa da aurora",
+          "ES": "Natividad del Señor – Misa de la aurora",
+          "DE": "Weihnachten – Messe am Morgen"
         }
       },
       {

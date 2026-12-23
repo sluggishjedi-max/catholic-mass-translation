@@ -1446,7 +1446,7 @@ globalThis.countrySpecialLiturgies.countries["TW"] = {
     {
       "id": "christmas_vigil",
       "monthDay": "12-24",
-      "hour": 19,
+      "hour": 16,
       "color": "gold",
       "names": {
         "KR": "주님 성탄 대축일 전야미사",

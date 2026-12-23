@@ -54,7 +54,7 @@ function verifyPrayerEditor() {
   const prepared = prayerTool.prepareCountryModuleSources(edited, sources);
   const changed = changedJurisdictions(sources, prepared);
   assert(changed.includes('KR'), 'The Korean prayer module must be updated');
-  assert(changed.every(jurisdiction => ['KR', 'VN', 'US', 'JP', 'VA'].includes(jurisdiction)),
+  assert(changed.every(jurisdiction => original.countryOwners.entries[target.id].includes(jurisdiction)),
     `Only modules that own the shared prayer may change: ${changed.join(', ')}`);
   const roundTrip = prayerTool.runCountryModuleSources(prepared).data;
   assert.strictEqual(roundTrip.prayers.find(prayer => prayer.id === target.id).titles.KR, editedTitle);

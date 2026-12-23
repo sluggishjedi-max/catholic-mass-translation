@@ -52,6 +52,9 @@
         sourceCategory: {
           LA: "Generalia"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "001.sign_of_cross",
           "common",
@@ -85,6 +88,9 @@
         sourceCategory: {
           LA: "Generalia"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "002.lords_prayer",
           "common",
@@ -116,6 +122,9 @@
         },
         sourceCategory: {
           LA: "Generalia"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "003.hail_mary",
@@ -149,6 +158,9 @@
         sourceCategory: {
           LA: "Generalia"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "004.glory_be",
           "common",
@@ -180,6 +192,9 @@
         },
         sourceCategory: {
           LA: "Symbolum fidei"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "005.apostles_creed",
@@ -354,10 +369,13 @@
           LA: "Angelus"
         },
         texts: {
-          LA: "Alma Redemptoris Mater, quae pervia caeli Porta manes, et stella maris, succurre cadenti, Surgere qui curat, populo: tu quae genuisti, Natura mirante, tuum sanctum Genitorem Virgo prius ac posterius, Gabrielis ab ore Sumens illud Ave, peccatorum miserere.\nTempus Adventus:\nV. Angelus Domini nuntiavit Mariae.\nR. Et concepit de Spiritu Sancto.\nOremus:\nGratiam tuam, quaesumus, Domine, mentibus nostris infunde: ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus; per passionem eius et crucem, ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum. Amen.\nDonec Purificatio:\nV. Post partum, Virgo, inviolata permansisti.\nR. Dei Genetrix, intercede pro nobis.\nOremus:\nDeus, qui salutis aeternae, beatae Mariae virginitate fecunda, humano generi praemia praestitisti: tribue, quaesumus; ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere, Dominum nostrum Iesum Christum, Filium tuum. Amen."
+          LA: "<b>V.</b> Angelus Domini nuntiavit Mariae.\n<b>R.</b> Et concepit de Spiritu Sancto. <rubric>Ave Maria</rubric>\n<b>V.</b> Ecce ancilla Domini.\n<b>R.</b> Fiat mihi secundum verbum tuum. <rubric>Ave Maria</rubric>\n<b>V.</b> Et Verbum caro factum est.\n<b>R.</b> Et habitavit in nobis. <rubric>Ave Maria</rubric>\n<b>V.</b> Ora pro nobis, sancta Dei Genetrix.\n<b>R.</b> Ut digni efficiamur promissionibus Christi.\n<b>Oremus.</b>\nGratiam tuam, quaesumus, Domine, mentibus nostris infunde;\nut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus,\nper passionem eius et crucem ad resurrectionis gloriam perducamur.\nPer eundem Christum Dominum nostrum. Amen."
         },
         sourceCategory: {
           LA: "Maria"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "013.angelus",
@@ -389,6 +407,9 @@
         },
         sourceCategory: {
           LA: "Maria"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "014.regina_caeli",
@@ -452,6 +473,9 @@
         sourceCategory: {
           LA: "Preces ad mensam"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "016.prayer_before_meals",
           "common",
@@ -482,6 +506,9 @@
         sourceCategory: {
           LA: "Preces ad mensam"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "017.prayer_after_meals",
           "common",
@@ -504,6 +531,9 @@
           LA: "<b>V.</b> Veni, Sancte Spiritus,\n<indent>reple tuorum corda fidelium,\net tui amoris in eis ignem accende.</indent>\n<b>R.</b> Emitte Spiritum tuum et creabuntur. \n<indent>Et renovabis faciem terrae.</indent>\n<b>Oremus:</b>\nDeus, qui corda fidelium Sancti Spiritus illustratione docuisti,\nda nobis in eodem Spiritu recta sapere et de eius semper consolatione gaudere.\nPer Christum Dominum nostrum.\nAmen."
         },
         sourceCategory: {},
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "018.come_holy_spirit",
           "common",
@@ -526,6 +556,9 @@
         },
         sourceCategory: {
           LA: ""
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "019.sub_tuum_praesidium",
@@ -574,6 +607,9 @@
         },
         sourceCategory: {
           LA: "Christus"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "025.anima_christi",
@@ -646,6 +682,9 @@
         },
         sourceCategory: {
           LA: "Angeli"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "024.guardian_angel",
@@ -985,6 +1024,9 @@
         },
         sourceCategory: {
           LA: "Generalia"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "023.eternal_rest",
@@ -1418,6 +1460,9 @@
         sourceCategory: {
           LA: "Generalia"
         },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
         tags: [
           "204.the_salve_regina",
           "common",
@@ -1533,10 +1578,13 @@
           LA: "Memorare"
         },
         texts: {
-          LA: ""
+          LA: "Memorare, o piissima Virgo Maria, non esse auditum a saeculo,\nquemquam ad tua currentem praesidia, tua implorantem auxilia, tua petentem suffragia, esse derelictum.\nEgo tali animatus confidentia, ad te, Virgo virginum, Mater, curro;\nad te venio, coram te gemens peccator assisto.\nNoli, Mater Verbi, verba mea despicere; sed audi propitia et exaudi. Amen."
         },
         sourceCategory: {
           LA: "Maria"
+        },
+        copyright: {
+          "LA": "Textus Latinus traditus · dominii publici"
         },
         tags: [
           "027.memorare",
@@ -2403,6 +2451,42 @@
           "各国の祈り",
           "Preces locales",
           "Veni Creator Spiritus"
+        ]
+      },
+      {
+        "id": "la_benedictus",
+        "category": "common",
+        "titles": {
+          "LA": "Benedictus"
+        },
+        "texts": {
+          "LA": "Benedictus Dominus Deus Israel, quia visitavit et fecit redemptionem plebis suae,\net erexit cornu salutis nobis in domo David pueri sui,\nsicut locutus est per os sanctorum, qui a saeculo sunt, prophetarum eius,\nsalutem ex inimicis nostris et de manu omnium, qui oderunt nos;\nad faciendam misericordiam cum patribus nostris et memorari testamenti sui sancti,\niusiurandum, quod iuravit ad Abraham patrem nostrum, daturum se nobis,\nut sine timore, de manu inimicorum liberati, serviamus illi\nin sanctitate et iustitia coram ipso omnibus diebus nostris.\n\nEt tu, puer, propheta Altissimi vocaberis:\npraeibis enim ante faciem Domini parare vias eius,\nad dandam scientiam salutis plebi eius in remissionem peccatorum eorum,\nper viscera misericordiae Dei nostri, in quibus visitabit nos oriens ex alto,\nilluminare his, qui in tenebris et in umbra mortis sedent,\nad dirigendos pedes nostros in viam pacis.\n\nGloria Patri et Filio et Spiritui Sancto.\nSicut erat in principio, et nunc et semper, et in saecula saeculorum. Amen."
+        },
+        "copyright": {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
+        "tags": [
+          "la_benedictus",
+          "common",
+          "Benedictus"
+        ]
+      },
+      {
+        "id": "la_te_deum",
+        "category": "common",
+        "titles": {
+          "LA": "Te Deum"
+        },
+        "texts": {
+          "LA": "Te Deum laudamus: te Dominum confitemur.\nTe aeternum Patrem omnis terra veneratur.\nTibi omnes angeli, tibi caeli et universae potestates:\ntibi Cherubim et Seraphim incessabili voce proclamant:\nSanctus, Sanctus, Sanctus Dominus Deus Sabaoth.\nPleni sunt caeli et terra maiestatis gloriae tuae.\n\nTe gloriosus Apostolorum chorus, te Prophetarum laudabilis numerus,\nte Martyrum candidatus laudat exercitus.\nTe per orbem terrarum sancta confitetur Ecclesia,\nPatrem immensae maiestatis; venerandum tuum verum et unicum Filium;\nSanctum quoque Paraclitum Spiritum.\n\nTu rex gloriae, Christe. Tu Patris sempiternus es Filius.\nTu, ad liberandum suscepturus hominem, non horruisti Virginis uterum.\nTu, devicto mortis aculeo, aperuisti credentibus regna caelorum.\nTu ad dexteram Dei sedes, in gloria Patris.\nIudex crederis esse venturus.\nTe ergo quaesumus, tuis famulis subveni, quos pretioso sanguine redemisti.\nAeterna fac cum sanctis tuis in gloria numerari.\n\nSalvum fac populum tuum, Domine, et benedic hereditati tuae.\nEt rege eos, et extolle illos usque in aeternum.\nPer singulos dies benedicimus te; et laudamus nomen tuum in saeculum, et in saeculum saeculi.\nDignare, Domine, die isto sine peccato nos custodire.\nMiserere nostri, Domine, miserere nostri.\nFiat misericordia tua, Domine, super nos, quemadmodum speravimus in te.\nIn te, Domine, speravi: non confundar in aeternum."
+        },
+        "copyright": {
+          "LA": "Textus Latinus traditus · dominii publici"
+        },
+        "tags": [
+          "la_te_deum",
+          "common",
+          "Te Deum"
         ]
       }
     ]

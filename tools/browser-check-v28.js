@@ -74,11 +74,20 @@ const firebaseMetadataRegistry = Object.fromEntries(metadataTool.countryMetadata
         const fallbackPrayers = getPrayerData();
         check(fallbackPrayers.length >= 15, `${locationCode} has no fallback prayer places`);
         check(fallbackPrayers.every(entry => entry.__aiPrayerFallback), `${locationCode} prayer fallback contains an unscoped entry`);
-        const latinPrayer = fallbackPrayers.find(entry => localizedPrayerValueStrict(entry.texts, 'LA') && localizedPrayerValueStrict(entry.texts, 'KR'));
+        const latinPrayer = fallbackPrayers.find(entry => localizedPrayerValueStrict(entry.texts, 'LA')
+          && localizedPrayerValueStrict(entry.texts, 'KR') && !localizedPrayerValueStrict(entry.texts, languageCode));
         const translation = prayerAutomaticTranslationInfo(latinPrayer, languageCode, 'KR', 'body');
         check(translation && translation.targetLang === languageCode && translation.sourceLang === 'LA', `${locationCode} prayer fallback did not prioritize Latin`);
-        if (languageCode === 'EN') {
+        if (languageCode === 'EN' && !globalThis.countryPrayerData?.[locationCode]?.entries?.length) {
           check(fallbackPrayers.every(entry => !localizedPrayerValueStrict(entry.texts, 'EN')), `${locationCode} reused a United States English prayer`);
+        }
+      }
+      if (typeof prayerCopyrightHtml === 'function') {
+        check(auxiliaryTabLabel('prayers','기도문','KR') === '기도문', 'Prayer tab still has its beta label');
+        for (const [code, lang] of [['TW','ZH'], ['DE','DE'], ['VA','LA'], ['IE','EN']]) {
+          const entry = countryPrayerData[code].entries.find(item => item.id === '001.sign_of_cross');
+          const [normalized] = normalizeAppPrayerEntries([entry]);
+          check(prayerCopyrightHtml(normalized,lang).includes(entry.copyright[lang]), code+' prayer rights are missing');
         }
       }
       state.selectedLocationCode = 'TW';

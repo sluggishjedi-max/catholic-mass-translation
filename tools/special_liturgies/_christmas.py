@@ -39,22 +39,49 @@ CRIB_RUBRICS = {
     "DE": "Je nach örtlichem Brauch finden vor oder nach der Messe die Prozession zum Einlegen des Jesuskindes in die Krippe und die Anbetung an der Krippe durch die Gläubigen statt.",
 }
 
-CHRISTMAS_CRIB = {
-    "insertRites": [{
-        "at": "start",
-        "section": "christmas_crib",
-        "names": CRIB_SECTION_NAMES,
-    }, {
-        "at": "start",
-        "rite": "christmas_crib",
-        "sourceOnly": True,
-        "names": CRIB_NAMES,
-    }],
-    "riteData": {
-        lang: {"christmas_crib": {"lines": [{"rubric": rubric}]}}
-        for lang, rubric in CRIB_RUBRICS.items()
-    },
+def christmas_crib(rubrics):
+    return {
+        "insertRites": [{
+            "at": "start",
+            "section": "christmas_crib",
+            "names": CRIB_SECTION_NAMES,
+        }, {
+            "at": "start",
+            "rite": "christmas_crib",
+            "sourceOnly": True,
+            "names": CRIB_NAMES,
+        }],
+        "riteData": {
+            lang: {"christmas_crib": {"lines": [{"rubric": rubric}]}}
+            for lang, rubric in rubrics.items()
+        },
+    }
+
+
+CHRISTMAS_CRIB = christmas_crib(CRIB_RUBRICS)
+
+NIGHT_CRIB_CONDITIONS = {
+    "KR": "전야미사가 없거나 전야미사때 구유경배를 하지 않은 본당에서는, ",
+    "EN": "In parishes where no Vigil Mass is celebrated or the crib was not venerated at the Vigil Mass, ",
+    "VN": "Tại các giáo xứ không cử hành lễ vọng hoặc chưa kính viếng máng cỏ trong lễ vọng, ",
+    "JP": "前晩のミサがない、または前晩のミサで飼い葉桶の礼拝を行わなかった小教区では、",
+    "LA": "In paroeciis in quibus Missa in vigilia non celebratur aut praesepium in ea non adoratur, ",
+    "ZH": "若堂區沒有舉行前夕彌撒，或在前夕彌撒未舉行朝拜馬槽禮，",
+    "IT": "Nelle parrocchie in cui non si celebra la Messa della vigilia o non si è svolta l’adorazione al presepe durante la vigilia, ",
+    "PT": "Nas paróquias onde não se celebra a Missa da vigília ou não se realizou nela a adoração do presépio, ",
+    "ES": "En las parroquias donde no se celebra la Misa de la vigilia o no se realizó en ella la adoración del pesebre, ",
+    "DE": "In Gemeinden, in denen keine Vigilmesse gefeiert wird oder bei ihr keine Anbetung an der Krippe stattfand, ",
 }
+
+
+def night_crib_rubric(lang):
+    rubric = CRIB_RUBRICS[lang]
+    return NIGHT_CRIB_CONDITIONS[lang] + rubric[0].lower() + rubric[1:]
+
+
+CHRISTMAS_NIGHT_CRIB = christmas_crib({
+    lang: night_crib_rubric(lang) for lang in CRIB_RUBRICS
+})
 
 
 US_CRIB_BLESSING = {

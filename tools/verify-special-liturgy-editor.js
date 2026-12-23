@@ -12,7 +12,7 @@ const release = require('./app-release');
 const root = path.resolve(__dirname, '..');
 const launchOptions = process.env.ORDO_BROWSER_CHANNEL ? {channel:process.env.ORDO_BROWSER_CHANNEL} : {};
 const ids = [
-  'christmas_vigil', 'presentation_of_the_lord', 'ash_wednesday', 'palm_sunday',
+  'christmas_vigil', 'christmas_night', 'christmas_dawn', 'presentation_of_the_lord', 'ash_wednesday', 'palm_sunday',
   'holy_thursday', 'good_friday', 'easter_vigil', 'pentecost', 'corpus_christi'
 ];
 const changed = '편집한 구유경배 지시문';
@@ -54,7 +54,7 @@ async function checkEditor(browser, base, backend, fixture) {
   await page.goto(base,{waitUntil:'domcontentloaded'});
   const specialPath = await page.locator('a[href="/special-liturgies"]').getAttribute('href');
   await page.goto(new URL(specialPath,base).href,{waitUntil:'domcontentloaded'});
-  await page.waitForFunction(() => document.querySelector('#entry').options.length === 9);
+  await page.waitForFunction(count => document.querySelector('#entry').options.length === count, ids.length);
   assert.deepEqual(await page.locator('#entry option').evaluateAll(options => options.map(option => option.value)), ids);
   assert.equal(await page.locator('#language,#compare-language,#name').count(),0);
   assert.equal(await page.locator('#country option:checked').textContent(),'대한민국');
@@ -78,6 +78,14 @@ async function checkEditor(browser, base, backend, fixture) {
     const message = await page.locator('#status').textContent();
     assert(message.startsWith('저장 완료 · ' + country),message);
   };
+  await page.selectOption('#entry','christmas_night');
+  await page.selectOption('#part','riteData:christmas_crib');
+  const nightRubric = page.locator('#rows [data-side="left"] textarea').first();
+  assert((await nightRubric.inputValue()).startsWith('전야미사가 없거나 전야미사때 구유경배를 하지 않은 본당에서는, '));
+  await nightRubric.fill('편집한 성탄 밤 미사 구유경배 지시문');
+  await save('#save','KR');
+  const savedNight = backend.entries('KR').find(item => item.id === 'christmas_night').entry;
+  assert.equal(savedNight.riteData.KR.christmas_crib.lines[0].rubric,'편집한 성탄 밤 미사 구유경배 지시문');
   await page.selectOption('#entry','christmas_vigil');
   await page.selectOption('#part','riteData:christmas_crib');
   assert.equal(await page.locator('#order select').count(),0);
@@ -419,6 +427,9 @@ async function checkApp(browser, base, published, width) {
       .insertRites.find(node => node.rite?.startsWith('editor_')).rite;
     christmas.customRite = customRite;
     christmas.customText = document.querySelector('[data-part-id="' + customRite + '"]')?.textContent;
+    const christmasNight = await select(12,25,'christmas_night');
+    christmasNight.riteText = document.querySelector('[data-part-id="christmas_crib"]')?.textContent;
+    const christmasDawn = await select(12,25,'christmas_dawn');
     // Firestore maps do not preserve the choice order from the source file.
     const openingData = globalThis.countrySpecialLiturgies.universal.celebrations
       .find(row => row.id === 'presentation_of_the_lord').insertRites.find(node => node.rite === 'blessing_of_candles');
@@ -505,12 +516,14 @@ async function checkApp(browser, base, published, width) {
     const germanCorpus = countrySpecialMassRecord(new Date(2026,5,4), 'DE')?.id;
     const autumn = await select(11,2);
     const novemberEntries = buildLiturgicalNavigationEntries(getStrictDateBase()).filter(entry => entry.offset === 0).length;
-    return {credits,christmas,presentation,ash,palm,thursday,friday,easter,pentecost,corpus,germanCorpus,autumn,novemberEntries,responses};
+    return {credits,christmas,christmasNight,christmasDawn,presentation,ash,palm,thursday,friday,easter,pentecost,corpus,germanCorpus,autumn,novemberEntries,responses};
   });
   const before = (mass, left, right) => {
     assert(mass.parts.includes(left) && mass.parts.includes(right) && mass.parts.indexOf(left) < mass.parts.indexOf(right), [left, right, ...mass.parts].join(' '));
   };
-  assert.deepEqual([result.christmas,result.presentation,result.ash,result.palm,result.thursday,result.friday,result.easter,result.pentecost,result.corpus].map(item => item.record), ids);
+  assert.deepEqual([result.christmas,result.christmasNight,result.christmasDawn,result.presentation,result.ash,result.palm,result.thursday,result.friday,result.easter,result.pentecost,result.corpus].map(item => item.record), ids);
+  assert(result.christmasNight.riteText.includes('편집한 성탄 밤 미사 구유경배 지시문'));
+  assert(!result.christmasDawn.parts.includes('christmas_crib'));
   before(result.christmas,'offertory','christmas_crib');
   assert(result.christmas.riteText.includes(changed));
   assert(result.christmas.riteText.includes('Edited English crib prayer.'));
@@ -610,7 +623,7 @@ async function checkApp(browser, base, published, width) {
     assert.equal(exported.collectionName, 'country_special_liturgies');
     const published = Object.fromEntries(exported.items.map(item => [item.docId, item.data]));
     for (const width of [1280,390]) await checkApp(browser, appBase, published, width);
-    console.log('Verified nine dates, editor drag and touch controls, Firebase export-to-app fidelity, and Lenten verse alignment at desktop and mobile widths.');
+    console.log('Verified special-Mass dates, editor drag and touch controls, Firebase export-to-app fidelity, and Lenten verse alignment at desktop and mobile widths.');
   } finally {
     await browser?.close();
     server.closeAllConnections();

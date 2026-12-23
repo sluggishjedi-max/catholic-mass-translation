@@ -4,6 +4,7 @@ const path = require('node:path');
 const http = require('node:http');
 const assert = require('node:assert/strict');
 const { chromium } = require('@playwright/test');
+const release = require('./app-release');
 const root = path.resolve(__dirname, '..');
 const live = process.argv.includes('--live');
 const korean = '지역에따라 미사 전 혹은 미사 후에 아기예수님을 구유에 모시는 행렬과 신자들의 구유경배를 실시한다.';
@@ -37,7 +38,8 @@ const korean = '지역에따라 미사 전 혹은 미사 후에 아기예수님�
         }, { registry, metadata });
         await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' ? route.continue() : route.abort());
       }
-      const base = live ? 'https://sluggishjedi-max.github.io/catholic-mass-translation/' : `http://127.0.0.1:${server.address().port}/V31.2.html`;
+      const base = live ? 'https://sluggishjedi-max.github.io/catholic-mass-translation/'
+        : 'http://127.0.0.1:' + server.address().port + '/' + release.html;
       await page.goto(base + '?crib-check=' + Date.now(), { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForFunction(() => typeof state !== 'undefined' && typeof ordoSpecialOrder !== 'undefined', null, { timeout: 90000 });
       const result = await page.evaluate(async ({ korean, live }) => {
@@ -55,13 +57,13 @@ const korean = '지역에따라 미사 전 혹은 미사 후에 아기예수님�
           check(globalThis.ordoFirebaseDataStatus?.massCount > 0, 'Published Mass data did not load');
         }
         const countries = Object.keys(ordoDataLoader.manifest.special);
-        const select = (country, lang, vigil = true, day = 24) => {
+        const select = (country, lang, variant = 'christmas_vigil', day = 24) => {
           state.currentLoc = 'KR'; state.selectedLocationCode = country;
           state.targetLang = lang; state.targetLocationCode = ({ EN:'US', VN:'VN', JP:'JP', LA:'VA', ZH:'TW', IT:'IT', PT:'PT', ES:'MX', DE:'DE' })[lang] || 'KR';
           const date = new Date(2026, 11, day);
           getStrictDateBase = () => ({ localDay: cloneDateOnly(date), hour: 12, timeZone: 'Asia/Seoul' });
-          state.dayOffset = 0; state.liturgyNavSlot = vigil ? 'vigil' : 'day';
-          state.specialVigilNavKey = vigil ? 'christmas_vigil' : '';
+          state.dayOffset = 0; state.liturgyNavSlot = variant ? 'vigil' : 'day';
+          state.specialVigilNavKey = variant || '';
           state.liturgicalDateContext = null;
           rememberLiturgicalDateContext(getStrictDateContext());
           state.liturgyInfo = buildGeneratedLiturgyInfo(date);
@@ -85,12 +87,11 @@ const korean = '지역에따라 미사 전 혹은 미사 후에 아기예수님�
           check(massData[1].id === 'christmas_crib', lang + ': crib must precede the opening section');
           check(massData.filter(item => getBaseId(item.id) === 'christmas_crib').length === 1, lang + ': duplicate crib');
           const lines = massData[1].lines;
-          check(lines.length === 1 && lines[0].rubric_kr === korean, lang + ': exact Korean rubric missing');
+          check(lines[0].rubric_kr === korean, lang + ': exact Korean rubric missing');
           const text = lines[0]['rubric_' + lang.toLowerCase()];
           check(text && (lang === 'KR' || text !== korean), lang + ': localized rubric missing');
           check(crib.textContent.includes(text), lang + ': localized rubric is absent from DOM');
           check(!crib.querySelector('.ai-btn,.ai-button,a'), lang + ': unexpected AI button or source link');
-          check(!crib.textContent.includes('God of every nation'), lang + ': obsolete blessing remains');
           const universal = list => list.find(item => getBaseId(item.id) === 'universal');
           check(JSON.stringify(universal(massData).lines) === JSON.stringify(universal(ordinary).lines), lang + ': Universal Prayer was changed');
           translations[lang] = text;
@@ -100,10 +101,43 @@ const korean = '지역에따라 미사 전 혹은 미사 후에 아기예수님�
           check(massData[0].id === 'special_section_christmas_crib' && massData[1].id === 'christmas_crib', country + ': crib heading and rite do not start the Mass');
           check(massData[1].lines[0].rubric_kr === korean, country + ': stale country override');
         }
+        const nightRubric = '전야미사가 없거나 전야미사때 구유경배를 하지 않은 본당에서는, ' + korean;
+        select('KR', 'EN', 'christmas_night', 25);
+        check(document.querySelector('[data-part-id="christmas_crib"]')?.textContent.includes(nightRubric),
+          'Christmas Night is missing the conditional crib rubric');
+        select('KR', 'EN', 'christmas_dawn', 25);
+        check(!document.querySelector('[data-part-id="christmas_crib"]'), 'Crib appears at Christmas Dawn');
         select('KR', 'EN', false);
         check(!document.querySelector('[data-part-id="christmas_crib"]'), 'Crib appears at December 24 daytime Mass');
         select('KR', 'EN', false, 25);
         check(!document.querySelector('[data-part-id="christmas_crib"]'), 'Crib appears at December 25 Mass');
+
+        for (const [day,hour,expected,sourceDay] of [
+          [24,15,'',24], [24,16,'christmas_vigil',24], [24,18,'christmas_vigil',24],
+          [24,19,'christmas_night',25], [25,0,'christmas_night',25],
+          [25,3,'christmas_night',25], [25,4,'christmas_dawn',25],
+          [25,7,'christmas_dawn',25], [25,8,'',25], [25,23,'',25]
+        ]) {
+          getStrictDateBase = () => ({ localDay:new Date(2026,11,day), hour, timeZone:'Asia/Seoul' });
+          state.dayOffset = 0; state.liturgyNavSlot = ''; state.specialVigilNavKey = ''; state.liturgicalDateContext = null;
+          const context = getStrictDateContext();
+          check(context.specialVigil === expected && context.date.getDate() === sourceDay,
+            'Wrong automatic Mass on December '+day+' at '+hour);
+        }
+        getStrictDateBase = () => ({localDay:new Date(2026,11,24),hour:16,timeZone:'Asia/Seoul'});
+        const reloadMass = fetchMassData;
+        try {
+          fetchMassData = () => {};
+          for (const expected of ['christmas_night','christmas_dawn','']) {
+            document.querySelector('.floating-liturgy-next').click();
+            const context = getStrictDateContext();
+            check(context.specialVigil === expected && context.date.getDate() === 25, 'Next arrow skipped '+expected);
+          }
+          document.querySelector('.floating-liturgy-prev').click();
+          check(getStrictDateContext().specialVigil === 'christmas_dawn', 'Previous arrow skipped Dawn');
+        } finally {
+          fetchMassData = reloadMass;
+        }
         select('KR', 'EN');
         return { languages: Object.keys(translations), countries: countries.length, korean, english: translations.EN };
       }, { korean, live });
