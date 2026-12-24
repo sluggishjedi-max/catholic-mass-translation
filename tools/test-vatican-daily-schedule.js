@@ -19,7 +19,11 @@ const {romeToday,koreaToday}=require('../functions/daily-schema');
  assert.equal(calls.at(-1).runId,'vatican-daily-2026-12-25');
  const runtime=require('../functions/daily-runtime').createRuntime(calls.at(-1).value);
  try{
-  assert.deepEqual(new Set(runtime.variants()),new Set(['day','christmas_night','christmas_dawn']));
+  const variants=new Set(['day','christmas_night','christmas_dawn']);
+  assert.deepEqual(new Set(runtime.variants()),variants);
+  runtime.snapshots.push({url:'https://www.societaslaudis.org/en/2026-12-25/mass/',status:200,body:
+    '<main><a href="/en/2026-12-25/mass/ad-tertiam">Missa – Ad Tertiam</a></main>'});
+  assert.deepEqual(new Set(runtime.refreshVariantChoices().map(choice=>choice.id)),variants);
  }finally{runtime.close();}
  assert.equal(romeToday(new Date('2026-11-05T22:59:00Z')),'2026-11-05');assert.equal(romeToday(new Date('2026-11-05T23:00:00Z')),'2026-11-06');
  assert.equal(koreaToday(new Date('2026-11-05T23:15:00Z')),'2026-11-06');
