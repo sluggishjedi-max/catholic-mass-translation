@@ -59,6 +59,16 @@ async function resolveKtcg(date,profile,runtime,{equivalence}={}){
     }
     return selected;
   }
+  // The legacy KPV calendar publishes its own four Christmas formularies.
+  // The app validates the exact Gospel before publishing any of these texts.
+  if(oldChoices.length&&profile==='VIETNAM_SOUTH'&&/^\d{4}-12-(?:24|25)$/u.test(date)){
+    const form=runtime.run('christmasFormForDate(getActiveLiturgicalSourceDate())');
+    if(form){
+      const civilDate=runtime.run('formatDateIso(getActiveLiturgicalSourceDate())');
+      runtime.ktcgComparison={status:'legacy-christmas-formulary',date,profile,currentUrl:NEW,legacyUrl:OLD,selectedProvider:'ktcgkpv.org',perDateCompared:false};
+      return {...legacy,kpvProfile:profile,kpvSelectedVia:'celebration',legacyPreferred:true,kpvSourceDate:date,liturgicalDate:civilDate};
+    }
+  }
   // The current UI limits guest dates. For the legacy site's default southern
   // calendar only, establish equivalence using a same-day, per-section sample.
   // Keep the distinction between a verified source and a per-day comparison.

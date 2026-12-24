@@ -13,6 +13,14 @@ const {romeToday,koreaToday}=require('../functions/daily-schema');
  try{global.Date=class extends realDate{constructor(...args){super(...(args.length?args:['2026-11-06T00:12:00Z']));}static now(){return new realDate('2026-11-06T00:12:00Z').getTime();}};await collectVaticanDay(stub,{scheduleTime:futureSchedule});await collectVaticanDay(stub,{scheduleTime:'2026-10-01T22:15:00Z'});}finally{global.Date=realDate;}
  assert.deepEqual(calls.map(call=>call.value),[{country:'VA',date:'2026-11-06',source:'official',variant:'day'},{country:'VA',date:'2026-06-01',source:'official',variant:'day'},{country:'VA',date:'2026-11-06',source:'official',variant:'day'},{country:'VA',date:'2026-11-06',source:'official',variant:'day'}]);
  assert.deepEqual(calls.map(call=>call.runId),['vatican-daily-2026-11-06','vatican-daily-2026-06-01','vatican-daily-2026-11-06','vatican-daily-2026-11-06']);
+ const christmasDate=new Date('2026-12-24T23:15:00Z');
+ await collectVaticanDay(stub,{},christmasDate);
+ assert.equal(calls.at(-1).value.date,'2026-12-25');
+ assert.equal(calls.at(-1).runId,'vatican-daily-2026-12-25');
+ const runtime=require('../functions/daily-runtime').createRuntime(calls.at(-1).value);
+ try{
+  assert.deepEqual(new Set(runtime.variants()),new Set(['day','christmas_night','christmas_dawn']));
+ }finally{runtime.close();}
  assert.equal(romeToday(new Date('2026-11-05T22:59:00Z')),'2026-11-05');assert.equal(romeToday(new Date('2026-11-05T23:00:00Z')),'2026-11-06');
  assert.equal(koreaToday(new Date('2026-11-05T23:15:00Z')),'2026-11-06');
  const db=memoryFirestore();let requests=0,queued=0,available=false;

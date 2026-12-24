@@ -96,7 +96,11 @@ function createDailyService({db,enqueue,logger=console,fetchImpl=fetch,runtimeFa
     }
     try{
       const createRuntime=runtimeFactory||require('./daily-runtime').createRuntime;
-      const sourceDocuments=request.country==='TW'?await require('./daily-taiwan').collectTaiwanDocuments({date:request.date,db,fetchImpl}):undefined;
+      let sourceDocuments;
+      if(request.country==='TW'){
+        try{sourceDocuments=await require('./daily-taiwan').collectTaiwanDocuments({date:request.date,db,fetchImpl});}
+        catch(error){if(!/12-(?:24|25)$/u.test(request.date))throw error;}
+      }
       runtime=createRuntime(request,{metadata:await metadata(request.country),fetchImpl:conoSurCountries.has(request.country)?archivedConoSurFetch(db,fetchImpl):fetchImpl,sourceDocuments,ktcgProvider:(date,profile,instance)=>resolveKtcg(date,profile,instance)});
       if(request.country==='PT'&&request.date.endsWith('-11-02'))runtime.setSourceDocuments(await require('./daily-portugal').collectPortugalDocuments({date:request.date,context:runtime.portugalContext(),db,fetchImpl}));
       await store.registerVariants(request,runtime.variantChoices());

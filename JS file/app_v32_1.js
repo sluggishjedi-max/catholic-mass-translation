@@ -2222,7 +2222,7 @@
         const records = order.flatMap(key => {
             const module = registry[key];
             return module && Array.isArray(module.entries) ? module.entries : [];
-        }).filter(record => !globalThis.ordoChurchDirectoryExclusions?.matches(record));
+        }).filter(record => !isClearlyNonCatholicChurchPlace(record));
         const index = {};
         const exactNameMap = new Map();
         const tokenMap = new Map();
@@ -4466,7 +4466,7 @@
     function renderChurchPlaces(results = []) {
         if (churchInfoWindowOpen) return;
         const combined = new Map();
-        results.filter(place => place?.place_id && !isClearlyNonCatholicChurchPlace(place)).slice(0, CHURCH_MAX_RESULTS).forEach(place => {
+        results.filter(place => place?.place_id && isLikelyCatholicChurchPlace(place)).slice(0, CHURCH_MAX_RESULTS).forEach(place => {
             combined.set(place.place_id, place);
         });
         const bounds = churchMap && typeof churchMap.getBounds === 'function' ? churchMap.getBounds() : null;
@@ -4581,17 +4581,34 @@
         };
     }
 
+    function churchPlaceName(place) {
+        return cleanNodeText(place?.displayName?.text || place?.displayName || place?.name || '');
+    }
+
     function isLikelyCatholicChurchPlace(place) {
-        const text = `${place && (place.displayName || place.name) || ''} ${place && (place.formattedAddress || place.formatted_address || place.vicinity) || ''}`;
         if (isClearlyNonCatholicChurchPlace(place)) return false;
-        return /천주교|가톨릭|catholic|công\s*giáo|giáo\s*xứ|giáo\s*phận|cathedral|catedral|カトリック|cattolic|parrocchia|igreja\s*cat[oó]lica|par[oó]quia|katholisch|pfarrei|kirche/i.test(text);
+        if (place?.__localPinned) return true;
+        const name = churchPlaceName(place);
+        if (/천주교|가톨릭|天主教|カトリック|công\s*giáo|\b(?:roman\s+catholic|catholic|cattolic[aohe]|cat[oó]lic[ao]|katholisch(?:e[mnrs]?)?|catholique)\b/iu.test(name)) return true;
+        // A generic church name is sufficient only when it identifies the same
+        // place as a known Catholic directory entry.
+        const candidates = globalThis.churchLocalSearchIndex?.exactNameMap.get(normalizeChurchLookupKey(name)) || [];
+        const address = normalizeChurchSearchText(place?.formattedAddress || place?.formatted_address || place?.vicinity || '');
+        return candidates.some(record => {
+            const recordAddress = normalizeChurchSearchText(record.address || '');
+            return (Boolean(record.placeId) && record.placeId === (place.id || place.place_id))
+                || churchCoordinateDistanceMeters(record, place) <= 180
+                || (recordAddress.length >= 12 && address.includes(recordAddress));
+        });
     }
 
     function isClearlyNonCatholicChurchPlace(place) {
         if (globalThis.ordoChurchDirectoryExclusions?.matches(place)) return true;
-        const name = cleanNodeText(place?.displayName || place?.name).replace(/\b(?:saint\s+|st\.?\s+)?john(?:\s+the)?\s+baptist\b/giu, '');
-        const address = place?.formattedAddress || place?.formatted_address || place?.vicinity || '';
-        return /tin\s*lành|protestant|baptist|methodist|evangelical/i.test(name + ' ' + address);
+        const name = churchPlaceName(place)
+            .replace(/\b(?:saint\s+|st\.?\s+)?john(?:\s+the)?\s+baptist\b/giu, '')
+            .replace(/\b(?:holy|heilig(?:e[nr]?)?)\s+apostl(?:es?|[eé]s?)\b/giu, '');
+        const affiliation = [name, place?.denomination, place?.operator, place?.websiteURI, place?.website].filter(Boolean).join(' ');
+        return /정교회|성공회|개신교|장로교|감리교|침례교|순복음|여호와의\s*증인|예수\s*그리스도\s*후기|正教會|東正教|聖公會|長老教會|浸信會|基督復臨|正教会|聖公会|プロテスタント|バプテスト|ルーテル|メソジスト|tin\s*lành|chính\s*thống\s*giáo|anh\s*giáo|\b(?:orthodox(?:e|a|o)?|ortodox[ao]|anglican(?:a|o)?|episcopal(?:ian)?|baptis(?:t|ta|te)|batista|methodis[tm]|metodista|presbyterian|presbiterian[ao]|lutheran|luteran[ao]|lutherisch|evangelical|evangelisch(?:e[mnrs]?)?|evang[eé]lic[ao]|protestant(?:e)?|pentecostal|pentecostale|adventist(?:a)?|mormon|freikirche|old catholic|altkatholisch|alt-katholisch|v[eé]tero-cat[oó]lic[ao])\b|church of (?:england|scotland|ireland)|jehovah.s witnesses|latter.day saints|iglesia ni cristo|(?:^|\.)anglican\.org\b/iu.test(affiliation);
     }
 
     async function modernChurchPlaceClass() {
@@ -4627,8 +4644,8 @@
         const collected = new Map();
         fulfilled.forEach(result => {
             (result.value && result.value.places || []).forEach(place => {
-                if (isClearlyNonCatholicChurchPlace(place)) return;
                 const normalized = normalizeModernChurchPlace(place);
+                if (!isLikelyCatholicChurchPlace(normalized)) return;
                 if (normalized && normalized.place_id && !collected.has(normalized.place_id)) collected.set(normalized.place_id, normalized);
             });
         });
@@ -4673,7 +4690,7 @@
                 if (status === google.maps.places.PlacesServiceStatus.OK && Array.isArray(results)) {
                     results.forEach(place => {
                         if (!place || !place.place_id) return;
-                        if (isClearlyNonCatholicChurchPlace(place)) return;
+                        if (!isLikelyCatholicChurchPlace(place)) return;
                         queryResultCount += 1;
                         if (!collected.has(place.place_id)) collected.set(place.place_id, place);
                     });
@@ -4718,7 +4735,7 @@
     }
 
     function focusChurchPlace(place) {
-        if (!place?.geometry?.location || isClearlyNonCatholicChurchPlace(place)) return false;
+        if (!place?.geometry?.location || !isLikelyCatholicChurchPlace(place)) return false;
         if (churchInfoWindow) churchInfoWindow.close();
         churchInfoWindowOpen = false;
         churchInfoRequestId += 1;
@@ -6727,6 +6744,14 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function traditionalChineseStaticMassRecord(date) {
+        const form = christmasFormForDate(date);
+        if (form) {
+            const data = traditionalChineseStaticMassData();
+            const exact = (data?.byDate?.[formatDateYmd(date)] || []).map(id => data.records[id]);
+            const archived = Object.values(data?.records || {}).filter(record => /12(?:24|25)$/u.test(record.canonicalDate || ''));
+            return [...exact, ...archived].find(record => record && [record.title, ...String(record.text || '').split(/\r?\n/u).slice(0, 12)]
+                .some(line => strictVariantKind(line) === form)) || null;
+        }
         const entries = traditionalChineseStaticRecordCandidates(date);
         if (!entries.length) return null;
         const selector = getStrictMassSelector(date);
@@ -6767,8 +6792,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     const kpvMassReadingRequests = new Map();
 
+    function kpvMassPublicationDate(date) {
+        const sourceDate = specialLiturgySourceDate('VN', date);
+        return christmasFormForDate(date) === 'night' && isChristmasDay(sourceDate) ? addDays(sourceDate, -1) : sourceDate;
+    }
+
     function fetchKtcgkpvMassReadingJson(date) {
-        date = specialLiturgySourceDate('VN',date);
+        date = kpvMassPublicationDate(date);
         const key = `${formatDateIso(date)}:${currentVietnameseKpvProfile()}`;
         if (!kpvMassReadingRequests.has(key)) {
             kpvMassReadingRequests.set(key, requestKtcgkpvMassReadingJson(date).catch(error => {
@@ -6851,7 +6881,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         if (selector.allSoulsChoice) {
             return variantCandidates.find(mass => strictAllSoulsRank(kpvMassCandidateTitle(mass, date)) === selector.allSoulsChoice) || null;
         }
-        const christmasForm = christmasFormForSelector(selector);
+        const christmasForm = christmasFormForDate(date, selector);
         if (christmasForm) return variantCandidates.find(mass => strictVariantKind(kpvMassCandidateTitle(mass, date)) === christmasForm) || null;
         if (selector.specialVigil) {
             return variantCandidates.find(mass => strictIsVigilLabel(kpvMassCandidateTitle(mass, date))) || null;
@@ -7076,7 +7106,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         if (!date) return null;
         const selector = getStrictMassSelector(date);
         if (selector.allSoulsChoice) return choices.filter(choice => strictAllSoulsRank(ktcgkpvChoiceTitle(choice)) === selector.allSoulsChoice);
-        const christmasForm = christmasFormForSelector(selector);
+        const christmasForm = christmasFormForDate(date, selector);
         if (christmasForm) return choices.filter(choice => strictVariantKind(ktcgkpvChoiceTitle(choice)) === christmasForm);
         if (selector.specialVigil) return choices.filter(choice => strictIsVigilLabel(ktcgkpvChoiceTitle(choice)));
         return null;
@@ -7385,7 +7415,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             color: internalInfo.color,
             titleSource: 'kpv-calendar',
             sourceName: 'KPV · Bài đọc Thánh lễ',
-            sourceUrl: `https://kpv.vn/liturgy/mass-readings?date=${formatDateIso(specialLiturgySourceDate('VN', date))}&mass=${encodeURIComponent(payload.kpvSelectedMassKey || 'primary')}`,
+            sourceUrl: `https://kpv.vn/liturgy/mass-readings?date=${formatDateIso(kpvMassPublicationDate(date))}&mass=${encodeURIComponent(payload.kpvSelectedMassKey || 'primary')}`,
             calendarSourceUrl: 'https://kpv.vn/liturgy/calendar',
             ktcgChoiceTitles: choices.map(ktcgkpvChoiceTitle).filter(Boolean),
             sourceMasses: kpvParsedSourceMasses(payload, date),
@@ -10676,7 +10706,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     const scriptureAlignmentKeys = new Set([...strictReadingKeys, 'psalm', 'gospel_accl']);
     const citedVariantSectionIds = new Set([...scriptureAlignmentKeys, 'entrance', 'communion']);
     const strictPrayerKeys = new Set(['collect', 'prayer_offerings', 'prayer_after']);
-    const STRICT_PARSER_CACHE_VERSION = 'strict129-observance-ids';
+    const STRICT_PARSER_CACHE_VERSION = 'strict130-christmas-forms';
     const ALL_SOULS_CONFIG_FILE = 'JS%20file/all-souls-config.js';
 
     function cloneDateOnly(date) {
@@ -10689,6 +10719,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function isChristmasDay(date) {
         return date.getMonth() === 11 && date.getDate() === 25;
+    }
+
+    function christmasFormForDate(date, selector = getStrictMassSelector(date)) {
+        if (selector.specialVigil === 'christmas_vigil') return 'vigil';
+        return christmasFormForSelector(selector) || (isChristmasDay(date) && !selector.sourceChoice ? 'day' : '');
     }
 
     function christmasFormForSelector(selector) {
@@ -11101,27 +11136,34 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const sourceDate = specialLiturgySourceDate(lang,date,locationCode);
         const jurisdiction=dataJurisdictionForLocation(locationCode);
         const christmasForm = christmasFormForSelector(getStrictMassSelector(date));
-        if (christmasForm && lang === 'EN' && (jurisdiction === 'US' || !hasCountryDailyReadings(locationCode))) {
+        if (christmasForm && lang === 'EN' && ['US', 'INTL'].includes(jurisdiction)) {
             return usccbChristmasMassUrl(sourceDate, christmasForm);
         }
-        if(lang==='EN'&&['AU','NZ'].includes(jurisdiction))return `https://universalis.com/${jurisdiction==='AU'?'australia':'nz'}/${formatDateYmd(sourceDate)}/mass.htm`;
+        if (lang === 'EN') {
+            const regional = {AU:'australia', NZ:'nz', IE:'L/europe.ireland',
+                'GB-ENG':'L/europe.england', 'GB-WLS':'L/europe.wales', 'GB-SCT':'L/europe.scotland'};
+            if (regional[jurisdiction]) return `https://universalis.com/${regional[jurisdiction]}/${formatDateYmd(sourceDate)}/mass.htm`;
+        }
         if (lang === 'EN' && getStrictMassSelector(date).specialVigil === 'christmas_vigil'
             && (dataJurisdictionForLocation(locationCode) === 'US' || !hasCountryDailyReadings(locationCode))) {
             const usccbDate = isChristmasEve(sourceDate) ? addDays(sourceDate,1) : sourceDate;
             return 'https://bible.usccb.org/bible/readings/' + formatDateMmddyy(usccbDate) + '-Vigil.cfm';
         }
         if (lang === 'KR') return `https://missa.cbck.or.kr/DailyMissa/${formatDateYmd(sourceDate)}`;
-        if (lang === 'JP') return `https://higotonofukuin.org/spip.php?page=quotidien&date=${formatDateIso(sourceDate)}%2000:00:00`;
+        if (lang === 'JP') {
+            const publicationDate = christmasForm === 'night' && isChristmasDay(date) ? addDays(date, -1) : sourceDate;
+            return `https://www.higotonofukuin.org/spip.php?date=${formatDateIso(publicationDate)}&page=quotidien`;
+        }
         if (lang === 'ZH' && hasCountryDailyReadings(locationCode)) {
             return activeCountryMassModule(locationCode).dailyReadings.url(formatDateYmd(sourceDate));
         }
-        if (lang === 'IT' && hasCountryDailyReadings(locationCode)) {
+        if (lang === 'IT' && jurisdiction === 'IT') {
             // CEI's December 24 dated page defaults to the evening Christmas Vigil.
             if (jurisdiction === 'IT' && isChristmasEve(sourceDate) && sourceDate.getDay() !== 0
                 && getStrictMassSelector(date).slot === 'day') {
                 return 'https://www.chiesacattolica.it/liturgia-del-giorno/feria-propria-del-24-dicembre-alla-messa-del-mattino-2/';
             }
-            return activeCountryMassModule(locationCode).dailyReadings.url(formatDateYmd(sourceDate));
+            return 'https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=' + formatDateYmd(sourceDate);
         }
         if (lang === 'PT' && jurisdiction === 'PT') return 'https://liturgia.pt/liturgiadiaria/dia.php?data=' + formatDateIso(sourceDate);
         if (lang === 'PT' && hasCountryDailyReadings(locationCode)) {
@@ -11132,8 +11174,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         if (lang === 'ES' && hasCountryDailyReadings(locationCode)) {
             return activeCountryMassModule(locationCode).dailyReadings.url(formatDateYmd(sourceDate));
         }
-        if (lang === 'DE' && hasCountryDailyReadings(locationCode)) {
-            return activeCountryMassModule(locationCode).dailyReadings.url(formatDateIso(sourceDate));
+        if (lang === 'DE' && jurisdiction === 'DE') {
+            const form = christmasFormForDate(date);
+            const suffix = {night:'nacht', dawn:'morgen', day:'tag'}[form];
+            if (suffix) return `https://schott.erzabtei-beuron.de/weihnachtszeit/weihnachten_${suffix}.htm`;
+            if (hasCountryDailyReadings(locationCode)) return activeCountryMassModule(locationCode).dailyReadings.url(formatDateIso(sourceDate));
         }
         if (lang === 'EN' && hasCountryDailyReadings(locationCode)) {
             return activeCountryMassModule(locationCode).dailyReadings.url(formatDateYmd(sourceDate));
@@ -11340,25 +11385,26 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function strictIsVigilLabel(label) {
-        return /(전야|성야|前晩|Vigil|Vigilia|Lễ\s+(?:chiều\s+)?Vọng|Vọng\s+(?:Giáng\s*Sinh|Phục\s*Sinh|Thánh)|Canh\s*Thức.*Vượt\s*Qua)/i.test(label);
+        return /(전야|성야|前晩|前夕彌撒|Vigil|Vigilia|Lễ\s+(?:chiều\s+)?Vọng|Lễ\s+chiều.*(?:Giáng\s*Sinh|24[/.-]12)|Vọng\s+(?:Giáng\s*Sinh|Phục\s*Sinh|Thánh)|Canh\s*Thức.*Vượt\s*Qua)/iu.test(label);
     }
 
     function strictIsDayMassLabel(label) {
         const text = strictCleanLine(label);
-        return /(낮\s*미사|당일|当日のミサ|Mass during the Day|During the Day|day mass|Ban ngày|日間彌撒|日間感恩祭|Messa del giorno|Missa d[oa] dia|Misa del día|Messe am Tag|Missam in die)/iu.test(text)
+        if (/Lễ\s+(?:ban\s+)?ngày|天明(?:彌撒|感恩祭)|Missa(?:m)? in die/iu.test(text)) return true;
+        return /(낮\s*미사|당일|当日のミサ|Mass during the Day|During the Day|daytime Mass|day mass|Ban ngày|日間彌撒|日間感恩祭|Messa del giorno|Missa d[oa] dia|Misa del día|Messe am Tag|Missam in die)/iu.test(text)
             || /(?:^|[（(\s:：・—-])日中(?:のミサ)?(?:$|[）)\s:：・—-])/u.test(text);
     }
 
     function strictIsNightMassLabel(label) {
         const text = strictCleanLine(label);
-        return /(밤\s*미사|야간\s*미사|夜半のミサ|夜のミサ|子夜彌撒|聖誕夜彌撒|Mass during the Night|Midnight\s+Mass|Lễ\s+(?:ban\s+)?đêm|Messa (?:della|nella) notte|Missa da noite|Misa de medianoche|Christmette|Messe in der (?:Heiligen )?Nacht|Missam in nocte)/iu.test(text)
+        return /(밤\s*미사|야간\s*미사|夜半のミサ|夜のミサ|(?:子時|子夜|午夜)(?:彌撒|感恩祭)|聖誕夜彌撒|Mass during the Night|Midnight\s+Mass|Lễ\s+(?:ban\s+)?đêm|Messa (?:della|nella) notte|Missa da noite|Misa de medianoche|Christmette|Messe in der (?:Heiligen )?Nacht|Missa(?:m)? in nocte)/iu.test(text)
             || /^(?:Night|Midnight|夜半)$/iu.test(text)
             || /[-/]Night\.(?:cfm|html)(?:[?#\s]|$)/iu.test(text);
     }
 
     function strictIsDawnMassLabel(label) {
         const text = strictCleanLine(label);
-        return /(새벽\s*미사|(?:早朝|暁)のミサ|黎明彌撒|黎明感恩祭|Mass at Dawn|At Dawn|Lễ rạng đông|Messa dell['’]aurora|Missa da aurora|Misa de la aurora|Messe am Morgen|Missa(?:m)? in aurora)/iu.test(text)
+        return /(새벽\s*미사|(?:早?朝|暁)のミサ|黎明彌撒|黎明感恩祭|Mass at Dawn|Dawn Mass|At Dawn|Lễ rạng đông|Messa dell['’]aurora|Missa da aurora|Misa de la aurora|Messe am Morgen|Missa(?:m)? in aurora)/iu.test(text)
             || /^Dawn$/iu.test(text)
             || /[-/]Dawn\.(?:cfm|html)(?:[?#\s]|$)/iu.test(text);
     }
@@ -11472,7 +11518,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         // A relay may retain the selected Mass only in its metadata title.
         // Homily prose mentioning another Mass must not rescope that document.
         const declared = strictVariantKind(selector.sourceTitle || '');
-        const christmasForm = christmasFormForSelector(selector);
+        const christmasForm = selector.christmasForm || christmasFormForSelector(selector);
         if (!christmasForm && selector.slot === 'vigil' && declared === 'vigil') return lines || [];
         const markers = [];
         (lines || []).forEach((line, index) => {
@@ -11486,9 +11532,16 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (kind) markers.push({ index, kind });
         });
         if (christmasForm) {
-            const forms = markers.filter((marker, index) => lines
-                .slice(marker.index + 1, markers[index + 1]?.index ?? lines.length)
-                .some(line => ['reading1','gospel'].includes(strictIdentifySection(line, lang)?.key)));
+            const keys = lines.map(line => strictIdentifySection(line, lang)?.key);
+            // A standalone Mass may link to the other Christmas forms above
+            // its readings. The selected Gospel is checked before publication.
+            if (keys.filter(key => key === 'reading1').length === 1 && keys.filter(key => key === 'gospel').length === 1) {
+                return lines;
+            }
+            const forms = markers.filter((marker, index) => {
+                const sections = keys.slice(marker.index + 1, markers[index + 1]?.index ?? lines.length);
+                return sections.includes('reading1') && sections.includes('gospel');
+            });
             const selected = forms.find(marker => marker.kind === christmasForm);
             if (selected) return lines.slice(selected.index + 1, forms.find(marker => marker.index > selected.index)?.index);
             return (!forms.length && (!declared || declared === christmasForm)) ? lines || [] : [];
@@ -11594,7 +11647,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             ['gospel_accl', /^福音前歡呼(?:詞)?(?=\s|$|[:：（(])/u],
             ['gospel', /^福音(?!前歡呼)(?=\s|$|[:：（(])/u],
             ['prayer_offerings', /^獻禮經(?=\s|$|[:：（(])/u],
-            ['preface', /^(?:[\p{Script=Han}〇○Ο一二三四五六七八九十]+)?頌謝詞(?=\s|$|[:：（(])/u],
+            ['preface', /^(?:[\p{Script=Han}〇○Ο一二三四五六七八九十]+\s*)?頌謝詞(?=\s|$|[:：（(])/u],
             ['communion', /^領主詠(?=\s|$|[:：（(])/u],
             ['prayer_after', /^領聖體後經(?=\s|$|[:：（(])/u]
         ],
@@ -11794,12 +11847,19 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             .replace(/^((?:(?:ERSTE|ZWEITE)\s+LESUNG|EVANGELIUM)\s+(?:[1-3]\s+)?[\p{L}.]+\s+\d+\s*[,.:]\s*)\d[\da-z.,;\s–-]*\s+\((\d[\da-z.,;\s–-]+)\)$/iu, '$1$2'));
     }
 
-    function strictJapaneseSourceLines(source) {
+    function strictJapaneseSourceLines(source, christmasForm = '') {
         const doc=parseHtml(source),articles=Array.from(doc.querySelectorAll('article.contenu'));
         if(!articles.length)return strictSourceLines(source);
-        const lines=[];
-        const title=japaneseReadingTitleFromLines(strictSourceLines(source))||cleanNodeText(doc.querySelector('.globalheader h1,.globalheader h2,.globalheader h3')?.textContent||'');if(title)lines.push(title);
-        articles.forEach(article=>{let part='';Array.from(article.children).forEach(node=>{
+        const headings = [...doc.querySelectorAll('.globalheader h1.titre')];
+        const articleHeading = article => cleanNodeText(headings.filter(heading =>
+            heading.compareDocumentPosition(article) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.textContent || '');
+        const selected = christmasForm ? articles.find(article => strictVariantKind(articleHeading(article)) === christmasForm) : null;
+        if (christmasForm && !selected && articles.length > 1) return [];
+        const lines = [];
+        const title = selected ? articleHeading(selected) : japaneseReadingTitleFromLines(strictSourceLines(source))
+            || cleanNodeText(doc.querySelector('.globalheader h1,.globalheader h2,.globalheader h3')?.textContent || '');
+        if (title) lines.push(title);
+        (selected ? [selected] : articles).forEach(article=>{let part='';Array.from(article.children).forEach(node=>{
             if(node.matches('h4.title'))part=strictIdentifySection(node.textContent,'JP')?.key||'';
             node.querySelectorAll('.verset').forEach(marker=>marker.replaceWith(part==='psalm'?'\n'+marker.textContent.trim()+' ':''));
             const rows=strictNodeTextLinesWithBreaks(node);
@@ -14524,17 +14584,19 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (declaredKey !== formatDateIso(sourceDate)) throw new Error('Daily source declares a different calendar date.');
         }
         const selector = {...getStrictMassSelector(date), sourceTitle:metadataTitle};
-        const christmasForm = christmasFormForSelector(selector);
+        const christmasForm = christmasFormForDate(date, selector);
+        selector.christmasForm = christmasForm;
         const scopedSource = lang === 'ES' && dataJurisdictionForLocation(locationCode) === 'MX'
             ? strictScopeMexicanCemDailySource(source, date)
             : source;
         let lines = lang === 'PT' && dataJurisdictionForLocation(locationCode) === 'BR'
             ? strictBrazilPocketTercoLines(scopedSource)
-            : lang==='JP'&&!isJinaMarkdownSource(scopedSource)?strictJapaneseSourceLines(scopedSource):strictSourceLines(scopedSource);
+            : lang==='JP'&&!isJinaMarkdownSource(scopedSource)?strictJapaneseSourceLines(scopedSource, christmasFormForDate(date, selector)):strictSourceLines(scopedSource);
         if (lang === 'DE' && !isJinaMarkdownSource(scopedSource)) {
             const schott = parseHtml(scopedSource).querySelector('#schott');
             if (schott) {
                 schott.querySelectorAll('h1,h2,h3,h4').forEach(heading => {
+                    heading.querySelectorAll('.marg').forEach(marker => marker.remove());
                     const commentary = heading.previousElementSibling;
                     const marker = commentary?.previousElementSibling;
                     if (/^(?:(?:Erste|Zweite)\s+Lesung|Evangelium)/iu.test(heading.textContent.trim())
@@ -14563,6 +14625,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         if (lang === 'VN') {
             lines = getVietnameseBodyLines(lines);
             if (!christmasForm) lines = strictScopeVietnameseByCalendarReading(lines, sourceDate);
+            else lines = lines.map(line => line.replace(/^(Phúc\s*Âm|Tin\s*Mừng)(.*?)(?:\s+\([Bb]ài dài\)|\s+\{hoặc[^}]+\})\s*$/iu, '$1$2'));
         }
         const special = countrySpecialMassRecord(date,locationCode);
         const needsVigilText = special?.requiresVigilSource || (special?.formulary === 'proper-vigil'
@@ -15036,9 +15099,15 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 // blocks the Vietnamese lectionary from appearing.
                 return fetchVietnameseKtcgDailyMass(date);
             }
-            if (christmasForm) {
-                const url = 'https://www.tonggiaophanhanoi.org/' + (christmasForm === 'night'
-                    ? 'le-vong-giang-sinh-thanh-le-ban-dem/' : 'dai-le-giang-sinh-le-rang-dong/');
+            const hanoiForm = christmasFormForDate(date);
+            if (hanoiForm) {
+                const slug = {
+                    vigil: 'le-vong-giang-sinh-le-chieu-24-12/',
+                    night: 'le-vong-giang-sinh-thanh-le-ban-dem/',
+                    dawn: 'dai-le-giang-sinh-le-rang-dong/',
+                    day: 'dai-le-giang-sinh-le-ngay/'
+                }[hanoiForm];
+                const url = 'https://www.tonggiaophanhanoi.org/' + slug;
                 const source = await fetchTextWithFallbacks(url);
                 const parsed = strictParseDailyMass(lang, source, date, locationCode);
                 return {...parsed, sourceUrl:url};
@@ -15120,7 +15189,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const selector = getStrictMassSelector(date);
         let source;
         let sourceIsStatic = false;
-        if (lang === 'ZH' && hasCountryDailyReadings(locationCode)) {
+        if (lang === 'ZH' && dataJurisdictionForLocation(locationCode) === 'TW') {
             try {
                 source = fetchTraditionalChineseDailyStaticSource(specialLiturgySourceDate(lang,date,locationCode));
                 sourceIsStatic = true;
@@ -15129,6 +15198,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             }
         }
         if (!source) {
+            if (!entryUrl) throw Error('publisher-source-not-available');
             try {
                 source = await fetchStrictSource(entryUrl);
             } catch (error) {
@@ -15265,7 +15335,71 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     };
     fetchJapaneseDailyMass = (date, options = {}) => fetchStrictDailyMass('JP', date, options);
     fetchVietnameseDailyMass = (date, options = {}) => fetchStrictDailyMass('VN', date, options);
-    fetchLatinDailyMass = date => fetchIbreviaryDailyMass('LA', date, { includeReadings: true });
+    function latinChristmasMassUrl(date, form) {
+        const suffix = {night:'nocte', dawn:'aurora', day:'die'}[form];
+        return suffix ? `https://www.societaslaudis.org/en/${date.getFullYear()}-12-25/infra-octavam-nativitatis/in-nativitate-domini-sollemnitas/liturgia-horarum/ad-missam-in-${suffix}` : '';
+    }
+
+    function parseLatinChristmasMass(source, url, date) {
+        const doc = parseHtml(source);
+        const rows = [...doc.querySelectorAll('.liturgieItem.gauche[lang="la"]')];
+        if (!rows.length || !doc.title.includes(formatDateIso(date))) throw Error('latin-christmas-source-date-unverified');
+        const section = (pattern, classReference = false) => {
+            const matches = rows.filter(row => pattern.test(row.classList[2] || '') && !row.classList.contains('centre_rouge'));
+            const citeRow = matches.find(row => row.classList.contains('centre_italique'));
+            const cleaned = matches.filter(row => row !== citeRow).map(row =>
+                cleanNodeText(row.textContent).replace(/^[℟℣RV][.\s]+/u, '')).filter(Boolean);
+            const reference = classReference
+                ? (matches[0]?.classList[2] || '').replace(/^\w+?_/, '').replace(/^([A-Z][a-z]+)(\d)/u, '$1 $2').replace(/^Jn\s/u, 'Io ').replace(/^He\s/u, 'Hebr ')
+                : cleanNodeText(citeRow?.textContent || '');
+            return {reference, cleaned};
+        };
+        const data = {};
+        const parts = {
+            entrance: [/^IN_L_/u,'Priest'], collect:[/^COL_/u,'Priest'],
+            prayer_offerings:[/^SO_/u,'Priest'], communion:[/^CO_L_/u,'Priest'], prayer_after:[/^PC_/u,'Priest']
+        };
+        for (const [key, [pattern, speaker]] of Object.entries(parts)) {
+            const {reference, cleaned} = section(pattern);
+            if (!cleaned.length) continue;
+            const make = text => ({text, cit_la:reference, lines:[{sp:speaker,text}]});
+            data[key] = cleaned.length === 1 ? make(cleaned[0]) : {...make(cleaned[0]), options:cleaned.map(make)};
+        }
+        const readings = [...new Set(rows.map(row => row.classList[2]).filter(key => /^LEC_/u.test(key || '')))];
+        for (const [key, pattern] of [
+            ['reading1', new RegExp('^' + readings[0] + '$', 'u')],
+            ['reading2', new RegExp('^' + readings[1] + '$', 'u')],
+            ['gospel', /^EV_/u]
+        ]) {
+            const {reference, cleaned} = section(pattern, true);
+            if (cleaned.length < 2) continue;
+            const [intro, ...body] = cleaned;
+            data[key] = {cit_la:reference, text:body.join('\n'), lines:[
+                {sp:key === 'gospel' ? 'Deacon' : 'Reader', role:'intro', text:intro},
+                ...body.map(text => ({sp:key === 'gospel' ? 'Deacon' : 'Reader', text}))
+            ]};
+        }
+        const response = section(/^RESP_L_/u).cleaned[0];
+        const verses = section(/^PR_/u);
+        if (response && verses.cleaned.length) {
+            const lines = [{sp:'R.',text:response}, ...verses.cleaned.map(text => ({sp:'V.',text}))];
+            data.psalm = {cit_la:verses.reference, text:lines.map(line => line.text).join('\n'), lines};
+        }
+        const acclamation = section(/^AL_L_/u);
+        if (acclamation.cleaned.length) {
+            const text = acclamation.cleaned.join(' ');
+            data.gospel_accl = {cit_la:acclamation.reference, text, lines:[{sp:'V.',text}]};
+        }
+        const title = doc.title.split(',').slice(1, 3).map(cleanNodeText).reverse().join(' – ');
+        return {title, sourceUrl:url, sourceName:'Liturgia Romana · Societas Laudis', data};
+    }
+
+    fetchLatinDailyMass = async date => {
+        const url = latinChristmasMassUrl(date, christmasFormForDate(date));
+        if (!url) return fetchIbreviaryDailyMass('LA', date, {includeReadings:true});
+        const source = await fetchJinaHtml(url, {validateSource:text => text.includes('titre_LectioI')});
+        return parseLatinChristmasMass(source, url, date);
+    };
     fetchTraditionalChineseDailyMass = (date, options = {}) => fetchStrictDailyMass('ZH', date, options);
     fetchItalianDailyMass = (date, options = {}) => fetchStrictDailyMass('IT', date, options);
     const fetchPortugueseDailyMass = (date, options = {}) => fetchStrictDailyMass('PT', date, options);
@@ -15302,6 +15436,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (getStrictMassSelector(date).specialVigil && !entry) {
                 throw new Error('This country does not observe the requested Vigil Mass.');
             }
+            if (getStrictMassSelector(date).specialVigil === 'christmas_vigil' && ['VN', 'ZH'].includes(lang)) {
+                try { return await fetchDaily(date, options); }
+                catch (error) { console.warn('Christmas Vigil publisher unavailable; trying the stored Mass.', error); }
+            }
             const data = entry && entry.data && entry.data[lang];
             const sourceUrl = entry && entry.sourceUrls && entry.sourceUrls[lang];
             if (entry?.fetchDaily === false) return {data:{}, title:entry.names?.[lang] || '', sourceMode:'country-special-liturgy'};
@@ -15335,11 +15473,18 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     function enforceChristmasGospelVariant(parsed, date, lang) {
         const selector = getStrictMassSelector(date);
-        const form = christmasFormForSelector(selector);
+        const form = christmasFormForDate(date, selector);
         if (!form) return parsed;
-        const expected = form === 'night' ? 'Luke 2:1-14' : 'Luke 2:15-20';
-        const citation = parsed?.data?.gospel?.['cit_' + lang.toLowerCase()] || '';
-        if (!passageCitationsEquivalent('gospel', citation, expected, lang, 'EN')) {
+        const expected = {
+            vigil: ['Matthew 1:1-25', 'Matthew 1:18-25'],
+            night: ['Luke 2:1-14'],
+            dawn: ['Luke 2:15-20'],
+            day: ['John 1:1-18', 'John 1:1-5,9-14']
+        }[form];
+        const gospel = parsed?.data?.gospel;
+        const citations = [gospel, ...(gospel?.options || [])].map(section => section?.['cit_' + lang.toLowerCase()] || '');
+        if (form === 'vigil' && !gospel && countrySpecialMassRecord(date, dailySourceLocationCode(lang))?.fetchDaily === false) return parsed;
+        if (!citations.some(citation => expected.some(reference => passageCitationsEquivalent('gospel', citation, reference, lang, 'EN')))) {
             throw new Error('The source does not contain the Gospel for the requested Christmas Mass.');
         }
         const title = countrySpecialMassRecord(date, dailySourceLocationCode(lang))?.names?.[lang] || parsed.title;
@@ -15479,6 +15624,22 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }
     }
 
+    async function loadChristmasFormularies(date) {
+        if (christmasFormForDate(date) && !globalThis.ordoChristmasFormularies) {
+            await loadScriptOnce('JS%20file/christmas_formularies.js?v=20261223-v321-christmas-3');
+        }
+    }
+
+    function validatedBundledChristmasMass(lang, date, locationCode) {
+        const form = christmasFormForDate(date);
+        if (!form) return null;
+        const country = dataJurisdictionForLocation(locationCode);
+        const source = lang === 'VN' ? normalizeVietnameseReadingSource(state.vnReadingSource) : 'official';
+        const entry = globalThis.ordoChristmasFormularies?.[`${country}:${source}`]?.[form];
+        if (!entry) return null;
+        return enforceChristmasGospelVariant(cloneData(entry), date, lang);
+    }
+
     async function fetchParsedDailyMass(lang, date, options = {}) {
         const locationCode = options.locationCode || dailySourceLocationCode(lang);
         const vietnameseSource = normalizeVietnameseReadingSource(state.vnReadingSource);
@@ -15488,14 +15649,19 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const key = `${formatDateIso(date)}:${lang}:${strictDailySourceCacheVariant(date)}${sourceVariant}`;
         if (options.forceRemote || window.ordoAdminReview?.isVerified()) delete dailySourceCache[key];
         if (!dailySourceCache[key]) {
+            try { await loadChristmasFormularies(date); }
+            catch (error) { console.warn('Christmas Mass archive could not be loaded.', error); }
+            const bundled = validatedBundledChristmasMass(lang, date, locationCode);
+            const usableCached = readCachedDailySource(lang, date, {locationCode});
             const cached = options.forceRemote || window.ordoAdminReview?.isVerified()
-                ? null : readCachedDailySource(lang, date, { locationCode });
+                ? null : bundled || usableCached;
             if (cached) {
                 const selector=getStrictMassSelector(date);
                 const cachedPromise = Promise.resolve(cached);
                 dailySourceCache[key] = cachedPromise;
                 const refreshed = Promise.resolve(window.ordoDailyServer?.read({country:dataJurisdictionForLocation(locationCode),date:formatDateIso(date),source:lang==='VN'?vietnameseSource:'official',profile:lang==='VN'?currentVietnameseKpvProfile():'',variant:selector.allSoulsChoice||selector.specialVigil||'day'}))
                     .then(parsed => {
+                        if (parsed) enforceChristmasGospelVariant(parsed, date, lang);
                         if (!parsed || dailySourceCache[key] !== cachedPromise
                             || !hasCompleteCoreDailyReadings(parsed,date,lang,locationCode)
                             || (lang === 'VN' && !hasCompleteVietnameseParsedMass(parsed))
@@ -15519,6 +15685,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 },{force:!!options.forceRemote}) || Promise.resolve(null);
                 dailySourceCache[key] = Promise.resolve(fromServer).then(parsed => {
                         if (!parsed?.serverRecord) throw new Error(`No published daily Mass for ${lang} on ${formatDateIso(date)}`);
+                        enforceChristmasGospelVariant(parsed, date, lang);
                         if (!hasCompleteCoreDailyReadings(parsed, date, lang, locationCode)) {
                             throw new Error(`${lang} source is incomplete: ${missingCoreDailyReadingSections(parsed, date, lang, locationCode).join(', ')}`);
                         }
@@ -15545,8 +15712,10 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     })
                     .catch(error => {
                         delete dailySourceCache[key];
+                        if (bundled) return bundled;
                         const stale = readCachedDailySource(lang, date, { allowStale: true, locationCode });
                         if (stale) {
+                            enforceChristmasGospelVariant(stale, date, lang);
                             console.warn(`${lang} 일일 독서 원격 갱신 실패, 만료 캐시를 사용합니다.`, error);
                             return stale;
                         }
@@ -20313,8 +20482,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     });
 
     const locationRegionOrder = Object.freeze([
-        'ANGLO_AMERICAN', 'WESTERN_EUROPE', 'EASTERN_EUROPE', 'NORTHEAST_ASIA',
-        'SOUTHEAST_ASIA', 'WEST_ASIA', 'LATIN_AMERICA', 'AFRICA'
+        'NORTHEAST_ASIA', 'SOUTHEAST_ASIA', 'WEST_ASIA', 'WESTERN_EUROPE',
+        'EASTERN_EUROPE', 'OCEANIA', 'LATIN_AMERICA', 'AFRICA'
     ]);
 
     const localizedLocationRegionNames = Object.freeze({
@@ -20343,11 +20512,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     const locationSelectionEntries = Object.freeze([
         { region: 'ANGLO_AMERICAN', code: 'US', conference: 'USCCB', nativeLanguage: 'English' },
-        { region: 'ANGLO_AMERICAN', code: 'GB-ENG', conference: 'CBCEW', nativeLanguage: 'English', beta: true },
-        { region: 'ANGLO_AMERICAN', code: 'GB-SCT', conference: 'BCOS', nativeLanguage: 'English', beta: true },
-        { region: 'ANGLO_AMERICAN', code: 'IE', conference: 'ICBC', nativeLanguage: 'English', beta: true },
-        { region: 'ANGLO_AMERICAN', code: 'AU', conference: 'ACBC', nativeLanguage: 'English', beta: true },
-        { region: 'ANGLO_AMERICAN', code: 'NZ', conference: 'NZCBC', nativeLanguage: 'English', beta: true },
+        { region: 'WESTERN_EUROPE', code: 'GB-ENG', conference: 'CBCEW', nativeLanguage: 'English', beta: true },
+        { region: 'WESTERN_EUROPE', code: 'GB-SCT', conference: 'BCOS', nativeLanguage: 'English', beta: true },
+        { region: 'WESTERN_EUROPE', code: 'IE', conference: 'ICBC', nativeLanguage: 'English', beta: true },
+        { region: 'OCEANIA', code: 'AU', conference: 'ACBC', nativeLanguage: 'English', beta: true },
+        { region: 'OCEANIA', code: 'NZ', conference: 'NZCBC', nativeLanguage: 'English', beta: true },
         { region: 'WESTERN_EUROPE', code: 'IT', conference: 'CEI', nativeLanguage: 'Italiano', beta: true },
         { region: 'WESTERN_EUROPE', code: 'PT', conference: 'CEP', nativeLanguage: 'Português', beta: true },
         { region: 'WESTERN_EUROPE', code: 'DE', conference: 'DBK', nativeLanguage: 'Deutsch', beta: true },
@@ -20442,31 +20611,28 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const lang = normalizeSelectableLang(langCode || 'KR', 'KR');
         const localized = titleCaseLocalizedLanguageName(localizedLanguageNameForUi(lang, ui));
         const native = nativeLanguageNames[lang] || appLanguageName(lang);
-        const status = lang === 'ZH' ? ' (Release)' : ['KR', 'VN', 'EN'].includes(lang) ? '' : ' (Beta)';
-        return `${localized}${localized.toLocaleLowerCase() === native.toLocaleLowerCase() ? '' : ` / ${native}`}${status}`;
+        return `${localized}${localized.toLocaleLowerCase() === native.toLocaleLowerCase() ? '' : ` / ${native}`}`;
     }
 
     function localizedLocationOptionLabel(locationCode, uiLang = state.uiLang) {
         const ui = normalizeSelectableLang(uiLang || 'KR', 'KR');
         const representativeCode = representativeLocationSelectionCode(locationCode);
-        const stage = representativeCode === 'TW' ? 'Release' : ['US','KR','VN'].includes(representativeCode) ? 'release'
-            : ['JP','VA'].includes(representativeCode) ? 'beta' : 'pre-version';
         const location = locationMeta[representativeCode];
         if (!location) return locationCode;
         const combinedNames = localizedCombinedJurisdictionNames[ui] || localizedCombinedJurisdictionNames.KR;
         if (representativeCode === 'VA') {
-            return `${combinedNames.VA || 'Universal Roman Rite'} | Lingua Latina (${stage})`;
+            return `${combinedNames.VA || 'Universal Roman Rite'} | Lingua Latina`;
         }
         if (representativeCode === 'INTL') {
             const country = (localizedCountryNames[ui] && localizedCountryNames[ui].INTL) || 'Other region';
-            return `${country} | English (${stage})`;
+            return `${country} | English`;
         }
         const entry = locationSelectionEntries.find(candidate => candidate.code === representativeCode);
         if (!entry) return locationCode;
         const country = combinedNames[representativeCode]
             || (localizedCountryNames[ui] && localizedCountryNames[ui][representativeCode])
             || representativeCode;
-        return `${country}(${entry.conference}) | ${entry.nativeLanguage} (${stage})`;
+        return `${country}(${entry.conference}) | ${entry.nativeLanguage}`;
     }
 
     function appendLocationSelectionOption(parent, entry, ui) {
@@ -20490,25 +20656,25 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         universal.value = 'VA';
         universal.dataset.conferenceKey = 'ROMAN';
         universal.textContent = localizedLocationOptionLabel('VA', ui);
-        select.appendChild(universal);
+        const releaseCodes = ['KR', 'US', 'TW', 'VN', 'VA', 'JP'];
+        const releaseGroup = document.createElement('optgroup');
+        releaseGroup.label = 'Release / Beta';
+        releaseCodes.forEach(code => {
+            if (code === 'VA') releaseGroup.appendChild(universal);
+            else appendLocationSelectionOption(releaseGroup, locationSelectionEntries.find(entry => entry.code === code), ui);
+        });
+        select.appendChild(releaseGroup);
 
         const regionNames = localizedLocationRegionNames[ui] || localizedLocationRegionNames.KR;
         locationRegionOrder.forEach(regionKey => {
             const group = document.createElement('optgroup');
             group.dataset.regionKey = regionKey;
-            group.label = regionNames[regionKey] || regionKey;
-            const entries = locationSelectionEntries.filter(entry => entry.region === regionKey);
-            if (entries.length) {
-                entries.forEach(entry => appendLocationSelectionOption(group, entry, ui));
-            } else {
-                const placeholder = document.createElement('option');
-                placeholder.value = `__EMPTY_REGION_${regionKey}`;
-                placeholder.textContent = '—';
-                placeholder.disabled = true;
-                placeholder.dataset.regionPlaceholder = 'true';
-                group.appendChild(placeholder);
-            }
-            select.appendChild(group);
+            const oceania = {KR:'오세아니아', VN:'Châu Đại Dương', EN:'Oceania', JP:'オセアニア', LA:'Oceania',
+                ZH:'大洋洲', IT:'Oceania', PT:'Oceania', ES:'Oceanía', DE:'Ozeanien'};
+            group.label = `pre-Beta · ${regionKey === 'OCEANIA' ? oceania[ui] : regionNames[regionKey] || regionKey}`;
+            const entries = locationSelectionEntries.filter(entry => entry.region === regionKey && !releaseCodes.includes(entry.code));
+            entries.forEach(entry => appendLocationSelectionOption(group, entry, ui));
+            if (entries.length) select.appendChild(group);
         });
 
         if (select.id === 'set-loc') {
@@ -20606,13 +20772,85 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         }
         const uiSelect = document.getElementById('set-ui-lang');
         if (uiSelect) {
-            Array.from(uiSelect.options).forEach(option => {
-                option.textContent = localizedLanguageOptionLabel(option.value, ui);
+            uiSelect.replaceChildren();
+            [['Release / Beta', ['KR', 'EN', 'ZH', 'VN', 'LA', 'JP']],
+                [`pre-Beta · ${(localizedLocationRegionNames[ui] || localizedLocationRegionNames.KR).WESTERN_EUROPE}`, ['DE', 'ES', 'IT', 'PT']]].forEach(([label, langs]) => {
+                const group = document.createElement('optgroup');
+                group.label = label;
+                langs.forEach(lang => group.appendChild(new Option(localizedLanguageOptionLabel(lang, ui), lang)));
+                uiSelect.appendChild(group);
             });
             uiSelect.value = ui;
         }
         syncLocationControlForGps();
+        [locationSelect, targetSelect, uiSelect].forEach(syncLanguagePickerButton);
         syncVoiceControls(state.aiVoiceOn ? (voicePaused ? voiceText('paused') : settings.voiceStatus) : voiceText('off'));
+    }
+
+    function syncLanguagePickerButton(select) {
+        if (!select) return;
+        const button = document.querySelector(`[data-language-picker="${select.id}"]`);
+        if (!button) return;
+        select.hidden = true;
+        button.hidden = false;
+        button.disabled = select.disabled;
+        button.textContent = select.selectedOptions[0]?.textContent || '';
+    }
+
+    window.openLanguagePicker = function(id) {
+        const select = document.getElementById(id);
+        const dialog = document.getElementById('language-picker');
+        if (!select || select.disabled || !dialog || dialog.open) return;
+        const trigger = document.activeElement;
+        const title = document.getElementById('language-picker-title');
+        const scroller = document.getElementById('language-picker-list');
+        title.textContent = select.parentElement.querySelector('label')?.textContent || '';
+        scroller.replaceChildren();
+        let active;
+        for (const group of select.querySelectorAll('optgroup:not([hidden])')) {
+            const heading = document.createElement('h4');
+            heading.textContent = group.label;
+            scroller.appendChild(heading);
+            for (const option of group.options || group.querySelectorAll('option')) {
+                if (option.hidden) continue;
+                const choice = document.createElement('button');
+                choice.type = 'button';
+                choice.disabled = option.disabled;
+                choice.textContent = option.textContent;
+                choice.setAttribute('aria-pressed', String(option.selected));
+                if (option.selected) active = choice;
+                choice.addEventListener('click', () => {
+                    select.value = option.value;
+                    dialog.close();
+                    select.dispatchEvent(new Event('change', { bubbles: true }));
+                    syncLanguagePickerButton(select);
+                });
+                scroller.appendChild(choice);
+            }
+        }
+        dialog.addEventListener('close', () => trigger?.focus(), { once: true });
+        dialog.showModal();
+        (active || scroller.querySelector('button:not([disabled])'))?.focus({ preventScroll: true });
+        scroller.scrollTop = active ? Math.max(0, active.offsetTop - scroller.offsetTop - 50) : 0;
+    };
+
+    function scrollLanguagePickerTouch(event) {
+        if (event.touches.length !== 1) return;
+        const scroller = event.currentTarget;
+        const y = event.touches[0].clientY;
+        if (event.type === 'touchmove') {
+            event.preventDefault();
+            const distance = (Number(scroller.dataset.touchY) - y) * 0.65;
+            if (Number.isFinite(distance)) scroller.scrollTop += Math.max(-25, Math.min(25, distance));
+        }
+        scroller.dataset.touchY = String(y);
+    }
+
+    function scrollLanguagePicker(event) {
+        if (!event.deltaY || event.ctrlKey) return;
+        event.preventDefault();
+        const movement = event.deltaY * (event.deltaMode ? 10 : 0.25);
+        event.currentTarget.scrollTop += Math.max(-28, Math.min(28, movement));
     }
 
     function localizedLiturgyLoadingMessageForLang(langCode, uiLang = state.uiLang) {
@@ -21354,6 +21592,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     function shouldSuppressAIFallbackForLine(line, baseId, lower) {
         if (baseId === 'psalm' || (baseId === 'gospel_accl' && line?.__lentenAcclamationResponse)) return true;
         if (line?.__ordinarySource && !line.__dailyCollected && !['entrance','collect','reading1','psalm','reading2','Sequence','gospel_accl','gospel','prayer_offerings','communion','prayer_after'].includes(baseId)) return true;
+        if (baseId === 'entrance' && lower === 'jp' && state.specialVigilNavKey === 'christmas_night'
+            && cleanNodeText(line?.text_kr) && !cleanNodeText(line?.text_jp)) return false;
         if (line?.__sourceOnlyOriginal) return true;
         if (line?.__readingAlignmentBlank?.[lower]) return true;
         if (strictReadingKeys.has(baseId) && lineHasAnyRole(line, 'summary') && !line[`role_${lower}`]) return true;

@@ -18,10 +18,11 @@ function documentVariant(file,index,date){
   const title=file.title;
   if(date.endsWith('-11-02')&&/追思|諸靈/u.test(title))return /第三|三台/u.test(title)?'third':/第二|二台/u.test(title)?'second':'first';
   if(date.endsWith('-12-25')){
-    if(/子夜|聖誕夜|夜間/u.test(title))return 'christmas_night';
+    if(/子時|子夜|午夜|聖誕夜|夜間/u.test(title))return 'christmas_night';
     if(/黎明|拂曉|晨曦/u.test(title))return 'christmas_dawn';
-    if(/日間|日中|白天/u.test(title))return 'day';
+    if(/天明|日間|日中|白天/u.test(title))return 'day';
   }
+  if(/12-24$/u.test(date)&&/聖誕.*(?:前夕|守夜)/u.test(title))return 'christmas_vigil';
   return index===0&&!/前夕|守夜/u.test(title)?'day':'pdf-'+file.id.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,45);
 }
 async function collectTaiwanDocuments({date,db,fetchImpl=fetch}){

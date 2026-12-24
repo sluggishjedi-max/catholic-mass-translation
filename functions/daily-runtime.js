@@ -94,13 +94,14 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
     buildFetchCandidates=url=>[...new Set([url,...collectorOriginalCandidates(url)])];
   `);
   if(ktcgProvider){
-    window.__ktcgProvider=async requestedDate=>ktcgProvider(requestedDate.toISOString().slice(0,10),input.profile||'VIETNAM_SOUTH',runtime);
-    run('fetchKtcgkpvMassReadingJson = date => __ktcgProvider(date);');
+    window.__ktcgProvider=async requestedDate=>ktcgProvider(requestedDate,input.profile||'VIETNAM_SOUTH',runtime);
+    run('fetchKtcgkpvMassReadingJson = date => __ktcgProvider(formatDateIso(kpvMassPublicationDate(date)));');
   }
   const christmasDate=date.endsWith('-12-25');
   function christmasVariantId(kind){
     if(!christmasDate)return '';
     if(kind==='day')return 'day';
+    if(kind==='vigil')return 'christmas_vigil';
     return ['night','dawn'].includes(kind)?'christmas_'+kind:'';
   }
   function isChristmasFormulary(title){
@@ -169,15 +170,24 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
       run(`getStrictMassSelector=()=>({slot:__nativeSourceUrl||__variant==='day'||['first','second','third'].includes(__variant)?'day':'vigil',specialVigil:__nativeSourceUrl||__variant==='day'||['first','second','third'].includes(__variant)?'':__variant,sourceChoice:__nativeSourceUrl?__variant:'',allSoulsChoice:['first','second','third'].includes(__variant)?__variant:''});state.allSoulsNavChoice=['first','second','third'].includes(__variant)?__variant:'';`);
       const document=sourceDocuments?.find(item=>item.id===variant),stored=parsedChoices.get(variant);
       let parsed;
-      if(stored)parsed=structuredClone(stored.parsed);
-      else if(sourceDocuments){
-        if(!document)throw Error('requested-pdf-mass-not-found');
-        if(document.error)throw Error(document.error);
-        window.__pdfSource='Title: '+document.label+'\nURL Source: '+document.sourceUrl+'\n\nMarkdown Content:\n'+document.text;
-        parsed=run('ordoDailyContent.normalizeParsed(sanitizeDailyAcclamationReferences(strictParseDailyMass(__collectorInput.lang,__pdfSource,getActiveLiturgicalSourceDate(),__collectorInput.country)))');
-        parsed.title=document.label||parsed.title;parsed.sourceUrl=document.sourceUrl;parsed.sourcePage=document.sourcePage;parsed.sourceFiles=[document.file];parsed.sourceMode='official-pdf';
-        snapshots.push({url:document.sourceUrl,status:200,kind:'pdf-extraction',file:document.file,body:document.text});
-      }else parsed=await run('Promise.resolve(dailySourceFetchers[__collectorInput.lang](getActiveLiturgicalSourceDate(),{locationCode:__collectorInput.country})).then(sanitizeDailyAcclamationReferences).then(ordoDailyContent.normalizeParsed)');
+      try{
+        if(stored)parsed=structuredClone(stored.parsed);
+        else if(sourceDocuments){
+          if(!document)throw Error('requested-pdf-mass-not-found');
+          if(document.error)throw Error(document.error);
+          window.__pdfSource='Title: '+document.label+'\nURL Source: '+document.sourceUrl+'\n\nMarkdown Content:\n'+document.text;
+          parsed=run('ordoDailyContent.normalizeParsed(sanitizeDailyAcclamationReferences(strictParseDailyMass(__collectorInput.lang,__pdfSource,getActiveLiturgicalSourceDate(),__collectorInput.country)))');
+          parsed.title=document.label||parsed.title;parsed.sourceUrl=document.sourceUrl;parsed.sourcePage=document.sourcePage;parsed.sourceFiles=[document.file];parsed.sourceMode='official-pdf';
+          snapshots.push({url:document.sourceUrl,status:200,kind:'pdf-extraction',file:document.file,body:document.text});
+        }else parsed=await run('Promise.resolve(dailySourceFetchers[__collectorInput.lang](getActiveLiturgicalSourceDate(),{locationCode:__collectorInput.country})).then(sanitizeDailyAcclamationReferences).then(ordoDailyContent.normalizeParsed)');
+        window.__parsed=parsed;
+        parsed=run('enforceChristmasGospelVariant(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang)');
+      }catch(error){
+        if(!/12-(?:24|25)$/u.test(date))throw error;
+        await run('loadChristmasFormularies(getActiveLiturgicalSourceDate())');
+        parsed=run('validatedBundledChristmasMass(__collectorInput.lang,getActiveLiturgicalSourceDate(),__collectorInput.country)');
+        if(!parsed)throw error;
+      }
       if(!stored&&!sourceDocuments){
         collectedMasses.set(variant,{parsed:JSON.parse(JSON.stringify(parsed)),snapshots:snapshots.slice(snapshotStart)});
         runtime.refreshVariantChoices();

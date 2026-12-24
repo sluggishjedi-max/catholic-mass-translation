@@ -29,7 +29,9 @@
         }
         if (meta.season === 'lent' && meta.week === 0) return {key:'lent-0-'+day};
         if (meta.season === 'easter' && meta.week === 1 && day === 0) return {key:'easter_day'};
-        if (dateId === '12-25') return {key:'christmas_day'};
+        if (dateId === '12-25') {
+            return {key:['christmas_night','christmas_dawn'].includes(variant) ? variant : 'christmas_day'};
+        }
         const named = movableNames.find(([pattern]) => pattern.test(titleKey));
         if (named && (meta.rank || day === 0 || /epifania|ascension|pentecostes/u.test(titleKey))) return {key:named[1]};
         if (day === 0) {
