@@ -190,4 +190,17 @@ try {
   cachedHanoi.serverRecord = {kind:'edited'};
   assert.equal(christmasKpv.run("completeChristmasDailyProperSections(__cachedHanoi,'VN',getActiveLiturgicalSourceDate()).data.collect.text"),
     cachedHanoi.data.collect.text);
+  christmasKpv.window.__checkedSupplement = {gospel:'Lc 2, 1-14',sourceName:'Giáo phận Ban Mê Thuột',
+    sourceUrl:'https://gpbanmethuot.net/',data:legacy};
+  christmasKpv.run("ordoChristmasFormularies['VN:ktcg']={night:{prayerSupplement:__checkedSupplement}};");
+  const nativePrayer = {text:'KPV prayer stays in place',lines:[{text:'KPV prayer stays in place'}]};
+  const selectedGospel = {text:'KPV Gospel',cit_vn:'Lc 2,1-14',lines:[{text:'KPV Gospel'}]};
+  christmasKpv.window.__kpvOwn = {data:{collect:nativePrayer,gospel:selectedGospel}};
+  const filled = christmasKpv.run("completeChristmasDailyProperSections(__kpvOwn,'VN',getActiveLiturgicalSourceDate())");
+  assert.equal(filled.data.collect.text,nativePrayer.text);
+  assert.equal(filled.data.gospel.text,selectedGospel.text);
+  assert.equal(filled.properSources.prayer_after.sourceName,'Giáo phận Ban Mê Thuột');
+  assert.equal(filled.data.prayer_after.text,legacy.prayer_after.text);
+  selectedGospel.cit_vn = 'Lc 2,15-20';
+  assert.equal(christmasKpv.run("completeChristmasDailyProperSections(__kpvOwn,'VN',getActiveLiturgicalSourceDate()).data.prayer_after"),undefined);
 } finally { christmasKpv.close(); }

@@ -7664,8 +7664,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     async function applyKpvMissalPrayers(parsed, date) {
-        if (christmasFormForDate(date) || Object.keys(ktcgkpvPrayerFields)
-            .every(key => sourceSectionHasContent(parsed.data?.[key]))) return parsed;
+        if (christmasFormForDate(date)) {
+            await loadChristmasFormularies(date);
+            return completeChristmasDailyProperSections(parsed, 'VN', date);
+        }
+        if (Object.keys(ktcgkpvPrayerFields).every(key => sourceSectionHasContent(parsed.data?.[key]))) return parsed;
         let url;
         try { url = await resolveVietnameseCalendarReadingUrl(date); }
         catch (error) { console.warn('Vietnamese Missal calendar lookup failed.', error); }
@@ -10747,7 +10750,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     const scriptureAlignmentKeys = new Set([...strictReadingKeys, 'psalm', 'gospel_accl']);
     const citedVariantSectionIds = new Set([...scriptureAlignmentKeys, 'entrance', 'communion']);
     const strictPrayerKeys = new Set(['collect', 'prayer_offerings', 'prayer_after']);
-    const STRICT_PARSER_CACHE_VERSION = 'strict132-christmas-propers';
+    const STRICT_PARSER_CACHE_VERSION = 'strict133-christmas-propers';
     const ALL_SOULS_CONFIG_FILE = 'JS%20file/all-souls-config.js';
 
     function cloneDateOnly(date) {
@@ -15668,7 +15671,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     async function loadChristmasFormularies(date) {
         if (christmasFormForDate(date) && !globalThis.ordoChristmasFormularies) {
-            await loadScriptOnce('JS%20file/christmas_formularies.js?v=20261223-v321-christmas-6');
+            await loadScriptOnce('JS%20file/christmas_formularies.js?v=20261223-v321-christmas-7');
         }
     }
 
@@ -17335,11 +17338,21 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         let changed = false;
         const fields = ['entrance','collect','prayer_offerings','communion','prayer_after'];
         if (lang === 'VN' && normalizeVietnameseReadingSource(state.vnReadingSource) === 'ktcg') {
-            // Older collected records may still carry a prayer from a different edition.
+            const supplement = globalThis.ordoChristmasFormularies?.['VN:ktcg']?.[form]?.prayerSupplement;
+            const matches = supplement && calendarSectionOptions(data.gospel, 'VN').some(({option}) =>
+                passageCitationsEquivalent('gospel', option.cit_vn, supplement.gospel, 'VN', 'VN'));
             for (const key of Object.keys(ktcgkpvPrayerFields)) {
-                if (!['diocesan-missal','missal-supplement'].includes(properSources[key]?.kind)) continue;
-                delete data[key];
-                delete properSources[key];
+                const origin = properSources[key];
+                if (['diocesan-missal','missal-supplement'].includes(origin?.kind)
+                    && (!supplement || origin.sourceUrl !== supplement.sourceUrl)) {
+                    delete data[key];
+                    delete properSources[key];
+                    changed = true;
+                }
+                if (!matches || sourceSectionHasContent(data[key]) || !sourceSectionHasContent(supplement.data[key])) continue;
+                data[key] = cloneData(supplement.data[key]);
+                properSources[key] = {kind:'diocesan-missal',title:parsed.title,
+                    sourceName:supplement.sourceName,sourceUrl:supplement.sourceUrl};
                 changed = true;
             }
         }

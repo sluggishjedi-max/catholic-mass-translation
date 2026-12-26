@@ -1742,6 +1742,52 @@ globalThis.ordoChristmasFormularies = {
           ],
           "text": "Vinh quang Đức Chúa sẽ tỏ hiện và mọi người phàm sẽ được thấy ơn cứu độ của Thiên Chúa chúng ta."
         }
+      },
+      "prayerSupplement": {
+        "gospel": "Mt 1, 1-25",
+        "sourceUrl": "https://gpbanmethuot.net/song-dao/loi-chua-thu-hai-dai-le-chua-giang-sinh-14503.html",
+        "sourceName": "Giáo phận Ban Mê Thuột",
+        "data": {
+          "collect": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng."
+              },
+              {
+                "sp": "",
+                "text": "Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng.\nNgười là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+          },
+          "prayer_offerings": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người."
+              },
+              {
+                "sp": "",
+                "text": "Người hằng sống và hiển trị muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người.\nNgười hằng sống và hiển trị muôn đời."
+          },
+          "prayer_after": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh."
+              },
+              {
+                "sp": "",
+                "text": "Chúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+              }
+            ],
+            "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh.\nChúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+          }
+        }
       }
     },
     "night": {
@@ -2009,6 +2055,52 @@ globalThis.ordoChristmasFormularies = {
           ],
           "text": "Ngôi Lời đã làm người dương thế chúng ta được nhìn thấy vinh quang Người."
         }
+      },
+      "prayerSupplement": {
+        "gospel": "Lc 2, 1-14",
+        "sourceUrl": "https://gpbanmethuot.net/song-dao/loi-chua-thu-hai-dai-le-chua-giang-sinh-14503.html",
+        "sourceName": "Giáo phận Ban Mê Thuột",
+        "data": {
+          "collect": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, Chúa đã sai Con Một Chúa là nguồn ánh sáng thật đến soi chiếu trần gian làm cho đêm cực thánh này bừng lên rực rỡ. Xin cho chúng con ngày nay ở dưới thế được mầu nhiệm Giáng Sinh soi dẫn, mai sau cũng được cùng Con Một Chúa hưởng vinh phúc trên trời."
+              },
+              {
+                "sp": "",
+                "text": "Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, Chúa đã sai Con Một Chúa là nguồn ánh sáng thật đến soi chiếu trần gian làm cho đêm cực thánh này bừng lên rực rỡ. Xin cho chúng con ngày nay ở dưới thế được mầu nhiệm Giáng Sinh soi dẫn, mai sau cũng được cùng Con Một Chúa hưởng vinh phúc trên trời.\nNgười là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+          },
+          "prayer_offerings": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, xin thương nhận của lễ chúng con cùng dâng tiến trong đêm Giáng Sinh này. Và nhờ cuộc trao đổi kỳ diệu trong mầu nhiệm Nhập Thể, xin cho chúng con được nên giống Ðức Giêsu là Ðấng đã phối hợp nhân tính của chúng con với thiên tính của Chúa trong chính bản thân Người."
+              },
+              {
+                "sp": "",
+                "text": "Người hằng sống và hiển trị muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, xin thương nhận của lễ chúng con cùng dâng tiến trong đêm Giáng Sinh này. Và nhờ cuộc trao đổi kỳ diệu trong mầu nhiệm Nhập Thể, xin cho chúng con được nên giống Ðức Giêsu là Ðấng đã phối hợp nhân tính của chúng con với thiên tính của Chúa trong chính bản thân Người.\nNgười hằng sống và hiển trị muôn đời."
+          },
+          "prayer_after": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, cộng đoàn chúng con vừa được vui mừng cử hành lễ Sinh Nhật Ðấng cứu độ trần gian; xin cho chúng con biết đem cả cuộc đời hiện tại làm chứng rằng Người đã đến, hầu mai sau được cùng Người hưởng phúc vinh quang."
+              },
+              {
+                "sp": "",
+                "text": "Người hằng sống và hiển trị muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, cộng đoàn chúng con vừa được vui mừng cử hành lễ Sinh Nhật Ðấng cứu độ trần gian; xin cho chúng con biết đem cả cuộc đời hiện tại làm chứng rằng Người đã đến, hầu mai sau được cùng Người hưởng phúc vinh quang.\nNgười hằng sống và hiển trị muôn đời."
+          }
+        }
       }
     },
     "dawn": {
@@ -2224,6 +2316,52 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "text": "Này thiếu nữ Xi-on, hãy vui mừng hoan hỷ! Hỡi thiếu nữ Giê-ru-sa-lem, hãy ca hát tưng bừng! Kìa Vua ngươi đang ngự đến, Người là Đấng Thánh, Đấng Cứu Độ trần gian."
+        }
+      },
+      "prayerSupplement": {
+        "gospel": "Lc 2, 15-20",
+        "sourceUrl": "https://gpbanmethuot.net/song-dao/loi-chua-thu-hai-dai-le-chua-giang-sinh-14503.html",
+        "sourceName": "Giáo phận Ban Mê Thuột",
+        "data": {
+          "collect": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Thiên Chúa toàn năng hằng hữu, ánh sáng mới của Ngôi Lời nhập thể đã tràn ngập chúng con, và chiếu giãi niềm tin vào tận tâm hồn. Giờ đây, xin Chúa cũng làm cho ánh sáng ấy rực lên trong mọi sinh hoạt của chúng con."
+              },
+              {
+                "sp": "",
+                "text": "Chúng con cầu xin nhờ Đức Giê-su Ki-tô Con Chúa, Thiên Chúa và là Chúa chúng con, Người hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+              }
+            ],
+            "text": "Lạy Thiên Chúa toàn năng hằng hữu, ánh sáng mới của Ngôi Lời nhập thể đã tràn ngập chúng con, và chiếu giãi niềm tin vào tận tâm hồn. Giờ đây, xin Chúa cũng làm cho ánh sáng ấy rực lên trong mọi sinh hoạt của chúng con.\nChúng con cầu xin nhờ Đức Giê-su Ki-tô Con Chúa, Thiên Chúa và là Chúa chúng con, Người hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+          },
+          "prayer_offerings": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, ước gì của lễ chúng con dâng được tương xứng với mầu nhiệm Giáng Sinh ngày hôm nay chúng con mừng kính. Chính trong mầu nhiệm này, Chúa đã soi sáng cho chúng con biết nhìn nhận Hài Nhi là một vì Thiên Chúa. Xin cũng làm cho bánh rượu này là hoa màu ruộng đất trở thành bí tích đem lại cho chúng con nguồn sinh lực của Chúa."
+              },
+              {
+                "sp": "",
+                "text": "Chúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+              }
+            ],
+            "text": "Lạy Chúa, ước gì của lễ chúng con dâng được tương xứng với mầu nhiệm Giáng Sinh ngày hôm nay chúng con mừng kính. Chính trong mầu nhiệm này, Chúa đã soi sáng cho chúng con biết nhìn nhận Hài Nhi là một vì Thiên Chúa. Xin cũng làm cho bánh rượu này là hoa màu ruộng đất trở thành bí tích đem lại cho chúng con nguồn sinh lực của Chúa.\nChúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+          },
+          "prayer_after": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, hôm nay chúng con đã hoan hỷ mừng mầu nhiệm Con Chúa giáng sinh. xin cho chúng con được đức tin sâu sắc và lòng hăng hái nhiệt thành, để hiểu biết và mến yêu mầu nhiệm cao cả ấy."
+              },
+              {
+                "sp": "",
+                "text": "Chúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+              }
+            ],
+            "text": "Lạy Chúa, hôm nay chúng con đã hoan hỷ mừng mầu nhiệm Con Chúa giáng sinh. xin cho chúng con được đức tin sâu sắc và lòng hăng hái nhiệt thành, để hiểu biết và mến yêu mầu nhiệm cao cả ấy.\nChúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+          }
         }
       }
     },
@@ -2510,6 +2648,52 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "text": "Toàn cõi đất này được xem thấy ơn cứu độ của Thiên Chúa chúng ta."
+        }
+      },
+      "prayerSupplement": {
+        "gospel": "Ga 1, 1-18",
+        "sourceUrl": "https://gpbanmethuot.net/song-dao/loi-chua-thu-hai-dai-le-chua-giang-sinh-14503.html",
+        "sourceName": "Giáo phận Ban Mê Thuột",
+        "data": {
+          "collect": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, Chúa đã sáng tạo con người cách kỳ diệu, lại còn phục hồi phẩm giá con người cách kỳ diệu hơn nữa; xin ban cho chúng con được chia sẻ chức vị làm con Chúa với Ðức Kitô là Ðấng đã chia sẻ kiếp người với chúng con."
+              },
+              {
+                "sp": "",
+                "text": "Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+              }
+            ],
+            "text": "Lạy Chúa, Chúa đã sáng tạo con người cách kỳ diệu, lại còn phục hồi phẩm giá con người cách kỳ diệu hơn nữa; xin ban cho chúng con được chia sẻ chức vị làm con Chúa với Ðức Kitô là Ðấng đã chia sẻ kiếp người với chúng con.\nNgười là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
+          },
+          "prayer_offerings": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Chúa, đây là lễ vật chúng con dâng trong ngày đại lễ này, để tôn thờ Chúa cho phải đạo. Xin Chúa thương chấp nhận và làm cho mọi người được ơn hoà giải và bình an."
+              },
+              {
+                "sp": "",
+                "text": "Chúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+              }
+            ],
+            "text": "Lạy Chúa, đây là lễ vật chúng con dâng trong ngày đại lễ này, để tôn thờ Chúa cho phải đạo. Xin Chúa thương chấp nhận và làm cho mọi người được ơn hoà giải và bình an.\nChúng con cầu xin nhờ Đức Ki-tô, Chúa chúng con."
+          },
+          "prayer_after": {
+            "lines": [
+              {
+                "sp": "",
+                "text": "Lạy Thiên Chúa từ bi nhân hậu, hôm nay Chúa đã cho Vị Cứu Tinh ra đời để chúng con được tái sinh làm con Chúa. Ước chi Người cũng cho chúng con được hưởng phúc trường sinh."
+              },
+              {
+                "sp": "",
+                "text": "Người hằng sống và hiển trị muôn đời."
+              }
+            ],
+            "text": "Lạy Thiên Chúa từ bi nhân hậu, hôm nay Chúa đã cho Vị Cứu Tinh ra đời để chúng con được tái sinh làm con Chúa. Ước chi Người cũng cho chúng con được hưởng phúc trường sinh.\nNgười hằng sống và hiển trị muôn đời."
+          }
         }
       }
     }
