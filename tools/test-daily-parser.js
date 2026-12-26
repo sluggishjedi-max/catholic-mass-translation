@@ -112,6 +112,18 @@ try{
  assert.equal(repairedOptions[1].lines[1].text,'The Holy Spirit rests upon you.');
  assert(runtime.run("isAlleluiaOnlyText('阿肋路亞。') && isAlleluiaOnlyText('Aleluya, aleluya.') && isAlleluiaOnlyText('Halleluja!')"));
  assert(!runtime.run("isAlleluiaOnlyText('Alleluia. The proper verse remains.')"),'A proper verse was mistaken for a fixed response');
+ const isaiah = ['イザヤ9・1-3、5-6','Isaiah 9:2-7','Is 9, 2-4. 6-7 Hr 1-3. 5-6'];
+ for (const [index, citation] of isaiah.entries()) {
+  runtime.window.__christmasIsaiah={citation,lang:['JP','EN','VN'][index]};
+  assert(runtime.run("passageCitationsEquivalent('reading1','이사 9,1-6',__christmasIsaiah.citation,'KR',__christmasIsaiah.lang)"));
+ }
+ assert(!runtime.run("passageCitationsEquivalent('reading1','이사 9,1-6','Isaiah 9:7-10','KR','EN')"));
+ assert(runtime.run("passageCitationsEquivalent('psalm','詩編96','시편 96(95),1-2.2-3.11-12.13','JP','KR')"));
+ assert(!runtime.run("passageCitationsEquivalent('psalm','詩編96','시편 96(95),4-7','JP','KR')"));
+ runtime.window.__japaneseStanzas=['<span class=','会衆の答唱です。','ORDO-PSALM-STANZA','1 第一節。','2 第二節。','ORDO-PSALM-STANZA','11 第十一節。','12 第十二節。'];
+ const stanzas=JSON.parse(JSON.stringify(runtime.run("buildJapanesePsalmLines(__japaneseStanzas,'詩編96')")));
+ assert.equal(stanzas[0].text,'会衆の答唱です。');
+ assert.deepEqual(stanzas.slice(1).map(row=>row.verseRefs),[[1,2],[11,12]]);
  console.log('Source regressions: Japanese nested sections/verse spans, Brazilian mixed-content alternatives, trailing Bible references and wrapped multilingual acclamations passed.');
  assert.equal(runtime.run("strictAllSoulsRank('（第三臺彌撒）')"),'third');
  assert.equal(runtime.run("strictAllSoulsRank('追思已亡第三式')"),'third');
@@ -137,3 +149,45 @@ try{
  assert.equal(runtime.run("traditionalChineseChapterNumber('一Ο二')"),102);
  console.log('All Souls source forms: three CEI Masses scoped independently despite the last-form page title; Japanese subverses and Chinese PDF chapters retained.');
 }finally{runtime.close();}
+
+const christmasKpv = createRuntime({country:'VN',date:'2026-12-25',source:'ktcg'});
+try {
+  christmasKpv.run("getStrictMassSelector=()=>({specialVigil:'christmas_night',slot:'vigil'});");
+  const prayer = text => ({CONTENT:'<p>'+text+'</p>'});
+  const selected = {display_text:'Thánh lễ Ban Đêm',
+    opening_prayer:[prayer('Lạy Chúa, đây là bản văn kiểm thử của lời nguyện nhập lễ.')],
+    over_offerings:[prayer('Lạy Chúa, đây là bản văn kiểm thử của lời nguyện tiến lễ.')],
+    postcommunion:[prayer('Lạy Chúa, đây là bản văn kiểm thử của lời nguyện hiệp lễ.')]};
+  const alternate = {display_text:'Thánh lễ Ban Ngày', opening_prayer:[prayer('Bản văn của lễ ban ngày.')]};
+  christmasKpv.window.__choices = {mass_reading:[alternate,selected]};
+  const legacy = christmasKpv.run(`(() => {
+    const date = getActiveLiturgicalSourceDate();
+    return ktcgkpvDailySectionsFromChoices([],ktcgkpvOrderedLiturgyChoices(__choices,date),date);
+  })()`);
+  assert.match(legacy.collect.text,/lời nguyện nhập lễ/u);
+  assert.match(legacy.prayer_offerings.text,/lời nguyện tiến lễ/u);
+  assert.match(legacy.prayer_after.text,/lời nguyện hiệp lễ/u);
+  assert(!legacy.collect.text.includes('Bản văn của lễ ban ngày'), 'Another Mass supplied the KPV proper prayer');
+  const slot = text => ({html:'<p>'+text+'</p>'});
+  christmasKpv.window.__mass = {templates:[{units:[{options:[{contents:{
+    'collect/1':slot('Lạy Chúa, lời nguyện nhập lễ thứ nhất.'),
+    'prayer_over_offerings/1':slot('Lạy Chúa, lời nguyện tiến lễ thứ nhất.'),
+    'postcommunion/1':slot('Lạy Chúa, lời nguyện hiệp lễ thứ nhất.')
+  }}]}]}]};
+  const modern = christmasKpv.run(`(() => {
+    const date = getActiveLiturgicalSourceDate();
+    return ktcgkpvDailySectionsFromChoices([kpvMassCandidateAsLegacyChoice(__mass,date)]);
+  })()`);
+  assert.deepEqual(Object.keys(modern).sort(),['collect','prayer_after','prayer_offerings']);
+  assert.match(modern.prayer_offerings.text,/lời nguyện tiến lễ thứ nhất/u);
+  christmasKpv.run("globalThis.ordoChristmasFormularies={'VN:hanoi':{night:{data:{collect:{text:'Hanoi prayer must remain separate'}}}}};");
+  const withoutPrayers=christmasKpv.run("completeChristmasDailyProperSections({data:{}},'VN',getActiveLiturgicalSourceDate())");
+  assert.equal(withoutPrayers.data.collect,undefined,'A prayer from Hanoi replaced a missing KPV prayer');
+  const cachedHanoi = {data:{collect:{text:'A prayer from a different edition'}},
+    properSources:{collect:{kind:'diocesan-missal'}}};
+  christmasKpv.window.__cachedHanoi = cachedHanoi;
+  assert.equal(christmasKpv.run("completeChristmasDailyProperSections(__cachedHanoi,'VN',getActiveLiturgicalSourceDate()).data.collect"),undefined);
+  cachedHanoi.serverRecord = {kind:'edited'};
+  assert.equal(christmasKpv.run("completeChristmasDailyProperSections(__cachedHanoi,'VN',getActiveLiturgicalSourceDate()).data.collect.text"),
+    cachedHanoi.data.collect.text);
+} finally { christmasKpv.close(); }

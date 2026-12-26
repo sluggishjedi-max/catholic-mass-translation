@@ -6951,10 +6951,26 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return entries;
     }
 
+    const ktcgkpvPrayerFields = {
+        collect: ['collect', 'opening_prayer', 'prayer_collect'],
+        prayer_offerings: ['prayer_offerings', 'offertory_prayer', 'over_offerings', 'prayer_over_offerings'],
+        prayer_after: ['prayer_after', 'postcommunion', 'after_communion', 'prayer_after_communion']
+    };
+
     function kpvMassCandidateAsLegacyChoice(mass, date, temporalTitle = '') {
         if (!mass) return null;
         const title = kpvMassCandidateTitle(mass, date, temporalTitle);
+        const prayers = {};
+        for (const [key, names] of Object.entries(ktcgkpvPrayerFields)) {
+            for (const name of names) {
+                const entries = kpvMassSlotEntries(mass, name + '/1');
+                if (!entries.length) continue;
+                prayers[key] = entries;
+                break;
+            }
+        }
         return {
+            ...prayers,
             display_text: title,
             date_info: { daily_title: title },
             is_special: mass.via === 'celebration',
@@ -7365,7 +7381,17 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function ktcgkpvDailySectionsFromChoices(choices, liturgyChoices = choices, date = null) {
+        const sourcePrayer = (choice, key) => {
+            const entries = firstNonEmptyKtcgkpvArray(choice, ktcgkpvPrayerFields[key]);
+            const paragraphs = entries.flatMap(entry => ktcgkpvHtmlParagraphs(entry?.CONTENT || entry?.content));
+            if (!paragraphs.length) return null;
+            const lines = formatVietnameseSectionLines(key, paragraphs);
+            return lines.length ? {lines, text: parsedLinesToText(lines)} : null;
+        };
         const sectionBuilders = {
+            collect: choice => sourcePrayer(choice, 'collect'),
+            prayer_offerings: choice => sourcePrayer(choice, 'prayer_offerings'),
+            prayer_after: choice => sourcePrayer(choice, 'prayer_after'),
             entrance: choice => ktcgkpvReadingSection(firstNonEmptyKtcgkpvArray(choice, ['introit', 'entrance']), { mergeBodyParagraphs: true }),
             reading1: choice => ktcgkpvReadingSection(firstNonEmptyKtcgkpvArray(choice, ['reading1', 'reading_1']), { stripVerseNumbers: true }),
             psalm: choice => ktcgkpvPsalmSection(firstNonEmptyKtcgkpvArray(choice, ['reading1', 'reading_1'])),
@@ -7375,7 +7401,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             communion: choice => ktcgkpvReadingSection(firstNonEmptyKtcgkpvArray(choice, ['communion']), { mergeBodyParagraphs: true })
         };
         return Object.entries(sectionBuilders).reduce((data, [key, buildSection]) => {
-            const sourceChoices = ['entrance', 'communion'].includes(key) ? liturgyChoices : choices;
+            const sourceChoices = key in ktcgkpvPrayerFields || key === 'entrance' || key === 'communion'
+                ? liturgyChoices : choices;
             const merged = mergeKtcgkpvChoiceSections((sourceChoices || []).map(choice => ({
                 choice,
                 section: buildSection(choice)
@@ -7428,8 +7455,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return strictEnsureReadingSummarySlots(parsed, 'VN');
     }
 
-    // KTCG publishes readings and antiphons, but not the Roman Missal prayers.
-    // Resolve the matching Ban Me Thuot diocesan article from its current
+    // For ordinary dates with missing prayers in the KPV readings feed,
+    // resolve the matching Ban Me Thuot diocesan article from its current
     // category page. The RSS XML contains the same articles, but the browser's
     // text relay strips its item links, so keep RSS only as a fallback.
     const VIETNAMESE_KTCG_DIOCESAN_INDEX_URL = 'https://gpbanmethuot.net/loi-chua-moi-ngay/';
@@ -7637,6 +7664,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     async function applyKpvMissalPrayers(parsed, date) {
+        if (christmasFormForDate(date) || Object.keys(ktcgkpvPrayerFields)
+            .every(key => sourceSectionHasContent(parsed.data?.[key]))) return parsed;
         let url;
         try { url = await resolveVietnameseCalendarReadingUrl(date); }
         catch (error) { console.warn('Vietnamese Missal calendar lookup failed.', error); }
@@ -7834,10 +7863,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (!choice || !parsed || !parsed.data) return parsed;
             const map = {
                 entrance: ['introit', 'entrance'],
-                collect: ['collect', 'opening_prayer', 'prayer_collect'],
-                prayer_offerings: ['prayer_offerings', 'offertory_prayer', 'over_offerings'],
                 communion: ['communion'],
-                prayer_after: ['prayer_after', 'postcommunion', 'after_communion', 'prayer_after_communion']
+                ...ktcgkpvPrayerFields
             };
             Object.keys(map).forEach(key => {
                 const entries = firstNonEmptyKtcgkpvArray(choice, map[key]);
@@ -8166,15 +8193,22 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const content = blocks
             .filter(line => line !== citation)
             .filter(line => !/^詩編\s*\d+\s*$/u.test(line));
-        const responseIndex = content.findIndex(line => line && !japaneseVerseMarker(line));
+        const responseIndex = content.findIndex(line => line && line !== 'ORDO-PSALM-STANZA'
+            && !/^<[a-z]+\s+[a-z-]+=\s*$/iu.test(line) && !japaneseVerseMarker(line));
         const response = responseIndex >= 0 ? stripJapaneseVerseNumbers(content[responseIndex]) : '';
         const verseSource = responseIndex >= 0 ? content.slice(responseIndex + 1) : content;
         const verseEntries = [];
         let current = null;
+        let stanza = 0;
         verseSource.forEach(line => {
+            if (line === 'ORDO-PSALM-STANZA') {
+                stanza += 1;
+                current = null;
+                return;
+            }
             const marker = japaneseVerseMarker(line);
             if (marker) {
-                current = { key: marker.key, parts: [marker.text] };
+                current = { key: marker.key, parts: [marker.text], stanza };
                 verseEntries.push(current);
                 return;
             }
@@ -8185,21 +8219,28 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             return map;
         }, {});
         const groups = japanesePsalmCitationGroups(citation);
-        const used = new Set();
+        const byStanza = new Map();
+        verseEntries.forEach(entry => {
+            const key = entry.stanza || entry.key;
+            const stanza = byStanza.get(key) || [];
+            stanza.push(entry);
+            byStanza.set(key, stanza);
+        });
         const paragraphGroups = groups.length
             ? groups.map(group => group.map(key => entryByKey[key]).filter(Boolean)).filter(group => group.length)
-            : verseEntries.map(entry => [entry]);
+            : [...byStanza.values()];
         verseEntries.forEach(entry => {
             if (!paragraphGroups.some(group => group.includes(entry))) paragraphGroups.push([entry]);
         });
         const out = [];
         if (response) out.push(parsedLine('答', response));
         paragraphGroups.forEach(group => {
-            const text = cleanNodeText(group.flatMap(entry => {
-                used.add(entry);
-                return entry.parts;
-            }).join(' '));
-            if (text) out.push(parsedLine('詩', `${text} - 答唱。`));
+            const text = cleanNodeText(group.flatMap(entry => entry.parts).join(' '));
+            if (text) {
+                const line = parsedLine('詩', `${text} - 答唱。`);
+                line.verseRefs = normalizedPsalmVerseRefs(group.map(entry => Number(entry.key.match(/^\d+/u)?.[0])));
+                out.push(line);
+            }
         });
         return out;
     }
@@ -10706,7 +10747,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     const scriptureAlignmentKeys = new Set([...strictReadingKeys, 'psalm', 'gospel_accl']);
     const citedVariantSectionIds = new Set([...scriptureAlignmentKeys, 'entrance', 'communion']);
     const strictPrayerKeys = new Set(['collect', 'prayer_offerings', 'prayer_after']);
-    const STRICT_PARSER_CACHE_VERSION = 'strict130-christmas-forms';
+    const STRICT_PARSER_CACHE_VERSION = 'strict132-christmas-propers';
     const ALL_SOULS_CONFIG_FILE = 'JS%20file/all-souls-config.js';
 
     function cloneDateOnly(date) {
@@ -11862,7 +11903,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         (selected ? [selected] : articles).forEach(article=>{let part='';Array.from(article.children).forEach(node=>{
             if(node.matches('h4.title'))part=strictIdentifySection(node.textContent,'JP')?.key||'';
             node.querySelectorAll('.verset').forEach(marker=>marker.replaceWith(part==='psalm'?'\n'+marker.textContent.trim()+' ':''));
-            const rows=strictNodeTextLinesWithBreaks(node);
+            const rows=strictNodeTextLinesWithBreaks(node).filter(row=>!/^<[a-z]+\s+[a-z-]+=\s*$/iu.test(row));
+            if (part === 'psalm' && node.matches('p.text') && rows.length) lines.push('ORDO-PSALM-STANZA');
             rows.forEach(row=>lines.push(node.matches('h3')&&['reading1','reading2','gospel'].includes(part)?'ORDO-READING-INTRO: '+row:node.matches('.intro')&&['reading1','reading2','gospel'].includes(part)&&!/^アレルヤ/u.test(row)?'ORDO-READING-SUMMARY: '+row:row));
         });});return lines.map(strictCleanLine).filter(Boolean);
     }
@@ -15626,7 +15668,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     async function loadChristmasFormularies(date) {
         if (christmasFormForDate(date) && !globalThis.ordoChristmasFormularies) {
-            await loadScriptOnce('JS%20file/christmas_formularies.js?v=20261223-v321-christmas-3');
+            await loadScriptOnce('JS%20file/christmas_formularies.js?v=20261223-v321-christmas-6');
         }
     }
 
@@ -15723,7 +15765,8 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                     });
             }
         }
-        return globalThis.ordoDailyContent.normalizeParsed(await dailySourceCache[key]);
+        const parsed = completeChristmasDailyProperSections(await dailySourceCache[key],lang,date);
+        return globalThis.ordoDailyContent.normalizeParsed(parsed);
     }
 
     function createDailyReadingData() {
@@ -17283,9 +17326,63 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return entry;
     }
 
+    function completeChristmasDailyProperSections(parsed, lang, date) {
+        if (!parsed?.data || parsed.serverRecord?.kind === 'edited') return parsed;
+        const form = christmasFormForDate(date);
+        if (!form) return parsed;
+        const data = {...parsed.data};
+        const properSources = {...parsed.properSources};
+        let changed = false;
+        const fields = ['entrance','collect','prayer_offerings','communion','prayer_after'];
+        if (lang === 'VN' && normalizeVietnameseReadingSource(state.vnReadingSource) === 'ktcg') {
+            // Older collected records may still carry a prayer from a different edition.
+            for (const key of Object.keys(ktcgkpvPrayerFields)) {
+                if (!['diocesan-missal','missal-supplement'].includes(properSources[key]?.kind)) continue;
+                delete data[key];
+                delete properSources[key];
+                changed = true;
+            }
+        }
+        if (lang === 'EN') {
+            const corpus = localMissalLanguageData(lang);
+            const formTitle = {vigil:/\bVigil\b/iu, night:/\bMass during the Night\b/iu,
+                dawn:/\bMass at Dawn\b/iu, day:/\bMass during the Day\b/iu}[form];
+            const entries = (corpus?.catalog || []).filter(row => /Nativity of the Lord|Christmas/iu.test(row.title || '')
+                && formTitle.test(row.title || '') && row.kind === 'temporal');
+            const entry = entries.find(row => /^the nativity of the lord\s*\[christmas\]/iu.test(row.title)) || entries[0];
+            for (const key of fields) {
+                if (sourceSectionHasContent(data[key]) || !entry?.data?.[key]) continue;
+                const section = formattedLocalMissalSection(lang,key,entry.data[key]);
+                if (!sourceSectionHasContent(section)) continue;
+                data[key] = globalThis.ordoDailyContent.normalizeSection(section);
+                properSources[key] = {kind:'missal-supplement',title:entry.title,page:entry.page || 0};
+                changed = true;
+            }
+        }
+        if (lang === 'JP' && data.psalm?.lines?.some(line=>/^<[a-z]+\s+[a-z-]+=\s*$/iu.test(line.text || ''))) {
+            const replacement=globalThis.ordoChristmasFormularies?.['JP:official']?.[form]?.data.psalm;
+            if (replacement) { data.psalm=cloneData(replacement); changed=true; }
+        }
+        if (form === 'night' && ['VN','EN'].includes(lang) && sourceSectionHasContent(data.entrance)) {
+            const lower = lang.toLowerCase(), field = 'cit_' + lower;
+            const options = calendarSectionOptions(data.entrance,lang);
+            const known = options.map(({option}) => christmasNightEntranceMeaning(variantOptionMeaningText('entrance',option.lines || [])));
+            if (known.length && known.includes('christmas_night_son')) {
+                const revised = options.map(({option}, index) => known[index] === 'christmas_night_son' && !option[field]
+                    ? {...option,[field]:lang === 'VN' ? 'Tv 2,7' : 'Psalm 2:7'} : option);
+                if (revised.some((row,index)=>row!==options[index].option)) {
+                    data.entrance = {...data.entrance,[field]:revised[0][field] || '',
+                        options:revised,optionCits:revised.map(option=>option[field] ? {[field]:option[field]} : {})};
+                    changed = true;
+                }
+            }
+        }
+        return changed ? {...parsed,data,properSources} : parsed;
+    }
+
     function completeMissingDailyProperSections(parsed, lang, date) {
         if (!parsed || !parsed.data || !date || parsed.serverRecord?.kind === 'edited') return parsed;
-        if (christmasFormForSelector(getStrictMassSelector(date))) return parsed;
+        if (christmasFormForDate(date)) return completeChristmasDailyProperSections(parsed,lang,date);
         const missing = Array.from(localMissalPrayerSectionIds).filter(key => !sourceSectionHasContent(parsed.data[key]));
         if (!missing.length) return parsed;
         const temporalSource = parsed.calendarForm === 'temporal'
@@ -17755,9 +17852,20 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
 
     const sourceSeparatedPrayerVariantPartIds = new Set(['collect', 'prayer_offerings', 'prayer_after']);
 
+    function christmasNightEntranceMeaning(text) {
+        const value = normalizeSemanticText(text);
+        if (/너는 내 아들.*오늘.*낳|con la con cua cha.*(?:da )?sinh ra|you are my son.*begotten you|filius meus es tu.*genui te/iu.test(value)) return 'christmas_night_son';
+        if (/우리 구세주.*태어나.*참평화|vui mung trong chua.*dang cuu do.*(?:sinh|ra doi).*binh an|rejoice in the lord.*savio[u]?r has been born.*true peace|gaudeamus omnes in domino.*salvator.*vera pax/iu.test(value)) return 'christmas_night_peace';
+        return '';
+    }
+
     function variantSemanticKey(baseId, text) {
         const normalized = normalizeSemanticText(text);
         const raw = String(text || '');
+        if (baseId === 'entrance') {
+            const christmas = christmasNightEntranceMeaning(raw);
+            if (christmas) return christmas;
+        }
         if (['collect', 'prayer_offerings', 'prayer_after', 'daily_line'].includes(baseId)) {
             const prayerPatterns = [
                 ['sacraments_salvation_offering', /신비.*구원.*성찬례.*제사|bi tich.*ban phat.*on cuu do|cu hanh le te.*phuc vu.*duc\s*ki\s*-?\s*to|sacraments?.*salvation.*worship|mysteries.*salvation/i],
@@ -17895,6 +18003,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function scripturePassageReference(baseId, citation, lang) {
+        const language = bibleCitation.language(lang);
+        if (baseId === 'reading1' && language === 'VN') {
+            const parallel = String(citation || '').match(/^(Is\s+9[,.:]\s*)2\s*-\s*4\s*\.\s*6\s*-\s*7\s+Hr\s+(1\s*-\s*3\s*\.\s*5\s*-\s*6)$/iu);
+            if (parallel) return parallel[1] + parallel[2];
+        }
         if (baseId !== 'psalm') return citation;
         if (bibleCitation.language(lang) === 'ZH') {
             // In this Taiwan responsorial heading, Isaiah names the refrain and Luke names the verses.
@@ -17936,6 +18049,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             if (forms.includes(globalThis.bibleCitation.wholeVerseCoverage(left))
                 && forms.includes(globalThis.bibleCitation.wholeVerseCoverage(right))) return true;
         }
+        // Christmas Night Isaiah has Hebrew/Vulgate numbering and a local
+        // edition that omits the verse about the battle. Retain each text.
+        if (baseId === 'reading1' && left?.id === 'ISA' && right?.id === 'ISA'
+            && left.chapter === 9 && right.chapter === 9) {
+            const christmasIsaiah = ['1,2,3,4,5,6','1,2,3,5,6','2,3,4,5,6,7','2,3,4,6,7','1,2,3,4,5,6,7'];
+            if ([left,right].every(row => christmasIsaiah.includes(bibleCitation.wholeVerseCoverage(row)))) return true;
+        }
         // Zechariah 2:10-13 (English) is numbered 2:14-17 in the
         // Korean/Catholic Hebrew division; this is the same Marian reading.
         if (baseId === 'reading1' && left?.id === 'ZEC' && right?.id === 'ZEC'
@@ -17966,6 +18086,15 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         const a = globalThis.bibleCitation.wholeVerseCoverage(left);
         const b = globalThis.bibleCitation.wholeVerseCoverage(right);
         const chapters = parsedCitationChapters(left);
+        // The Japanese Christmas sheets can print a chapter in the section
+        // heading and supply verse numbers only in the individual stanzas.
+        const japanese = [left,right].find(row => row.language === 'JP' && !row.verses);
+        if (japanese) {
+            const other = japanese === left ? right : left;
+            const reviewed = {96:['1,2,3,11,12,13','1,2,11,12,13'],
+                97:['1,6,11,12'],98:['1,2,3,4,5,6']}[japanese.chapter];
+            if (other.language !== 'JP' && reviewed?.includes(bibleCitation.wholeVerseCoverage(other))) return true;
+        }
         // Reviewed KR/TW Psalm 84(83): the same refrain and four stanzas are
         // printed with verse 8 included only by the Taiwan source.
         return chapters.has(83)
@@ -18308,7 +18437,7 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return JSON.stringify(payload);
     }
 
-    const DAILY_VARIANT_ALIGNMENT_CACHE_VERSION = 'align17-citation-ranges';
+    const DAILY_VARIANT_ALIGNMENT_CACHE_VERSION = 'align18-christmas-sources';
 
     function dailyVariantAlignmentStorageKey(date, baseId) {
         return `${STORAGE_PREFIX}dailyVariantAlignment:${DAILY_VARIANT_ALIGNMENT_CACHE_VERSION}:${formatDateIso(date)}:${baseId}:${strictDailySourceCacheVariant(date)}`;
@@ -23668,7 +23797,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             hColL.innerHTML = isStacked ? genStackedHeader(item, data, leftL, rightL, baseId) : genHeader(item, data, leftL, baseId);
             const hColR = document.createElement('div');
             hColR.className = 'pc-col pc-col-sub';
-            hColR.innerHTML = genHeader(item, data, rightL, baseId);
+            const sharedEntrance = baseId === 'entrance' && dateContext.specialVigil === 'christmas_night'
+                && !sourceChoiceData && item.variants && Object.values(item.variants).every(variant => {
+                    const left = christmasNightEntranceMeaning((variant.lines || []).map(line => line[`text_${leftL.toLowerCase()}`]).join(' '));
+                    const right = christmasNightEntranceMeaning((variant.lines || []).map(line => line[`text_${rightL.toLowerCase()}`]).join(' '));
+                    return left && left === right;
+                });
+            hColR.innerHTML = genHeader(item, data, rightL, baseId, !sharedEntrance);
             headerRow.appendChild(hColL);
             if (!isStacked) headerRow.appendChild(hColR);
             partContainer.appendChild(headerRow);
@@ -23937,12 +24072,13 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         return controlsHtml ? `<div class="part-select-row">${controlsHtml}</div>` : '';
     }
 
-    function genHeader(orig, data, langCode, baseId) {
+    function genHeader(orig, data, langCode, baseId, showControls = true) {
         const title = headerTitleFor(data, langCode);
         const citation = headerCitationFor(orig, data, langCode);
         const citationHtml = citation ? `<span class="citation">${escapeHtml(citation)}</span>` : '';
         const controlsSource = data && data.__displaySourceVariants ? data : orig;
-        const { selectHtml, secondarySelectHtml } = genHeaderControls(controlsSource, baseId, langCode);
+        const { selectHtml = '', secondarySelectHtml = '' } = showControls
+            ? genHeaderControls(controlsSource, baseId, langCode) : {};
         const hasSelect = !!(selectHtml || secondarySelectHtml);
         return `<div class="part-header${hasSelect ? ' has-select' : ''}"><div><span class="part-title">${title}</span>${citationHtml}</div></div>${genHeaderSelectRow(selectHtml, secondarySelectHtml)}`;
     }

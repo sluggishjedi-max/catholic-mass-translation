@@ -880,10 +880,12 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "optionCits": [
-            {},
+            {
+              "cit_vn": "Tv 2,7"
+            },
             {}
           ],
-          "cit_vn": "",
+          "cit_vn": "Tv 2,7",
           "options": [
             {
               "id": "A",
@@ -895,7 +897,8 @@ globalThis.ordoChristmasFormularies = {
                   "text": "Chúa phán bảo tôi rằng: “ Con là Con của Cha, ngày hôm nay, Cha đã sinh ra Con”."
                 }
               ],
-              "text": "Chúa phán bảo tôi rằng: “ Con là Con của Cha, ngày hôm nay, Cha đã sinh ra Con”."
+              "text": "Chúa phán bảo tôi rằng: “ Con là Con của Cha, ngày hôm nay, Cha đã sinh ra Con”.",
+              "cit_vn": "Tv 2,7"
             },
             {
               "id": "B",
@@ -1085,7 +1088,8 @@ globalThis.ordoChristmasFormularies = {
             }
           ]
         }
-      }
+      },
+      "properSources": {}
     },
     "dawn": {
       "title": "Lễ Giáng Sinh – Lễ rạng đông",
@@ -1737,41 +1741,6 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "text": "Vinh quang Đức Chúa sẽ tỏ hiện và mọi người phàm sẽ được thấy ơn cứu độ của Thiên Chúa chúng ta."
-        },
-        "collect": {
-          "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng.\nNgười là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời.",
-          "lines": [
-            {
-              "sp": "",
-              "text": "Lạy Chúa, hằng năm Chúa khơi dậy trong lòng chúng con niềm hoan hỷ trông chờ ơn cứu độ. Giờ đây, chúng con đang vui vẻ đón mừng con Một Chúa đến cứu chuộc chúng con, thì ngày sau, khi thấy Người đến xét xử, xin cho chúng con khỏi run sợ hãi hùng."
-            },
-            {
-              "sp": "",
-              "text": "Người là Thiên Chúa hằng sống và hiển trị cùng Chúa, hiệp nhất với Chúa Thánh Thần đến muôn thuở muôn đời."
-            }
-          ]
-        },
-        "prayer_offerings": {
-          "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người.\nNgười hằng sống và hiển trị muôn đời.",
-          "lines": [
-            {
-              "sp": "",
-              "text": "Lạy Chúa, Chúa đã tỏ cho chúng con thấy mầu nhiệm Ðức Giêsu Con Một Chúa giáng trần là khởi điểm ơn cứu độ. Xin cho chúng con ngay từ chiều hôm nay biết đem lòng sốt sắng mừng lễ Giáng Sinh của Người."
-            },
-            {
-              "sp": "",
-              "text": "Người hằng sống và hiển trị muôn đời."
-            }
-          ]
-        },
-        "prayer_after": {
-          "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con.",
-          "lines": [
-            {
-              "sp": "",
-              "text": "Lạy Chúa, hôm nay mừng kỷ niệm Con Chúa giáng trần, Chúa đã cho chúng con được no say nơi bàn tiệc thiên quốc. Xin Chúa cũng thương ban cho chúng con được dồi dào sức sống thần linh. Chúng con cầu xin nhờ Đức Kitô, Chúa chúng con."
-            }
-          ]
         }
       }
     },
@@ -3389,35 +3358,35 @@ globalThis.ordoChristmasFormularies = {
           "cit_jp": "イザヤ9・1-3、5-6"
         },
         "psalm": {
-          "text": "<span class=\n新しい歌を神にうたえ。 世界よ、神に向かって喜び歌え。 - 答唱。\n神の名をたたえて歌い、 日ごとに救いを告げ知らせよ。 - 答唱。\n天地は喜びにあふれ、 海とそこに満ちるものは叫びをあげる。 - 答唱。\n野とそこにあるものはどよめき、 森の木々は声をあげて、神の前で歌う。 - 答唱。\n聖なるものが現れるとき、神をおがめ。 世界よ、神をおそれよ。 - 答唱。\n神は来られる、世界をさばきに来られる。 正義とまことをもって、すべての民をさばかれる。 - 答唱。",
+          "text": "答 遠く地の果てまで、すべての者が神の救いを見た。\n詩 新しい歌を神にうたえ。 世界よ、神に向かって喜び歌え。 神の名をたたえて歌い、 日ごとに救いを告げ知らせよ。 - 答唱。\n詩 天地は喜びにあふれ、 海とそこに満ちるものは叫びをあげる。 野とそこにあるものはどよめき、 森の木々は声をあげて、神の前で歌う。 - 答唱。\n詩 聖なるものが現れるとき、神をおがめ。 世界よ、神をおそれよ。 神は来られる、世界をさばきに来られる。 正義とまことをもって、すべての民をさばかれる。 - 答唱。",
           "lines": [
             {
               "sp": "答",
-              "text": "<span class="
+              "text": "遠く地の果てまで、すべての者が神の救いを見た。"
             },
             {
               "sp": "詩",
-              "text": "新しい歌を神にうたえ。 世界よ、神に向かって喜び歌え。 - 答唱。"
+              "text": "新しい歌を神にうたえ。 世界よ、神に向かって喜び歌え。 神の名をたたえて歌い、 日ごとに救いを告げ知らせよ。 - 答唱。",
+              "verseRefs": [
+                1,
+                2
+              ]
             },
             {
               "sp": "詩",
-              "text": "神の名をたたえて歌い、 日ごとに救いを告げ知らせよ。 - 答唱。"
+              "text": "天地は喜びにあふれ、 海とそこに満ちるものは叫びをあげる。 野とそこにあるものはどよめき、 森の木々は声をあげて、神の前で歌う。 - 答唱。",
+              "verseRefs": [
+                11,
+                12
+              ]
             },
             {
               "sp": "詩",
-              "text": "天地は喜びにあふれ、 海とそこに満ちるものは叫びをあげる。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "野とそこにあるものはどよめき、 森の木々は声をあげて、神の前で歌う。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "聖なるものが現れるとき、神をおがめ。 世界よ、神をおそれよ。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "神は来られる、世界をさばきに来られる。 正義とまことをもって、すべての民をさばかれる。 - 答唱。"
+              "text": "聖なるものが現れるとき、神をおがめ。 世界よ、神をおそれよ。 神は来られる、世界をさばきに来られる。 正義とまことをもって、すべての民をさばかれる。 - 答唱。",
+              "verseRefs": [
+                9,
+                13
+              ]
             }
           ],
           "cit_jp": "詩編96"
@@ -3507,7 +3476,7 @@ globalThis.ordoChristmasFormularies = {
           "cit_jp": "イザヤ62・11-12"
         },
         "psalm": {
-          "text": "典25124詩編97・1+2、6+9、8+12\n神は王。世界よ、喜びおどれ。 島々は叫びをあげよ。 - 答唱。\n神は雲と霧を従え、 正義とさばきが王座を支える。 - 答唱。\n天は神の正義を告げ、 諸国の民はその栄光を仰ぐ。 - 答唱。\n神よ、あなたは世界の上に高く立ち、 すべての神々を越えて偉大なかた。 - 答唱。\n神よ、あなたのさばきは、 シオンを喜びで満たし、ユダの町を豊かにする。 - 答唱。\n神に従う人は神のうちにあって喜べ。 そのとうとい名をたたえよ。 - 答唱。",
+          "text": "答 典25124詩編97・1+2、6+9、8+12\n詩 神は王。世界よ、喜びおどれ。 島々は叫びをあげよ。 神は雲と霧を従え、 正義とさばきが王座を支える。 - 答唱。\n詩 天は神の正義を告げ、 諸国の民はその栄光を仰ぐ。 神よ、あなたは世界の上に高く立ち、 すべての神々を越えて偉大なかた。 - 答唱。\n詩 神よ、あなたのさばきは、 シオンを喜びで満たし、ユダの町を豊かにする。 神に従う人は神のうちにあって喜べ。 そのとうとい名をたたえよ。 - 答唱。",
           "lines": [
             {
               "sp": "答",
@@ -3515,27 +3484,27 @@ globalThis.ordoChristmasFormularies = {
             },
             {
               "sp": "詩",
-              "text": "神は王。世界よ、喜びおどれ。 島々は叫びをあげよ。 - 答唱。"
+              "text": "神は王。世界よ、喜びおどれ。 島々は叫びをあげよ。 神は雲と霧を従え、 正義とさばきが王座を支える。 - 答唱。",
+              "verseRefs": [
+                1,
+                2
+              ]
             },
             {
               "sp": "詩",
-              "text": "神は雲と霧を従え、 正義とさばきが王座を支える。 - 答唱。"
+              "text": "天は神の正義を告げ、 諸国の民はその栄光を仰ぐ。 神よ、あなたは世界の上に高く立ち、 すべての神々を越えて偉大なかた。 - 答唱。",
+              "verseRefs": [
+                6,
+                9
+              ]
             },
             {
               "sp": "詩",
-              "text": "天は神の正義を告げ、 諸国の民はその栄光を仰ぐ。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "神よ、あなたは世界の上に高く立ち、 すべての神々を越えて偉大なかた。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "神よ、あなたのさばきは、 シオンを喜びで満たし、ユダの町を豊かにする。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "神に従う人は神のうちにあって喜べ。 そのとうとい名をたたえよ。 - 答唱。"
+              "text": "神よ、あなたのさばきは、 シオンを喜びで満たし、ユダの町を豊かにする。 神に従う人は神のうちにあって喜べ。 そのとうとい名をたたえよ。 - 答唱。",
+              "verseRefs": [
+                8,
+                12
+              ]
             }
           ],
           "cit_jp": "詩編97"
@@ -3625,7 +3594,7 @@ globalThis.ordoChristmasFormularies = {
           "cit_jp": "イザヤ52・7-10"
         },
         "psalm": {
-          "text": "典149123詩編98・1、2+3a、4+5\n新しい歌を神にうたえ。 神は不思議なわざを行われた。 神の偉大な右の手、 そのとうとい腕は救いの力。 - 答唱。\n神は救いをしめし、 諸国の民に正義を現された。 - 答唱。\nいつくしみとまことをもって、 イスラエルに心を留められる。 - 答唱。\n世界よ、神に向かって喜びの声をあげ、 賛美の歌で神をほめよ。 - 答唱。\nたて琴をかなでて、神をたたえ、 その調べに合わせてほめ歌え。 - 答唱。",
+          "text": "答 典149123詩編98・1、2+3a、4+5\n詩 新しい歌を神にうたえ。 神は不思議なわざを行われた。 神の偉大な右の手、 そのとうとい腕は救いの力。 - 答唱。\n詩 神は救いをしめし、 諸国の民に正義を現された。 いつくしみとまことをもって、 イスラエルに心を留められる。 - 答唱。\n詩 世界よ、神に向かって喜びの声をあげ、 賛美の歌で神をほめよ。 たて琴をかなでて、神をたたえ、 その調べに合わせてほめ歌え。 - 答唱。",
           "lines": [
             {
               "sp": "答",
@@ -3633,23 +3602,26 @@ globalThis.ordoChristmasFormularies = {
             },
             {
               "sp": "詩",
-              "text": "新しい歌を神にうたえ。 神は不思議なわざを行われた。 神の偉大な右の手、 そのとうとい腕は救いの力。 - 答唱。"
+              "text": "新しい歌を神にうたえ。 神は不思議なわざを行われた。 神の偉大な右の手、 そのとうとい腕は救いの力。 - 答唱。",
+              "verseRefs": [
+                1
+              ]
             },
             {
               "sp": "詩",
-              "text": "神は救いをしめし、 諸国の民に正義を現された。 - 答唱。"
+              "text": "神は救いをしめし、 諸国の民に正義を現された。 いつくしみとまことをもって、 イスラエルに心を留められる。 - 答唱。",
+              "verseRefs": [
+                2,
+                3
+              ]
             },
             {
               "sp": "詩",
-              "text": "いつくしみとまことをもって、 イスラエルに心を留められる。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "世界よ、神に向かって喜びの声をあげ、 賛美の歌で神をほめよ。 - 答唱。"
-            },
-            {
-              "sp": "詩",
-              "text": "たて琴をかなでて、神をたたえ、 その調べに合わせてほめ歌え。 - 答唱。"
+              "text": "世界よ、神に向かって喜びの声をあげ、 賛美の歌で神をほめよ。 たて琴をかなでて、神をたたえ、 その調べに合わせてほめ歌え。 - 答唱。",
+              "verseRefs": [
+                4,
+                5
+              ]
             }
           ],
           "cit_jp": "詩編98"
@@ -7524,6 +7496,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -7619,6 +7713,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -7734,6 +7920,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -7831,6 +8109,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -7926,6 +8326,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -8041,6 +8533,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -8138,6 +8722,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -8233,6 +8939,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -8348,6 +9146,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -8466,6 +9356,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -8574,6 +9586,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -8689,6 +9793,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -8807,6 +10003,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -8915,6 +10233,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -9030,6 +10440,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -9148,6 +10650,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -9256,6 +10880,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -9371,6 +11087,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }
@@ -9489,6 +11297,128 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:1-14"
+        },
+        "entrance": {
+          "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+            }
+          ],
+          "optionCits": [
+            {
+              "cit_en": "Psalm 2:7"
+            },
+            {}
+          ],
+          "cit_en": "Psalm 2:7",
+          "options": [
+            {
+              "id": "A",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "The Lord said to me: You are my Son. It is I who have begotten you this day."
+                }
+              ],
+              "text": "The Lord said to me: You are my Son. It is I who have begotten you this day.",
+              "cit_en": "Psalm 2:7"
+            },
+            {
+              "id": "B",
+              "label": "",
+              "kind": "",
+              "lines": [
+                {
+                  "sp": "",
+                  "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+                }
+              ],
+              "text": "Let us all rejoice in the Lord, for our Savior has been born in the world. Today true peace has come down to us from heaven."
+            }
+          ]
+        },
+        "collect": {
+          "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who have made this most sacred night radiant with the splendor of the true light, grant, we pray, that we, who have known the mysteries of his light on earth, may also delight in his gladness in heaven."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May the oblation of this day’s feast be pleasing to you, O Lord, we pray, that through this most holy exchange we may be found in the likeness of Christ, in whom our nature is united to you."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        },
+        "communion": {
+          "text": "The Word became flesh, and we have seen his glory.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "The Word became flesh, and we have seen his glory."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, we pray, O Lord our God, that we, who are gladdened by participation in the feast of our Redeemer’s Nativity, may through an honorable way of life become worthy of union with him."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass during the Night On the Nativity of the Lord all Priests may celebrate or concelebrate three Masses, provided the Masses are celebrated at their proper times.",
+          "page": 170
         }
       }
     },
@@ -9597,6 +11527,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "Luke 2:15-20"
+        },
+        "entrance": {
+          "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Today a light will shine upon us, for the Lord is born for us; and he will be called Wondrous God, Prince of peace, Father of future ages: and his reign will be without end."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds.\nThrough our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, we pray, almighty God, that, as we are bathed in the new radiance of your incarnate Word, the light of faith, which illumines our minds, may also shine through in our deeds."
+            },
+            {
+              "sp": "",
+              "text": "Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "May our offerings be worthy, we pray, O Lord, of the mysteries of the Nativity this day, that, just as Christ was born a man and also shone forth as God, so these earthly gifts may confer on us what is divine."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Rejoice, O Daughter Sion; lift up praise, Daughter Jerusalem: Behold, your King will come, the Holy One and Savior of the world."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant us, Lord, as we honor with joyful devotion the Nativity of your Son, that we may come to know with fullness of faith the hidden depths of this mystery and to love them ever more and more."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] At the Mass at Dawn",
+          "page": 172
         }
       }
     },
@@ -9712,6 +11734,98 @@ globalThis.ordoChristmasFormularies = {
             }
           ],
           "cit_en": "John 1:1-18"
+        },
+        "entrance": {
+          "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "A child is born for us, and a son is given to us; his scepter of power rests upon his shoulder, and his name will be called Messenger of great counsel."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "collect": {
+          "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity.\nWho lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "O God, who wonderfully created the dignity of human nature and still more wonderfully restored it, grant, we pray, that we may share in the divinity of Christ, who humbled himself to share in our humanity."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+            }
+          ]
+        },
+        "prayer_offerings": {
+          "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship.\nThrough Christ our Lord.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Make acceptable, O Lord, our oblation on this solemn day, when you manifested the reconciliation that makes us wholly pleasing in your sight and inaugurated for us the fullness of divine worship."
+            },
+            {
+              "sp": "",
+              "text": "Through Christ our Lord."
+            }
+          ]
+        },
+        "communion": {
+          "text": "All the ends of the earth have seen the salvation of our God.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "All the ends of the earth have seen the salvation of our God."
+            }
+          ],
+          "optionCits": [
+            {}
+          ],
+          "cit_en": ""
+        },
+        "prayer_after": {
+          "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality.\nWho lives and reigns for ever and ever.",
+          "lines": [
+            {
+              "sp": "",
+              "text": "Grant, O merciful God, that, just as the Savior of the world, born this day, is the author of divine generation for us, so he may be the giver even of immortality."
+            },
+            {
+              "sp": "",
+              "text": "Who lives and reigns for ever and ever."
+            }
+          ]
+        }
+      },
+      "properSources": {
+        "entrance": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "collect": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_offerings": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "communion": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
+        },
+        "prayer_after": {
+          "kind": "missal-supplement",
+          "title": "THE NATIVITY OF THE LORD [CHRISTMAS] 175 At the Mass during the Day",
+          "page": 173
         }
       }
     }

@@ -49,7 +49,9 @@ async function resolveKtcg(date,profile,runtime,{equivalence}={}){
     const equal=selectedChoices.length>0&&matches.every(Boolean);
     runtime.ktcgComparison={status:equal?'same-content':'different-content',date,profile,currentUrl:NEW,legacyUrl:OLD,selectedProvider:equal?'ktcgkpv.org':'kpv.vn',differentSlots:equal?[]:(oldChoices.length?compareChoices(selectedChoices[0],oldChoices[0],runtime).differentSlots:['missing-legacy'])};
     if(equal){
-      const mass=matches.map((choice,index)=>({...choice,
+      const mass=matches.map((choice,index)=>({
+        ...selectedChoices[index],
+        ...Object.fromEntries(Object.entries(choice).filter(([,value])=>!Array.isArray(value)||value.length)),
         // Keep the selected calendar title even when identical legacy reading
         // bodies are preferred. Its generic "Ngày thường" is only a menu label.
         display_text:selectedChoices[index].display_text,
