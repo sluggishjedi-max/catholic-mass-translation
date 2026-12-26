@@ -12074,7 +12074,9 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
         doc.querySelectorAll('sup').forEach(node => {
             if (/^(?:\d{1,3}\s*[,.:]\s*)?\d{1,3}[a-d]*$/iu.test(node.textContent.trim())) node.replaceWith(' ');
         });
-        doc.querySelectorAll('.guia.ativa').forEach(node=>{node.innerHTML=node.innerHTML.replace(/<\/?p\b[^>]*>/giu,'<br>');});
+        // The "Ou:" paragraph between acclamations is a child of the
+        // verse container. Keep its surrounding inline text when flattening.
+        doc.querySelectorAll('.guia.ativa, #evangelho + .bloco-oracao').forEach(node=>{node.innerHTML=node.innerHTML.replace(/<\/?p\b[^>]*>/giu,'<br>');});
         let lines = strictHtmlLinesFromDoc(doc).map(strictCleanLine).filter(Boolean);
         const entranceIndex = lines.findIndex(line => /^Antífona de entrada(?:\s|$)/iu.test(line));
         if (entranceIndex >= 0) lines = lines.slice(entranceIndex);
@@ -12094,6 +12096,11 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
             for (let index = gospelIndex - 1; index >= 0; index -= 1) {
                 if (/^(?:℟\.?|R\.)\s*Aleluia/iu.test(lines[index])) {
                     responseIndex = index;
+                    while (/^Ou:$/iu.test(lines[responseIndex-1] || '')) {
+                        const other = lines.slice(0,responseIndex-1).findLastIndex(line=>/^(?:℟\.?|R\.)\s*Aleluia/iu.test(line));
+                        if (other < 0 || responseIndex-other > 8) break;
+                        responseIndex = other;
+                    }
                     break;
                 }
             }
@@ -12854,6 +12861,15 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
     }
 
     function strictParsePortugueseAcclamation(citation, blocks) {
+        const choices = [[]];
+        for (const value of blocks || []) {
+            if (/^Ou:$/iu.test(strictCleanLine(value))) choices.push([]);
+            else choices.at(-1).push(value);
+        }
+        if (choices.length > 1 && choices.every(part=>part.length)) {
+            const options=choices.map(part=>strictParsePortugueseAcclamation('',part));
+            return {...options[0],options,optionCits:options.map(item=>({cit_pt:item.cit_pt || ''}))};
+        }
         const out = [];
         let response = '';
         let verseBuffer = [];
@@ -12874,7 +12890,12 @@ Lạy Chúa, chúng con vừa lãnh nhận hồng ân Chúa ban, xin cho chúng 
                 return;
             }
             const hasResponseTail = /\s+(?:Refrão|℟)\.?\s*$/iu.test(cleaned) || /^(?:Refrão|℟)\.?$/iu.test(cleaned);
-            cleaned = strictCleanLine(cleaned.replace(/\s*(?:Refrão|℟)\.?\s*$/iu, ''));
+            cleaned = strictCleanLine(cleaned.replace(/^(?:℣|V)\.\s*/iu,'').replace(/\s*(?:Refrão|℟)\.?\s*$/iu, ''));
+            const ref = cleaned.match(/\s+\(((?:cf\.\s*)?(?:[1-3]\s*)?[A-Za-zÀ-ÿ]+ \d+[,.:]\s*\d+[a-d\d\s.,:–-]*)\)$/iu);
+            if (ref) {
+                citation ||= ref[1];
+                cleaned = cleaned.slice(0,ref.index);
+            }
             if (cleaned) verseBuffer.push(cleaned);
             if (hasResponseTail) flushVerse();
         });

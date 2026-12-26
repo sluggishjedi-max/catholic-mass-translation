@@ -26,6 +26,12 @@ try{
  assert.equal(es.reading1.lines[0].role,'summary');assert.equal(es.gospel.lines[1].role,'body');
  assert.equal(es.psalm.lines[0].sp,'R.');assert.equal(es.psalm.lines[1].sp,'V.');assert(!es.psalm.text.includes('/'));
  assert.equal(runtime.run("strictBrazilPocketTercoLines('<p><sup>2,1</sup>Texto com 12 pessoas. <sup>2</sup>Fim.</p>').join(' ').replace(/\\s+/g,' ')"),'Texto com 12 pessoas. Fim.');
+ const alternatives=runtime.run("strictBrazilPocketTercoLines('<div id=\"evangelho\"></div><div class=\"bloco-oracao\">℟. Aleluia.<br>℣. Primeira frase. (Cl 3, 15a) ℟.<p>Ou:</p>℟. Aleluia.<br>℣. Segunda frase. (Hb 1, 1-2) ℟.</div><p>Evangelho</p>')");
+ assert.equal(alternatives[0],'Aclamação ao Evangelho');
+ runtime.window.__brAlternatives=alternatives.slice(1,-1);
+ const acclamations=runtime.run("strictParsePortugueseAcclamation('', __brAlternatives)").options;
+ assert.deepEqual(Array.from(acclamations,v=>v.cit_pt),['Cl 3, 15a','Hb 1, 1-2']);
+ assert.deepEqual(Array.from(acclamations,v=>v.lines[1].text),['Primeira frase.','Segunda frase.']);
  runtime.window.__psalmHtml='<article class="contenu"><h4 class="title">答唱詩編。</h4><h5 class="references"><span class="ten">典</span>25<span class="ten">1</span><span class="ten">2</span><span class="ten">4</span>詩編97・1+2、6+9、8+12</h5><p class="intro">答唱句。</p><p class="text"><em class="verset">97・1</em>詩編の本文。</p></article>';
  const ps=runtime.run("strictParseDailyMass('JP',__psalmHtml,getActiveLiturgicalSourceDate(),'JP').data.psalm");
  assert.equal(ps.cit_jp,'詩編97・1+2、6+9、8+12');assert.equal(ps.lines[0].text,'答唱句。');assert.equal(ps.hymnal.number,25);assert.equal(ps.hymnal.stanzas.join(','),'1,2,4');
