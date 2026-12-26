@@ -739,147 +739,99 @@
         "lines": [
           {
             "text_en": "Glory to God in the highest,",
+            "sp_en": "P.",
             "__massEditorPairKeys": {
               "text_en": "0:text"
-            },
-            "sp_en": "P."
+            }
           },
           {
             "text_en": "and on earth peace to people of good will.",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
               "text_en": "1:text"
-            },
-            "sp_en": "ALL"
+            }
           },
           {
-            "text_en": "We praise you,",
+            "text_en": "We praise you,<br>we bless you,",
+            "sp_en": "V.",
             "__massEditorPairKeys": {
               "text_en": "2:text"
-            },
-            "sp_en": "V."
+            }
           },
           {
-            "text_en": "we bless you,",
+            "text_en": "we adore you,<br>we glorify you,",
+            "sp_en": "R.",
             "__massEditorPairKeys": {
               "text_en": "3:text"
             }
           },
           {
-            "text_en": "we adore you,",
+            "text_en": "we give you thanks for your great glory,",
+            "sp_en": "V.",
             "__massEditorPairKeys": {
               "text_en": "4:text"
-            },
-            "sp_en": "R."
+            }
           },
           {
-            "text_en": "we glorify you,",
+            "text_en": "Lord God, heavenly King,",
+            "sp_en": "R.",
             "__massEditorPairKeys": {
               "text_en": "5:text"
             }
           },
           {
-            "text_en": "we give you thanks for your great glory,",
+            "text_en": "Lord Jesus Christ, Only Begotten Son,",
+            "sp_en": "V.",
             "__massEditorPairKeys": {
               "text_en": "6:text"
-            },
-            "sp_en": "V."
-          },
-          {
-            "text_en": "Lord God, heavenly King,",
-            "__massEditorPairKeys": {
-              "text_en": "7:text"
-            },
-            "sp_en": "R."
-          },
-          {
-            "text_en": "Lord Jesus Christ, Only Begotten Son,",
-            "__massEditorPairKeys": {
-              "text_en": "8:text"
-            },
-            "sp_en": "V."
+            }
           },
           {
             "text_en": "Lord God, Lamb of God, Son of the Father,",
+            "sp_en": "R.",
+            "__massEditorPairKeys": {
+              "text_en": "7:text"
+            }
+          },
+          {
+            "text_en": "you take away the sins of the world,<br>have mercy on us;",
+            "sp_en": "V.",
+            "__massEditorPairKeys": {
+              "text_en": "8:text"
+            }
+          },
+          {
+            "text_en": "you take away the sins of the world,<br>receive our prayer;",
+            "sp_en": "R.",
             "__massEditorPairKeys": {
               "text_en": "9:text"
-            },
-            "sp_en": "R."
+            }
           },
           {
-            "text_en": "you take away the sins of the world,",
+            "text_en": "you are seated at the right hand of the Father,<br>have mercy on us;",
+            "sp_en": "V.",
             "__massEditorPairKeys": {
               "text_en": "10:text"
-            },
-            "sp_en": "V."
+            }
           },
           {
-            "text_en": "have mercy on us;",
+            "text_en": "For you alone are the Holy One,<br>you alone are the Lord,<br>you alone are the Most High, Jesus Christ,",
+            "sp_en": "R.",
             "__massEditorPairKeys": {
               "text_en": "11:text"
             }
           },
           {
-            "text_en": "you take away the sins of the world,",
+            "text_en": "with the Holy Spirit,<br>in the glory of God the Father.",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
               "text_en": "12:text"
-            },
-            "sp_en": "R."
-          },
-          {
-            "text_en": "receive our prayer;",
-            "__massEditorPairKeys": {
-              "text_en": "13:text"
-            }
-          },
-          {
-            "text_en": "you are seated at the right hand of the Father,",
-            "__massEditorPairKeys": {
-              "text_en": "14:text"
-            },
-            "sp_en": "V."
-          },
-          {
-            "text_en": "have mercy on us;",
-            "__massEditorPairKeys": {
-              "text_en": "15:text"
-            }
-          },
-          {
-            "text_en": "For you alone are the Holy One,",
-            "__massEditorPairKeys": {
-              "text_en": "16:text"
-            },
-            "sp_en": "R."
-          },
-          {
-            "text_en": "you alone are the Lord,",
-            "__massEditorPairKeys": {
-              "text_en": "17:text"
-            }
-          },
-          {
-            "text_en": "you alone are the Most High, Jesus Christ,",
-            "__massEditorPairKeys": {
-              "text_en": "18:text"
-            }
-          },
-          {
-            "text_en": "with the Holy Spirit,",
-            "__massEditorPairKeys": {
-              "text_en": "19:text"
-            },
-            "sp_en": "ALL"
-          },
-          {
-            "text_en": "in the glory of God the Father.",
-            "__massEditorPairKeys": {
-              "text_en": "20:text"
             }
           },
           {
             "text_en": "Amen.",
             "__massEditorPairKeys": {
-              "text_en": "21:text"
+              "text_en": "13:text"
             }
           }
         ]
@@ -1205,34 +1157,28 @@
             "lines": [
               {
                 "text_en": "I believe in God,",
+                "sp_en": "P.",
                 "__massEditorPairKeys": {
                   "text_en": "0:text"
-                },
-                "sp_en": "P."
+                }
               },
               {
-                "text_en": "the Father almighty,",
+                "text_en": "the Father almighty,<br>Creator of heaven and earth,",
+                "sp_en": "ALL",
                 "__massEditorPairKeys": {
                   "text_en": "1:text"
-                },
-                "sp_en": "ALL"
-              },
-              {
-                "text_en": "Creator of heaven and earth,",
-                "__massEditorPairKeys": {
-                  "text_en": "2:text"
                 }
               },
               {
                 "text_en": "and in Jesus Christ, his only Son, our Lord,",
                 "__massEditorPairKeys": {
-                  "text_en": "3:text"
+                  "text_en": "2:text"
                 }
               },
               {
-                "rubric_en": "All bow. ",
+                "rubric_en": "All bow.",
                 "__massEditorPairKeys": {
-                  "rubric_en": "4:rubric"
+                  "rubric_en": "3:rubric"
                 },
                 "rubricInset_en": true
               },
@@ -1255,75 +1201,51 @@
                 }
               },
               {
-                "text_en": "he descended into hell;",
+                "text_en": "he descended into hell;<br>on the third day he rose again from the dead;",
                 "__massEditorPairKeys": {
                   "text_en": "7:text"
                 }
               },
               {
-                "text_en": "on the third day he rose again from the dead;",
+                "text_en": "he ascended into heaven,<br>and is seated at the right hand of God the Father almighty;",
                 "__massEditorPairKeys": {
                   "text_en": "8:text"
                 }
               },
               {
-                "text_en": "he ascended into heaven,",
+                "text_en": "from there he will come to judge the living and the dead.",
                 "__massEditorPairKeys": {
                   "text_en": "9:text"
                 }
               },
               {
-                "text_en": "and is seated at the right hand of God the Father almighty;",
+                "text_en": "I believe in the Holy Spirit,",
                 "__massEditorPairKeys": {
                   "text_en": "10:text"
                 }
               },
               {
-                "text_en": "from there he will come to judge the living and the dead.",
+                "text_en": "the holy catholic Church,<br>the communion of saints,",
                 "__massEditorPairKeys": {
                   "text_en": "11:text"
                 }
               },
               {
-                "text_en": "I believe in the Holy Spirit,",
+                "text_en": "the forgiveness of sins,<br>the resurrection of the body,",
                 "__massEditorPairKeys": {
                   "text_en": "12:text"
                 }
               },
               {
-                "text_en": "the holy catholic Church,",
+                "text_en": "and life everlasting.",
                 "__massEditorPairKeys": {
                   "text_en": "13:text"
                 }
               },
               {
-                "text_en": "the communion of saints,",
-                "__massEditorPairKeys": {
-                  "text_en": "14:text"
-                }
-              },
-              {
-                "text_en": "the forgiveness of sins,",
-                "__massEditorPairKeys": {
-                  "text_en": "15:text"
-                }
-              },
-              {
-                "text_en": "the resurrection of the body,",
-                "__massEditorPairKeys": {
-                  "text_en": "16:text"
-                }
-              },
-              {
-                "text_en": "and life everlasting.",
-                "__massEditorPairKeys": {
-                  "text_en": "17:text"
-                }
-              },
-              {
                 "text_en": "Amen.",
                 "__massEditorPairKeys": {
-                  "text_en": "18:text"
+                  "text_en": "14:text"
                 }
               }
             ]
@@ -1335,209 +1257,161 @@
             "lines": [
               {
                 "text_en": "I believe",
+                "sp_en": "P.",
                 "__massEditorPairKeys": {
                   "text_en": "0:text"
-                },
-                "sp_en": "P."
+                }
               },
               {
                 "text_en": "in one God,",
+                "sp_en": "ALL",
                 "__massEditorPairKeys": {
                   "text_en": "1:text"
-                },
-                "sp_en": "ALL"
+                }
               },
               {
-                "text_en": "the Father almighty, maker of heaven and earth,",
+                "text_en": "the Father almighty, maker of heaven and earth,<br>of all things visible and invisible.",
                 "__massEditorPairKeys": {
                   "text_en": "2:text"
                 }
               },
               {
-                "text_en": "of all things visible and invisible.",
+                "text_en": "I believe in one Lord Jesus Christ,<br>the Only Begotten Son of God,",
                 "__massEditorPairKeys": {
                   "text_en": "3:text"
                 }
               },
               {
-                "text_en": "I believe in one Lord Jesus Christ,",
+                "text_en": "born of the Father before all ages.",
                 "__massEditorPairKeys": {
                   "text_en": "4:text"
                 }
               },
               {
-                "text_en": "the Only Begotten Son of God,",
+                "text_en": "God from God, Light from Light,",
                 "__massEditorPairKeys": {
                   "text_en": "5:text"
                 }
               },
               {
-                "text_en": "born of the Father before all ages.",
+                "text_en": "true God from true God,<br>begotten, not made, consubstantial with the Father;",
                 "__massEditorPairKeys": {
                   "text_en": "6:text"
                 }
               },
               {
-                "text_en": "God from God, Light from Light,",
+                "text_en": "through him all things were made.",
                 "__massEditorPairKeys": {
                   "text_en": "7:text"
                 }
               },
               {
-                "text_en": "true God from true God,",
+                "text_en": "For us men and for our salvation",
                 "__massEditorPairKeys": {
                   "text_en": "8:text"
                 }
               },
               {
-                "text_en": "begotten, not made, consubstantial with the Father;",
+                "text_en": "he came down from heaven,",
                 "__massEditorPairKeys": {
                   "text_en": "9:text"
                 }
               },
               {
-                "text_en": "through him all things were made.",
+                "rubric_en": "All bow.",
                 "__massEditorPairKeys": {
-                  "text_en": "10:text"
-                }
+                  "rubric_en": "10:rubric"
+                },
+                "rubricInset_en": true
               },
               {
-                "text_en": "For us men and for our salvation",
+                "text_en": "and by the Holy Spirit was incarnate of the Virgin Mary,<br>and became man.",
                 "__massEditorPairKeys": {
                   "text_en": "11:text"
                 }
               },
               {
-                "text_en": "he came down from heaven,",
+                "text_en": "For our sake he was crucified under Pontius Pilate,",
                 "__massEditorPairKeys": {
                   "text_en": "12:text"
                 }
               },
               {
-                "rubric_en": "All bow. ",
-                "__massEditorPairKeys": {
-                  "rubric_en": "13:rubric"
-                },
-                "rubricInset_en": true
-              },
-              {
-                "text_en": "and by the Holy Spirit was incarnate of the Virgin Mary,",
+                "text_en": "he suffered death and was buried,",
                 "__massEditorPairKeys": {
                   "text_en": "13:text"
                 }
               },
               {
-                "text_en": "and became man.",
+                "text_en": "and rose again on the third day<br>in accordance with the Scriptures.",
                 "__massEditorPairKeys": {
                   "text_en": "14:text"
                 }
               },
               {
-                "text_en": "For our sake he was crucified under Pontius Pilate,",
+                "text_en": "He ascended into heaven<br>and is seated at the right hand of the Father.",
                 "__massEditorPairKeys": {
                   "text_en": "15:text"
                 }
               },
               {
-                "text_en": "he suffered death and was buried,",
+                "text_en": "He will come again in glory<br>to judge the living and the dead",
                 "__massEditorPairKeys": {
                   "text_en": "16:text"
                 }
               },
               {
-                "text_en": "and rose again on the third day",
+                "text_en": "and his kingdom will have no end.",
                 "__massEditorPairKeys": {
                   "text_en": "17:text"
                 }
               },
               {
-                "text_en": "in accordance with the Scriptures.",
+                "text_en": "I believe in the Holy Spirit, the Lord, the giver of life,",
                 "__massEditorPairKeys": {
                   "text_en": "18:text"
                 }
               },
               {
-                "text_en": "He ascended into heaven",
+                "text_en": "who proceeds from the Father and the Son,",
                 "__massEditorPairKeys": {
                   "text_en": "19:text"
                 }
               },
               {
-                "text_en": "and is seated at the right hand of the Father.",
+                "text_en": "who with the Father and the Son is adored and glorified,",
                 "__massEditorPairKeys": {
                   "text_en": "20:text"
                 }
               },
               {
-                "text_en": "He will come again in glory",
+                "text_en": "who has spoken through the prophets.",
                 "__massEditorPairKeys": {
                   "text_en": "21:text"
                 }
               },
               {
-                "text_en": "to judge the living and the dead",
+                "text_en": "I believe in one, holy, catholic and apostolic Church.",
                 "__massEditorPairKeys": {
                   "text_en": "22:text"
                 }
               },
               {
-                "text_en": "and his kingdom will have no end.",
+                "text_en": "I confess one baptism for the forgiveness of sins",
                 "__massEditorPairKeys": {
                   "text_en": "23:text"
                 }
               },
               {
-                "text_en": "I believe in the Holy Spirit, the Lord, the giver of life,",
+                "text_en": "and I look forward to the resurrection of the dead<br>and the life of the world to come.",
                 "__massEditorPairKeys": {
                   "text_en": "24:text"
                 }
               },
               {
-                "text_en": "who proceeds from the Father and the Son,",
-                "__massEditorPairKeys": {
-                  "text_en": "25:text"
-                }
-              },
-              {
-                "text_en": "who with the Father and the Son is adored and glorified,",
-                "__massEditorPairKeys": {
-                  "text_en": "26:text"
-                }
-              },
-              {
-                "text_en": "who has spoken through the prophets.",
-                "__massEditorPairKeys": {
-                  "text_en": "27:text"
-                }
-              },
-              {
-                "text_en": "I believe in one, holy, catholic and apostolic Church.",
-                "__massEditorPairKeys": {
-                  "text_en": "28:text"
-                }
-              },
-              {
-                "text_en": "I confess one baptism for the forgiveness of sins",
-                "__massEditorPairKeys": {
-                  "text_en": "29:text"
-                }
-              },
-              {
-                "text_en": "and I look forward to the resurrection of the dead",
-                "__massEditorPairKeys": {
-                  "text_en": "30:text"
-                }
-              },
-              {
-                "text_en": "and the life of the world to come.",
-                "__massEditorPairKeys": {
-                  "text_en": "31:text"
-                }
-              },
-              {
                 "text_en": "Amen.",
                 "__massEditorPairKeys": {
-                  "text_en": "32:text"
+                  "text_en": "25:text"
                 }
               }
             ]
@@ -1822,144 +1696,114 @@
         "lines": [
           {
             "text_en": "At the Savior's command",
+            "sp_en": "P.",
             "__massEditorPairKeys": {
               "text_en": "0:text"
-            },
-            "sp_en": "P."
+            }
           },
           {
-            "text_en": "and formed by divine teaching,",
+            "text_en": "and formed by divine teaching,<br>we dare to say:",
             "__massEditorPairKeys": {
               "text_en": "1:text"
             }
           },
           {
-            "text_en": "we dare to say:",
+            "text_en": "Our Father, who art in heaven,",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
               "text_en": "2:text"
             }
           },
           {
-            "text_en": "Our Father, who art in heaven,",
-            "__massEditorPairKeys": {
-              "text_en": "3:text"
-            },
-            "sp_en": "ALL"
-          },
-          {
             "text_en": "hallowed be thy name;",
             "__massEditorPairKeys": {
-              "text_en": "4:text"
+              "text_en": "3:text"
             }
           },
           {
             "text_en": "thy kingdom come,",
             "__massEditorPairKeys": {
+              "text_en": "4:text"
+            }
+          },
+          {
+            "text_en": "thy will be done<br>on earth as it is in heaven.",
+            "__massEditorPairKeys": {
               "text_en": "5:text"
-            }
-          },
-          {
-            "text_en": "thy will be done",
-            "__massEditorPairKeys": {
-              "text_en": "6:text"
-            }
-          },
-          {
-            "text_en": "on earth as it is in heaven.",
-            "__massEditorPairKeys": {
-              "text_en": "7:text"
             }
           },
           {
             "text_en": "Give us this day our daily bread,",
             "__massEditorPairKeys": {
-              "text_en": "8:text"
+              "text_en": "6:text"
             }
           },
           {
             "text_en": "and forgive us our trespasses,",
             "__massEditorPairKeys": {
-              "text_en": "9:text"
+              "text_en": "7:text"
             }
           },
           {
             "text_en": "as we forgive those who trespass against us;",
             "__massEditorPairKeys": {
-              "text_en": "10:text"
+              "text_en": "8:text"
             }
           },
           {
             "text_en": "and lead us not into temptation,",
             "__massEditorPairKeys": {
-              "text_en": "11:text"
+              "text_en": "9:text"
             }
           },
           {
             "text_en": "but deliver us from evil.",
             "__massEditorPairKeys": {
-              "text_en": "12:text"
+              "text_en": "10:text"
             }
           },
           {
             "text_en": "Deliver us, Lord, we pray, from every evil,",
+            "sp_en": "P.",
             "__massEditorPairKeys": {
-              "text_en": "13:text"
-            },
-            "sp_en": "P."
+              "text_en": "11:text"
+            }
           },
           {
             "text_en": "graciously grant peace in our days,",
             "__massEditorPairKeys": {
-              "text_en": "14:text"
+              "text_en": "12:text"
             }
           },
           {
-            "text_en": "that, by the help of your mercy,",
+            "text_en": "that, by the help of your mercy,<br>we may be always free from sin",
             "__massEditorPairKeys": {
-              "text_en": "15:text"
-            }
-          },
-          {
-            "text_en": "we may be always free from sin",
-            "__massEditorPairKeys": {
-              "text_en": "16:text"
+              "text_en": "13:text"
             }
           },
           {
             "text_en": "and safe from all distress,",
             "__massEditorPairKeys": {
-              "text_en": "17:text"
+              "text_en": "14:text"
             }
           },
           {
             "text_en": "as we await the blessed hope",
             "__massEditorPairKeys": {
-              "text_en": "18:text"
+              "text_en": "15:text"
             }
           },
           {
             "text_en": "and the coming of our Savior, Jesus Christ.",
             "__massEditorPairKeys": {
-              "text_en": "19:text"
+              "text_en": "16:text"
             }
           },
           {
-            "text_en": "For the kingdom,",
+            "text_en": "For the kingdom,<br>the power and the glory are yours<br>now and for ever.",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
-              "text_en": "20:text"
-            },
-            "sp_en": "ALL"
-          },
-          {
-            "text_en": "the power and the glory are yours",
-            "__massEditorPairKeys": {
-              "text_en": "21:text"
-            }
-          },
-          {
-            "text_en": "now and for ever.",
-            "__massEditorPairKeys": {
-              "text_en": "22:text"
+              "text_en": "17:text"
             }
           }
         ]
@@ -1978,10 +1822,10 @@
         "lines": [
           {
             "text_en": "Lord Jesus Christ,",
+            "sp_en": "P.",
             "__massEditorPairKeys": {
               "text_en": "0:text"
-            },
-            "sp_en": "P."
+            }
           },
           {
             "text_en": "who said to your Apostles,",
@@ -2014,61 +1858,49 @@
             }
           },
           {
-            "text_en": "and graciously grant her peace and unity",
+            "text_en": "and graciously grant her peace and unity<br>in accordance with your will.",
             "__massEditorPairKeys": {
               "text_en": "6:text"
             }
           },
           {
-            "text_en": "in accordance with your will.",
+            "text_en": "Who live and reign for ever and ever.",
             "__massEditorPairKeys": {
               "text_en": "7:text"
             }
           },
           {
-            "text_en": "Who live and reign for ever and ever.",
+            "text_en": "Amen.",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
               "text_en": "8:text"
             }
           },
           {
-            "text_en": "Amen.",
+            "text_en": "The peace of the Lord be with you always.",
+            "sp_en": "P.",
             "__massEditorPairKeys": {
               "text_en": "9:text"
-            },
-            "sp_en": "ALL"
-          },
-          {
-            "text_en": "The peace of the Lord be with you always.",
-            "__massEditorPairKeys": {
-              "text_en": "10:text"
-            },
-            "sp_en": "P."
-          },
-          {
-            "text_en": "And with your spirit.",
-            "__massEditorPairKeys": {
-              "text_en": "11:text"
-            },
-            "sp_en": "ALL"
-          },
-          {
-            "text_en": "Let us offer each other the sign of peace.",
-            "__massEditorPairKeys": {
-              "text_en": "12:text"
-            },
-            "sp_en": "D.(P.)"
-          },
-          {
-            "rubric_en": "All offer one another a sign, in keeping with local customs,",
-            "__massEditorPairKeys": {
-              "rubric_en": "13:rubric"
             }
           },
           {
-            "rubric_en": "that expresses peace, communion, and charity.",
+            "text_en": "And with your spirit.",
+            "sp_en": "ALL",
             "__massEditorPairKeys": {
-              "rubric_en": "14:rubric"
+              "text_en": "10:text"
+            }
+          },
+          {
+            "text_en": "Let us offer each other the sign of peace.",
+            "sp_en": "D.(P.)",
+            "__massEditorPairKeys": {
+              "text_en": "11:text"
+            }
+          },
+          {
+            "rubric_en": "All offer one another a sign, in keeping with local customs, that expresses peace, communion, and charity.",
+            "__massEditorPairKeys": {
+              "rubric_en": "12:rubric"
             }
           }
         ]
@@ -8237,13 +8069,6 @@
               "__massEditorPairKeys": {
                 "text_en": "canon:bread:1:text"
               }
-            },
-            {
-              "rubric_en": "He raises his eyes.",
-              "__massEditorPairKeys": {
-                "rubric_en": "canon:bread:2:rubric"
-              },
-              "rubricInset_en": true
             },
             {
               "text_en": "and with eyes raised to heaven",

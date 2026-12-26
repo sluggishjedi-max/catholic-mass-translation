@@ -5549,20 +5549,6 @@
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "7:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "rubric_es": "El sacerdote, extendiendo las manos, saluda al pueblo con una de las fórmulas siguientes:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "8:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "El Señor esté con ustedes.",
                 "__massEditorPairKeys": {
                   "text_es": "9:text"
@@ -5656,115 +5642,87 @@
             },
             "lines": [
               {
-                "rubric_es": "3.",
+                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
                 "__massEditorPairKeys": {
                   "rubric_es": "0:rubric"
                 }
               },
               {
-                "rubric_es": "El sacerdote, o el diácono, u otro ministro puede hacer una monición muy breve para introducir la Misa del día Acto Penitencial",
+                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "1:rubric"
+                  "text_es": "1:text"
                 },
-                "rubricInset_es": true
+                "sp_es": "C."
               },
               {
-                "rubric_es": "4.",
+                "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
                   "rubric_es": "2:rubric"
                 },
                 "rubricInset_es": true
               },
               {
-                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "3:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
-                "__massEditorPairKeys": {
-                  "text_es": "4:text"
-                },
-                "sp_es": "C."
-              },
-              {
-                "rubric_es": "O bien:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "5:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "El Señor Jesús, que nos invita a la mesa de la Palabra y de la Eucaristía, nos llama ahora a la conversión. Reconozcamos, pues, que somos pecadores e invoquemos con esperanza la misericordia de Dios.",
                 "__massEditorPairKeys": {
-                  "text_es": "6:text"
+                  "text_es": "3:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "7:rubric"
+                  "rubric_es": "4:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Al comenzar esta celebración eucarística, pidamos a Dios que nos conceda la conversión de nuestros corazones; así obtendremos la reconciliación y se acrecentará nuestra comunión con Dios y con nuestros hermanos.",
                 "__massEditorPairKeys": {
-                  "text_es": "8:text"
+                  "text_es": "5:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "9:rubric"
+                  "rubric_es": "6:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Humildes y penitentes, como el publicano en el templo, acerquémonos al Dios justo, y pidámosle que tenga piedad de nosotros, que también nos reconocemos pecadores.",
                 "__massEditorPairKeys": {
-                  "text_es": "10:text"
+                  "text_es": "7:text"
                 }
               },
               {
                 "text_es": "Fórmula I Se hace una breve pausa en silencio. Después, hacen todos en común la confesión de sus pecados:",
                 "__massEditorPairKeys": {
-                  "text_es": "11:text"
+                  "text_es": "8:text"
                 }
               },
               {
                 "text_es": "Yo confieso ante Dios todopoderoso y ante ustedes, hermanos, que he pecado mucho de pensamiento, palabra, obra y omisión: Golpeándose el pecho, dicen: por mi culpa, por mi culpa, por mi gran culpa.",
                 "__massEditorPairKeys": {
-                  "text_es": "12:text"
+                  "text_es": "9:text"
                 }
               },
               {
-                "rubric_es": "Luego prosiguen: Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a ustedes, hermanos, que intercedan por mí ante Dios, nuestro Señor.",
+                "sp_es": "Todos",
+                "text_es": "Por eso ruego a santa María, siempre Virgen, a los ángeles, a los santos y a ustedes, hermanos, que intercedan por mí ante Dios, nuestro Señor.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "13:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "rubric_es": "El sacerdote concluye con la siguiente plegaria:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "14:rubric"
-                },
-                "rubricInset_es": true
+                  "text_es": "10:text"
+                }
               },
               {
                 "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna.",
                 "__massEditorPairKeys": {
-                  "text_es": "15:text"
+                  "text_es": "11:text"
                 },
                 "sp_es": "C."
               },
               {
                 "text_es": "Amén.",
                 "__massEditorPairKeys": {
-                  "text_es": "16:text"
+                  "text_es": "12:text"
                 },
                 "sp_es": "Todos"
               }
@@ -5776,111 +5734,111 @@
             },
             "lines": [
               {
-                "rubric_es": "3.",
+                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
                 "__massEditorPairKeys": {
                   "rubric_es": "0:rubric"
                 }
               },
               {
-                "rubric_es": "El sacerdote, o el diácono, u otro ministro puede hacer una monición muy breve para introducir la Misa del día Acto Penitencial",
+                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "1:rubric"
+                  "text_es": "1:text"
                 },
-                "rubricInset_es": true
+                "sp_es": "C."
               },
               {
-                "rubric_es": "4.",
+                "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
                   "rubric_es": "2:rubric"
                 },
                 "rubricInset_es": true
               },
               {
-                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "3:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
-                "__massEditorPairKeys": {
-                  "text_es": "4:text"
-                },
-                "sp_es": "C."
-              },
-              {
-                "rubric_es": "O bien:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "5:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "El Señor Jesús, que nos invita a la mesa de la Palabra y de la Eucaristía, nos llama ahora a la conversión. Reconozcamos, pues, que somos pecadores e invoquemos con esperanza la misericordia de Dios.",
                 "__massEditorPairKeys": {
-                  "text_es": "6:text"
+                  "text_es": "3:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "7:rubric"
+                  "rubric_es": "4:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Al comenzar esta celebración eucarística, pidamos a Dios que nos conceda la conversión de nuestros corazones; así obtendremos la reconciliación y se acrecentará nuestra comunión con Dios y con nuestros hermanos.",
                 "__massEditorPairKeys": {
-                  "text_es": "8:text"
+                  "text_es": "5:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "9:rubric"
+                  "rubric_es": "6:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Humildes y penitentes, como el publicano en el templo, acerquémonos al Dios justo, y pidámosle que tenga piedad de nosotros, que también nos reconocemos pecadores.",
                 "__massEditorPairKeys": {
-                  "text_es": "10:text"
+                  "text_es": "7:text"
                 }
               },
               {
                 "text_es": "Fórmula II",
                 "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "rubric_es": "Se hace una breve pausa en silencio.",
+                "__massEditorPairKeys": {
+                  "rubric_es": "9:rubric"
+                },
+                "rubricInset_es": true
+              },
+              {
+                "sp_es": "C.",
+                "text_es": "Señor, ten misericordia de nosotros.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "sp_es": "Todos",
+                "text_es": "Porque hemos pecado contra ti.",
+                "__massEditorPairKeys": {
                   "text_es": "11:text"
                 }
               },
               {
-                "rubric_es": "5. Se hace una breve pausa en silencio. Después el sacerdote dice: Señor, ten misericordia de nosotros. El pueblo responde:",
+                "sp_es": "C.",
+                "text_es": "Muéstranos, Señor, tu misericordia.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "12:rubric"
-                },
-                "rubricInset_es": true
+                  "text_es": "12:text"
+                }
               },
               {
-                "text_es": "Porque hemos pecado contra ti. El sacerdote prosigue: Muéstranos, Señor, tu misericordia. El pueblo responde:",
+                "sp_es": "Todos",
+                "text_es": "Y danos tu salvación.",
                 "__massEditorPairKeys": {
                   "text_es": "13:text"
-                },
-                "sp_es": "Todos"
+                }
               },
               {
-                "rubric_es": "Y danos tu salvación. El sacerdote concluye con la siguiente plegaria:",
+                "sp_es": "C.",
+                "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "14:rubric"
-                },
-                "rubricInset_es": true
+                  "text_es": "14:text"
+                }
               },
               {
-                "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna. El pueblo responde: Amén.",
+                "sp_es": "Todos",
+                "text_es": "Amén.",
                 "__massEditorPairKeys": {
                   "text_es": "15:text"
-                },
-                "sp_es": "C."
+                }
               }
             ]
           },
@@ -5890,158 +5848,131 @@
             },
             "lines": [
               {
-                "rubric_es": "3.",
+                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
                 "__massEditorPairKeys": {
                   "rubric_es": "0:rubric"
                 }
               },
               {
-                "rubric_es": "El sacerdote, o el diácono, u otro ministro puede hacer una monición muy breve para introducir la Misa del día Acto Penitencial",
+                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "1:rubric"
+                  "text_es": "1:text"
                 },
-                "rubricInset_es": true
+                "sp_es": "C."
               },
               {
-                "rubric_es": "4.",
+                "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
                   "rubric_es": "2:rubric"
                 },
                 "rubricInset_es": true
               },
               {
-                "rubric_es": "A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al arrepentimiento diciendo:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "3:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "text_es": "Hermanos: para celebrar dignamente estos sagrados misterios reconozcamos nuestros pecados.",
-                "__massEditorPairKeys": {
-                  "text_es": "4:text"
-                },
-                "sp_es": "C."
-              },
-              {
-                "rubric_es": "O bien:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "5:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "El Señor Jesús, que nos invita a la mesa de la Palabra y de la Eucaristía, nos llama ahora a la conversión. Reconozcamos, pues, que somos pecadores e invoquemos con esperanza la misericordia de Dios.",
                 "__massEditorPairKeys": {
-                  "text_es": "6:text"
+                  "text_es": "3:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "7:rubric"
+                  "rubric_es": "4:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Al comenzar esta celebración eucarística, pidamos a Dios que nos conceda la conversión de nuestros corazones; así obtendremos la reconciliación y se acrecentará nuestra comunión con Dios y con nuestros hermanos.",
                 "__massEditorPairKeys": {
-                  "text_es": "8:text"
+                  "text_es": "5:text"
                 }
               },
               {
                 "rubric_es": "O bien:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "9:rubric"
+                  "rubric_es": "6:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Humildes y penitentes, como el publicano en el templo, acerquémonos al Dios justo, y pidámosle que tenga piedad de nosotros, que también nos reconocemos pecadores.",
                 "__massEditorPairKeys": {
-                  "text_es": "10:text"
+                  "text_es": "7:text"
                 }
               },
               {
                 "text_es": "Fórmula III",
                 "__massEditorPairKeys": {
-                  "text_es": "11:text"
+                  "text_es": "8:text"
                 }
-              },
-              {
-                "rubric_es": "6.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "12:rubric"
-                },
-                "rubricInset_es": true
               },
               {
                 "rubric_es": "Se hace una breve pausa en silencio.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "13:rubric"
+                  "rubric_es": "9:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "rubric_es": "Después el sacerdote dice:",
                 "__massEditorPairKeys": {
-                  "rubric_es": "14:rubric"
+                  "rubric_es": "10:rubric"
                 },
                 "rubricInset_es": true
               },
               {
                 "text_es": "Tú que has sido enviado a sanar los corazones afligidos: Señor, ten piedad. (O bien: Kyrie, eléison).",
                 "__massEditorPairKeys": {
-                  "text_es": "15:text"
+                  "text_es": "11:text"
                 },
                 "sp_es": "C."
               },
               {
                 "text_es": "Señor, ten piedad. (O bien: Kyrie, eléison).",
                 "__massEditorPairKeys": {
-                  "text_es": "16:text"
+                  "text_es": "12:text"
                 },
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "El sacerdote prosigue:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "17:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "Tú que has venido a llamar a los pecadores: Cristo ten piedad. (O bien: Christe, eléison).",
                 "__massEditorPairKeys": {
-                  "text_es": "18:text"
+                  "text_es": "13:text"
                 },
                 "sp_es": "C."
               },
               {
                 "text_es": "Cristo ten piedad. (O bien: Christe, eléison).",
                 "__massEditorPairKeys": {
-                  "text_es": "19:text"
+                  "text_es": "14:text"
                 },
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "El sacerdote prosigue:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "20:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "Tú que estás sentado a la derecha del Padre para interceder por nosotros: Señor, ten piedad. (O bien: Kyrie, eléison).",
                 "__massEditorPairKeys": {
-                  "text_es": "21:text"
+                  "text_es": "15:text"
                 },
                 "sp_es": "C."
               },
               {
-                "rubric_es": "El pueblo responde:",
+                "sp_es": "Todos",
+                "text_es": "Señor, ten piedad. (O bien: Kyrie, eléison).",
                 "__massEditorPairKeys": {
-                  "rubric_es": "22:rubric"
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "sp_es": "C.",
+                "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              },
+              {
+                "sp_es": "Todos",
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "18:text"
                 }
               }
             ]
@@ -6060,156 +5991,6 @@
           "es": "Señor, ten piedad"
         },
         "lines": [
-          {
-            "rubric_es": "Y danos tu salvación. El sacerdote concluye con la siguiente plegaria:",
-            "__massEditorPairKeys": {
-              "rubric_es": "0:rubric"
-            }
-          },
-          {
-            "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna. El pueblo responde: Amén.",
-            "__massEditorPairKeys": {
-              "text_es": "1:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Fórmula III",
-            "__massEditorPairKeys": {
-              "text_es": "2:text"
-            }
-          },
-          {
-            "rubric_es": "6.",
-            "__massEditorPairKeys": {
-              "rubric_es": "3:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Se hace una breve pausa en silencio.",
-            "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Después el sacerdote dice:",
-            "__massEditorPairKeys": {
-              "rubric_es": "5:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Tú que has sido enviado a sanar los corazones afligidos: Señor, ten piedad. (O bien: Kyrie, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "6:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Señor, ten piedad. (O bien: Kyrie, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "7:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "El sacerdote prosigue:",
-            "__massEditorPairKeys": {
-              "rubric_es": "8:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Tú que has venido a llamar a los pecadores: Cristo ten piedad. (O bien: Christe, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "9:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Cristo ten piedad. (O bien: Christe, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "10:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "El sacerdote prosigue:",
-            "__massEditorPairKeys": {
-              "rubric_es": "11:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Tú que estás sentado a la derecha del Padre para interceder por nosotros: Señor, ten piedad. (O bien: Kyrie, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "12:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "rubric_es": "El pueblo responde:",
-            "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "path": [
-        5
-      ],
-      "value": {
-        "id": "1.5 gloria",
-        "type": "part",
-        "header": {
-          "es": "Gloria"
-        },
-        "lines": [
-          {
-            "text_es": "Señor, ten piedad. (O bien: Kyrie, eléison).",
-            "__massEditorPairKeys": {
-              "text_es": "0:text"
-            }
-          },
-          {
-            "rubric_es": "El sacerdote concluye con la siguiente plegaria:",
-            "__massEditorPairKeys": {
-              "rubric_es": "1:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone nuestros pecados y nos lleve a la vida eterna.",
-            "__massEditorPairKeys": {
-              "text_es": "2:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Amén.",
-            "__massEditorPairKeys": {
-              "text_es": "3:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "7.",
-            "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Siguen las invocaciones Señor, ten piedad, a no ser que ya se hayan utilizado en alguna de las fórmulas del acto penitencial.",
-            "__massEditorPairKeys": {
-              "rubric_es": "5:rubric"
-            },
-            "rubricInset_es": true
-          },
           {
             "text_es": "Señor, ten piedad.",
             "__massEditorPairKeys": {
@@ -6251,31 +6032,109 @@
               "text_es": "11:text"
             },
             "sp_es": "R/."
+          }
+        ]
+      }
+    },
+    {
+      "path": [
+        5
+      ],
+      "value": {
+        "id": "1.5 gloria",
+        "type": "part",
+        "header": {
+          "es": "Gloria"
+        },
+        "lines": [
+          {
+            "text_es": "Gloria a Dios en el cielo,",
+            "__massEditorPairKeys": {
+              "text_es": "0:text"
+            }
           },
           {
-            "rubric_es": "7.",
+            "text_es": "y en la tierra paz a los hombres que ama el Señor.",
             "__massEditorPairKeys": {
-              "rubric_es": "12:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "1:text"
+            }
           },
           {
-            "rubric_es": "A continuación, si está prescrito, se canta el himno: Gloria a Dios en el cielo, y en la tierra paz a los hombres que ama el Señor.",
+            "text_es": "Por tu inmensa gloria te alabamos, te bendecimos,",
             "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "2:text"
+            }
           },
           {
-            "text_es": "Por tu inmensa gloria te alabamos, te bendecimos, te adoramos, te glorificamos, te damos gracias, Señor Dios, Rey celestial, Dios Padre todopoderoso.",
+            "text_es": "te adoramos, te glorificamos,",
             "__massEditorPairKeys": {
-              "text_es": "14:text"
+              "text_es": "3:text"
+            }
+          },
+          {
+            "text_es": "te damos gracias,",
+            "__massEditorPairKeys": {
+              "text_es": "4:text"
+            }
+          },
+          {
+            "text_es": "Señor Dios, Rey celestial,",
+            "__massEditorPairKeys": {
+              "text_es": "5:text"
+            }
+          },
+          {
+            "text_es": "Dios Padre todopoderoso.",
+            "__massEditorPairKeys": {
+              "text_es": "6:text"
             }
           },
           {
             "text_es": "Señor, Hijo único, Jesucristo.",
             "__massEditorPairKeys": {
-              "text_es": "15:text"
+              "text_es": "7:text"
+            }
+          },
+          {
+            "text_es": "Señor Dios, Cordero de Dios, Hijo del Padre;",
+            "__massEditorPairKeys": {
+              "text_es": "8:text"
+            }
+          },
+          {
+            "text_es": "tú que quitas el pecado del mundo, ten piedad de nosotros;",
+            "__massEditorPairKeys": {
+              "text_es": "9:text"
+            }
+          },
+          {
+            "text_es": "tú que quitas el pecado del mundo, atiende nuestra súplica;",
+            "__massEditorPairKeys": {
+              "text_es": "10:text"
+            }
+          },
+          {
+            "text_es": "tú que estás sentado a la derecha del Padre, ten piedad de nosotros;",
+            "__massEditorPairKeys": {
+              "text_es": "11:text"
+            }
+          },
+          {
+            "text_es": "porque sólo tú eres Santo, sólo tú Señor, sólo tú Altísimo, Jesucristo,",
+            "__massEditorPairKeys": {
+              "text_es": "12:text"
+            }
+          },
+          {
+            "text_es": "con el Espíritu Santo, en la Gloria de Dios Padre.",
+            "__massEditorPairKeys": {
+              "text_es": "13:text"
+            }
+          },
+          {
+            "text_es": "Amén.",
+            "__massEditorPairKeys": {
+              "text_es": "14:text"
             }
           }
         ],
@@ -6490,96 +6349,22 @@
         "variants": {
           "A": {
             "label": {
-              "es": "Símbolo niceno-constantinopolitano"
-            },
-            "lines": [
-              {
-                "text_es": "Creo en un solo Dios, Padre Todopoderoso, Creador del cielo y de la tierra. de todo lo visible y lo invisible.",
-                "__massEditorPairKeys": {
-                  "text_es": "0:text"
-                },
-                "sp_es": "C."
-              },
-              {
-                "text_es": "Creo en un solo Señor, Jesucristo, Hijo único de Dios, nacido del Padre antes de todos los siglos: Dios de Dios, Luz de Luz, Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza del Padre, por quien todo fue hecho; que por nosotros, los hombres, y por nuestra salvación bajó del cielo,",
-                "__massEditorPairKeys": {
-                  "text_es": "1:text"
-                }
-              },
-              {
-                "rubric_es": "En las palabras que siguen, hasta se hizo hombre, todos se inclinan.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "2:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "text_es": "y por obra del Espíritu Santo",
-                "__massEditorPairKeys": {
-                  "text_es": "3:text"
-                }
-              },
-              {
-                "text_es": "se encarnó de María, la Virgen, y se hizo hombre; y por nuestra causa fue crucificado en tiempos de Poncio Pilato; padeció y fue sepultado, y resucitó al tercer día, según las Escrituras, y subió al cielo, y está sentado a la derecha del Padre; y de nuevo vendrá con gloria para juzgar a vivos y muertos, y su reino no tendrá fin.",
-                "__massEditorPairKeys": {
-                  "text_es": "4:text"
-                }
-              },
-              {
-                "text_es": "Creo en el Espíritu Santo, Señor y dador de vida, que procede del Padre y del Hijo, que con el Padre y el Hijo recibe una misma adoración y gloria, y que habló por los profetas.",
-                "__massEditorPairKeys": {
-                  "text_es": "5:text"
-                }
-              },
-              {
-                "text_es": "Creo en la Iglesia, que es una, santa, católica y apostólica.",
-                "__massEditorPairKeys": {
-                  "text_es": "6:text"
-                }
-              },
-              {
-                "text_es": "Confieso que hay un solo Bautismo para el perdón de los pecados.",
-                "__massEditorPairKeys": {
-                  "text_es": "7:text"
-                }
-              },
-              {
-                "text_es": "Espero la resurrección de los muertos y la vida del mundo futuro.",
-                "__massEditorPairKeys": {
-                  "text_es": "8:text"
-                }
-              },
-              {
-                "text_es": "Amén.",
-                "__massEditorPairKeys": {
-                  "text_es": "9:text"
-                }
-              },
-              {
-                "rubric_es": "19.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "10:rubric"
-                }
-              }
-            ]
-          },
-          "B": {
-            "label": {
               "es": "Símbolo de los Apóstoles"
             },
             "lines": [
               {
-                "rubric_es": "Para utilidad de los fieles, en lugar del símbolo niceno-constantinopolitano, la profesión de fe se puede hacer, especialmente en el tiempo de Cuaresma y en la Cincuentena pascual, con el siguiente símbolo llamado «de los apóstoles»:",
+                "text_es": "Creo en Dios,<br>Padre todopoderoso,",
+                "sp_es": "C.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "0:rubric"
+                  "text_es": "0:text"
                 }
               },
               {
-                "text_es": "Creo en Dios, Padre todopoderoso, Creador del cielo y de la tierra.",
+                "text_es": "Creador del cielo y de la tierra.",
+                "sp_es": "C.",
                 "__massEditorPairKeys": {
                   "text_es": "1:text"
-                },
-                "sp_es": "C."
+                }
               },
               {
                 "text_es": "Creo en Jesucristo, su único Hijo, nuestro Señor,",
@@ -6595,39 +6380,236 @@
                 "rubricInset_es": true
               },
               {
-                "text_es": "que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado,",
+                "text_es": "que fue concebido por obra y gracia del Espíritu Santo, nació de santa María Virgen,",
                 "__massEditorPairKeys": {
                   "text_es": "4:text"
                 }
               },
               {
-                "text_es": "descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso.",
+                "text_es": "padeció bajo el poder de Poncio Pilato,",
                 "__massEditorPairKeys": {
                   "text_es": "5:text"
                 }
               },
               {
-                "text_es": "Desde allí ha de venir a juzgar a vivos y muertos.",
+                "text_es": "fue crucificado, muerto y sepultado,",
                 "__massEditorPairKeys": {
                   "text_es": "6:text"
                 }
               },
               {
-                "text_es": "Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna.",
+                "text_es": "descendió a los infiernos,<br>al tercer día resucitó de entre los muertos,",
                 "__massEditorPairKeys": {
                   "text_es": "7:text"
                 }
               },
               {
-                "text_es": "Amén.",
+                "text_es": "subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso.",
                 "__massEditorPairKeys": {
                   "text_es": "8:text"
                 }
               },
               {
-                "rubric_es": "20.",
+                "text_es": "Desde allí ha de venir a juzgar a vivos y muertos.",
                 "__massEditorPairKeys": {
-                  "rubric_es": "9:rubric"
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Creo en el Espíritu Santo,",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "la santa Iglesia católica, la comunión de los santos,",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "el perdón de los pecados, la resurrección de la carne",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "y la vida eterna.",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "es": "Símbolo niceno-constantinopolitano"
+            },
+            "lines": [
+              {
+                "text_es": "Creo en un solo Dios,",
+                "sp_es": "C.",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "Padre Todopoderoso,",
+                "sp_es": "C.",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "Creador del cielo y de la tierra. de todo lo visible y lo invisible.",
+                "sp_es": "C.",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "Creo en un solo Señor, Jesucristo, Hijo único de Dios,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "nacido del Padre antes de todos los siglos:",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "Dios de Dios, Luz de Luz,",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Dios verdadero de Dios verdadero, engendrado, no creado,",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "de la misma naturaleza del Padre, por quien todo fue hecho;",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "que por nosotros, los hombres, y por nuestra salvación",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "bajó del cielo,",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "rubric_es": "En las palabras que siguen, hasta se hizo hombre, todos se inclinan.",
+                "__massEditorPairKeys": {
+                  "rubric_es": "10:rubric"
+                },
+                "rubricInset_es": true
+              },
+              {
+                "text_es": "y por obra del Espíritu Santo<br>se encarnó de María, la Virgen, y se hizo hombre;",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "y por nuestra causa fue crucificado en tiempos de Poncio Pilato;",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "padeció y fue sepultado,",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "y resucitó al tercer día, según las Escrituras,",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              },
+              {
+                "text_es": "y subió al cielo, y está sentado a la derecha del Padre;",
+                "__massEditorPairKeys": {
+                  "text_es": "15:text"
+                }
+              },
+              {
+                "text_es": "y de nuevo vendrá con gloria para juzgar a vivos y muertos,",
+                "__massEditorPairKeys": {
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "text_es": "y su reino no tendrá fin.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              },
+              {
+                "text_es": "Creo en el Espíritu Santo, Señor y dador de vida,",
+                "__massEditorPairKeys": {
+                  "text_es": "18:text"
+                }
+              },
+              {
+                "text_es": "que procede del Padre y del Hijo,",
+                "__massEditorPairKeys": {
+                  "text_es": "19:text"
+                }
+              },
+              {
+                "text_es": "que con el Padre y el Hijo recibe una misma adoración y gloria,",
+                "__massEditorPairKeys": {
+                  "text_es": "20:text"
+                }
+              },
+              {
+                "text_es": "y que habló por los profetas.",
+                "__massEditorPairKeys": {
+                  "text_es": "21:text"
+                }
+              },
+              {
+                "text_es": "Creo en la Iglesia, que es una, santa, católica y apostólica.",
+                "__massEditorPairKeys": {
+                  "text_es": "22:text"
+                }
+              },
+              {
+                "text_es": "Confieso que hay un solo Bautismo para el perdón de los pecados.",
+                "__massEditorPairKeys": {
+                  "text_es": "23:text"
+                }
+              },
+              {
+                "text_es": "Espero la resurrección de los muertos y la vida del mundo futuro.",
+                "__massEditorPairKeys": {
+                  "text_es": "24:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "25:text"
                 }
               }
             ]
@@ -6680,31 +6662,10 @@
             }
           },
           {
-            "rubric_es": "22.",
-            "__massEditorPairKeys": {
-              "rubric_es": "2:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "text_es": "Conviene que los fieles expresan su participación en la ofrenda, bien sea llevando el pan y el vino para la celebración de la eucaristía, bien aportando otros dones para las necesidades de la Iglesia o de los pobres.",
             "__massEditorPairKeys": {
               "text_es": "3:text"
             }
-          },
-          {
-            "rubric_es": "23.",
-            "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote se acerca al altar, toma la patena con el pan y, manteniéndola un poco elevada sobre el altar, dice en secreto:",
-            "__massEditorPairKeys": {
-              "rubric_es": "5:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Bendito seas, Señor, Dios del universo, por este pan, fruto de la tierra y del trabajo del hombre, que recibimos de tu generosidad y ahora te presentamos; él será para nosotros pan de vida.",
@@ -6735,13 +6696,6 @@
             "sp_es": "Todos"
           },
           {
-            "rubric_es": "24.",
-            "__massEditorPairKeys": {
-              "rubric_es": "10:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "rubric_es": "El diácono, o el sacerdote, echa vino y un poco de agua en el cáliz, diciendo en secreto:",
             "__massEditorPairKeys": {
               "rubric_es": "11:rubric"
@@ -6754,13 +6708,6 @@
               "text_es": "12:text"
             },
             "sp_es": "D."
-          },
-          {
-            "rubric_es": "25.",
-            "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "rubric_es": "Después el sacerdote toma el cáliz y, manteniéndolo un poco elevado sobre el altar, dice en secreto:",
@@ -6798,32 +6745,11 @@
             "sp_es": "Todos"
           },
           {
-            "rubric_es": "26.",
-            "__massEditorPairKeys": {
-              "rubric_es": "19:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "A continuación, el sacerdote, inclinado, dice en secreto:",
-            "__massEditorPairKeys": {
-              "rubric_es": "20:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "text_es": "Acepta Señor, nuestro corazón contrito y nuestro espíritu humilde; que éste sea hoy nuestro sacrificio y que sea agradable en tu presencia, Señor, Dios nuestro.",
             "__massEditorPairKeys": {
               "text_es": "21:text"
             },
             "sp_es": "C."
-          },
-          {
-            "rubric_es": "27.",
-            "__massEditorPairKeys": {
-              "rubric_es": "22:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Y, si se juzga oportuno, inciensa las ofrendas y el altar.",
@@ -6835,13 +6761,6 @@
             "rubric_es": "A continuación el diácono o un ministro inciensa al sacerdote y al pueblo.",
             "__massEditorPairKeys": {
               "rubric_es": "24:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "28.",
-            "__massEditorPairKeys": {
-              "rubric_es": "25:rubric"
             },
             "rubricInset_es": true
           },
@@ -6858,13 +6777,6 @@
               "text_es": "27:text"
             },
             "sp_es": "C."
-          },
-          {
-            "rubric_es": "29.",
-            "__massEditorPairKeys": {
-              "rubric_es": "28:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "rubric_es": "Después, de pie en el centro del altar y de cara al pueblo, extendiendo y juntando las manos, dice una de las siguientes fórmulas:",
@@ -6920,13 +6832,6 @@
             "sp_es": "Todos"
           },
           {
-            "rubric_es": "30.",
-            "__massEditorPairKeys": {
-              "rubric_es": "37:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "rubric_es": "Luego el sacerdote, con las manos extendidas, dice la oración sobre las ofrendas.",
             "__massEditorPairKeys": {
               "rubric_es": "38:rubric"
@@ -6955,20 +6860,6 @@
             "rubricInset_es": true
           },
           {
-            "rubric_es": "31.",
-            "__massEditorPairKeys": {
-              "rubric_es": "42:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote comienza la plegaria eucarística con el prefacio.",
-            "__massEditorPairKeys": {
-              "rubric_es": "43:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "text_es": "Con las manos extendidas dice: El Señor esté con ustedes.",
             "__massEditorPairKeys": {
               "text_es": "44:text"
@@ -6980,13 +6871,6 @@
               "text_es": "45:text"
             },
             "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "El sacerdote, elevando las manos, prosigue:",
-            "__massEditorPairKeys": {
-              "rubric_es": "46:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Levantemos el corazón.",
@@ -7001,13 +6885,6 @@
               "text_es": "48:text"
             },
             "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "El sacerdote, con las manos extendidas, añade:",
-            "__massEditorPairKeys": {
-              "rubric_es": "49:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Demos gracias al Señor, nuestro Dios.",
@@ -7058,211 +6935,105 @@
         },
         "lines": [
           {
-            "rubric_es": "125.",
+            "text_es": "Fieles a la recomendación del Salvador y siguiendo su divina enseñanza, nos atrevemos a decir:",
             "__massEditorPairKeys": {
-              "rubric_es": "0:rubric"
+              "text_es": "0:text"
             }
           },
           {
-            "rubric_es": "El sacerdote, con las manos extendidas, prosigue él solo:",
+            "text_es": "Padre nuestro, que estás en el cielo,",
             "__massEditorPairKeys": {
-              "rubric_es": "1:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "1:text"
+            }
           },
           {
-            "text_es": "Líbranos de todos los males, Señor, y concédenos la paz en nuestros días, para que, ayudados por tu misericordia, vivamos siempre libres de pecado y protegidos de toda perturbación, mientras esperamos la gloriosa venida de nuestro Salvador Jesucristo.",
+            "text_es": "santificado sea tu nombre;",
             "__massEditorPairKeys": {
               "text_es": "2:text"
-            },
-            "sp_es": "C."
+            }
           },
           {
-            "text_es": "Junta las manos.",
+            "text_es": "venga a nosotros tu reino;",
             "__massEditorPairKeys": {
               "text_es": "3:text"
             }
           },
           {
-            "rubric_es": "El pueblo concluye la oración aclamando:",
+            "text_es": "hágase tu voluntad en la tierra como en el cielo.",
             "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "4:text"
+            }
           },
           {
-            "text_es": "Tuyo es el reino, tuyo el poder y la gloria por siempre, Señor.",
+            "text_es": "Danos hoy nuestro pan de cada día;",
             "__massEditorPairKeys": {
               "text_es": "5:text"
-            },
-            "sp_es": "Todos"
+            }
           },
           {
-            "rubric_es": "126.",
+            "text_es": "perdona nuestras ofensas,",
             "__massEditorPairKeys": {
-              "rubric_es": "6:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "6:text"
+            }
           },
           {
-            "rubric_es": "Después el sacerdote, con las manos extendidas, dice en voz alta:",
+            "text_es": "como nosotros perdonamos a los que nos ofenden;",
             "__massEditorPairKeys": {
-              "rubric_es": "7:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "7:text"
+            }
           },
           {
-            "text_es": "Señor Jesucristo, que dijiste a tus Apóstoles: «La paz les dejo, mi paz les doy», no tengas en cuenta nuestros pecados, sino la fe de tu Iglesia, y conforme a tu palabra, concédele la paz y la unidad.",
+            "text_es": "no nos dejes caer en la tentación,",
             "__massEditorPairKeys": {
               "text_es": "8:text"
-            },
-            "sp_es": "C."
+            }
           },
           {
-            "text_es": "Junta las manos.",
+            "text_es": "y líbranos del mal.",
             "__massEditorPairKeys": {
               "text_es": "9:text"
             }
           },
           {
-            "text_es": "Tú que vives y reinas por los siglos de los siglos.",
+            "text_es": "Líbranos de todos los males, Señor,",
             "__massEditorPairKeys": {
               "text_es": "10:text"
             }
           },
           {
-            "text_es": "Amén.",
+            "text_es": "y concédenos la paz en nuestros días,",
             "__massEditorPairKeys": {
               "text_es": "11:text"
-            },
-            "sp_es": "Todos"
+            }
           },
           {
-            "rubric_es": "127.",
+            "text_es": "para que, ayudados por tu misericordia, vivamos siempre libres de pecado",
             "__massEditorPairKeys": {
-              "rubric_es": "12:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "12:text"
+            }
           },
           {
-            "rubric_es": "El sacerdote, extendiendo y juntando las manos, añade:",
+            "text_es": "y protegidos de toda perturbación,",
             "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "13:text"
+            }
           },
           {
-            "text_es": "La paz del Señor esté siempre con ustedes.",
+            "text_es": "mientras esperamos la gloriosa venida",
             "__massEditorPairKeys": {
               "text_es": "14:text"
-            },
-            "sp_es": "C."
+            }
           },
           {
-            "text_es": "Y con tu espíritu.",
+            "text_es": "de nuestro Salvador Jesucristo.",
             "__massEditorPairKeys": {
               "text_es": "15:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "rubric_es": "128. Luego, si se juzga oportuno, el diácono, o el sacerdote, añade:",
-            "__massEditorPairKeys": {
-              "rubric_es": "16:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Dense fraternalmente la paz. ____________________________",
-            "__massEditorPairKeys": {
-              "text_es": "17:text"
-            },
-            "sp_es": "D."
-          },
-          {
-            "rubric_es": "O bien:",
-            "__massEditorPairKeys": {
-              "rubric_es": "18:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Como hijos de Dios, intercambien ahora un signo de comunión fraterna.",
-            "__massEditorPairKeys": {
-              "text_es": "19:text"
             }
           },
           {
-            "rubric_es": "O bien:",
+            "text_es": "Tuyo es el reino, tuyo el poder y la gloria por siempre, Señor.",
             "__massEditorPairKeys": {
-              "rubric_es": "20:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "En Cristo, que nos ha hecho hermanos con su cruz, dense la paz como signo de reconciliación.",
-            "__massEditorPairKeys": {
-              "text_es": "21:text"
-            }
-          },
-          {
-            "rubric_es": "O bien:",
-            "__massEditorPairKeys": {
-              "rubric_es": "22:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "En el Espíritu de Cristo resucitado, dense fraternalmente la paz.",
-            "__massEditorPairKeys": {
-              "text_es": "23:text"
-            }
-          },
-          {
-            "text_es": "Y todos, según la costumbre del lugar, se dan la paz.",
-            "__massEditorPairKeys": {
-              "text_es": "24:text"
-            }
-          },
-          {
-            "rubric_es": "El sacerdote da la paz al diácono o ministro.",
-            "__massEditorPairKeys": {
-              "rubric_es": "25:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "129.",
-            "__massEditorPairKeys": {
-              "rubric_es": "26:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Después toma el pan consagrado, lo parte sobre la patena, y deja caer una parte del mismo en el cáliz, diciendo en secreto: El Cuerpo y la Sangre de nuestro Señor Jesucristo, unidos en este cáliz, sean para nosotros alimento de vida eterna.",
-            "__massEditorPairKeys": {
-              "rubric_es": "27:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "144.",
-            "__massEditorPairKeys": {
-              "rubric_es": "28:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Mientras tanto se canta o se dice: Cordero de Dios que quitas el pecado del mundo, ten piedad de nosotros.",
-            "__massEditorPairKeys": {
-              "rubric_es": "29:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Cordero de Dios que quitas el pecado del mundo, ten piedad de nosotros.",
-            "__massEditorPairKeys": {
-              "text_es": "30:text"
+              "text_es": "16:text"
             }
           }
         ]
@@ -7274,219 +7045,402 @@
       ],
       "value": {
         "id": "3.5 peace",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "es": "Rito de la paz"
         },
         "lines": [
           {
-            "text_es": "Y con tu espíritu.",
+            "text_es": "Señor Jesucristo,",
             "__massEditorPairKeys": {
               "text_es": "0:text"
-            },
-            "sp_es": "Todos"
+            }
           },
           {
-            "rubric_es": "128. Luego, si se juzga oportuno, el diácono, o el sacerdote, añade:",
+            "text_es": "que dijiste a tus Apóstoles:",
             "__massEditorPairKeys": {
-              "rubric_es": "1:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "1:text"
+            }
           },
           {
-            "text_es": "Dense fraternalmente la paz. ____________________________",
+            "text_es": "«La paz les dejo, mi paz les doy»,",
             "__massEditorPairKeys": {
               "text_es": "2:text"
-            },
-            "sp_es": "D."
+            }
           },
           {
-            "rubric_es": "O bien:",
+            "text_es": "no tengas en cuenta nuestros pecados,",
             "__massEditorPairKeys": {
-              "rubric_es": "3:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "3:text"
+            }
           },
           {
-            "text_es": "Como hijos de Dios, intercambien ahora un signo de comunión fraterna.",
+            "text_es": "sino la fe de tu Iglesia,",
             "__massEditorPairKeys": {
               "text_es": "4:text"
             }
           },
           {
-            "rubric_es": "O bien:",
+            "text_es": "y conforme a tu palabra,",
             "__massEditorPairKeys": {
-              "rubric_es": "5:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "5:text"
+            }
           },
           {
-            "text_es": "En Cristo, que nos ha hecho hermanos con su cruz, dense la paz como signo de reconciliación.",
+            "text_es": "concédele la paz y la unidad.",
             "__massEditorPairKeys": {
               "text_es": "6:text"
             }
           },
           {
-            "rubric_es": "O bien:",
+            "text_es": "Tú que vives y reinas por los siglos de los siglos.",
             "__massEditorPairKeys": {
-              "rubric_es": "7:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "7:text"
+            }
           },
           {
-            "text_es": "En el Espíritu de Cristo resucitado, dense fraternalmente la paz.",
+            "text_es": "Amén.",
             "__massEditorPairKeys": {
               "text_es": "8:text"
             }
           },
           {
-            "text_es": "Y todos, según la costumbre del lugar, se dan la paz.",
+            "text_es": "La paz del Señor esté siempre con ustedes.",
             "__massEditorPairKeys": {
               "text_es": "9:text"
             }
           },
           {
-            "rubric_es": "El sacerdote da la paz al diácono o ministro.",
+            "text_es": "Y con tu espíritu.",
             "__massEditorPairKeys": {
-              "rubric_es": "10:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "129.",
-            "__massEditorPairKeys": {
-              "rubric_es": "11:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Después toma el pan consagrado, lo parte sobre la patena, y deja caer una parte del mismo en el cáliz, diciendo en secreto: El Cuerpo y la Sangre de nuestro Señor Jesucristo, unidos en este cáliz, sean para nosotros alimento de vida eterna.",
-            "__massEditorPairKeys": {
-              "rubric_es": "12:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "144.",
-            "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Mientras tanto se canta o se dice: Cordero de Dios que quitas el pecado del mundo, ten piedad de nosotros.",
-            "__massEditorPairKeys": {
-              "rubric_es": "14:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Cordero de Dios que quitas el pecado del mundo, ten piedad de nosotros.",
-            "__massEditorPairKeys": {
-              "text_es": "15:text"
+              "text_es": "10:text"
             }
           },
           {
-            "text_es": "Cordero de Dios que quitas el pecado del mundo, danos la paz.",
+            "text_es": "Dense fraternalmente la paz.",
             "__massEditorPairKeys": {
-              "text_es": "16:text"
+              "text_es": "0:text"
             }
-          },
-          {
-            "rubric_es": "Si la fracción del pan se prolonga, el canto precedente puede repetirse varias veces.",
-            "__massEditorPairKeys": {
-              "rubric_es": "17:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "La última vez se dice: danos la paz.",
-            "__massEditorPairKeys": {
-              "text_es": "18:text"
-            }
-          },
-          {
-            "rubric_es": "131.",
-            "__massEditorPairKeys": {
-              "rubric_es": "19:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "A continuación el sacerdote, con las manos juntas, dice en secreto una de las dos oraciones siguientes:",
-            "__massEditorPairKeys": {
-              "rubric_es": "20:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Señor Jesucristo, Hijo de Dios vivo, que por voluntad del Padre, cooperando el Espíritu Santo, diste con tu muerte la vida al mundo, líbrame, por la recepción de tu Cuerpo y de tu Sangre, de todas mis culpas y de todo mal.",
-            "__massEditorPairKeys": {
-              "text_es": "21:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Concédeme cumplir siempre tus mandamientos y jamás permitas que me separe de ti.",
-            "__massEditorPairKeys": {
-              "text_es": "22:text"
-            }
-          },
-          {
-            "rubric_es": "O bien:",
-            "__massEditorPairKeys": {
-              "rubric_es": "23:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Señor Jesucristo, la comunión de tu Cuerpo y de tu Sangre, no sea para mí un motivo de juicio y condenación, sino que, por tu piedad, me aproveche para defensa de alma y cuerpo y como remedio saludable.",
-            "__massEditorPairKeys": {
-              "text_es": "24:text"
-            }
-          },
-          {
-            "rubric_es": "132.",
-            "__massEditorPairKeys": {
-              "rubric_es": "25:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote hace genuflexión, toma el pan consagrado y, sosteniéndolo un poco elevado sobre la patena, lo muestra al pueblo, diciendo:",
-            "__massEditorPairKeys": {
-              "rubric_es": "26:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Éste es el Cordero de Dios, que quita el pecado del mundo.",
-            "__massEditorPairKeys": {
-              "text_es": "27:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "text_es": "Dichosos los invitados a la cena del Señor.",
-            "__massEditorPairKeys": {
-              "text_es": "28:text"
-            }
-          },
-          {
-            "rubric_es": "Y, juntamente con el pueblo, añade una vez:",
-            "__massEditorPairKeys": {
-              "rubric_es": "29:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Señor, no soy digno de que entres en mi casa,",
-            "__massEditorPairKeys": {
-              "text_es": "30:text"
-            },
-            "sp_es": "Todos"
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "es": "Saludo de paz 1"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz les dejo, mi paz les doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con ustedes.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Dense fraternalmente la paz.",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "es": "Saludo de paz 2"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz les dejo, mi paz les doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con ustedes.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Como hijos de Dios, intercambien ahora un signo de comunión fraterna.",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "es": "Saludo de paz 3"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz les dejo, mi paz les doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con ustedes.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "En Cristo, que nos ha hecho hermanos con su cruz, dense la paz como signo de reconciliación.",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "es": "Saludo de paz 4"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz les dejo, mi paz les doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con ustedes.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "En el Espíritu de Cristo resucitado, dense fraternalmente la paz.",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -7501,104 +7455,40 @@
         },
         "lines": [
           {
-            "text_es": "Cordero de Dios que quitas el pecado del mundo, danos la paz.",
+            "text_es": "Cordero de Dios que quitas el pecado del mundo",
             "__massEditorPairKeys": {
               "text_es": "0:text"
             }
           },
           {
-            "rubric_es": "Si la fracción del pan se prolonga, el canto precedente puede repetirse varias veces.",
+            "text_es": "ten piedad de nosotros.",
             "__massEditorPairKeys": {
-              "rubric_es": "1:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "1:text"
+            }
           },
           {
-            "text_es": "La última vez se dice: danos la paz.",
+            "text_es": "Cordero de Dios que quitas el pecado del mundo",
             "__massEditorPairKeys": {
               "text_es": "2:text"
             }
           },
           {
-            "rubric_es": "131.",
+            "text_es": "ten piedad de nosotros.",
             "__massEditorPairKeys": {
-              "rubric_es": "3:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "3:text"
+            }
           },
           {
-            "rubric_es": "A continuación el sacerdote, con las manos juntas, dice en secreto una de las dos oraciones siguientes:",
+            "text_es": "Cordero de Dios que quitas el pecado del mundo",
             "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
+              "text_es": "4:text"
+            }
           },
           {
-            "text_es": "Señor Jesucristo, Hijo de Dios vivo, que por voluntad del Padre, cooperando el Espíritu Santo, diste con tu muerte la vida al mundo, líbrame, por la recepción de tu Cuerpo y de tu Sangre, de todas mis culpas y de todo mal.",
+            "text_es": "danos la paz.",
             "__massEditorPairKeys": {
               "text_es": "5:text"
-            },
-            "sp_es": "C."
-          },
-          {
-            "text_es": "Concédeme cumplir siempre tus mandamientos y jamás permitas que me separe de ti.",
-            "__massEditorPairKeys": {
-              "text_es": "6:text"
             }
-          },
-          {
-            "rubric_es": "O bien:",
-            "__massEditorPairKeys": {
-              "rubric_es": "7:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Señor Jesucristo, la comunión de tu Cuerpo y de tu Sangre, no sea para mí un motivo de juicio y condenación, sino que, por tu piedad, me aproveche para defensa de alma y cuerpo y como remedio saludable.",
-            "__massEditorPairKeys": {
-              "text_es": "8:text"
-            }
-          },
-          {
-            "rubric_es": "132.",
-            "__massEditorPairKeys": {
-              "rubric_es": "9:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote hace genuflexión, toma el pan consagrado y, sosteniéndolo un poco elevado sobre la patena, lo muestra al pueblo, diciendo:",
-            "__massEditorPairKeys": {
-              "rubric_es": "10:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Éste es el Cordero de Dios, que quita el pecado del mundo.",
-            "__massEditorPairKeys": {
-              "text_es": "11:text"
-            },
-            "sp_es": "Todos"
-          },
-          {
-            "text_es": "Dichosos los invitados a la cena del Señor.",
-            "__massEditorPairKeys": {
-              "text_es": "12:text"
-            }
-          },
-          {
-            "rubric_es": "Y, juntamente con el pueblo, añade una vez:",
-            "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Señor, no soy digno de que entres en mi casa,",
-            "__massEditorPairKeys": {
-              "text_es": "14:text"
-            },
-            "sp_es": "Todos"
           }
         ]
       }
@@ -7615,317 +7505,183 @@
         },
         "lines": [
           {
-            "text_es": "Cordero de Dios que quitas el pecado del mundo, danos la paz.",
-            "__massEditorPairKeys": {
-              "text_es": "0:text"
-            }
-          },
-          {
-            "rubric_es": "Si la fracción del pan se prolonga, el canto precedente puede repetirse varias veces.",
-            "__massEditorPairKeys": {
-              "rubric_es": "1:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "La última vez se dice: danos la paz.",
-            "__massEditorPairKeys": {
-              "text_es": "2:text"
-            }
-          },
-          {
-            "rubric_es": "131.",
-            "__massEditorPairKeys": {
-              "rubric_es": "3:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
             "rubric_es": "A continuación el sacerdote, con las manos juntas, dice en secreto una de las dos oraciones siguientes:",
             "__massEditorPairKeys": {
-              "rubric_es": "4:rubric"
-            },
-            "rubricInset_es": true
+              "rubric_es": "0:rubric"
+            }
           },
           {
             "text_es": "Señor Jesucristo, Hijo de Dios vivo, que por voluntad del Padre, cooperando el Espíritu Santo, diste con tu muerte la vida al mundo, líbrame, por la recepción de tu Cuerpo y de tu Sangre, de todas mis culpas y de todo mal.",
             "__massEditorPairKeys": {
-              "text_es": "5:text"
+              "text_es": "1:text"
             },
             "sp_es": "C."
           },
           {
             "text_es": "Concédeme cumplir siempre tus mandamientos y jamás permitas que me separe de ti.",
             "__massEditorPairKeys": {
-              "text_es": "6:text"
+              "text_es": "2:text"
             }
           },
           {
             "rubric_es": "O bien:",
             "__massEditorPairKeys": {
-              "rubric_es": "7:rubric"
+              "rubric_es": "3:rubric"
             },
             "rubricInset_es": true
           },
           {
             "text_es": "Señor Jesucristo, la comunión de tu Cuerpo y de tu Sangre, no sea para mí un motivo de juicio y condenación, sino que, por tu piedad, me aproveche para defensa de alma y cuerpo y como remedio saludable.",
             "__massEditorPairKeys": {
-              "text_es": "8:text"
+              "text_es": "4:text"
             }
-          },
-          {
-            "rubric_es": "132.",
-            "__massEditorPairKeys": {
-              "rubric_es": "9:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote hace genuflexión, toma el pan consagrado y, sosteniéndolo un poco elevado sobre la patena, lo muestra al pueblo, diciendo:",
-            "__massEditorPairKeys": {
-              "rubric_es": "10:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Éste es el Cordero de Dios, que quita el pecado del mundo.",
             "__massEditorPairKeys": {
-              "text_es": "11:text"
+              "text_es": "5:text"
             },
-            "sp_es": "Todos"
+            "sp_es": "C."
           },
           {
             "text_es": "Dichosos los invitados a la cena del Señor.",
             "__massEditorPairKeys": {
-              "text_es": "12:text"
+              "text_es": "6:text"
             }
-          },
-          {
-            "rubric_es": "Y, juntamente con el pueblo, añade una vez:",
-            "__massEditorPairKeys": {
-              "rubric_es": "13:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "Señor, no soy digno de que entres en mi casa,",
             "__massEditorPairKeys": {
-              "text_es": "14:text"
+              "text_es": "7:text"
             },
             "sp_es": "Todos"
           },
           {
             "text_es": "pero una palabra tuya bastará para sanarme.",
             "__massEditorPairKeys": {
-              "text_es": "15:text"
+              "text_es": "8:text"
             }
-          },
-          {
-            "rubric_es": "133.",
-            "__massEditorPairKeys": {
-              "rubric_es": "16:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "El sacerdote dice en secreto:",
-            "__massEditorPairKeys": {
-              "rubric_es": "17:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "text_es": "El Cuerpo de Cristo me guarde para la vida eterna.",
             "__massEditorPairKeys": {
-              "text_es": "18:text"
+              "text_es": "9:text"
             },
             "sp_es": "C."
           },
           {
-            "text_es": "Y comulga reverentemente el Cuerpo de Cristo.",
+            "sp_es": "C.",
+            "text_es": "La Sangre de Cristo me guarde para la vida eterna.",
             "__massEditorPairKeys": {
-              "text_es": "19:text"
+              "text_es": "10:text"
             }
           },
           {
-            "rubric_es": "Después toma el cáliz y dice en secreto: La Sangre de Cristo me guarde para la vida eterna.",
+            "sp_es": "C.",
+            "text_es": "El Cuerpo de Cristo.",
             "__massEditorPairKeys": {
-              "rubric_es": "20:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Y bebe reverentemente la Sangre de Cristo.",
-            "__massEditorPairKeys": {
-              "text_es": "21:text"
+              "text_es": "11:text"
             }
           },
           {
-            "rubric_es": "134.",
+            "sp_es": "Todos",
+            "text_es": "Amén.",
             "__massEditorPairKeys": {
-              "rubric_es": "22:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "Después toma la patena o la píxide, se acerca a los que quieren comulgar y les presenta el pan consagrado, que sostiene un poco elevado, diciendo a cada uno de ellos: El Cuerpo de Cristo.",
-            "__massEditorPairKeys": {
-              "rubric_es": "23:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "El que va a comulgar responde: Amén.",
-            "__massEditorPairKeys": {
-              "text_es": "24:text"
-            }
-          },
-          {
-            "text_es": "Y comulga.",
-            "__massEditorPairKeys": {
-              "text_es": "25:text"
+              "text_es": "12:text"
             }
           },
           {
             "rubric_es": "El diácono y los ministros que distribuyen la Eucaristía observan los mismos ritos.",
             "__massEditorPairKeys": {
-              "rubric_es": "26:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "135.",
-            "__massEditorPairKeys": {
-              "rubric_es": "27:rubric"
+              "rubric_es": "13:rubric"
             },
             "rubricInset_es": true
           },
           {
             "rubric_es": "Si se comulga bajo las dos especies, se observa el rito descrito en su lugar.",
             "__massEditorPairKeys": {
-              "rubric_es": "28:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "136.",
-            "__massEditorPairKeys": {
-              "rubric_es": "29:rubric"
+              "rubric_es": "14:rubric"
             },
             "rubricInset_es": true
           },
           {
             "rubric_es": "Cuando el sacerdote comulga el Cuerpo de Cristo, comienza el canto de comunión.",
             "__massEditorPairKeys": {
-              "rubric_es": "30:rubric"
+              "rubric_es": "15:rubric"
             },
             "rubricInset_es": true
-          },
-          {
-            "rubric_es": "137.",
-            "__massEditorPairKeys": {
-              "rubric_es": "31:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "text_es": "Acabada la comunión, el diácono, el acólito, o el mismo sacerdote, purifica la patena sobre el cáliz y también el mismo cáliz, a no ser que se prefiera purificarlo en la credencia después de la misa.",
-            "__massEditorPairKeys": {
-              "text_es": "32:text"
-            }
           },
           {
             "rubric_es": "Si el sacerdote hace la purificación, dice en secreto:",
             "__massEditorPairKeys": {
-              "rubric_es": "33:rubric"
+              "rubric_es": "16:rubric"
             },
             "rubricInset_es": true
           },
           {
             "text_es": "Haz, Señor, que recibamos con un corazón limpio el alimento que acabamos de tomar, y que el don que nos haces en esta vida",
             "__massEditorPairKeys": {
-              "text_es": "34:text"
+              "text_es": "17:text"
             },
             "sp_es": "C."
           },
           {
             "text_es": "nos aproveche para la eterna.",
             "__massEditorPairKeys": {
-              "text_es": "35:text"
+              "text_es": "18:text"
             }
-          },
-          {
-            "rubric_es": "138.",
-            "__massEditorPairKeys": {
-              "rubric_es": "36:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "rubric_es": "Después el sacerdote puede ir a la sede.",
             "__massEditorPairKeys": {
-              "rubric_es": "37:rubric"
+              "rubric_es": "19:rubric"
             },
             "rubricInset_es": true
           },
           {
             "rubric_es": "Si se juzga oportuno, se pueden guardar unos momentos de silencio o cantar un salmo o cántico de alabanza.",
             "__massEditorPairKeys": {
-              "rubric_es": "38:rubric"
-            },
-            "rubricInset_es": true
-          },
-          {
-            "rubric_es": "139.",
-            "__massEditorPairKeys": {
-              "rubric_es": "39:rubric"
+              "rubric_es": "20:rubric"
             },
             "rubricInset_es": true
           },
           {
             "rubric_es": "Luego, de pie en la sede o en el altar, el sacerdote dice:",
             "__massEditorPairKeys": {
-              "rubric_es": "40:rubric"
+              "rubric_es": "21:rubric"
             },
             "rubricInset_es": true
           },
           {
             "text_es": "Oremos.",
             "__massEditorPairKeys": {
-              "text_es": "41:text"
+              "text_es": "22:text"
             },
             "sp_es": "C."
           },
           {
             "text_es": "Y todos, junto con el sacerdote, oran en silencio durante unos momentos, a no ser que este silencio ya se haya hecho antes.",
             "__massEditorPairKeys": {
-              "text_es": "42:text"
+              "text_es": "23:text"
             }
-          },
-          {
-            "rubric_es": "153.",
-            "__massEditorPairKeys": {
-              "rubric_es": "43:rubric"
-            },
-            "rubricInset_es": true
           },
           {
             "rubric_es": "Después el sacerdote, con las manos extendidas, dice la oración después de la comunión.",
             "__massEditorPairKeys": {
-              "rubric_es": "44:rubric"
+              "rubric_es": "24:rubric"
             },
             "rubricInset_es": true
           },
           {
             "text_es": "La oración después de la comunión termina con la conclusión breve.",
             "__massEditorPairKeys": {
-              "text_es": "45:text"
+              "text_es": "25:text"
             }
           },
           {
             "text_es": "Amén.",
             "__massEditorPairKeys": {
-              "text_es": "46:text"
+              "text_es": "26:text"
             },
             "sp_es": "Todos"
           }
@@ -8035,23 +7791,9 @@
                 }
               },
               {
-                "rubric_es": "141.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "2:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "rubric_es": "Después tiene lugar la despedida.",
                 "__massEditorPairKeys": {
                   "rubric_es": "3:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
-                "rubric_es": "El sacerdote extiende las manos hacia el pueblo y dice:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "4:rubric"
                 },
                 "rubricInset_es": true
               },
@@ -8070,13 +7812,6 @@
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "El sacerdote bendice al pueblo, diciendo:",
-                "__massEditorPairKeys": {
-                  "rubric_es": "7:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "La bendición de Dios todopoderoso, Padre, Hijo ✠ y Espíritu Santo, descienda sobre ustedes.",
                 "__massEditorPairKeys": {
                   "text_es": "8:text"
@@ -8091,22 +7826,9 @@
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "142.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "10:rubric"
-                },
-                "rubricInset_es": true
-              },
-              {
                 "text_es": "En algunas ocasiones y en determinadas misas rituales puede darse una de la bendiciones solemnes o de las oraciones sobre el pueblo.",
                 "__massEditorPairKeys": {
                   "text_es": "11:text"
-                }
-              },
-              {
-                "rubric_es": "143.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "12:rubric"
                 }
               }
             ]
@@ -8258,21 +7980,9 @@
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "145.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "21:rubric"
-                }
-              },
-              {
                 "rubric_es": "Después el sacerdote besa con veneración el altar, como al comienzo, y, hecha la debida reverencia con los ministros, se retira a la sacristía.",
                 "__massEditorPairKeys": {
                   "rubric_es": "22:rubric"
-                }
-              },
-              {
-                "rubric_es": "146.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "23:rubric"
                 }
               },
               {
@@ -8406,21 +8116,9 @@
                 "sp_es": "Todos"
               },
               {
-                "rubric_es": "145.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "4:rubric"
-                }
-              },
-              {
                 "rubric_es": "Después el sacerdote besa con veneración el altar, como al comienzo, y, hecha la debida reverencia con los ministros, se retira a la sacristía.",
                 "__massEditorPairKeys": {
                   "rubric_es": "5:rubric"
-                }
-              },
-              {
-                "rubric_es": "146.",
-                "__massEditorPairKeys": {
-                  "rubric_es": "6:rubric"
                 }
               },
               {
@@ -8444,14 +8142,7 @@
         "header": {
           "es": "Canto final"
         },
-        "lines": [
-          {
-            "rubric_es": "El sacerdote besa el altar y se retira con los ministros.",
-            "__massEditorPairKeys": {
-              "rubric_es": "0:rubric"
-            }
-          }
-        ]
+        "lines": []
       }
     },
     {
@@ -11002,12 +10693,6 @@
                   },
                   "lines": [
                     {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
-                    {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
                         "text_es": "canon:hanc_igitur:0:text"
@@ -11039,12 +10724,6 @@
                     "es": "Navidad"
                   },
                   "lines": [
-                    {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
                     {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
@@ -11078,12 +10757,6 @@
                   },
                   "lines": [
                     {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
-                    {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
                         "text_es": "canon:hanc_igitur:0:text"
@@ -11115,12 +10788,6 @@
                     "es": "Pascua"
                   },
                   "lines": [
-                    {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
                     {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
@@ -11154,12 +10821,6 @@
                   },
                   "lines": [
                     {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
-                    {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
                         "text_es": "canon:hanc_igitur:0:text"
@@ -11191,12 +10852,6 @@
                     "es": "Pentecostés"
                   },
                   "lines": [
-                    {
-                      "rubric_es": "Con las manos extendidas prosigue: CP ",
-                      "__massEditorPairKeys": {
-                        "rubric_es": "0:rubric"
-                      }
-                    },
                     {
                       "text_es": "Acepta, Señor, en tu bondad, esta ofrenda de tus siervos y de toda tu familia santa; ordena en tu paz nuestros días, líbranos de la condenación eterna y cuéntanos entre tus elegidos.",
                       "__massEditorPairKeys": {
@@ -11570,32 +11225,11 @@
               }
             },
             {
-              "rubric_es": "100.",
-              "__massEditorPairKeys": {
-                "rubric_es": "5:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "El sacerdote, con las manos extendidas, dice:",
-              "__massEditorPairKeys": {
-                "rubric_es": "6:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "text_es": "CP S anto eres en verdad, Señor, fuente de toda santidad;",
               "__massEditorPairKeys": {
                 "text_es": "7:text"
               },
               "sp_es": "C."
-            },
-            {
-              "rubric_es": "101.",
-              "__massEditorPairKeys": {
-                "rubric_es": "8:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "text_es": "Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice: CC por eso te pedimos que santifiques estos dones con la efusión de tu Espíritu, Junta las manos y traza el signo de la cruz sobre el pan y el cáliz conjuntamente, diciendo: de manera que sean para nosotros Cuerpo y ✠ Sangre de Jesucristo, nuestro Señor.",
@@ -11607,13 +11241,6 @@
               "rubric_es": "Junta las manos.",
               "__massEditorPairKeys": {
                 "rubric_es": "10:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "102.",
-              "__massEditorPairKeys": {
-                "rubric_es": "11:rubric"
               },
               "rubricInset_es": true
             },
@@ -11665,13 +11292,6 @@
               "rubricInset_es": true
             },
             {
-              "rubric_es": "103.",
-              "__massEditorPairKeys": {
-                "rubric_es": "17:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "rubric_es": "Después prosigue: Del mismo modo, acabada la cena, Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice: tomó este cáliz glorioso en sus santas y venerables manos; dando gracias te bendijo, y lo dio a sus discípulos diciendo: Se inclina un poco.",
               "__massEditorPairKeys": {
                 "rubric_es": "18:rubric"
@@ -11695,13 +11315,6 @@
               "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora haciendo genuflexión.",
               "__massEditorPairKeys": {
                 "rubric_es": "21:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "104.",
-              "__massEditorPairKeys": {
-                "rubric_es": "22:rubric"
               },
               "rubricInset_es": true
             },
@@ -11809,13 +11422,6 @@
               "sp_es": "Todos"
             },
             {
-              "rubric_es": "105.",
-              "__massEditorPairKeys": {
-                "rubric_es": "37:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "rubric_es": "Después el sacerdote, con las manos extendidas, dice:",
               "__massEditorPairKeys": {
                 "rubric_es": "38:rubric"
@@ -11904,12 +11510,6 @@
               "__massEditorPairKeys": {
                 "rubric_es": "48:rubric"
               }
-            },
-            {
-              "rubric_es": "106.",
-              "__massEditorPairKeys": {
-                "rubric_es": "49:rubric"
-              }
             }
           ],
           "3": [
@@ -11918,13 +11518,6 @@
               "__massEditorPairKeys": {
                 "rubric_es": "0:rubric"
               }
-            },
-            {
-              "rubric_es": "107.",
-              "__massEditorPairKeys": {
-                "rubric_es": "1:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "text_es": "El Señor esté con ustedes.",
@@ -12000,32 +11593,11 @@
               }
             },
             {
-              "rubric_es": "122.",
-              "__massEditorPairKeys": {
-                "rubric_es": "13:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "El sacerdote, con las manos extendidas, dice:",
-              "__massEditorPairKeys": {
-                "rubric_es": "14:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "text_es": "CP S anto eres en verdad, Padre, y con razón te alaban todas tus criaturas, ya que por Jesucristo, tu Hijo, Señor nuestro, con la fuerza del Espíritu Santo, das vida y santificas todo, y congregas a tu pueblo sin cesar, para que ofrezca en tu honor un sacrificio sin mancha desde donde sale el sol hasta el ocaso.",
               "__massEditorPairKeys": {
                 "text_es": "15:text"
               },
               "sp_es": "C."
-            },
-            {
-              "rubric_es": "109.",
-              "__massEditorPairKeys": {
-                "rubric_es": "16:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "rubric_es": "Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice: CC ",
@@ -12052,13 +11624,6 @@
               "__massEditorPairKeys": {
                 "text_es": "18:text"
               }
-            },
-            {
-              "rubric_es": "110.",
-              "__massEditorPairKeys": {
-                "rubric_es": "19:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "rubric_es": "En las fórmulas que siguen, las palabras del Señor han de pronunciarse con claridad, como lo requiere la naturaleza de las mismas palabras.",
@@ -12101,13 +11666,6 @@
               "rubricInset_es": true
             },
             {
-              "rubric_es": "111.",
-              "__massEditorPairKeys": {
-                "rubric_es": "25:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "rubric_es": "Después prosigue: Del mismo modo, acabada la cena, Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice: tomó este cáliz glorioso",
               "__massEditorPairKeys": {
                 "rubric_es": "26:rubric"
@@ -12144,13 +11702,6 @@
               "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora haciendo genuflexión.",
               "__massEditorPairKeys": {
                 "rubric_es": "30:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "112.",
-              "__massEditorPairKeys": {
-                "rubric_es": "31:rubric"
               },
               "rubricInset_es": true
             },
@@ -12230,13 +11781,6 @@
                 "text_es": "42:text"
               },
               "sp_es": "Todos"
-            },
-            {
-              "rubric_es": "113.",
-              "__massEditorPairKeys": {
-                "rubric_es": "43:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "rubric_es": "Después el sacerdote, con las manos extendidas, dice:",
@@ -12334,12 +11878,6 @@
               "__massEditorPairKeys": {
                 "text_es": "54:text"
               }
-            },
-            {
-              "rubric_es": "116.",
-              "__massEditorPairKeys": {
-                "rubric_es": "55:rubric"
-              }
             }
           ],
           "4": [
@@ -12348,13 +11886,6 @@
               "__massEditorPairKeys": {
                 "rubric_es": "0:rubric"
               }
-            },
-            {
-              "rubric_es": "116.",
-              "__massEditorPairKeys": {
-                "rubric_es": "1:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "text_es": "Esta plegaria eucarística forma un todo con su prefacio, el cual nunca puede cambiarse.",
@@ -12473,20 +12004,6 @@
               }
             },
             {
-              "rubric_es": "117.",
-              "__massEditorPairKeys": {
-                "rubric_es": "19:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "El sacerdote, con las manos extendidas, dice:",
-              "__massEditorPairKeys": {
-                "rubric_es": "20:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "rubric_es": "CP ",
               "__massEditorPairKeys": {
                 "rubric_es": "21:rubric"
@@ -12543,24 +12060,10 @@
               }
             },
             {
-              "rubric_es": "118.",
-              "__massEditorPairKeys": {
-                "rubric_es": "29:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
               "text_es": "Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice: CC Por eso, Padre, te rogamos que este mismo Espíritu santifique, Señor, estas ofrendas, Junta las manos y traza, una sola vez, el signo de la cruz sobre el pan y el cáliz conjuntamente, diciendo: para que sean Cuerpo y ✠ Sangre de Jesucristo, nuestro Señor, Junta las manos. y así celebremos el gran misterio que nos dejó como alianza eterna.",
               "__massEditorPairKeys": {
                 "text_es": "30:text"
               }
-            },
-            {
-              "rubric_es": "119.",
-              "__massEditorPairKeys": {
-                "rubric_es": "31:rubric"
-              },
-              "rubricInset_es": true
             },
             {
               "rubric_es": "En las fórmulas que siguen, las palabras del Señor han de pronunciarse con claridad, como lo requiere la naturaleza de éstas.",
@@ -12592,13 +12095,6 @@
               "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo adora haciendo genuflexión.",
               "__massEditorPairKeys": {
                 "rubric_es": "36:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "120.",
-              "__massEditorPairKeys": {
-                "rubric_es": "37:rubric"
               },
               "rubricInset_es": true
             },
@@ -12794,12 +12290,6 @@
               "__massEditorPairKeys": {
                 "text_es": "63:text"
               }
-            },
-            {
-              "rubric_es": "123.",
-              "__massEditorPairKeys": {
-                "rubric_es": "64:rubric"
-              }
             }
           ]
         },
@@ -12851,13 +12341,6 @@
               "rubric_es": "PLEGARIA EUCARÍSTICA II",
               "__massEditorPairKeys": {
                 "rubric_es": "3:rubric"
-              },
-              "rubricInset_es": true
-            },
-            {
-              "rubric_es": "99.",
-              "__massEditorPairKeys": {
-                "rubric_es": "4:rubric"
               },
               "rubricInset_es": true
             },

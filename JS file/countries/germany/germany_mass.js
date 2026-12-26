@@ -6125,163 +6125,6 @@
               "text_de": "37:text"
             },
             "sp_de": "A."
-          },
-          {
-            "rubric_de": "GLORIA",
-            "__massEditorPairKeys": {
-              "rubric_de": "38:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "An den Hochfesten und Festen und bei anderen festlichen Gottesdiensten.",
-            "__massEditorPairKeys": {
-              "text_de": "39:text"
-            }
-          },
-          {
-            "text_de": "Ehre sei Gott in der Höhe",
-            "__massEditorPairKeys": {
-              "text_de": "40:text"
-            }
-          },
-          {
-            "text_de": "und Friede auf Erden",
-            "__massEditorPairKeys": {
-              "text_de": "41:text"
-            }
-          },
-          {
-            "text_de": "den Menschen seiner Gnade.",
-            "__massEditorPairKeys": {
-              "text_de": "42:text"
-            }
-          },
-          {
-            "text_de": "Wir loben dich,",
-            "__massEditorPairKeys": {
-              "text_de": "43:text"
-            }
-          },
-          {
-            "text_de": "wir preisen dich,",
-            "__massEditorPairKeys": {
-              "text_de": "44:text"
-            }
-          },
-          {
-            "text_de": "wir beten dich an,",
-            "__massEditorPairKeys": {
-              "text_de": "45:text"
-            }
-          },
-          {
-            "text_de": "wir rühmen dich und danken dir,",
-            "__massEditorPairKeys": {
-              "text_de": "46:text"
-            }
-          },
-          {
-            "text_de": "denn groß ist deine Herrlichkeit:",
-            "__massEditorPairKeys": {
-              "text_de": "47:text"
-            }
-          },
-          {
-            "text_de": "Herr und Gott, König des Himmels,",
-            "__massEditorPairKeys": {
-              "text_de": "48:text"
-            }
-          },
-          {
-            "text_de": "Gott und Vater, Herrscher über das All,",
-            "__massEditorPairKeys": {
-              "text_de": "49:text"
-            }
-          },
-          {
-            "text_de": "Herr, eingeborener Sohn, Jesus Christus.",
-            "__massEditorPairKeys": {
-              "text_de": "50:text"
-            }
-          },
-          {
-            "text_de": "Herr und Gott, Lamm Gottes, Sohn des Vaters,",
-            "__massEditorPairKeys": {
-              "text_de": "51:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "52:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser;",
-            "__massEditorPairKeys": {
-              "text_de": "53:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "54:text"
-            }
-          },
-          {
-            "text_de": "nimm an unser Gebet;",
-            "__massEditorPairKeys": {
-              "text_de": "55:text"
-            }
-          },
-          {
-            "text_de": "du sitzest zur Rechten des Vaters:",
-            "__massEditorPairKeys": {
-              "text_de": "56:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser.",
-            "__massEditorPairKeys": {
-              "text_de": "57:text"
-            }
-          },
-          {
-            "text_de": "Denn du allein bist der Heilige,",
-            "__massEditorPairKeys": {
-              "text_de": "58:text"
-            }
-          },
-          {
-            "text_de": "du allein der Herr,",
-            "__massEditorPairKeys": {
-              "text_de": "59:text"
-            }
-          },
-          {
-            "text_de": "du allein der Höchste:",
-            "__massEditorPairKeys": {
-              "text_de": "60:text"
-            }
-          },
-          {
-            "text_de": "Jesus Christus,",
-            "__massEditorPairKeys": {
-              "text_de": "61:text"
-            }
-          },
-          {
-            "text_de": "mit dem Heiligen Geist,",
-            "__massEditorPairKeys": {
-              "text_de": "62:text"
-            }
-          },
-          {
-            "text_de": "zur Ehre Gottes des Vaters. Amen.",
-            "__massEditorPairKeys": {
-              "text_de": "63:text"
-            }
           }
         ]
       }
@@ -6298,208 +6141,93 @@
         },
         "lines": [
           {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "0:rubric"
-            }
-          },
-          {
-            "text_de": "Herr, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "1:text"
-            },
-            "sp_de": "V."
-          },
-          {
-            "text_de": "Herr, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "2:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "Christus, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "3:text"
-            },
-            "sp_de": "V."
-          },
-          {
-            "text_de": "Christus, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "4:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "Herr, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "5:text"
-            },
-            "sp_de": "V."
-          },
-          {
-            "text_de": "Herr, erbarme dich (unser).",
-            "__massEditorPairKeys": {
-              "text_de": "6:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "rubric_de": "GLORIA",
-            "__massEditorPairKeys": {
-              "rubric_de": "7:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "An den Hochfesten und Festen und bei anderen festlichen Gottesdiensten.",
-            "__massEditorPairKeys": {
-              "text_de": "8:text"
-            }
-          },
-          {
             "text_de": "Ehre sei Gott in der Höhe",
             "__massEditorPairKeys": {
-              "text_de": "9:text"
+              "text_de": "0:text"
             }
           },
           {
-            "text_de": "und Friede auf Erden",
+            "text_de": "und Friede auf Erden<br>den Menschen seiner Gnade.",
             "__massEditorPairKeys": {
-              "text_de": "10:text"
+              "text_de": "1:text"
             }
           },
           {
-            "text_de": "den Menschen seiner Gnade.",
+            "text_de": "Wir loben dich,<br>wir preisen dich,",
             "__massEditorPairKeys": {
-              "text_de": "11:text"
-            }
-          },
-          {
-            "text_de": "Wir loben dich,",
-            "__massEditorPairKeys": {
-              "text_de": "12:text"
-            }
-          },
-          {
-            "text_de": "wir preisen dich,",
-            "__massEditorPairKeys": {
-              "text_de": "13:text"
+              "text_de": "2:text"
             }
           },
           {
             "text_de": "wir beten dich an,",
             "__massEditorPairKeys": {
-              "text_de": "14:text"
+              "text_de": "3:text"
             }
           },
           {
-            "text_de": "wir rühmen dich und danken dir,",
+            "text_de": "wir rühmen dich und danken dir,<br>denn groß ist deine Herrlichkeit:",
             "__massEditorPairKeys": {
-              "text_de": "15:text"
-            }
-          },
-          {
-            "text_de": "denn groß ist deine Herrlichkeit:",
-            "__massEditorPairKeys": {
-              "text_de": "16:text"
+              "text_de": "4:text"
             }
           },
           {
             "text_de": "Herr und Gott, König des Himmels,",
             "__massEditorPairKeys": {
-              "text_de": "17:text"
+              "text_de": "5:text"
             }
           },
           {
             "text_de": "Gott und Vater, Herrscher über das All,",
             "__massEditorPairKeys": {
-              "text_de": "18:text"
+              "text_de": "6:text"
             }
           },
           {
             "text_de": "Herr, eingeborener Sohn, Jesus Christus.",
             "__massEditorPairKeys": {
-              "text_de": "19:text"
+              "text_de": "7:text"
             }
           },
           {
             "text_de": "Herr und Gott, Lamm Gottes, Sohn des Vaters,",
             "__massEditorPairKeys": {
-              "text_de": "20:text"
+              "text_de": "8:text"
             }
           },
           {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
+            "text_de": "du nimmst hinweg die Sünde der Welt:<br>erbarme dich unser;",
             "__massEditorPairKeys": {
-              "text_de": "21:text"
+              "text_de": "9:text"
             }
           },
           {
-            "text_de": "erbarme dich unser;",
+            "text_de": "du nimmst hinweg die Sünde der Welt:<br>nimm an unser Gebet;",
             "__massEditorPairKeys": {
-              "text_de": "22:text"
+              "text_de": "10:text"
             }
           },
           {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
+            "text_de": "du sitzest zur Rechten des Vaters:<br>erbarme dich unser.",
             "__massEditorPairKeys": {
-              "text_de": "23:text"
+              "text_de": "11:text"
             }
           },
           {
-            "text_de": "nimm an unser Gebet;",
+            "text_de": "Denn du allein bist der Heilige,<br>du allein der Herr,<br>du allein der Höchste:<br>Jesus Christus,",
             "__massEditorPairKeys": {
-              "text_de": "24:text"
+              "text_de": "12:text"
             }
           },
           {
-            "text_de": "du sitzest zur Rechten des Vaters:",
+            "text_de": "mit dem Heiligen Geist,<br>zur Ehre Gottes des Vaters.",
             "__massEditorPairKeys": {
-              "text_de": "25:text"
+              "text_de": "13:text"
             }
           },
           {
-            "text_de": "erbarme dich unser.",
+            "text_de": "Amen.",
             "__massEditorPairKeys": {
-              "text_de": "26:text"
-            }
-          },
-          {
-            "text_de": "Denn du allein bist der Heilige,",
-            "__massEditorPairKeys": {
-              "text_de": "27:text"
-            }
-          },
-          {
-            "text_de": "du allein der Herr,",
-            "__massEditorPairKeys": {
-              "text_de": "28:text"
-            }
-          },
-          {
-            "text_de": "du allein der Höchste:",
-            "__massEditorPairKeys": {
-              "text_de": "29:text"
-            }
-          },
-          {
-            "text_de": "Jesus Christus,",
-            "__massEditorPairKeys": {
-              "text_de": "30:text"
-            }
-          },
-          {
-            "text_de": "mit dem Heiligen Geist,",
-            "__massEditorPairKeys": {
-              "text_de": "31:text"
-            }
-          },
-          {
-            "text_de": "zur Ehre Gottes des Vaters. Amen.",
-            "__massEditorPairKeys": {
-              "text_de": "32:text"
+              "text_de": "14:text"
             }
           }
         ],
@@ -6708,434 +6436,262 @@
         "variants": {
           "A": {
             "label": {
-              "de": "Großes Glaubensbekenntnis"
+              "de": "Apostolisches Glaubensbekenntnis"
             },
             "lines": [
               {
-                "rubric_de": "CREDO",
+                "text_de": "Ich glaube an Gott,",
+                "sp_de": "A.",
                 "__massEditorPairKeys": {
-                  "rubric_de": "0:rubric"
+                  "text_de": "0:text"
                 }
               },
               {
-                "text_de": "An Hochfesten und bei anderen festlichen Gottesdiensten.",
+                "text_de": "den Vater, den Allmächtigen,<br>den Schöpfer des Himmels und der Erde,",
                 "__massEditorPairKeys": {
                   "text_de": "1:text"
                 }
               },
               {
-                "text_de": "(P.: Wir sprechen das Große Glaubensbekenntnis.)",
+                "text_de": "und an Jesus Christus,<br>seinen eingeborenen Sohn, unsern Herrn,",
                 "__massEditorPairKeys": {
                   "text_de": "2:text"
                 }
               },
               {
-                "text_de": "Wir glauben an den einen Gott,",
+                "rubric_de": "Zu den folgenden Worten (bis zu „Jungfrau Maria“) verbeugen sich alle.",
                 "__massEditorPairKeys": {
-                  "text_de": "3:text"
+                  "rubric_de": "3:rubric"
                 },
-                "sp_de": "A."
+                "rubricInset_de": true
               },
               {
-                "text_de": "den Vater, den Allmächtigen,",
+                "text_de": "empfangen durch den Heiligen Geist,<br>geboren von der Jungfrau Maria,",
                 "__massEditorPairKeys": {
                   "text_de": "4:text"
                 }
               },
               {
-                "text_de": "der alles geschaffen hat, Himmel und Erde,",
+                "text_de": "gelitten unter Pontius Pilatus,",
                 "__massEditorPairKeys": {
                   "text_de": "5:text"
                 }
               },
               {
-                "text_de": "die sichtbare und die unsichtbare Welt.",
+                "text_de": "gekreuzigt, gestorben und begraben,",
                 "__massEditorPairKeys": {
                   "text_de": "6:text"
                 }
               },
               {
-                "text_de": "Und an den einen Herrn Jesus Christus,",
+                "text_de": "hinab gestiegen in das Reich des Todes,<br>am dritten Tage auferstanden von den Toten,",
                 "__massEditorPairKeys": {
                   "text_de": "7:text"
                 }
               },
               {
-                "text_de": "Gottes eingeborenen Sohn,",
+                "text_de": "aufgefahren in den Himmel;<br>er sitzt zur Rechten Gottes,<br>des allmächtigen Vaters;",
                 "__massEditorPairKeys": {
                   "text_de": "8:text"
                 }
               },
               {
-                "text_de": "aus dem Vater geboren vor aller Zeit:",
+                "text_de": "von dort wird er kommen,<br>zu richten die Lebenden und die Toten.",
                 "__massEditorPairKeys": {
                   "text_de": "9:text"
                 }
               },
               {
-                "text_de": "Gott von Gott, Licht vom Licht,",
+                "text_de": "Ich glaube an den Heiligen Geist,",
                 "__massEditorPairKeys": {
                   "text_de": "10:text"
                 }
               },
               {
-                "text_de": "wahrer Gott vom wahren Gott,",
+                "text_de": "die heilige katholische Kirche,<br>Gemeinschaft der Heiligen,",
                 "__massEditorPairKeys": {
                   "text_de": "11:text"
                 }
               },
               {
-                "text_de": "gezeugt, nicht geschaffen,",
+                "text_de": "Vergebung der Sünden,<br>Auferstehung der Toten",
                 "__massEditorPairKeys": {
                   "text_de": "12:text"
                 }
               },
               {
-                "text_de": "eines Wesens mit dem Vater;",
+                "text_de": "und das ewige Leben.",
                 "__massEditorPairKeys": {
                   "text_de": "13:text"
                 }
               },
               {
-                "text_de": "durch ihn ist alles geschaffen.",
+                "text_de": "Amen.",
                 "__massEditorPairKeys": {
                   "text_de": "14:text"
-                }
-              },
-              {
-                "text_de": "Für uns Menschen und zu unserem Heil",
-                "__massEditorPairKeys": {
-                  "text_de": "15:text"
-                }
-              },
-              {
-                "text_de": "ist er vom Himmel gekommen,",
-                "__massEditorPairKeys": {
-                  "text_de": "16:text"
-                }
-              },
-              {
-                "text_de": "Zu den folgenden Worten (bis zu „Mensch geworden“) verbeugen sich alle.",
-                "__massEditorPairKeys": {
-                  "text_de": "17:text"
-                }
-              },
-              {
-                "text_de": "hat Fleisch angenommen",
-                "__massEditorPairKeys": {
-                  "text_de": "18:text"
-                }
-              },
-              {
-                "text_de": "durch den Heiligen Geist",
-                "__massEditorPairKeys": {
-                  "text_de": "19:text"
-                }
-              },
-              {
-                "text_de": "von der Jungfrau Maria",
-                "__massEditorPairKeys": {
-                  "text_de": "20:text"
-                }
-              },
-              {
-                "text_de": "und ist Mensch geworden.",
-                "__massEditorPairKeys": {
-                  "text_de": "21:text"
-                }
-              },
-              {
-                "text_de": "Er wurde für uns gekreuzigt",
-                "__massEditorPairKeys": {
-                  "text_de": "22:text"
-                }
-              },
-              {
-                "text_de": "unter Pontius Pilatus,",
-                "__massEditorPairKeys": {
-                  "text_de": "23:text"
-                }
-              },
-              {
-                "text_de": "hat gelitten und ist begraben worden,",
-                "__massEditorPairKeys": {
-                  "text_de": "24:text"
-                }
-              },
-              {
-                "text_de": "ist am dritten Tage auferstanden",
-                "__massEditorPairKeys": {
-                  "text_de": "25:text"
-                }
-              },
-              {
-                "text_de": "nach der Schrift",
-                "__massEditorPairKeys": {
-                  "text_de": "26:text"
-                }
-              },
-              {
-                "text_de": "und aufgefahren in den Himmel.",
-                "__massEditorPairKeys": {
-                  "text_de": "27:text"
-                }
-              },
-              {
-                "text_de": "Er sitzt zur Rechten des Vaters",
-                "__massEditorPairKeys": {
-                  "text_de": "28:text"
-                }
-              },
-              {
-                "text_de": "und wird wiederkommen in Herrlichkeit,",
-                "__massEditorPairKeys": {
-                  "text_de": "29:text"
-                }
-              },
-              {
-                "text_de": "zu richten die Lebenden und die Toten;",
-                "__massEditorPairKeys": {
-                  "text_de": "30:text"
-                }
-              },
-              {
-                "text_de": "seiner Herrschaft wird kein Ende sein.",
-                "__massEditorPairKeys": {
-                  "text_de": "31:text"
-                }
-              },
-              {
-                "text_de": "Wir glauben an den Heiligen Geist,",
-                "__massEditorPairKeys": {
-                  "text_de": "32:text"
-                }
-              },
-              {
-                "text_de": "der Herr ist und lebendig macht,",
-                "__massEditorPairKeys": {
-                  "text_de": "33:text"
-                }
-              },
-              {
-                "text_de": "der aus dem Vater und dem Sohn hervorgeht,",
-                "__massEditorPairKeys": {
-                  "text_de": "34:text"
-                }
-              },
-              {
-                "text_de": "der mit dem Vater und dem Sohn",
-                "__massEditorPairKeys": {
-                  "text_de": "35:text"
-                }
-              },
-              {
-                "text_de": "angebetet und verherrlicht wird,",
-                "__massEditorPairKeys": {
-                  "text_de": "36:text"
-                }
-              },
-              {
-                "text_de": "der gesprochen hat durch die Propheten,",
-                "__massEditorPairKeys": {
-                  "text_de": "37:text"
-                }
-              },
-              {
-                "text_de": "und die eine, heilige, katholische",
-                "__massEditorPairKeys": {
-                  "text_de": "38:text"
-                }
-              },
-              {
-                "text_de": "und apostolische Kirche.",
-                "__massEditorPairKeys": {
-                  "text_de": "39:text"
-                }
-              },
-              {
-                "text_de": "Wir bekennen die eine Taufe",
-                "__massEditorPairKeys": {
-                  "text_de": "40:text"
-                }
-              },
-              {
-                "text_de": "zur Vergebung der Sünden.",
-                "__massEditorPairKeys": {
-                  "text_de": "41:text"
-                }
-              },
-              {
-                "text_de": "Wir erwarten die Auferstehung der Toten",
-                "__massEditorPairKeys": {
-                  "text_de": "42:text"
-                }
-              },
-              {
-                "text_de": "und das Leben der kommenden Welt. Amen.",
-                "__massEditorPairKeys": {
-                  "text_de": "43:text"
                 }
               }
             ]
           },
           "B": {
             "label": {
-              "de": "Apostolisches Glaubensbekenntnis"
+              "de": "Großes Glaubensbekenntnis"
             },
             "lines": [
               {
-                "text_de": "An Stelle des Großen Glaubensbekenntnisses kann das",
+                "text_de": "Wir glauben an den einen Gott,",
+                "sp_de": "A.",
                 "__massEditorPairKeys": {
                   "text_de": "0:text"
                 }
               },
               {
-                "text_de": "Apostolische Glaubensbekenntnis gebetet werden.",
+                "text_de": "den Vater, den Allmächtigen,",
                 "__massEditorPairKeys": {
                   "text_de": "1:text"
                 }
               },
               {
-                "text_de": "(P.: Wir sprechen das Apostolische Glaubensbekenntnis.)",
+                "text_de": "der alles geschaffen hat, Himmel und Erde,<br>die sichtbare und die unsichtbare Welt.",
                 "__massEditorPairKeys": {
                   "text_de": "2:text"
                 }
               },
               {
-                "text_de": "Ich glaube an Gott,",
+                "text_de": "Und an den einen Herrn Jesus Christus,<br>Gottes eingeborenen Sohn,",
                 "__massEditorPairKeys": {
                   "text_de": "3:text"
-                },
-                "sp_de": "A."
+                }
               },
               {
-                "text_de": "den Vater, den Allmächtigen,",
+                "text_de": "aus dem Vater geboren vor aller Zeit:",
                 "__massEditorPairKeys": {
                   "text_de": "4:text"
                 }
               },
               {
-                "text_de": "den Schöpfer des Himmels und der Erde,",
+                "text_de": "Gott von Gott, Licht vom Licht,",
                 "__massEditorPairKeys": {
                   "text_de": "5:text"
                 }
               },
               {
-                "text_de": "und an Jesus Christus,",
+                "text_de": "wahrer Gott vom wahren Gott,<br>gezeugt, nicht geschaffen,",
                 "__massEditorPairKeys": {
                   "text_de": "6:text"
                 }
               },
               {
-                "text_de": "seinen eingeborenen Sohn, unsern Herrn,",
+                "text_de": "eines Wesens mit dem Vater;<br>durch ihn ist alles geschaffen.",
                 "__massEditorPairKeys": {
                   "text_de": "7:text"
                 }
               },
               {
-                "text_de": "Zu den folgenden Worten (bis zu „Jungfrau Maria“) verbeugen sich alle.",
+                "text_de": "Für uns Menschen und zu unserem Heil",
                 "__massEditorPairKeys": {
                   "text_de": "8:text"
                 }
               },
               {
-                "text_de": "empfangen durch den Heiligen Geist,",
+                "text_de": "ist er vom Himmel gekommen,",
                 "__massEditorPairKeys": {
                   "text_de": "9:text"
                 }
               },
               {
-                "text_de": "geboren von der Jungfrau Maria,",
+                "rubric_de": "Zu den folgenden Worten (bis zu „Mensch geworden“) verbeugen sich alle.",
                 "__massEditorPairKeys": {
-                  "text_de": "10:text"
-                }
+                  "rubric_de": "10:rubric"
+                },
+                "rubricInset_de": true
               },
               {
-                "text_de": "gelitten unter Pontius Pilatus,",
+                "text_de": "hat Fleisch angenommen<br>durch den Heiligen Geist<br>von der Jungfrau Maria<br>und ist Mensch geworden.",
                 "__massEditorPairKeys": {
                   "text_de": "11:text"
                 }
               },
               {
-                "text_de": "gekreuzigt, gestorben und begraben,",
+                "text_de": "Er wurde für uns gekreuzigt<br>unter Pontius Pilatus,",
                 "__massEditorPairKeys": {
                   "text_de": "12:text"
                 }
               },
               {
-                "text_de": "hinab gestiegen in das Reich des Todes,",
+                "text_de": "hat gelitten und ist begraben worden,",
                 "__massEditorPairKeys": {
                   "text_de": "13:text"
                 }
               },
               {
-                "text_de": "am dritten Tage auferstanden von den Toten,",
+                "text_de": "ist am dritten Tage auferstanden<br>nach der Schrift",
                 "__massEditorPairKeys": {
                   "text_de": "14:text"
                 }
               },
               {
-                "text_de": "aufgefahren in den Himmel;",
+                "text_de": "und aufgefahren in den Himmel.<br>Er sitzt zur Rechten des Vaters",
                 "__massEditorPairKeys": {
                   "text_de": "15:text"
                 }
               },
               {
-                "text_de": "er sitzt zur Rechten Gottes,",
+                "text_de": "und wird wiederkommen in Herrlichkeit,<br>zu richten die Lebenden und die Toten;",
                 "__massEditorPairKeys": {
                   "text_de": "16:text"
                 }
               },
               {
-                "text_de": "des allmächtigen Vaters;",
+                "text_de": "seiner Herrschaft wird kein Ende sein.",
                 "__massEditorPairKeys": {
                   "text_de": "17:text"
                 }
               },
               {
-                "text_de": "von dort wird er kommen,",
+                "text_de": "Wir glauben an den Heiligen Geist,<br>der Herr ist und lebendig macht,",
                 "__massEditorPairKeys": {
                   "text_de": "18:text"
                 }
               },
               {
-                "text_de": "zu richten die Lebenden und die Toten.",
+                "text_de": "der aus dem Vater und dem Sohn hervorgeht,",
                 "__massEditorPairKeys": {
                   "text_de": "19:text"
                 }
               },
               {
-                "text_de": "Ich glaube an den Heiligen Geist,",
+                "text_de": "der mit dem Vater und dem Sohn<br>angebetet und verherrlicht wird,",
                 "__massEditorPairKeys": {
                   "text_de": "20:text"
                 }
               },
               {
-                "text_de": "die heilige katholische Kirche,",
+                "text_de": "der gesprochen hat durch die Propheten,",
                 "__massEditorPairKeys": {
                   "text_de": "21:text"
                 }
               },
               {
-                "text_de": "Gemeinschaft der Heiligen,",
+                "text_de": "und die eine, heilige, katholische<br>und apostolische Kirche.",
                 "__massEditorPairKeys": {
                   "text_de": "22:text"
                 }
               },
               {
-                "text_de": "Vergebung der Sünden,",
+                "text_de": "Wir bekennen die eine Taufe<br>zur Vergebung der Sünden.",
                 "__massEditorPairKeys": {
                   "text_de": "23:text"
                 }
               },
               {
-                "text_de": "Auferstehung der Toten",
+                "text_de": "Wir erwarten die Auferstehung der Toten<br>und das Leben der kommenden Welt.",
                 "__massEditorPairKeys": {
                   "text_de": "24:text"
                 }
               },
               {
-                "text_de": "und das ewige Leben. Amen.",
+                "text_de": "Amen.",
                 "__massEditorPairKeys": {
                   "text_de": "25:text"
                 }
@@ -7191,13 +6747,6 @@
             "rubricInset_de": true
           },
           {
-            "rubric_de": "Der Priester nimmt die Schale mit dem Brot, hält sie über den Altar und spricht leise:",
-            "__massEditorPairKeys": {
-              "rubric_de": "2:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
             "text_de": "Gepriesen bist du, Herr, unser Gott,",
             "__massEditorPairKeys": {
               "text_de": "3:text"
@@ -7240,13 +6789,6 @@
             }
           },
           {
-            "rubric_de": "Der Priester gießt Wein und ein wenig Wasser in den Kelch und spricht leise:",
-            "__massEditorPairKeys": {
-              "rubric_de": "10:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
             "text_de": "Wie das Wasser sich mit dem Wein verbindet",
             "__massEditorPairKeys": {
               "text_de": "11:text"
@@ -7275,13 +6817,6 @@
             "__massEditorPairKeys": {
               "text_de": "15:text"
             }
-          },
-          {
-            "rubric_de": "Der Priester nimmt den Kelch, hält ihn über den Altar und spricht leise:",
-            "__massEditorPairKeys": {
-              "rubric_de": "16:rubric"
-            },
-            "rubricInset_de": true
           },
           {
             "text_de": "Gepriesen bist du Herr, unser Gott,",
@@ -7324,13 +6859,6 @@
             "__massEditorPairKeys": {
               "text_de": "23:text"
             }
-          },
-          {
-            "rubric_de": "Der Priester verneigt sich und spricht leise:",
-            "__massEditorPairKeys": {
-              "rubric_de": "24:rubric"
-            },
-            "rubricInset_de": true
           },
           {
             "text_de": "Herr, wir kommen zu dir mit reumütigem Herzen",
@@ -7490,13 +7018,6 @@
             "rubricInset_de": true
           },
           {
-            "rubric_de": "Der Priester trägt das Gabengebet vor.",
-            "__massEditorPairKeys": {
-              "rubric_de": "50:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
             "text_de": "Amen.",
             "__massEditorPairKeys": {
               "text_de": "51:text"
@@ -7539,370 +7060,599 @@
       ],
       "value": {
         "id": "3.4 lords_prayer",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "de": "Gebet des Herrn"
         },
         "lines": [
           {
-            "text_de": "Kommunion",
+            "text_de": "Dem Wort unseres Herrn und Erlösers gehorsam",
+            "sp_de": "P.",
             "__massEditorPairKeys": {
               "text_de": "0:text"
             }
           },
           {
-            "rubric_de": "GEBET DES HERRN",
+            "text_de": "und getreu seiner göttlichen Weisung,<br>wagen wir zu sprechen:",
             "__massEditorPairKeys": {
-              "rubric_de": "1:rubric"
-            },
-            "rubricInset_de": true
+              "text_de": "1:text"
+            }
           },
           {
-            "text_de": "Dem Wort unseres Herrn und Erlösers gehorsam",
+            "text_de": "Vater unser im Himmel,",
+            "sp_de": "A.",
             "__massEditorPairKeys": {
               "text_de": "2:text"
-            },
-            "sp_de": "P."
+            }
           },
           {
-            "text_de": "und getreu seiner göttlichen Weisung,",
+            "text_de": "geheiligt werde dein Name.",
             "__massEditorPairKeys": {
               "text_de": "3:text"
             }
           },
           {
-            "text_de": "wagen wir zu sprechen:",
+            "text_de": "Dein Reich komme.",
             "__massEditorPairKeys": {
               "text_de": "4:text"
             }
           },
           {
-            "rubric_de": "Oder:",
+            "text_de": "Dein Wille geschehe<br>wie im Himmel, so auf Erden.",
             "__massEditorPairKeys": {
-              "rubric_de": "5:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Lasset uns beten,",
-            "__massEditorPairKeys": {
-              "text_de": "6:text"
-            }
-          },
-          {
-            "text_de": "wie der Herr uns zu beten gelehrt hat.",
-            "__massEditorPairKeys": {
-              "text_de": "7:text"
-            }
-          },
-          {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "8:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Wir heißen Kinder Gottes und sind es.",
-            "__massEditorPairKeys": {
-              "text_de": "9:text"
-            }
-          },
-          {
-            "text_de": "Darum beten wir voll Vertrauen:",
-            "__massEditorPairKeys": {
-              "text_de": "10:text"
-            }
-          },
-          {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "11:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Wir haben den Geist empfangen,",
-            "__massEditorPairKeys": {
-              "text_de": "12:text"
-            }
-          },
-          {
-            "text_de": "der uns zu Kindern Gottes macht.",
-            "__massEditorPairKeys": {
-              "text_de": "13:text"
-            }
-          },
-          {
-            "text_de": "Darum wagen wir zu sprechen:",
-            "__massEditorPairKeys": {
-              "text_de": "14:text"
-            }
-          },
-          {
-            "text_de": "Oder eine andere geeignete Einladung.",
-            "__massEditorPairKeys": {
-              "text_de": "15:text"
-            }
-          },
-          {
-            "text_de": "Diese kann auch der Zeit des Kirchenjahres angepasst werden.",
-            "__massEditorPairKeys": {
-              "text_de": "16:text"
-            }
-          },
-          {
-            "text_de": "Vater unser im Himmel,",
-            "__massEditorPairKeys": {
-              "text_de": "17:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "geheiligt werde dein Name.",
-            "__massEditorPairKeys": {
-              "text_de": "18:text"
-            }
-          },
-          {
-            "text_de": "Dein Reich komme.",
-            "__massEditorPairKeys": {
-              "text_de": "19:text"
-            }
-          },
-          {
-            "text_de": "Dein Wille geschehe",
-            "__massEditorPairKeys": {
-              "text_de": "20:text"
-            }
-          },
-          {
-            "text_de": "wie im Himmel, so auf Erden.",
-            "__massEditorPairKeys": {
-              "text_de": "21:text"
+              "text_de": "5:text"
             }
           },
           {
             "text_de": "Unser tägliches Brot gib uns heute",
             "__massEditorPairKeys": {
-              "text_de": "22:text"
+              "text_de": "6:text"
             }
           },
           {
             "text_de": "und vergib uns unsere Schuld,",
             "__massEditorPairKeys": {
-              "text_de": "23:text"
+              "text_de": "7:text"
             }
           },
           {
             "text_de": "wie auch wir vergeben unseren Schuldigern.",
             "__massEditorPairKeys": {
-              "text_de": "24:text"
+              "text_de": "8:text"
             }
           },
           {
             "text_de": "Und führe uns nicht in Versuchung,",
             "__massEditorPairKeys": {
-              "text_de": "25:text"
+              "text_de": "9:text"
             }
           },
           {
             "text_de": "sondern erlöse uns von dem Bösen.",
             "__massEditorPairKeys": {
-              "text_de": "26:text"
+              "text_de": "10:text"
             }
           },
           {
-            "text_de": "Erlöse uns,",
+            "text_de": "Erlöse uns,<br>Herr, allmächtiger Vater,<br>von allem Bösen",
+            "sp_de": "P.",
             "__massEditorPairKeys": {
-              "text_de": "27:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "Herr, allmächtiger Vater,",
-            "__massEditorPairKeys": {
-              "text_de": "28:text"
-            }
-          },
-          {
-            "text_de": "von allem Bösen",
-            "__massEditorPairKeys": {
-              "text_de": "29:text"
+              "text_de": "11:text"
             }
           },
           {
             "text_de": "und gib Frieden in unseren Tagen.",
             "__massEditorPairKeys": {
-              "text_de": "30:text"
+              "text_de": "12:text"
             }
           },
           {
             "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
             "__massEditorPairKeys": {
-              "text_de": "31:text"
+              "text_de": "13:text"
             }
           },
           {
             "text_de": "und bewahre uns vor Verwirrung und Sünde,",
             "__massEditorPairKeys": {
-              "text_de": "32:text"
+              "text_de": "14:text"
             }
           },
           {
             "text_de": "damit wir voll Zuversicht",
             "__massEditorPairKeys": {
-              "text_de": "33:text"
+              "text_de": "15:text"
             }
           },
           {
             "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
             "__massEditorPairKeys": {
-              "text_de": "34:text"
+              "text_de": "16:text"
             }
           },
           {
-            "text_de": "Denn dein ist das Reich und die Kraft",
+            "text_de": "Denn dein ist das Reich und die Kraft<br>und die Herrlichkeit in Ewigkeit. Amen.",
+            "sp_de": "A.",
             "__massEditorPairKeys": {
-              "text_de": "35:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "und die Herrlichkeit in Ewigkeit. Amen.",
-            "__massEditorPairKeys": {
-              "text_de": "36:text"
-            }
-          },
-          {
-            "rubric_de": "FRIEDENSGEBET",
-            "__massEditorPairKeys": {
-              "rubric_de": "37:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Der Herr hat zu seinen Aposteln gesagt:",
-            "__massEditorPairKeys": {
-              "text_de": "38:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "Frieden hinterlasse ich euch,",
-            "__massEditorPairKeys": {
-              "text_de": "39:text"
-            }
-          },
-          {
-            "text_de": "meinen Frieden gebe ich euch.",
-            "__massEditorPairKeys": {
-              "text_de": "40:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "41:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus,",
-            "__massEditorPairKeys": {
-              "text_de": "42:text"
-            }
-          },
-          {
-            "text_de": "schau nicht auf unsere Sünden,",
-            "__massEditorPairKeys": {
-              "text_de": "43:text"
-            }
-          },
-          {
-            "text_de": "sondern auf den Glauben deiner Kirche",
-            "__massEditorPairKeys": {
-              "text_de": "44:text"
-            }
-          },
-          {
-            "text_de": "und schenke ihr nach deinem Willen",
-            "__massEditorPairKeys": {
-              "text_de": "45:text"
-            }
-          },
-          {
-            "text_de": "Einheit und Frieden.",
-            "__massEditorPairKeys": {
-              "text_de": "46:text"
-            }
-          },
-          {
-            "text_de": "Gebetseinladung und Christusanrede können der Zeit des Kirchenjahres oder dem Anlass",
-            "__massEditorPairKeys": {
-              "text_de": "47:text"
-            }
-          },
-          {
-            "text_de": "angepasst werden. Etwa:",
-            "__massEditorPairKeys": {
-              "text_de": "48:text"
-            }
-          },
-          {
-            "text_de": "In der Weihnachtszeit",
-            "__massEditorPairKeys": {
-              "text_de": "49:text"
-            }
-          },
-          {
-            "text_de": "Als Christus geboren wurde,",
-            "__massEditorPairKeys": {
-              "text_de": "50:text"
-            }
-          },
-          {
-            "text_de": "verkündeten Engel den Frieden auf Erden.",
-            "__massEditorPairKeys": {
-              "text_de": "51:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "52:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus, starker Gott, Friedensfürst, …",
-            "__massEditorPairKeys": {
-              "text_de": "53:text"
-            }
-          },
-          {
-            "text_de": "In der Fastenzeit",
-            "__massEditorPairKeys": {
-              "text_de": "54:text"
-            }
-          },
-          {
-            "text_de": "Christus ist unser Friede und unsere Versöhnung.",
-            "__massEditorPairKeys": {
-              "text_de": "55:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "56:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus, …",
-            "__massEditorPairKeys": {
-              "text_de": "57:text"
+              "text_de": "17:text"
             }
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "de": "Einladung 1"
+            },
+            "lines": [
+              {
+                "text_de": "Dem Wort unseres Herrn und Erlösers gehorsam",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "und getreu seiner göttlichen Weisung,<br>wagen wir zu sprechen:",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Vater unser im Himmel,",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "geheiligt werde dein Name.",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "Dein Reich komme.",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "Dein Wille geschehe<br>wie im Himmel, so auf Erden.",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "Unser tägliches Brot gib uns heute",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und vergib uns unsere Schuld,",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "wie auch wir vergeben unseren Schuldigern.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und führe uns nicht in Versuchung,",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "sondern erlöse uns von dem Bösen.",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              },
+              {
+                "text_de": "Erlöse uns,<br>Herr, allmächtiger Vater,<br>von allem Bösen",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "11:text"
+                }
+              },
+              {
+                "text_de": "und gib Frieden in unseren Tagen.",
+                "__massEditorPairKeys": {
+                  "text_de": "12:text"
+                }
+              },
+              {
+                "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
+                "__massEditorPairKeys": {
+                  "text_de": "13:text"
+                }
+              },
+              {
+                "text_de": "und bewahre uns vor Verwirrung und Sünde,",
+                "__massEditorPairKeys": {
+                  "text_de": "14:text"
+                }
+              },
+              {
+                "text_de": "damit wir voll Zuversicht",
+                "__massEditorPairKeys": {
+                  "text_de": "15:text"
+                }
+              },
+              {
+                "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
+                "__massEditorPairKeys": {
+                  "text_de": "16:text"
+                }
+              },
+              {
+                "text_de": "Denn dein ist das Reich und die Kraft<br>und die Herrlichkeit in Ewigkeit. Amen.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "17:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "de": "Einladung 2"
+            },
+            "lines": [
+              {
+                "text_de": "Lasset uns beten,",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "wie der Herr uns zu beten gelehrt hat.",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Vater unser im Himmel,",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "geheiligt werde dein Name.",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "Dein Reich komme.",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "Dein Wille geschehe<br>wie im Himmel, so auf Erden.",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "Unser tägliches Brot gib uns heute",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und vergib uns unsere Schuld,",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "wie auch wir vergeben unseren Schuldigern.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und führe uns nicht in Versuchung,",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "sondern erlöse uns von dem Bösen.",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              },
+              {
+                "text_de": "Erlöse uns,<br>Herr, allmächtiger Vater,<br>von allem Bösen",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "11:text"
+                }
+              },
+              {
+                "text_de": "und gib Frieden in unseren Tagen.",
+                "__massEditorPairKeys": {
+                  "text_de": "12:text"
+                }
+              },
+              {
+                "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
+                "__massEditorPairKeys": {
+                  "text_de": "13:text"
+                }
+              },
+              {
+                "text_de": "und bewahre uns vor Verwirrung und Sünde,",
+                "__massEditorPairKeys": {
+                  "text_de": "14:text"
+                }
+              },
+              {
+                "text_de": "damit wir voll Zuversicht",
+                "__massEditorPairKeys": {
+                  "text_de": "15:text"
+                }
+              },
+              {
+                "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
+                "__massEditorPairKeys": {
+                  "text_de": "16:text"
+                }
+              },
+              {
+                "text_de": "Denn dein ist das Reich und die Kraft<br>und die Herrlichkeit in Ewigkeit. Amen.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "17:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "de": "Einladung 3"
+            },
+            "lines": [
+              {
+                "text_de": "Wir heißen Kinder Gottes und sind es.",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "Darum beten wir voll Vertrauen:",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Vater unser im Himmel,",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "geheiligt werde dein Name.",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "Dein Reich komme.",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "Dein Wille geschehe<br>wie im Himmel, so auf Erden.",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "Unser tägliches Brot gib uns heute",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und vergib uns unsere Schuld,",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "wie auch wir vergeben unseren Schuldigern.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und führe uns nicht in Versuchung,",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "sondern erlöse uns von dem Bösen.",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              },
+              {
+                "text_de": "Erlöse uns,<br>Herr, allmächtiger Vater,<br>von allem Bösen",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "11:text"
+                }
+              },
+              {
+                "text_de": "und gib Frieden in unseren Tagen.",
+                "__massEditorPairKeys": {
+                  "text_de": "12:text"
+                }
+              },
+              {
+                "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
+                "__massEditorPairKeys": {
+                  "text_de": "13:text"
+                }
+              },
+              {
+                "text_de": "und bewahre uns vor Verwirrung und Sünde,",
+                "__massEditorPairKeys": {
+                  "text_de": "14:text"
+                }
+              },
+              {
+                "text_de": "damit wir voll Zuversicht",
+                "__massEditorPairKeys": {
+                  "text_de": "15:text"
+                }
+              },
+              {
+                "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
+                "__massEditorPairKeys": {
+                  "text_de": "16:text"
+                }
+              },
+              {
+                "text_de": "Denn dein ist das Reich und die Kraft<br>und die Herrlichkeit in Ewigkeit. Amen.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "17:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "de": "Einladung 4"
+            },
+            "lines": [
+              {
+                "text_de": "Wir haben den Geist empfangen,",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "der uns zu Kindern Gottes macht.<br>Darum wagen wir zu sprechen:",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Vater unser im Himmel,",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "geheiligt werde dein Name.",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "Dein Reich komme.",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "Dein Wille geschehe<br>wie im Himmel, so auf Erden.",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "Unser tägliches Brot gib uns heute",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und vergib uns unsere Schuld,",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "wie auch wir vergeben unseren Schuldigern.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und führe uns nicht in Versuchung,",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "sondern erlöse uns von dem Bösen.",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              },
+              {
+                "text_de": "Erlöse uns,<br>Herr, allmächtiger Vater,<br>von allem Bösen",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "11:text"
+                }
+              },
+              {
+                "text_de": "und gib Frieden in unseren Tagen.",
+                "__massEditorPairKeys": {
+                  "text_de": "12:text"
+                }
+              },
+              {
+                "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
+                "__massEditorPairKeys": {
+                  "text_de": "13:text"
+                }
+              },
+              {
+                "text_de": "und bewahre uns vor Verwirrung und Sünde,",
+                "__massEditorPairKeys": {
+                  "text_de": "14:text"
+                }
+              },
+              {
+                "text_de": "damit wir voll Zuversicht",
+                "__massEditorPairKeys": {
+                  "text_de": "15:text"
+                }
+              },
+              {
+                "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
+                "__massEditorPairKeys": {
+                  "text_de": "16:text"
+                }
+              },
+              {
+                "text_de": "Denn dein ist das Reich und die Kraft<br>und die Herrlichkeit in Ewigkeit. Amen.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "17:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -7911,331 +7661,366 @@
       ],
       "value": {
         "id": "3.5 peace",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "de": "Friedensgebet und Friedensgruß"
         },
         "lines": [
           {
-            "text_de": "Komm uns zu Hilfe mit deinem Erbarmen",
+            "text_de": "Der Herr hat zu seinen Aposteln gesagt:",
+            "sp_de": "P.",
             "__massEditorPairKeys": {
               "text_de": "0:text"
             }
           },
           {
-            "text_de": "und bewahre uns vor Verwirrung und Sünde,",
+            "text_de": "Frieden hinterlasse ich euch,",
             "__massEditorPairKeys": {
               "text_de": "1:text"
             }
           },
           {
-            "text_de": "damit wir voll Zuversicht",
+            "text_de": "meinen Frieden gebe ich euch.",
             "__massEditorPairKeys": {
               "text_de": "2:text"
             }
           },
           {
-            "text_de": "das Kommen unseres Erlösers Jesus Christus erwarten.",
+            "text_de": "Deshalb bitten wir:",
             "__massEditorPairKeys": {
               "text_de": "3:text"
             }
           },
           {
-            "text_de": "Denn dein ist das Reich und die Kraft",
-            "__massEditorPairKeys": {
-              "text_de": "4:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "und die Herrlichkeit in Ewigkeit. Amen.",
-            "__massEditorPairKeys": {
-              "text_de": "5:text"
-            }
-          },
-          {
-            "rubric_de": "FRIEDENSGEBET",
-            "__massEditorPairKeys": {
-              "rubric_de": "6:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Der Herr hat zu seinen Aposteln gesagt:",
-            "__massEditorPairKeys": {
-              "text_de": "7:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "Frieden hinterlasse ich euch,",
-            "__massEditorPairKeys": {
-              "text_de": "8:text"
-            }
-          },
-          {
-            "text_de": "meinen Frieden gebe ich euch.",
-            "__massEditorPairKeys": {
-              "text_de": "9:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "10:text"
-            }
-          },
-          {
             "text_de": "Herr Jesus Christus,",
             "__massEditorPairKeys": {
-              "text_de": "11:text"
+              "text_de": "4:text"
             }
           },
           {
             "text_de": "schau nicht auf unsere Sünden,",
             "__massEditorPairKeys": {
-              "text_de": "12:text"
+              "text_de": "5:text"
             }
           },
           {
             "text_de": "sondern auf den Glauben deiner Kirche",
             "__massEditorPairKeys": {
-              "text_de": "13:text"
+              "text_de": "6:text"
             }
           },
           {
-            "text_de": "und schenke ihr nach deinem Willen",
+            "text_de": "und schenke ihr nach deinem Willen<br>Einheit und Frieden.",
             "__massEditorPairKeys": {
-              "text_de": "14:text"
-            }
-          },
-          {
-            "text_de": "Einheit und Frieden.",
-            "__massEditorPairKeys": {
-              "text_de": "15:text"
-            }
-          },
-          {
-            "text_de": "Gebetseinladung und Christusanrede können der Zeit des Kirchenjahres oder dem Anlass",
-            "__massEditorPairKeys": {
-              "text_de": "16:text"
-            }
-          },
-          {
-            "text_de": "angepasst werden. Etwa:",
-            "__massEditorPairKeys": {
-              "text_de": "17:text"
-            }
-          },
-          {
-            "text_de": "In der Weihnachtszeit",
-            "__massEditorPairKeys": {
-              "text_de": "18:text"
-            }
-          },
-          {
-            "text_de": "Als Christus geboren wurde,",
-            "__massEditorPairKeys": {
-              "text_de": "19:text"
-            }
-          },
-          {
-            "text_de": "verkündeten Engel den Frieden auf Erden.",
-            "__massEditorPairKeys": {
-              "text_de": "20:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "21:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus, starker Gott, Friedensfürst, …",
-            "__massEditorPairKeys": {
-              "text_de": "22:text"
-            }
-          },
-          {
-            "text_de": "In der Fastenzeit",
-            "__massEditorPairKeys": {
-              "text_de": "23:text"
-            }
-          },
-          {
-            "text_de": "Christus ist unser Friede und unsere Versöhnung.",
-            "__massEditorPairKeys": {
-              "text_de": "24:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "25:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus, …",
-            "__massEditorPairKeys": {
-              "text_de": "26:text"
-            }
-          },
-          {
-            "text_de": "In der Osterzeit",
-            "__massEditorPairKeys": {
-              "text_de": "27:text"
-            }
-          },
-          {
-            "text_de": "Am Ostertag trat Jesus in die Mitte seiner Jünger",
-            "__massEditorPairKeys": {
-              "text_de": "28:text"
-            }
-          },
-          {
-            "text_de": "und sprach den Friedensgruß.",
-            "__massEditorPairKeys": {
-              "text_de": "29:text"
-            }
-          },
-          {
-            "text_de": "Deshalb bitten wir:",
-            "__massEditorPairKeys": {
-              "text_de": "30:text"
-            }
-          },
-          {
-            "text_de": "Herr Jesus Christus,",
-            "__massEditorPairKeys": {
-              "text_de": "31:text"
-            }
-          },
-          {
-            "text_de": "du Sieger über Sünde und Tod, …",
-            "__massEditorPairKeys": {
-              "text_de": "32:text"
+              "text_de": "7:text"
             }
           },
           {
             "text_de": "Der Friede des Herrn sei allezeit mit euch.",
+            "sp_de": "P.",
             "__massEditorPairKeys": {
-              "text_de": "33:text"
-            },
-            "sp_de": "P."
+              "text_de": "8:text"
+            }
           },
           {
             "text_de": "Und mit deinem Geiste.",
+            "sp_de": "A.",
             "__massEditorPairKeys": {
-              "text_de": "34:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "(D. oder P.: Gebt einander ein Zeichen",
-            "__massEditorPairKeys": {
-              "text_de": "35:text"
+              "text_de": "9:text"
             }
           },
           {
-            "text_de": "des Friedens und der Versöhnung.)",
+            "text_de": "(D. oder P.: Gebt einander ein Zeichen<br>des Friedens und der Versöhnung.)",
             "__massEditorPairKeys": {
-              "text_de": "36:text"
-            }
-          },
-          {
-            "rubric_de": "BRECHUNG DES BROTES UND AGNUS DEI",
-            "__massEditorPairKeys": {
-              "rubric_de": "37:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "rubric_de": "Der Priester bricht die Hostie in mehrere Teile.",
-            "__massEditorPairKeys": {
-              "rubric_de": "38:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Ein kleines Fragment der Hostie senkt er in den Kelch. Dabei spricht er leise:",
-            "__massEditorPairKeys": {
-              "text_de": "39:text"
-            }
-          },
-          {
-            "text_de": "Das Sakrament des Leibes und Blutes Christi",
-            "__massEditorPairKeys": {
-              "text_de": "40:text"
-            }
-          },
-          {
-            "text_de": "schenke uns ewiges Leben.",
-            "__massEditorPairKeys": {
-              "text_de": "41:text"
-            }
-          },
-          {
-            "text_de": "Inzwischen wird der Gesang zur Brotbrechung gesungen:",
-            "__massEditorPairKeys": {
-              "text_de": "42:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "43:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "44:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser.",
-            "__massEditorPairKeys": {
-              "text_de": "45:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "46:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "47:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser.",
-            "__massEditorPairKeys": {
-              "text_de": "48:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "49:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "50:text"
-            }
-          },
-          {
-            "text_de": "gib uns deinen Frieden.",
-            "__massEditorPairKeys": {
-              "text_de": "51:text"
+              "text_de": "10:text"
             }
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "de": "Friedensgebet"
+            },
+            "lines": [
+              {
+                "text_de": "Der Herr hat zu seinen Aposteln gesagt:",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "Frieden hinterlasse ich euch,",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "meinen Frieden gebe ich euch.",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "Deshalb bitten wir:",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "Herr Jesus Christus,",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "schau nicht auf unsere Sünden,",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "sondern auf den Glauben deiner Kirche",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und schenke ihr nach deinem Willen<br>Einheit und Frieden.",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "Der Friede des Herrn sei allezeit mit euch.",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und mit deinem Geiste.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "(D. oder P.: Gebt einander ein Zeichen<br>des Friedens und der Versöhnung.)",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "de": "Weihnachtszeit"
+            },
+            "lines": [
+              {
+                "text_de": "Als Christus geboren wurde,",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "verkündeten Engel den Frieden auf Erden.",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Deshalb bitten wir:",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "Herr Jesus Christus, starker Gott, Friedensfürst, …",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "schau nicht auf unsere Sünden,",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "sondern auf den Glauben deiner Kirche",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "und schenke ihr nach deinem Willen<br>Einheit und Frieden.",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "Der Friede des Herrn sei allezeit mit euch.",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "Und mit deinem Geiste.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "(D. oder P.: Gebt einander ein Zeichen<br>des Friedens und der Versöhnung.)",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "de": "Fastenzeit"
+            },
+            "lines": [
+              {
+                "text_de": "Christus ist unser Friede und unsere Versöhnung.",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "Deshalb bitten wir:",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Herr Jesus Christus, …",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "schau nicht auf unsere Sünden,",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "sondern auf den Glauben deiner Kirche",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "und schenke ihr nach deinem Willen<br>Einheit und Frieden.",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "Der Friede des Herrn sei allezeit mit euch.",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "Und mit deinem Geiste.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "(D. oder P.: Gebt einander ein Zeichen<br>des Friedens und der Versöhnung.)",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "de": "Osterzeit"
+            },
+            "lines": [
+              {
+                "text_de": "Am Ostertag trat Jesus in die Mitte seiner Jünger",
+                "__massEditorPairKeys": {
+                  "text_de": "0:text"
+                }
+              },
+              {
+                "text_de": "und sprach den Friedensgruß.",
+                "__massEditorPairKeys": {
+                  "text_de": "1:text"
+                }
+              },
+              {
+                "text_de": "Deshalb bitten wir:",
+                "__massEditorPairKeys": {
+                  "text_de": "2:text"
+                }
+              },
+              {
+                "text_de": "Herr Jesus Christus,",
+                "__massEditorPairKeys": {
+                  "text_de": "3:text"
+                }
+              },
+              {
+                "text_de": "du Sieger über Sünde und Tod, …",
+                "__massEditorPairKeys": {
+                  "text_de": "4:text"
+                }
+              },
+              {
+                "text_de": "schau nicht auf unsere Sünden,",
+                "__massEditorPairKeys": {
+                  "text_de": "5:text"
+                }
+              },
+              {
+                "text_de": "sondern auf den Glauben deiner Kirche",
+                "__massEditorPairKeys": {
+                  "text_de": "6:text"
+                }
+              },
+              {
+                "text_de": "und schenke ihr nach deinem Willen<br>Einheit und Frieden.",
+                "__massEditorPairKeys": {
+                  "text_de": "7:text"
+                }
+              },
+              {
+                "text_de": "Der Friede des Herrn sei allezeit mit euch.",
+                "sp_de": "P.",
+                "__massEditorPairKeys": {
+                  "text_de": "8:text"
+                }
+              },
+              {
+                "text_de": "Und mit deinem Geiste.",
+                "sp_de": "A.",
+                "__massEditorPairKeys": {
+                  "text_de": "9:text"
+                }
+              },
+              {
+                "text_de": "(D. oder P.: Gebt einander ein Zeichen<br>des Friedens und der Versöhnung.)",
+                "__massEditorPairKeys": {
+                  "text_de": "10:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -8250,334 +8035,39 @@
         },
         "lines": [
           {
-            "text_de": "In der Osterzeit",
+            "text_de": "Lamm Gottes,<br>du nimmst hinweg die Sünde der Welt:",
             "__massEditorPairKeys": {
               "text_de": "0:text"
             }
           },
           {
-            "text_de": "Am Ostertag trat Jesus in die Mitte seiner Jünger",
+            "text_de": "erbarme dich unser.",
             "__massEditorPairKeys": {
               "text_de": "1:text"
             }
           },
           {
-            "text_de": "und sprach den Friedensgruß.",
+            "text_de": "Lamm Gottes,<br>du nimmst hinweg die Sünde der Welt:",
             "__massEditorPairKeys": {
               "text_de": "2:text"
             }
           },
           {
-            "text_de": "Deshalb bitten wir:",
+            "text_de": "erbarme dich unser.",
             "__massEditorPairKeys": {
               "text_de": "3:text"
             }
           },
           {
-            "text_de": "Herr Jesus Christus,",
+            "text_de": "Lamm Gottes,<br>du nimmst hinweg die Sünde der Welt:",
             "__massEditorPairKeys": {
               "text_de": "4:text"
             }
           },
           {
-            "text_de": "du Sieger über Sünde und Tod, …",
-            "__massEditorPairKeys": {
-              "text_de": "5:text"
-            }
-          },
-          {
-            "text_de": "Der Friede des Herrn sei allezeit mit euch.",
-            "__massEditorPairKeys": {
-              "text_de": "6:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "Und mit deinem Geiste.",
-            "__massEditorPairKeys": {
-              "text_de": "7:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "(D. oder P.: Gebt einander ein Zeichen",
-            "__massEditorPairKeys": {
-              "text_de": "8:text"
-            }
-          },
-          {
-            "text_de": "des Friedens und der Versöhnung.)",
-            "__massEditorPairKeys": {
-              "text_de": "9:text"
-            }
-          },
-          {
-            "rubric_de": "BRECHUNG DES BROTES UND AGNUS DEI",
-            "__massEditorPairKeys": {
-              "rubric_de": "10:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "rubric_de": "Der Priester bricht die Hostie in mehrere Teile.",
-            "__massEditorPairKeys": {
-              "rubric_de": "11:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Ein kleines Fragment der Hostie senkt er in den Kelch. Dabei spricht er leise:",
-            "__massEditorPairKeys": {
-              "text_de": "12:text"
-            }
-          },
-          {
-            "text_de": "Das Sakrament des Leibes und Blutes Christi",
-            "__massEditorPairKeys": {
-              "text_de": "13:text"
-            }
-          },
-          {
-            "text_de": "schenke uns ewiges Leben.",
-            "__massEditorPairKeys": {
-              "text_de": "14:text"
-            }
-          },
-          {
-            "text_de": "Inzwischen wird der Gesang zur Brotbrechung gesungen:",
-            "__massEditorPairKeys": {
-              "text_de": "15:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "16:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "17:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser.",
-            "__massEditorPairKeys": {
-              "text_de": "18:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "19:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "20:text"
-            }
-          },
-          {
-            "text_de": "erbarme dich unser.",
-            "__massEditorPairKeys": {
-              "text_de": "21:text"
-            }
-          },
-          {
-            "text_de": "Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "22:text"
-            }
-          },
-          {
-            "text_de": "du nimmst hinweg die Sünde der Welt:",
-            "__massEditorPairKeys": {
-              "text_de": "23:text"
-            }
-          },
-          {
             "text_de": "gib uns deinen Frieden.",
             "__massEditorPairKeys": {
-              "text_de": "24:text"
-            }
-          },
-          {
-            "rubric_de": "STILLES GEBET VOR DER KOMMUNION",
-            "__massEditorPairKeys": {
-              "rubric_de": "25:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Herr Jesus Christus, Sohn des lebendigen Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "26:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "dem Willen des Vaters gehorsam,",
-            "__massEditorPairKeys": {
-              "text_de": "27:text"
-            }
-          },
-          {
-            "text_de": "hast du im Heiligen Geist durch deinen Tod",
-            "__massEditorPairKeys": {
-              "text_de": "28:text"
-            }
-          },
-          {
-            "text_de": "der Welt das Leben geschenkt.",
-            "__massEditorPairKeys": {
-              "text_de": "29:text"
-            }
-          },
-          {
-            "text_de": "Erlöse mich durch deinen Leib und dein Blut",
-            "__massEditorPairKeys": {
-              "text_de": "30:text"
-            }
-          },
-          {
-            "text_de": "von allen Sünden und allem Bösen.",
-            "__massEditorPairKeys": {
-              "text_de": "31:text"
-            }
-          },
-          {
-            "text_de": "Hilf mir, dass ich deine Gebote treu erfülle,",
-            "__massEditorPairKeys": {
-              "text_de": "32:text"
-            }
-          },
-          {
-            "text_de": "und lass nicht zu,",
-            "__massEditorPairKeys": {
-              "text_de": "33:text"
-            }
-          },
-          {
-            "text_de": "dass ich jemals von dir getrennt werde.",
-            "__massEditorPairKeys": {
-              "text_de": "34:text"
-            }
-          },
-          {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "35:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Herr Jesus Christus,",
-            "__massEditorPairKeys": {
-              "text_de": "36:text"
-            }
-          },
-          {
-            "text_de": "der Empfang deines Leibes und Blutes",
-            "__massEditorPairKeys": {
-              "text_de": "37:text"
-            }
-          },
-          {
-            "text_de": "bringe mir nicht Gericht und Verdammnis,",
-            "__massEditorPairKeys": {
-              "text_de": "38:text"
-            }
-          },
-          {
-            "text_de": "sondern Segen und Heil.",
-            "__massEditorPairKeys": {
-              "text_de": "39:text"
-            }
-          },
-          {
-            "rubric_de": "EINLADUNG ZUR KOMMUNION",
-            "__massEditorPairKeys": {
-              "rubric_de": "40:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Seht das Lamm Gottes,",
-            "__massEditorPairKeys": {
-              "text_de": "41:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "text_de": "das hinweg nimmt die Sünde der Welt.",
-            "__massEditorPairKeys": {
-              "text_de": "42:text"
-            }
-          },
-          {
-            "text_de": "Herr, ich bin nicht würdig,",
-            "__massEditorPairKeys": {
-              "text_de": "43:text"
-            },
-            "sp_de": "A."
-          },
-          {
-            "text_de": "dass du eingehst unter mein Dach,",
-            "__massEditorPairKeys": {
-              "text_de": "44:text"
-            }
-          },
-          {
-            "text_de": "aber sprich nur ein Wort,",
-            "__massEditorPairKeys": {
-              "text_de": "45:text"
-            }
-          },
-          {
-            "text_de": "so wird meine Seele gesund.",
-            "__massEditorPairKeys": {
-              "text_de": "46:text"
-            }
-          },
-          {
-            "text_de": "Selig, die zum Hochzeitsmahl des Lammes geladen sind.",
-            "__massEditorPairKeys": {
-              "text_de": "47:text"
-            },
-            "sp_de": "P."
-          },
-          {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "48:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Kostet und seht, wie gut der Herr ist.",
-            "__massEditorPairKeys": {
-              "text_de": "49:text"
-            }
-          },
-          {
-            "rubric_de": "Oder:",
-            "__massEditorPairKeys": {
-              "rubric_de": "50:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
-            "text_de": "Wer von diesem Brot isst, wird in Ewigkeit leben.",
-            "__massEditorPairKeys": {
-              "text_de": "51:text"
-            }
-          },
-          {
-            "text_de": "Oder ein Kommunionvers aus dem Messbuch, vor allem der der Tagesmesse.",
-            "__massEditorPairKeys": {
-              "text_de": "52:text"
+              "text_de": "5:text"
             }
           }
         ]
@@ -8829,13 +8319,6 @@
             "sp_de": "P."
           },
           {
-            "rubric_de": "Der Priester singt oder spricht das Schlussgebet.",
-            "__massEditorPairKeys": {
-              "rubric_de": "37:rubric"
-            },
-            "rubricInset_de": true
-          },
-          {
             "text_de": "Amen.",
             "__massEditorPairKeys": {
               "text_de": "38:text"
@@ -9059,14 +8542,7 @@
         "header": {
           "de": "Schlussgesang"
         },
-        "lines": [
-          {
-            "rubric_de": "Der Priester verehrt den Altar und zieht mit den liturgischen Diensten aus.",
-            "__massEditorPairKeys": {
-              "rubric_de": "0:rubric"
-            }
-          }
-        ]
+        "lines": []
       }
     },
     {
@@ -10877,13 +10353,6 @@
               }
             },
             {
-              "rubric_de": "Der Priester faltet die Hände, verneigt sich und spricht:",
-              "__massEditorPairKeys": {
-                "rubric_de": "canon:supra_quae:7:rubric"
-              },
-              "rubricInset_de": true
-            },
-            {
               "text_de": "Wir bitten dich,",
               "__massEditorPairKeys": {
                 "text_de": "canon:supplices:0:text"
@@ -10931,13 +10400,6 @@
               "__massEditorPairKeys": {
                 "text_de": "canon:supplices:7:text"
               }
-            },
-            {
-              "rubric_de": "Der Priester richtet sich auf, macht das Kreuzzeichen und spricht:",
-              "__massEditorPairKeys": {
-                "rubric_de": "canon:supplices:8:rubric"
-              },
-              "rubricInset_de": true
             },
             {
               "text_de": "erfülle uns mit aller Gnade",

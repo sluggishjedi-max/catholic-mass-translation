@@ -18077,13 +18077,6 @@
                 }
               },
               {
-                "rubric_it": "Il sacerdote, rivolto al popolo, dice:",
-                "__massEditorPairKeys": {
-                  "rubric_it": "7:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "rubric_it": "Nel nome del Padre e del Figlio e dello Spirito Santo.",
                 "__massEditorPairKeys": {
                   "rubric_it": "8:rubric"
@@ -18368,13 +18361,6 @@
                   "text_it": "5:text"
                 },
                 "sp_it": "Tutti"
-              },
-              {
-                "rubric_it": "Il sacerdote, o il diacono o un altro ministro, può introdurre brevemente i fedeli alla",
-                "__massEditorPairKeys": {
-                  "rubric_it": "6:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Messa del giorno.",
@@ -18744,13 +18730,6 @@
                 "sp_it": "Tutti"
               },
               {
-                "rubric_it": "Il sacerdote prosegue:",
-                "__massEditorPairKeys": {
-                  "rubric_it": "15:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Mostraci, Signore, la tua misericordia.",
                 "__massEditorPairKeys": {
                   "text_it": "16:text"
@@ -18917,13 +18896,6 @@
                 "sp_it": "Tutti"
               },
               {
-                "rubric_it": "Il sacerdote:",
-                "__massEditorPairKeys": {
-                  "rubric_it": "18:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Cristo, che sei venuto a chiamare i peccatori,",
                 "__massEditorPairKeys": {
                   "text_it": "19:text"
@@ -18941,13 +18913,6 @@
                   "text_it": "21:text"
                 },
                 "sp_it": "Tutti"
-              },
-              {
-                "rubric_it": "Il sacerdote:",
-                "__massEditorPairKeys": {
-                  "rubric_it": "22:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che siedi alla destra del Padre e intercedi per noi,",
@@ -19008,13 +18973,6 @@
                 "rubricInset_it": true
               },
               {
-                "rubric_it": "1.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "32:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, via che riconduce al Padre, Kýrie, eléison.",
                 "__massEditorPairKeys": {
                   "text_it": "33:text"
@@ -19049,13 +19007,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "38:text"
                 }
-              },
-              {
-                "rubric_it": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "39:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che alla donna peccatrice hai donato la tua misericordia,",
@@ -19106,13 +19057,6 @@
                 }
               },
               {
-                "rubric_it": "3.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "48:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, che non sei venuto a condannare ma a perdonare,",
                 "__massEditorPairKeys": {
                   "text_it": "49:text"
@@ -19153,13 +19097,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "55:text"
                 }
-              },
-              {
-                "rubric_it": "4.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "56:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che sei venuto a cercare chi era perduto, Kýrie, eléison.",
@@ -19204,13 +19141,6 @@
                 }
               },
               {
-                "rubric_it": "5.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "64:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, pienezza di verità e di grazia, Kýrie, eléison.",
                 "__massEditorPairKeys": {
                   "text_it": "65:text"
@@ -19251,13 +19181,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "71:text"
                 }
-              },
-              {
-                "rubric_it": "1.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "72:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che sei venuto nel mondo per salvarci, Kýrie, eléison.",
@@ -19308,13 +19231,6 @@
                 }
               },
               {
-                "rubric_it": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "81:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, difensore dei poveri, Kýrie, eléison.",
                 "__massEditorPairKeys": {
                   "text_it": "82:text"
@@ -19349,13 +19265,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "87:text"
                 }
-              },
-              {
-                "rubric_it": "3.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "88:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che vieni a visitare il tuo popolo nella pace, Kýrie, eléison.",
@@ -19398,13 +19307,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "95:text"
                 }
-              },
-              {
-                "rubric_it": "1.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "96:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, Figlio di Dio, che nascendo da Maria Vergine",
@@ -19461,13 +19363,6 @@
                 }
               },
               {
-                "rubric_it": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "106:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, re della pace, Kýrie, eléison.",
                 "__massEditorPairKeys": {
                   "text_it": "107:text"
@@ -19508,13 +19403,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "113:text"
                 }
-              },
-              {
-                "rubric_it": "1.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "114:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che ci inviti al perdono fraterno",
@@ -19571,13 +19459,6 @@
                 }
               },
               {
-                "rubric_it": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "124:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, che nell’acqua e nello Spirito",
                 "__massEditorPairKeys": {
                   "text_it": "125:text"
@@ -19630,13 +19511,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "133:text"
                 }
-              },
-              {
-                "rubric_it": "3.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "134:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che fai passare dalla morte alla vita",
@@ -19699,13 +19573,6 @@
                 }
               },
               {
-                "rubric_it": "1.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "145:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "Signore, nostra pace, Kýrie, eléison.",
                 "__massEditorPairKeys": {
                   "text_it": "146:text"
@@ -19740,13 +19607,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "151:text"
                 }
-              },
-              {
-                "rubric_it": "2.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "152:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che sei l’eterno sacerdote della nuova alleanza,",
@@ -19801,13 +19661,6 @@
                 "__massEditorPairKeys": {
                   "text_it": "161:text"
                 }
-              },
-              {
-                "rubric_it": "3.",
-                "__massEditorPairKeys": {
-                  "rubric_it": "162:rubric"
-                },
-                "rubricInset_it": true
               },
               {
                 "text_it": "Signore, che asceso alla destra del Padre ci fai dono del tuo Spirito,",
@@ -19963,115 +19816,6 @@
             "__massEditorPairKeys": {
               "text_it": "14:text"
             }
-          },
-          {
-            "rubric_it": "Poi, quando è prescritto, si canta o si proclama l’Inno:",
-            "__massEditorPairKeys": {
-              "rubric_it": "15:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Gloria a Dio nell’alto dei cieli",
-            "__massEditorPairKeys": {
-              "text_it": "16:text"
-            }
-          },
-          {
-            "text_it": "e pace in terra agli uomini, amati dal Signore.",
-            "__massEditorPairKeys": {
-              "text_it": "17:text"
-            }
-          },
-          {
-            "text_it": "Noi ti lodiamo, ti benediciamo,",
-            "__massEditorPairKeys": {
-              "text_it": "18:text"
-            }
-          },
-          {
-            "text_it": "ti adoriamo, ti glorifichiamo,",
-            "__massEditorPairKeys": {
-              "text_it": "19:text"
-            }
-          },
-          {
-            "text_it": "ti rendiamo grazie per la tua gloria immensa,",
-            "__massEditorPairKeys": {
-              "text_it": "20:text"
-            }
-          },
-          {
-            "text_it": "Signore Dio, Re del cielo,",
-            "__massEditorPairKeys": {
-              "text_it": "21:text"
-            }
-          },
-          {
-            "text_it": "Dio Padre onnipotente.",
-            "__massEditorPairKeys": {
-              "text_it": "22:text"
-            }
-          },
-          {
-            "text_it": "Signore, Figlio unigenito, Gesù Cristo,",
-            "__massEditorPairKeys": {
-              "text_it": "23:text"
-            }
-          },
-          {
-            "text_it": "Signore Dio, Agnello di Dio, Figlio del Padre,",
-            "__massEditorPairKeys": {
-              "text_it": "24:text"
-            }
-          },
-          {
-            "text_it": "tu che togli i peccati del mondo, abbi pietà di noi;",
-            "__massEditorPairKeys": {
-              "text_it": "25:text"
-            }
-          },
-          {
-            "text_it": "tu che togli i peccati del mondo, accogli la nostra supplica;",
-            "__massEditorPairKeys": {
-              "text_it": "26:text"
-            }
-          },
-          {
-            "text_it": "tu che siedi alla destra del Padre, abbi pietà di noi.",
-            "__massEditorPairKeys": {
-              "text_it": "27:text"
-            }
-          },
-          {
-            "text_it": "Perché tu solo il Santo,",
-            "__massEditorPairKeys": {
-              "text_it": "28:text"
-            }
-          },
-          {
-            "text_it": "tu solo il Signore, tu solo l’Altissimo, Gesù Cristo,",
-            "__massEditorPairKeys": {
-              "text_it": "29:text"
-            }
-          },
-          {
-            "text_it": "con lo Spirito Santo:",
-            "__massEditorPairKeys": {
-              "text_it": "30:text"
-            }
-          },
-          {
-            "text_it": "nella gloria di Dio Padre.",
-            "__massEditorPairKeys": {
-              "text_it": "31:text"
-            }
-          },
-          {
-            "text_it": "Amen.",
-            "__massEditorPairKeys": {
-              "text_it": "32:text"
-            }
           }
         ]
       }
@@ -20082,225 +19826,287 @@
       ],
       "value": {
         "id": "1.5 gloria",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "it": "Gloria"
         },
         "lines": [
           {
-            "text_it": "Oppure in canto:",
+            "text_it": "Gloria a Dio nell’alto dei cieli",
             "__massEditorPairKeys": {
               "text_it": "0:text"
             }
           },
           {
-            "text_it": "Glória in excélsis Deo",
+            "text_it": "e pace in terra agli uomini, amati dal Signore.",
             "__massEditorPairKeys": {
               "text_it": "1:text"
             }
           },
           {
-            "text_it": "et in terra pax homínibus bonae voluntátis.",
+            "text_it": "Noi ti lodiamo, ti benediciamo,",
             "__massEditorPairKeys": {
               "text_it": "2:text"
             }
           },
           {
-            "text_it": "Laudámus te, benedícimus te,",
+            "text_it": "ti adoriamo, ti glorifichiamo,",
             "__massEditorPairKeys": {
               "text_it": "3:text"
             }
           },
           {
-            "text_it": "adorámus te, glorificámus te,",
+            "text_it": "ti rendiamo grazie per la tua gloria immensa,",
             "__massEditorPairKeys": {
               "text_it": "4:text"
             }
           },
           {
-            "text_it": "grátias ágimus tibi propter magnam glóriam tuam,",
+            "text_it": "Signore Dio, Re del cielo,",
             "__massEditorPairKeys": {
               "text_it": "5:text"
             }
           },
           {
-            "text_it": "Dómine Deus, Rex caeléstis,",
+            "text_it": "Dio Padre onnipotente.",
             "__massEditorPairKeys": {
               "text_it": "6:text"
             }
           },
           {
-            "text_it": "Deus Pater omnípotens.",
+            "text_it": "Signore, Figlio unigenito, Gesù Cristo,",
             "__massEditorPairKeys": {
               "text_it": "7:text"
             }
           },
           {
-            "text_it": "Dómine Fili Unigénite, Iesu Christe,",
+            "text_it": "Signore Dio, Agnello di Dio, Figlio del Padre,",
             "__massEditorPairKeys": {
               "text_it": "8:text"
             }
           },
           {
-            "text_it": "Dómine Deus, Agnus Dei, Fílius Patris,",
+            "text_it": "tu che togli i peccati del mondo, abbi pietà di noi;",
             "__massEditorPairKeys": {
               "text_it": "9:text"
             }
           },
           {
-            "text_it": "qui tollis peccáta mundi, miserére nobis;",
+            "text_it": "tu che togli i peccati del mondo, accogli la nostra supplica;",
             "__massEditorPairKeys": {
               "text_it": "10:text"
             }
           },
           {
-            "text_it": "qui tollis peccáta mundi, súscipe deprecatiónem nostram.",
+            "text_it": "tu che siedi alla destra del Padre, abbi pietà di noi.",
             "__massEditorPairKeys": {
               "text_it": "11:text"
             }
           },
           {
-            "text_it": "Qui sedes ad déxteram Patris, miserére nobis.",
+            "text_it": "Perché tu solo il Santo,<br>tu solo il Signore, tu solo l’Altissimo, Gesù Cristo,",
             "__massEditorPairKeys": {
               "text_it": "12:text"
             }
           },
           {
-            "text_it": "Quóniam tu solus Sanctus, tu solus Dóminus, tu solus Altíssimus,",
+            "text_it": "con lo Spirito Santo:<br>nella gloria di Dio Padre.",
             "__massEditorPairKeys": {
               "text_it": "13:text"
             }
           },
           {
-            "text_it": "Iesu Christe, cum Sancto Spíritu: in glória Dei Patris.",
+            "text_it": "Amen.",
             "__massEditorPairKeys": {
               "text_it": "14:text"
             }
-          },
-          {
-            "text_it": "Amen.",
-            "__massEditorPairKeys": {
-              "text_it": "15:text"
-            }
-          },
-          {
-            "rubric_it": "Terminato l’inno, il sacerdote, a mani giunte, dice:",
-            "__massEditorPairKeys": {
-              "rubric_it": "16:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Preghiamo.",
-            "__massEditorPairKeys": {
-              "text_it": "17:text"
-            }
-          },
-          {
-            "text_it": "E tutti, insieme con il sacerdote, pregano in silenzio per qualche momento. Quindi il",
-            "__massEditorPairKeys": {
-              "text_it": "18:text"
-            }
-          },
-          {
-            "text_it": "sacerdote, con le braccia allargate, dice o canta la Colletta. La colletta termina con la",
-            "__massEditorPairKeys": {
-              "text_it": "19:text"
-            }
-          },
-          {
-            "text_it": "conclusione lunga:",
-            "__massEditorPairKeys": {
-              "text_it": "20:text"
-            }
-          },
-          {
-            "text_it": "– se è rivolta al Padre:",
-            "__massEditorPairKeys": {
-              "text_it": "21:text"
-            }
-          },
-          {
-            "text_it": "Per il nostro Signore Gesù Cristo,",
-            "__massEditorPairKeys": {
-              "text_it": "22:text"
-            }
-          },
-          {
-            "text_it": "tuo Figlio, che è Dio, e vive e regna con te,",
-            "__massEditorPairKeys": {
-              "text_it": "23:text"
-            }
-          },
-          {
-            "text_it": "nell’unità dello Spirito Santo,",
-            "__massEditorPairKeys": {
-              "text_it": "24:text"
-            }
-          },
-          {
-            "text_it": "per tutti i secoli dei secoli.",
-            "__massEditorPairKeys": {
-              "text_it": "25:text"
-            }
-          },
-          {
-            "text_it": "– se è rivolta al Padre, ma verso la fine dell’orazione si fa menzione del Figlio:",
-            "__massEditorPairKeys": {
-              "text_it": "26:text"
-            }
-          },
-          {
-            "text_it": "Egli è Dio, e vive e regna con te,",
-            "__massEditorPairKeys": {
-              "text_it": "27:text"
-            }
-          },
-          {
-            "text_it": "nell’unità dello Spirito Santo,",
-            "__massEditorPairKeys": {
-              "text_it": "28:text"
-            }
-          },
-          {
-            "text_it": "per tutti i secoli dei secoli.",
-            "__massEditorPairKeys": {
-              "text_it": "29:text"
-            }
-          },
-          {
-            "text_it": "– se è rivolta al Figlio:",
-            "__massEditorPairKeys": {
-              "text_it": "30:text"
-            }
-          },
-          {
-            "text_it": "Tu sei Dio, e vivi e regni con Dio Padre,",
-            "__massEditorPairKeys": {
-              "text_it": "31:text"
-            }
-          },
-          {
-            "text_it": "nell’unità dello Spirito Santo,",
-            "__massEditorPairKeys": {
-              "text_it": "32:text"
-            }
-          },
-          {
-            "text_it": "per tutti i secoli dei secoli.",
-            "__massEditorPairKeys": {
-              "text_it": "33:text"
-            }
-          },
-          {
-            "text_it": "Amen.",
-            "__massEditorPairKeys": {
-              "text_it": "34:text"
-            },
-            "sp_it": "Tutti"
           }
         ],
-        "if": "sunday"
+        "if": "sunday",
+        "variants": {
+          "A": {
+            "label": {
+              "it": "Gloria"
+            },
+            "lines": [
+              {
+                "text_it": "Gloria a Dio nell’alto dei cieli",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "e pace in terra agli uomini, amati dal Signore.",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Noi ti lodiamo, ti benediciamo,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "ti adoriamo, ti glorifichiamo,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "ti rendiamo grazie per la tua gloria immensa,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "Signore Dio, Re del cielo,",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dio Padre onnipotente.",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "Signore, Figlio unigenito, Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "Signore Dio, Agnello di Dio, Figlio del Padre,",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "tu che togli i peccati del mondo, abbi pietà di noi;",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "tu che togli i peccati del mondo, accogli la nostra supplica;",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "tu che siedi alla destra del Padre, abbi pietà di noi.",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "Perché tu solo il Santo,<br>tu solo il Signore, tu solo l’Altissimo, Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "con lo Spirito Santo:<br>nella gloria di Dio Padre.",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "it": "Gloria in latino"
+            },
+            "lines": [
+              {
+                "text_it": "Glória in excélsis Deo",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "et in terra pax homínibus bonae voluntátis.",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Laudámus te, benedícimus te,<br>adorámus te, glorificámus te,<br>grátias ágimus tibi propter magnam glóriam tuam,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "Dómine Deus, Rex caeléstis,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "Deus Pater omnípotens.",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "Dómine Fili Unigénite, Iesu Christe,",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dómine Deus, Agnus Dei, Fílius Patris,",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "qui tollis peccáta mundi, miserére nobis;",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "qui tollis peccáta mundi, súscipe deprecatiónem nostram.",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "Qui sedes ad déxteram Patris, miserére nobis.",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "Quóniam tu solus Sanctus, tu solus Dóminus, tu solus Altíssimus,",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Iesu Christe, cum Sancto Spíritu: in glória Dei Patris.",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -20511,536 +20317,420 @@
         "variants": {
           "A": {
             "label": {
-              "it": "Simbolo niceno-costantinopolitano"
+              "it": "Simbolo degli Apostoli"
             },
             "lines": [
               {
-                "rubric_it": "Quando è prescritto, si proclama o si canta il Simbolo o Professione di Fede:",
+                "text_it": "Io credo in Dio Padre onnipotente,",
                 "__massEditorPairKeys": {
-                  "rubric_it": "0:rubric"
+                  "text_it": "0:text"
                 }
               },
               {
-                "text_it": "Credo in un solo Dio Padre onnipotente,",
+                "text_it": "creatore del cielo e della terra;",
                 "__massEditorPairKeys": {
                   "text_it": "1:text"
                 }
               },
               {
-                "text_it": "creatore del cielo e della terra,",
+                "text_it": "e in Gesù Cristo, suo unico Figlio, nostro Signore,",
                 "__massEditorPairKeys": {
                   "text_it": "2:text"
                 }
               },
               {
-                "text_it": "di tutte le cose visibili e invisibili.",
+                "rubric_it": "Alle parole il quale fu concepito... fino a Maria Vergine, tutti si inchinano.",
                 "__massEditorPairKeys": {
-                  "text_it": "3:text"
-                }
+                  "rubric_it": "3:rubric"
+                },
+                "rubricInset_it": true
               },
               {
-                "text_it": "Credo in un solo Signore, Gesù Cristo,",
+                "text_it": "il quale fu concepito di Spirito Santo,<br>nacque da Maria Vergine,",
                 "__massEditorPairKeys": {
                   "text_it": "4:text"
                 }
               },
               {
-                "text_it": "unigenito Figlio di Dio,",
+                "text_it": "patì sotto Ponzio Pilato,",
                 "__massEditorPairKeys": {
                   "text_it": "5:text"
                 }
               },
               {
-                "text_it": "nato dal Padre prima di tutti i secoli:",
+                "text_it": "fu crocifisso, morì e fu sepolto;",
                 "__massEditorPairKeys": {
                   "text_it": "6:text"
                 }
               },
               {
-                "text_it": "Dio da Dio, Luce da Luce, Dio vero da Dio vero;",
+                "text_it": "discese agli inferi;<br>il terzo giorno risuscitò da morte;",
                 "__massEditorPairKeys": {
                   "text_it": "7:text"
                 }
               },
               {
-                "text_it": "generato, non creato, della stessa sostanza del Padre;",
+                "text_it": "salì al cielo,<br>siede alla destra di Dio Padre onnipotente;",
                 "__massEditorPairKeys": {
                   "text_it": "8:text"
                 }
               },
               {
-                "text_it": "per mezzo di lui tutte le cose sono state create.",
+                "text_it": "di là verrà a giudicare i vivi e i morti.",
                 "__massEditorPairKeys": {
                   "text_it": "9:text"
                 }
               },
               {
-                "text_it": "Per noi uomini e per la nostra salvezza",
+                "text_it": "Credo nello Spirito Santo,",
                 "__massEditorPairKeys": {
                   "text_it": "10:text"
                 }
               },
               {
-                "text_it": "discese dal cielo,",
+                "text_it": "la santa Chiesa cattolica,<br>la comunione dei santi,",
                 "__massEditorPairKeys": {
                   "text_it": "11:text"
                 }
               },
               {
-                "text_it": "Alle parole: e per opera dello Spirito Santo... fino a si è fatto uomo, tutti si inchinano.",
+                "text_it": "la remissione dei peccati,<br>la risurrezione della carne,",
                 "__massEditorPairKeys": {
                   "text_it": "12:text"
                 }
               },
               {
-                "text_it": "e per opera dello Spirito Santo",
+                "text_it": "la vita eterna.",
                 "__massEditorPairKeys": {
                   "text_it": "13:text"
                 }
               },
               {
-                "text_it": "si è incarnato nel seno della Vergine Maria",
-                "__massEditorPairKeys": {
-                  "text_it": "14:text"
-                }
-              },
-              {
-                "text_it": "e si è fatto uomo.",
-                "__massEditorPairKeys": {
-                  "text_it": "15:text"
-                }
-              },
-              {
-                "text_it": "Fu crocifisso per noi sotto Ponzio Pilato,",
-                "__massEditorPairKeys": {
-                  "text_it": "16:text"
-                }
-              },
-              {
-                "text_it": "morì e fu sepolto.",
-                "__massEditorPairKeys": {
-                  "text_it": "17:text"
-                }
-              },
-              {
-                "text_it": "Il terzo giorno è risuscitato, secondo le Scritture,",
-                "__massEditorPairKeys": {
-                  "text_it": "18:text"
-                }
-              },
-              {
-                "text_it": "è salito al cielo, siede alla destra del Padre.",
-                "__massEditorPairKeys": {
-                  "text_it": "19:text"
-                }
-              },
-              {
-                "text_it": "E di nuovo verrà, nella gloria,",
-                "__massEditorPairKeys": {
-                  "text_it": "20:text"
-                }
-              },
-              {
-                "text_it": "per giudicare i vivi e i morti,",
-                "__massEditorPairKeys": {
-                  "text_it": "21:text"
-                }
-              },
-              {
-                "text_it": "e il suo regno non avrà fine.",
-                "__massEditorPairKeys": {
-                  "text_it": "22:text"
-                }
-              },
-              {
-                "text_it": "Credo nello Spirito Santo, che è Signore e dà la vita,",
-                "__massEditorPairKeys": {
-                  "text_it": "23:text"
-                }
-              },
-              {
-                "text_it": "e procede dal Padre e dal Figlio.",
-                "__massEditorPairKeys": {
-                  "text_it": "24:text"
-                }
-              },
-              {
-                "text_it": "Con il Padre e il Figlio è adorato e glorificato,",
-                "__massEditorPairKeys": {
-                  "text_it": "25:text"
-                }
-              },
-              {
-                "text_it": "e ha parlato per mezzo dei profeti.",
-                "__massEditorPairKeys": {
-                  "text_it": "26:text"
-                }
-              },
-              {
-                "text_it": "Credo la Chiesa, una, santa, cattolica e apostolica.",
-                "__massEditorPairKeys": {
-                  "text_it": "27:text"
-                }
-              },
-              {
-                "text_it": "Professo un solo Battesimo per il perdono dei peccati.",
-                "__massEditorPairKeys": {
-                  "text_it": "28:text"
-                }
-              },
-              {
-                "text_it": "Aspetto la risurrezione dei morti",
-                "__massEditorPairKeys": {
-                  "text_it": "29:text"
-                }
-              },
-              {
-                "text_it": "e la vita del mondo che verrà.",
-                "__massEditorPairKeys": {
-                  "text_it": "30:text"
-                }
-              },
-              {
                 "text_it": "Amen.",
                 "__massEditorPairKeys": {
-                  "text_it": "31:text"
-                }
-              },
-              {
-                "text_it": "323Liturgia della Parola",
-                "__massEditorPairKeys": {
-                  "text_it": "32:text"
+                  "text_it": "14:text"
                 }
               }
             ]
           },
           "B": {
             "label": {
-              "it": "Simbolo degli Apostoli"
+              "it": "Simbolo niceno-costantinopolitano"
             },
             "lines": [
               {
-                "text_it": "In luogo del Simbolo niceno-costantinopolitano, si può utilizzare, specialmente nel",
+                "text_it": "Credo in un solo Dio",
                 "__massEditorPairKeys": {
                   "text_it": "0:text"
                 }
               },
               {
-                "text_it": "Tempo di Quaresima e nel Tempo Pasquale, il Simbolo battesimale della Chiesa romana,",
+                "text_it": "Padre onnipotente,",
                 "__massEditorPairKeys": {
                   "text_it": "1:text"
                 }
               },
               {
-                "text_it": "detto «degli apostoli».",
+                "text_it": "creatore del cielo e della terra,<br>di tutte le cose visibili e invisibili.",
                 "__massEditorPairKeys": {
                   "text_it": "2:text"
                 }
               },
               {
-                "text_it": "Io credo in Dio Padre onnipotente,",
+                "text_it": "Credo in un solo Signore, Gesù Cristo,<br>unigenito Figlio di Dio,",
                 "__massEditorPairKeys": {
                   "text_it": "3:text"
                 }
               },
               {
-                "text_it": "creatore del cielo e della terra;",
+                "text_it": "nato dal Padre prima di tutti i secoli:",
                 "__massEditorPairKeys": {
                   "text_it": "4:text"
                 }
               },
               {
-                "text_it": "e in Gesù Cristo, suo unico Figlio, nostro Signore,",
+                "text_it": "Dio da Dio, Luce da Luce,",
                 "__massEditorPairKeys": {
                   "text_it": "5:text"
                 }
               },
               {
-                "text_it": "Alle parole il quale fu concepito... fino a Maria Vergine, tutti si inchinano.",
+                "text_it": "Dio vero da Dio vero;<br>generato, non creato, della stessa sostanza del Padre;",
                 "__massEditorPairKeys": {
                   "text_it": "6:text"
                 }
               },
               {
-                "text_it": "il quale fu concepito di Spirito Santo,",
+                "text_it": "per mezzo di lui tutte le cose sono state create.",
                 "__massEditorPairKeys": {
                   "text_it": "7:text"
                 }
               },
               {
-                "text_it": "nacque da Maria Vergine,",
+                "text_it": "Per noi uomini e per la nostra salvezza",
                 "__massEditorPairKeys": {
                   "text_it": "8:text"
                 }
               },
               {
-                "text_it": "patì sotto Ponzio Pilato,",
+                "text_it": "discese dal cielo,",
                 "__massEditorPairKeys": {
                   "text_it": "9:text"
                 }
               },
               {
-                "text_it": "fu crocifisso, morì e fu sepolto;",
+                "rubric_it": "Alle parole: e per opera dello Spirito Santo... fino a si è fatto uomo, tutti si inchinano.",
                 "__massEditorPairKeys": {
-                  "text_it": "10:text"
-                }
+                  "rubric_it": "10:rubric"
+                },
+                "rubricInset_it": true
               },
               {
-                "text_it": "discese agli inferi;",
+                "text_it": "e per opera dello Spirito Santo<br>si è incarnato nel seno della Vergine Maria<br>e si è fatto uomo.",
                 "__massEditorPairKeys": {
                   "text_it": "11:text"
                 }
               },
               {
-                "text_it": "il terzo giorno risuscitò da morte;",
+                "text_it": "Fu crocifisso per noi sotto Ponzio Pilato,",
                 "__massEditorPairKeys": {
                   "text_it": "12:text"
                 }
               },
               {
-                "text_it": "salì al cielo,",
+                "text_it": "morì e fu sepolto.",
                 "__massEditorPairKeys": {
                   "text_it": "13:text"
                 }
               },
               {
-                "text_it": "siede alla destra di Dio Padre onnipotente;",
+                "text_it": "Il terzo giorno è risuscitato, secondo le Scritture,",
                 "__massEditorPairKeys": {
                   "text_it": "14:text"
                 }
               },
               {
-                "text_it": "di là verrà a giudicare i vivi e i morti.",
+                "text_it": "è salito al cielo, siede alla destra del Padre.",
                 "__massEditorPairKeys": {
                   "text_it": "15:text"
                 }
               },
               {
-                "text_it": "Credo nello Spirito Santo,",
+                "text_it": "E di nuovo verrà, nella gloria,<br>per giudicare i vivi e i morti,",
                 "__massEditorPairKeys": {
                   "text_it": "16:text"
                 }
               },
               {
-                "text_it": "la santa Chiesa cattolica,",
+                "text_it": "e il suo regno non avrà fine.",
                 "__massEditorPairKeys": {
                   "text_it": "17:text"
                 }
               },
               {
-                "text_it": "la comunione dei santi,",
+                "text_it": "Credo nello Spirito Santo, che è Signore e dà la vita,",
                 "__massEditorPairKeys": {
                   "text_it": "18:text"
                 }
               },
               {
-                "text_it": "la remissione dei peccati,",
+                "text_it": "e procede dal Padre e dal Figlio.",
                 "__massEditorPairKeys": {
                   "text_it": "19:text"
                 }
               },
               {
-                "text_it": "la risurrezione della carne,",
+                "text_it": "Con il Padre e il Figlio è adorato e glorificato,",
                 "__massEditorPairKeys": {
                   "text_it": "20:text"
                 }
               },
               {
-                "text_it": "la vita eterna.",
+                "text_it": "e ha parlato per mezzo dei profeti.",
                 "__massEditorPairKeys": {
                   "text_it": "21:text"
                 }
               },
               {
-                "text_it": "Amen.",
+                "text_it": "Credo la Chiesa, una, santa, cattolica e apostolica.",
                 "__massEditorPairKeys": {
                   "text_it": "22:text"
                 }
               },
               {
-                "text_it": "Oppure in canto:",
+                "text_it": "Professo un solo Battesimo per il perdono dei peccati.",
                 "__massEditorPairKeys": {
                   "text_it": "23:text"
                 }
               },
               {
-                "text_it": "Credo in unum Deum",
+                "text_it": "Aspetto la risurrezione dei morti<br>e la vita del mondo che verrà.",
                 "__massEditorPairKeys": {
                   "text_it": "24:text"
                 }
               },
               {
-                "text_it": "Patrem omnipoténtem, factórem caeli et terrae,",
+                "text_it": "Amen.",
                 "__massEditorPairKeys": {
                   "text_it": "25:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "it": "Simbolo niceno-costantinopolitano (latino)"
+            },
+            "lines": [
+              {
+                "text_it": "Credo in unum Deum",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "Patrem omnipoténtem, factórem caeli et terrae,",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
                 }
               },
               {
                 "text_it": "visibílium ómnium et invisibílium.",
                 "__massEditorPairKeys": {
-                  "text_it": "26:text"
+                  "text_it": "2:text"
                 }
               },
               {
-                "text_it": "Et in unum Dóminum Iesum Christum,",
+                "text_it": "Et in unum Dóminum Iesum Christum,<br>Fílium Dei Unigénitum,",
                 "__massEditorPairKeys": {
-                  "text_it": "27:text"
-                }
-              },
-              {
-                "text_it": "Fílium Dei Unigénitum,",
-                "__massEditorPairKeys": {
-                  "text_it": "28:text"
+                  "text_it": "3:text"
                 }
               },
               {
                 "text_it": "et ex Patre natum ante ómnia saécula.",
                 "__massEditorPairKeys": {
-                  "text_it": "29:text"
+                  "text_it": "4:text"
                 }
               },
               {
                 "text_it": "Deum de Deo, lumen de lúmine,",
                 "__massEditorPairKeys": {
-                  "text_it": "30:text"
+                  "text_it": "5:text"
                 }
               },
               {
-                "text_it": "Deum verum de Deo vero,",
+                "text_it": "Deum verum de Deo vero,<br>génitum, non factum, consubstantiálem Patri:",
                 "__massEditorPairKeys": {
-                  "text_it": "31:text"
-                }
-              },
-              {
-                "text_it": "génitum, non factum, consubstantiálem Patri:",
-                "__massEditorPairKeys": {
-                  "text_it": "32:text"
+                  "text_it": "6:text"
                 }
               },
               {
                 "text_it": "per quem ómnia facta sunt.",
                 "__massEditorPairKeys": {
-                  "text_it": "33:text"
+                  "text_it": "7:text"
                 }
               },
               {
                 "text_it": "Qui propter nos hómines et propter nostram salútem",
                 "__massEditorPairKeys": {
-                  "text_it": "34:text"
+                  "text_it": "8:text"
                 }
               },
               {
                 "text_it": "descéndit de caelis.",
                 "__massEditorPairKeys": {
-                  "text_it": "35:text"
+                  "text_it": "9:text"
                 }
               },
               {
-                "text_it": "324 Rito della Messa con il popolo",
+                "rubric_it": "Alle parole: Et incarnátus... fino a factus est , tutti si inchinano.",
                 "__massEditorPairKeys": {
-                  "text_it": "36:text"
-                }
+                  "rubric_it": "10:rubric"
+                },
+                "rubricInset_it": true
               },
               {
-                "text_it": "Alle parole: Et incarnátus... fino a factus est , tutti si inchinano.",
+                "text_it": "Et incarnátus est de Spíritu Sancto<br>ex María Vírgine, et homo factus est.",
                 "__massEditorPairKeys": {
-                  "text_it": "37:text"
-                }
-              },
-              {
-                "text_it": "Et incarnátus est de Spíritu Sancto",
-                "__massEditorPairKeys": {
-                  "text_it": "38:text"
-                }
-              },
-              {
-                "text_it": "ex María Vírgine, et homo factus est.",
-                "__massEditorPairKeys": {
-                  "text_it": "39:text"
+                  "text_it": "11:text"
                 }
               },
               {
                 "text_it": "Crucifíxus étiam pro nobis sub Póntio Piláto;",
                 "__massEditorPairKeys": {
-                  "text_it": "40:text"
+                  "text_it": "12:text"
                 }
               },
               {
                 "text_it": "passus et sepúltus est,",
                 "__massEditorPairKeys": {
-                  "text_it": "41:text"
+                  "text_it": "13:text"
                 }
               },
               {
                 "text_it": "et resurréxit tértia die, secúndum Scriptúras,",
                 "__massEditorPairKeys": {
-                  "text_it": "42:text"
+                  "text_it": "14:text"
                 }
               },
               {
                 "text_it": "et ascéndit in caelum, sedet ad déxteram Patris.",
                 "__massEditorPairKeys": {
-                  "text_it": "43:text"
+                  "text_it": "15:text"
                 }
               },
               {
                 "text_it": "Et íterum ventúrus est cum glória, iudicáre vivos et mórtuos,",
                 "__massEditorPairKeys": {
-                  "text_it": "44:text"
+                  "text_it": "16:text"
                 }
               },
               {
                 "text_it": "cuius regni non erit finis.",
                 "__massEditorPairKeys": {
-                  "text_it": "45:text"
+                  "text_it": "17:text"
                 }
               },
               {
                 "text_it": "Et in Spíritum Sanctum, Dóminum et vivificántem:",
                 "__massEditorPairKeys": {
-                  "text_it": "46:text"
+                  "text_it": "18:text"
                 }
               },
               {
                 "text_it": "qui ex Patre Filióque procédit.",
                 "__massEditorPairKeys": {
-                  "text_it": "47:text"
+                  "text_it": "19:text"
                 }
               },
               {
                 "text_it": "Qui cum Patre et Fílio simul adorátur et conglorificátur:",
                 "__massEditorPairKeys": {
-                  "text_it": "48:text"
+                  "text_it": "20:text"
                 }
               },
               {
                 "text_it": "qui locútus est per prophétas.",
                 "__massEditorPairKeys": {
-                  "text_it": "49:text"
+                  "text_it": "21:text"
                 }
               },
               {
                 "text_it": "Et unam, sanctam, cathólicam et apostólicam Ecclésiam.",
                 "__massEditorPairKeys": {
-                  "text_it": "50:text"
+                  "text_it": "22:text"
                 }
               },
               {
                 "text_it": "Confíteor unum baptísma in remissiónem peccatórum.",
                 "__massEditorPairKeys": {
-                  "text_it": "51:text"
+                  "text_it": "23:text"
                 }
               },
               {
-                "text_it": "Et exspécto resurrectiónem mortuórum,",
+                "text_it": "Et exspécto resurrectiónem mortuórum,<br>et vitam ventúri saéculi. Amen.",
                 "__massEditorPairKeys": {
-                  "text_it": "52:text"
-                }
-              },
-              {
-                "text_it": "et vitam ventúri saéculi. Amen.",
-                "__massEditorPairKeys": {
-                  "text_it": "53:text"
+                  "text_it": "24:text"
                 }
               }
             ]
@@ -21115,13 +20805,6 @@
             "__massEditorPairKeys": {
               "text_it": "4:text"
             }
-          },
-          {
-            "rubric_it": "Il sacerdote, stando all’altare, prende la patena con il pane e, tenendola con entrambe le",
-            "__massEditorPairKeys": {
-              "rubric_it": "5:rubric"
-            },
-            "rubricInset_it": true
           },
           {
             "rubric_it": "mani un po’ sollevata sull’altare, dice sottovoce:",
@@ -21218,13 +20901,6 @@
             }
           },
           {
-            "rubric_it": "Il sacerdote prende il calice e, tenendolo con entrambe le mani un po’ sollevato sull’al -",
-            "__massEditorPairKeys": {
-              "rubric_it": "21:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
             "text_it": "tare, dice sottovoce:",
             "__massEditorPairKeys": {
               "text_it": "22:text"
@@ -21287,13 +20963,6 @@
             }
           },
           {
-            "rubric_it": "Il sacerdote, inchinandosi profondamente, dice sottovoce:",
-            "__massEditorPairKeys": {
-              "rubric_it": "32:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
             "text_it": "Umili e pentiti accoglici, o Signore:",
             "__massEditorPairKeys": {
               "text_it": "33:text"
@@ -21325,13 +20994,6 @@
             }
           },
           {
-            "rubric_it": "Il sacerdote, stando a lato dell’altare, si lava le mani dicendo sottovoce:",
-            "__massEditorPairKeys": {
-              "rubric_it": "38:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
             "text_it": "Lavami, o Signore, dalla mia colpa,",
             "__massEditorPairKeys": {
               "text_it": "39:text"
@@ -21342,13 +21004,6 @@
             "__massEditorPairKeys": {
               "text_it": "40:text"
             }
-          },
-          {
-            "rubric_it": "Il sacerdote, ritornato al centro dell’altare, allargando e ricongiungendo le mani, rivolto",
-            "__massEditorPairKeys": {
-              "rubric_it": "41:rubric"
-            },
-            "rubricInset_it": true
           },
           {
             "text_it": "al popolo dice:",
@@ -21599,357 +21254,700 @@
       ],
       "value": {
         "id": "3.4 lords_prayer",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "it": "Riti di Comunione — Padre nostro"
         },
         "lines": [
           {
-            "rubric_it": "Il sacerdote, deposti il calice e la patena, a mani giunte, canta o dice:",
+            "text_it": "Obbedienti alla parola del Salvatore",
+            "sp_it": "C",
             "__massEditorPairKeys": {
-              "rubric_it": "0:rubric"
+              "text_it": "0:text"
             }
           },
           {
-            "text_it": "Obbedienti alla parola del Salvatore",
+            "text_it": "e formati al suo divino insegnamento,<br>osiamo dire:",
             "__massEditorPairKeys": {
               "text_it": "1:text"
-            },
-            "sp_it": "C"
-          },
-          {
-            "text_it": "e formati al suo divino insegnamento,",
-            "__massEditorPairKeys": {
-              "text_it": "2:text"
-            }
-          },
-          {
-            "text_it": "osiamo dire:",
-            "__massEditorPairKeys": {
-              "text_it": "3:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "4:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "5:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Il Signore ci ha donato il suo Spirito.",
-            "__massEditorPairKeys": {
-              "text_it": "6:text"
-            }
-          },
-          {
-            "text_it": "Con la fiducia e la libertà dei figli",
-            "__massEditorPairKeys": {
-              "text_it": "7:text"
-            }
-          },
-          {
-            "text_it": "preghiamo insieme:",
-            "__massEditorPairKeys": {
-              "text_it": "8:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "9:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "10:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Prima di partecipare al banchetto dell’Eucaristia,",
-            "__massEditorPairKeys": {
-              "rubric_it": "11:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "segno di riconciliazione",
-            "__massEditorPairKeys": {
-              "text_it": "12:text"
-            }
-          },
-          {
-            "text_it": "e vincolo di comunione fraterna,",
-            "__massEditorPairKeys": {
-              "text_it": "13:text"
-            }
-          },
-          {
-            "text_it": "preghiamo insieme come il Signore",
-            "__massEditorPairKeys": {
-              "text_it": "14:text"
-            }
-          },
-          {
-            "text_it": "ci ha insegnato:",
-            "__massEditorPairKeys": {
-              "text_it": "15:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "16:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "17:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Guidati dallo Spirito di Gesù",
-            "__massEditorPairKeys": {
-              "text_it": "18:text"
-            }
-          },
-          {
-            "text_it": "e illuminati dalla sapienza del Vangelo,",
-            "__massEditorPairKeys": {
-              "text_it": "19:text"
-            }
-          },
-          {
-            "text_it": "osiamo dire:",
-            "__massEditorPairKeys": {
-              "text_it": "20:text"
-            }
-          },
-          {
-            "text_it": "Allarga le braccia e canta o dice insieme al popolo:",
-            "__massEditorPairKeys": {
-              "text_it": "21:text"
-            }
-          },
-          {
-            "text_it": "445Riti di Comunione",
-            "__massEditorPairKeys": {
-              "text_it": "22:text"
             }
           },
           {
             "text_it": "Padre nostro che sei nei cieli,",
             "__massEditorPairKeys": {
-              "text_it": "23:text"
+              "text_it": "2:text"
             }
           },
           {
             "text_it": "sia santificato il tuo nome,",
             "__massEditorPairKeys": {
-              "text_it": "24:text"
+              "text_it": "3:text"
             }
           },
           {
             "text_it": "venga il tuo regno,",
             "__massEditorPairKeys": {
-              "text_it": "25:text"
+              "text_it": "4:text"
             }
           },
           {
-            "text_it": "sia fatta la tua volontà,",
+            "text_it": "sia fatta la tua volontà,<br>come in cielo così in terra.",
             "__massEditorPairKeys": {
-              "text_it": "26:text"
-            }
-          },
-          {
-            "text_it": "come in cielo così in terra.",
-            "__massEditorPairKeys": {
-              "text_it": "27:text"
+              "text_it": "5:text"
             }
           },
           {
             "text_it": "Dacci oggi il nostro pane quotidiano,",
             "__massEditorPairKeys": {
-              "text_it": "28:text"
+              "text_it": "6:text"
             }
           },
           {
             "text_it": "e rimetti a noi i nostri debiti",
             "__massEditorPairKeys": {
-              "text_it": "29:text"
+              "text_it": "7:text"
             }
           },
           {
             "text_it": "come anche noi li rimettiamo ai nostri debitori,",
             "__massEditorPairKeys": {
-              "text_it": "30:text"
+              "text_it": "8:text"
             }
           },
           {
             "text_it": "e non abbandonarci alla tentazione,",
             "__massEditorPairKeys": {
-              "text_it": "31:text"
+              "text_it": "9:text"
             }
           },
           {
             "text_it": "ma liberaci dal male.",
             "__massEditorPairKeys": {
-              "text_it": "32:text"
-            }
-          },
-          {
-            "text_it": "Oppure in canto:",
-            "__massEditorPairKeys": {
-              "text_it": "33:text"
-            }
-          },
-          {
-            "text_it": "Pater noster, qui es in caelis:",
-            "__massEditorPairKeys": {
-              "text_it": "34:text"
-            }
-          },
-          {
-            "text_it": "sanctificétur nomen tuum;",
-            "__massEditorPairKeys": {
-              "text_it": "35:text"
-            }
-          },
-          {
-            "text_it": "advéniat regnum tuum;",
-            "__massEditorPairKeys": {
-              "text_it": "36:text"
-            }
-          },
-          {
-            "text_it": "fiat volúntas tua, sicut in caelo, et in terra.",
-            "__massEditorPairKeys": {
-              "text_it": "37:text"
-            }
-          },
-          {
-            "text_it": "Panem nostrum cotidiánum da nobis hódie;",
-            "__massEditorPairKeys": {
-              "text_it": "38:text"
-            }
-          },
-          {
-            "text_it": "et dimítte nobis débita nostra,",
-            "__massEditorPairKeys": {
-              "text_it": "39:text"
-            }
-          },
-          {
-            "text_it": "sicut et nos dimíttimus debitóribus nostris;",
-            "__massEditorPairKeys": {
-              "text_it": "40:text"
-            }
-          },
-          {
-            "text_it": "et ne nos indúcas in tentatiónem;",
-            "__massEditorPairKeys": {
-              "text_it": "41:text"
-            }
-          },
-          {
-            "text_it": "sed líbera nos a malo.",
-            "__massEditorPairKeys": {
-              "text_it": "42:text"
-            }
-          },
-          {
-            "text_it": "Solo il sacerdote, con le braccia allargate, continua:",
-            "__massEditorPairKeys": {
-              "text_it": "43:text"
+              "text_it": "10:text"
             }
           },
           {
             "text_it": "Liberaci, o Signore, da tutti i mali,",
             "__massEditorPairKeys": {
-              "text_it": "44:text"
+              "text_it": "11:text"
             }
           },
           {
             "text_it": "concedi la pace ai nostri giorni,",
             "__massEditorPairKeys": {
-              "text_it": "45:text"
+              "text_it": "12:text"
             }
           },
           {
-            "text_it": "e con l’aiuto della tua misericordia",
+            "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
             "__massEditorPairKeys": {
-              "text_it": "46:text"
-            }
-          },
-          {
-            "text_it": "vivremo sempre liberi dal peccato",
-            "__massEditorPairKeys": {
-              "text_it": "47:text"
+              "text_it": "13:text"
             }
           },
           {
             "text_it": "e sicuri da ogni turbamento,",
             "__massEditorPairKeys": {
-              "text_it": "48:text"
+              "text_it": "14:text"
             }
           },
           {
             "text_it": "nell’attesa che si compia la beata speranza",
             "__massEditorPairKeys": {
-              "text_it": "49:text"
+              "text_it": "15:text"
             }
           },
           {
             "text_it": "e venga il nostro salvatore Gesù Cristo.",
             "__massEditorPairKeys": {
-              "text_it": "50:text"
+              "text_it": "16:text"
             }
           },
           {
-            "text_it": "Congiunge le mani.",
+            "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
             "__massEditorPairKeys": {
-              "text_it": "51:text"
-            }
-          },
-          {
-            "rubric_it": "Il popolo conclude la preghiera con l’acclamazione:",
-            "__massEditorPairKeys": {
-              "rubric_it": "52:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "T uo è il regno,",
-            "__massEditorPairKeys": {
-              "text_it": "53:text"
-            }
-          },
-          {
-            "text_it": "tua la potenza e la gloria nei secoli.",
-            "__massEditorPairKeys": {
-              "text_it": "54:text"
-            }
-          },
-          {
-            "rubric_it": "Il sacerdote, con le braccia allargate, dice ad alta voce:",
-            "__massEditorPairKeys": {
-              "rubric_it": "55:rubric"
+              "text_it": "17:text"
             }
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "it": "Invito 1"
+            },
+            "lines": [
+              {
+                "text_it": "Obbedienti alla parola del Salvatore",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "e formati al suo divino insegnamento,<br>osiamo dire:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Padre nostro che sei nei cieli,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "sia santificato il tuo nome,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "venga il tuo regno,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "sia fatta la tua volontà,<br>come in cielo così in terra.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dacci oggi il nostro pane quotidiano,",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "e rimetti a noi i nostri debiti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "come anche noi li rimettiamo ai nostri debitori,",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "e non abbandonarci alla tentazione,",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "ma liberaci dal male.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Liberaci, o Signore, da tutti i mali,",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "concedi la pace ai nostri giorni,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "e sicuri da ogni turbamento,",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              },
+              {
+                "text_it": "nell’attesa che si compia la beata speranza",
+                "__massEditorPairKeys": {
+                  "text_it": "15:text"
+                }
+              },
+              {
+                "text_it": "e venga il nostro salvatore Gesù Cristo.",
+                "__massEditorPairKeys": {
+                  "text_it": "16:text"
+                }
+              },
+              {
+                "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "17:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "it": "Invito 2"
+            },
+            "lines": [
+              {
+                "text_it": "Il Signore ci ha donato il suo Spirito.",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "Con la fiducia e la libertà dei figli<br>preghiamo insieme:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Padre nostro che sei nei cieli,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "sia santificato il tuo nome,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "venga il tuo regno,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "sia fatta la tua volontà,<br>come in cielo così in terra.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dacci oggi il nostro pane quotidiano,",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "e rimetti a noi i nostri debiti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "come anche noi li rimettiamo ai nostri debitori,",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "e non abbandonarci alla tentazione,",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "ma liberaci dal male.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Liberaci, o Signore, da tutti i mali,",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "concedi la pace ai nostri giorni,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "e sicuri da ogni turbamento,",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              },
+              {
+                "text_it": "nell’attesa che si compia la beata speranza",
+                "__massEditorPairKeys": {
+                  "text_it": "15:text"
+                }
+              },
+              {
+                "text_it": "e venga il nostro salvatore Gesù Cristo.",
+                "__massEditorPairKeys": {
+                  "text_it": "16:text"
+                }
+              },
+              {
+                "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "17:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "it": "Invito 3"
+            },
+            "lines": [
+              {
+                "text_it": "Prima di partecipare al banchetto dell’Eucaristia,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "segno di riconciliazione<br>e vincolo di comunione fraterna,<br>preghiamo insieme come il Signore<br>ci ha insegnato:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Padre nostro che sei nei cieli,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "sia santificato il tuo nome,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "venga il tuo regno,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "sia fatta la tua volontà,<br>come in cielo così in terra.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dacci oggi il nostro pane quotidiano,",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "e rimetti a noi i nostri debiti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "come anche noi li rimettiamo ai nostri debitori,",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "e non abbandonarci alla tentazione,",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "ma liberaci dal male.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Liberaci, o Signore, da tutti i mali,",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "concedi la pace ai nostri giorni,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "e sicuri da ogni turbamento,",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              },
+              {
+                "text_it": "nell’attesa che si compia la beata speranza",
+                "__massEditorPairKeys": {
+                  "text_it": "15:text"
+                }
+              },
+              {
+                "text_it": "e venga il nostro salvatore Gesù Cristo.",
+                "__massEditorPairKeys": {
+                  "text_it": "16:text"
+                }
+              },
+              {
+                "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "17:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "it": "Invito 4"
+            },
+            "lines": [
+              {
+                "text_it": "Guidati dallo Spirito di Gesù",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "e illuminati dalla sapienza del Vangelo,<br>osiamo dire:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Padre nostro che sei nei cieli,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "sia santificato il tuo nome,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "venga il tuo regno,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "sia fatta la tua volontà,<br>come in cielo così in terra.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Dacci oggi il nostro pane quotidiano,",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "e rimetti a noi i nostri debiti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "come anche noi li rimettiamo ai nostri debitori,",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "e non abbandonarci alla tentazione,",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "ma liberaci dal male.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Liberaci, o Signore, da tutti i mali,",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "concedi la pace ai nostri giorni,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "e sicuri da ogni turbamento,",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              },
+              {
+                "text_it": "nell’attesa che si compia la beata speranza",
+                "__massEditorPairKeys": {
+                  "text_it": "15:text"
+                }
+              },
+              {
+                "text_it": "e venga il nostro salvatore Gesù Cristo.",
+                "__massEditorPairKeys": {
+                  "text_it": "16:text"
+                }
+              },
+              {
+                "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "17:text"
+                }
+              }
+            ]
+          },
+          "E": {
+            "label": {
+              "it": "Padre nostro in latino"
+            },
+            "lines": [
+              {
+                "text_it": "Obbedienti alla parola del Salvatore",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "e formati al suo divino insegnamento,<br>osiamo dire:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Pater noster, qui es in caelis:",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "sanctificétur nomen tuum;",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "advéniat regnum tuum;",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "fiat volúntas tua, sicut in caelo, et in terra.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Panem nostrum cotidiánum da nobis hódie;",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "et dimítte nobis débita nostra,",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "sicut et nos dimíttimus debitóribus nostris;",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "et ne nos indúcas in tentatiónem;",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "sed líbera nos a malo.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              },
+              {
+                "text_it": "Liberaci, o Signore, da tutti i mali,",
+                "__massEditorPairKeys": {
+                  "text_it": "11:text"
+                }
+              },
+              {
+                "text_it": "concedi la pace ai nostri giorni,",
+                "__massEditorPairKeys": {
+                  "text_it": "12:text"
+                }
+              },
+              {
+                "text_it": "e con l’aiuto della tua misericordia<br>vivremo sempre liberi dal peccato",
+                "__massEditorPairKeys": {
+                  "text_it": "13:text"
+                }
+              },
+              {
+                "text_it": "e sicuri da ogni turbamento,",
+                "__massEditorPairKeys": {
+                  "text_it": "14:text"
+                }
+              },
+              {
+                "text_it": "nell’attesa che si compia la beata speranza",
+                "__massEditorPairKeys": {
+                  "text_it": "15:text"
+                }
+              },
+              {
+                "text_it": "e venga il nostro salvatore Gesù Cristo.",
+                "__massEditorPairKeys": {
+                  "text_it": "16:text"
+                }
+              },
+              {
+                "text_it": "T uo è il regno,<br>tua la potenza e la gloria nei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "17:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -21958,210 +21956,387 @@
       ],
       "value": {
         "id": "3.5 peace",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "it": "Rito della pace"
         },
         "lines": [
           {
-            "text_it": "447Riti di Comunione",
+            "text_it": "Signore Gesù Cristo,",
             "__massEditorPairKeys": {
               "text_it": "0:text"
             }
           },
           {
-            "text_it": "Signore Gesù Cristo,",
+            "text_it": "che hai detto ai tuoi apostoli:",
             "__massEditorPairKeys": {
               "text_it": "1:text"
             }
           },
           {
-            "text_it": "che hai detto ai tuoi apostoli:",
+            "text_it": "«Vi lascio la pace, vi do la mia pace»,",
             "__massEditorPairKeys": {
               "text_it": "2:text"
             }
           },
           {
-            "text_it": "«Vi lascio la pace, vi do la mia pace»,",
+            "text_it": "non guardare ai nostri peccati,",
             "__massEditorPairKeys": {
               "text_it": "3:text"
             }
           },
           {
-            "text_it": "non guardare ai nostri peccati,",
+            "text_it": "ma alla fede della tua Chiesa,",
             "__massEditorPairKeys": {
               "text_it": "4:text"
             }
           },
           {
-            "text_it": "ma alla fede della tua Chiesa,",
+            "text_it": "e donale unità e pace<br>secondo la tua volontà.",
             "__massEditorPairKeys": {
               "text_it": "5:text"
             }
           },
           {
-            "text_it": "e donale unità e pace",
+            "text_it": "Tu che vivi e regni nei secoli dei secoli.",
             "__massEditorPairKeys": {
               "text_it": "6:text"
             }
           },
           {
-            "text_it": "secondo la tua volontà.",
+            "text_it": "Amen.",
+            "sp_it": "Tutti",
             "__massEditorPairKeys": {
               "text_it": "7:text"
             }
           },
           {
-            "text_it": "Congiunge le mani.",
+            "text_it": "La pace del Signore sia sempre con voi.",
+            "sp_it": "C",
             "__massEditorPairKeys": {
               "text_it": "8:text"
             }
           },
           {
-            "text_it": "Tu che vivi e regni nei secoli dei secoli.",
+            "text_it": "E con il tuo spirito.",
+            "sp_it": "Tutti",
             "__massEditorPairKeys": {
               "text_it": "9:text"
             }
           },
           {
-            "text_it": "Amen.",
-            "__massEditorPairKeys": {
-              "text_it": "10:text"
-            },
-            "sp_it": "Tutti"
-          },
-          {
-            "rubric_it": "Il sacerdote, rivolto al popolo, allargando e ricongiungendo le mani, dice:",
-            "__massEditorPairKeys": {
-              "rubric_it": "11:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "La pace del Signore sia sempre con voi.",
-            "__massEditorPairKeys": {
-              "text_it": "12:text"
-            },
-            "sp_it": "C"
-          },
-          {
-            "rubric_it": "Il popolo risponde:",
-            "__massEditorPairKeys": {
-              "rubric_it": "13:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "E con il tuo spirito.",
-            "__massEditorPairKeys": {
-              "text_it": "14:text"
-            },
-            "sp_it": "Tutti"
-          },
-          {
-            "rubric_it": "Poi, secondo l’opportunità, il diacono, o il sacerdote, aggiunge:",
-            "__massEditorPairKeys": {
-              "rubric_it": "15:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
             "text_it": "Scambiatevi il dono della pace.",
             "__massEditorPairKeys": {
-              "text_it": "16:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "17:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "18:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Come figli del Dio della pace,",
-            "__massEditorPairKeys": {
-              "text_it": "19:text"
-            }
-          },
-          {
-            "text_it": "scambiatevi un gesto di comunione fraterna.",
-            "__massEditorPairKeys": {
-              "text_it": "20:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "21:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "22:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "In Cristo, che ci ha resi tutti fratelli con la sua croce,",
-            "__massEditorPairKeys": {
-              "text_it": "23:text"
-            }
-          },
-          {
-            "text_it": "scambiatevi il dono della pace.",
-            "__massEditorPairKeys": {
-              "text_it": "24:text"
-            }
-          },
-          {
-            "rubric_it": "★",
-            "__massEditorPairKeys": {
-              "rubric_it": "25:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "26:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Nello Spirito del Cristo risorto,",
-            "__massEditorPairKeys": {
-              "text_it": "27:text"
-            }
-          },
-          {
-            "text_it": "scambiatevi il dono della pace.",
-            "__massEditorPairKeys": {
-              "text_it": "28:text"
-            }
-          },
-          {
-            "text_it": "E tutti si scambiano vicendevolmente un gesto di pace, di comunione e di carità secondo",
-            "__massEditorPairKeys": {
-              "text_it": "29:text"
-            }
-          },
-          {
-            "text_it": "gli usi locali. Il sacerdote dà la pace al diacono o al ministro.",
-            "__massEditorPairKeys": {
-              "text_it": "30:text"
+              "text_it": "10:text"
             }
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "it": "Scambio della pace 1"
+            },
+            "lines": [
+              {
+                "text_it": "Signore Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "che hai detto ai tuoi apostoli:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "«Vi lascio la pace, vi do la mia pace»,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "non guardare ai nostri peccati,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "ma alla fede della tua Chiesa,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "e donale unità e pace<br>secondo la tua volontà.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Tu che vivi e regni nei secoli dei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "La pace del Signore sia sempre con voi.",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "E con il tuo spirito.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "Scambiatevi il dono della pace.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "it": "Scambio della pace 2"
+            },
+            "lines": [
+              {
+                "text_it": "Signore Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "che hai detto ai tuoi apostoli:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "«Vi lascio la pace, vi do la mia pace»,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "non guardare ai nostri peccati,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "ma alla fede della tua Chiesa,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "e donale unità e pace<br>secondo la tua volontà.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Tu che vivi e regni nei secoli dei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "La pace del Signore sia sempre con voi.",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "E con il tuo spirito.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "Come figli del Dio della pace,<br>scambiatevi un gesto di comunione fraterna.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "it": "Scambio della pace 3"
+            },
+            "lines": [
+              {
+                "text_it": "Signore Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "che hai detto ai tuoi apostoli:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "«Vi lascio la pace, vi do la mia pace»,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "non guardare ai nostri peccati,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "ma alla fede della tua Chiesa,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "e donale unità e pace<br>secondo la tua volontà.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Tu che vivi e regni nei secoli dei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "La pace del Signore sia sempre con voi.",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "E con il tuo spirito.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "In Cristo, che ci ha resi tutti fratelli con la sua croce,<br>scambiatevi il dono della pace.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "it": "Scambio della pace 4"
+            },
+            "lines": [
+              {
+                "text_it": "Signore Gesù Cristo,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "che hai detto ai tuoi apostoli:",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "«Vi lascio la pace, vi do la mia pace»,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "non guardare ai nostri peccati,",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "ma alla fede della tua Chiesa,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "e donale unità e pace<br>secondo la tua volontà.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              },
+              {
+                "text_it": "Tu che vivi e regni nei secoli dei secoli.",
+                "__massEditorPairKeys": {
+                  "text_it": "6:text"
+                }
+              },
+              {
+                "text_it": "Amen.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "7:text"
+                }
+              },
+              {
+                "text_it": "La pace del Signore sia sempre con voi.",
+                "sp_it": "C",
+                "__massEditorPairKeys": {
+                  "text_it": "8:text"
+                }
+              },
+              {
+                "text_it": "E con il tuo spirito.",
+                "sp_it": "Tutti",
+                "__massEditorPairKeys": {
+                  "text_it": "9:text"
+                }
+              },
+              {
+                "text_it": "Nello Spirito del Cristo risorto,<br>scambiatevi il dono della pace.",
+                "__massEditorPairKeys": {
+                  "text_it": "10:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -22170,207 +22345,118 @@
       ],
       "value": {
         "id": "3.6 lamb",
-        "type": "part",
+        "type": "selectable",
         "header": {
           "it": "Frazione del pane — Agnello di Dio"
         },
         "lines": [
           {
-            "rubric_it": "Il sacerdote quindi prende l’ostia, la spezza sopra la patena e ne mette un frammento",
+            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
             "__massEditorPairKeys": {
-              "rubric_it": "0:rubric"
+              "text_it": "0:text"
             }
           },
           {
-            "text_it": "nel calice, dicendo sottovoce:",
+            "text_it": "abbi pietà di noi.",
             "__massEditorPairKeys": {
               "text_it": "1:text"
             }
           },
           {
-            "text_it": "Il Corpo e il Sangue del Signore nostro Gesù Cristo,",
+            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
             "__massEditorPairKeys": {
               "text_it": "2:text"
             }
           },
           {
-            "text_it": "uniti in questo calice,",
+            "text_it": "abbi pietà di noi.",
             "__massEditorPairKeys": {
               "text_it": "3:text"
             }
           },
           {
-            "text_it": "siano per noi cibo di vita eterna.",
+            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
             "__massEditorPairKeys": {
               "text_it": "4:text"
             }
           },
           {
-            "text_it": "Intanto si canta o si dice:",
+            "text_it": "dona a noi la pace.",
             "__massEditorPairKeys": {
               "text_it": "5:text"
             }
-          },
-          {
-            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
-            "__massEditorPairKeys": {
-              "text_it": "6:text"
-            }
-          },
-          {
-            "text_it": "abbi pietà di noi.",
-            "__massEditorPairKeys": {
-              "text_it": "7:text"
-            }
-          },
-          {
-            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
-            "__massEditorPairKeys": {
-              "text_it": "8:text"
-            }
-          },
-          {
-            "text_it": "abbi pietà di noi.",
-            "__massEditorPairKeys": {
-              "text_it": "9:text"
-            }
-          },
-          {
-            "text_it": "Agnello di Dio, che togli i peccati del mondo,",
-            "__massEditorPairKeys": {
-              "text_it": "10:text"
-            }
-          },
-          {
-            "text_it": "dona a noi la pace.",
-            "__massEditorPairKeys": {
-              "text_it": "11:text"
-            }
-          },
-          {
-            "text_it": "Oppure in canto:",
-            "__massEditorPairKeys": {
-              "text_it": "12:text"
-            }
-          },
-          {
-            "text_it": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
-            "__massEditorPairKeys": {
-              "text_it": "13:text"
-            }
-          },
-          {
-            "text_it": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
-            "__massEditorPairKeys": {
-              "text_it": "14:text"
-            }
-          },
-          {
-            "text_it": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.",
-            "__massEditorPairKeys": {
-              "text_it": "15:text"
-            }
-          },
-          {
-            "rubric_it": "Se la frazione del pane si prolunga, l’invocazione si può ripetere più volte; l’ultima invocazione si conclude con le parole: dona a noi la pace [dona nobis pacem].",
-            "__massEditorPairKeys": {
-              "rubric_it": "16:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "rubric_it": "Il sacerdote, con le mani giunte, dice sottovoce:",
-            "__massEditorPairKeys": {
-              "rubric_it": "17:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "Signore Gesù Cristo, Figlio del Dio vivo,",
-            "__massEditorPairKeys": {
-              "text_it": "18:text"
-            }
-          },
-          {
-            "text_it": "che per volontà del Padre",
-            "__massEditorPairKeys": {
-              "text_it": "19:text"
-            }
-          },
-          {
-            "text_it": "e con l’opera dello Spirito Santo",
-            "__massEditorPairKeys": {
-              "text_it": "20:text"
-            }
-          },
-          {
-            "text_it": "morendo hai dato la vita al mondo,",
-            "__massEditorPairKeys": {
-              "text_it": "21:text"
-            }
-          },
-          {
-            "text_it": "per il santo mistero del tuo Corpo e del tuo Sangue",
-            "__massEditorPairKeys": {
-              "text_it": "22:text"
-            }
-          },
-          {
-            "text_it": "liberami da ogni colpa e da ogni male,",
-            "__massEditorPairKeys": {
-              "text_it": "23:text"
-            }
-          },
-          {
-            "text_it": "fa’ che sia sempre fedele alla tua legge",
-            "__massEditorPairKeys": {
-              "text_it": "24:text"
-            }
-          },
-          {
-            "text_it": "e non sia mai separato da te.",
-            "__massEditorPairKeys": {
-              "text_it": "25:text"
-            }
-          },
-          {
-            "rubric_it": "Oppure:",
-            "__massEditorPairKeys": {
-              "rubric_it": "26:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
-            "text_it": "La comunione al tuo Corpo e al tuo Sangue,",
-            "__massEditorPairKeys": {
-              "text_it": "27:text"
-            }
-          },
-          {
-            "text_it": "Signore Gesù Cristo,",
-            "__massEditorPairKeys": {
-              "text_it": "28:text"
-            }
-          },
-          {
-            "text_it": "non diventi per me giudizio di condanna,",
-            "__massEditorPairKeys": {
-              "text_it": "29:text"
-            }
-          },
-          {
-            "text_it": "ma per tua misericordia",
-            "__massEditorPairKeys": {
-              "text_it": "30:text"
-            }
-          },
-          {
-            "text_it": "sia rimedio e difesa dell’anima e del corpo.",
-            "__massEditorPairKeys": {
-              "text_it": "31:text"
-            }
           }
-        ]
+        ],
+        "variants": {
+          "A": {
+            "label": {
+              "it": "Agnello di Dio"
+            },
+            "lines": [
+              {
+                "text_it": "Agnello di Dio, che togli i peccati del mondo,",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "abbi pietà di noi.",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Agnello di Dio, che togli i peccati del mondo,",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              },
+              {
+                "text_it": "abbi pietà di noi.",
+                "__massEditorPairKeys": {
+                  "text_it": "3:text"
+                }
+              },
+              {
+                "text_it": "Agnello di Dio, che togli i peccati del mondo,",
+                "__massEditorPairKeys": {
+                  "text_it": "4:text"
+                }
+              },
+              {
+                "text_it": "dona a noi la pace.",
+                "__massEditorPairKeys": {
+                  "text_it": "5:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "it": "Agnus Dei (latino)"
+            },
+            "lines": [
+              {
+                "text_it": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+                "__massEditorPairKeys": {
+                  "text_it": "0:text"
+                }
+              },
+              {
+                "text_it": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+                "__massEditorPairKeys": {
+                  "text_it": "1:text"
+                }
+              },
+              {
+                "text_it": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.",
+                "__massEditorPairKeys": {
+                  "text_it": "2:text"
+                }
+              }
+            ]
+          }
+        }
       }
     },
     {
@@ -22389,13 +22475,6 @@
             "__massEditorPairKeys": {
               "text_it": "0:text"
             }
-          },
-          {
-            "rubric_it": "Il sacerdote genuflette, prende l’ostia e tenendola un po’ sollevata sulla patena o sul calice,",
-            "__massEditorPairKeys": {
-              "rubric_it": "1:rubric"
-            },
-            "rubricInset_it": true
           },
           {
             "text_it": "rivolto al popolo, dice ad alta voce:",
@@ -22452,13 +22531,6 @@
             }
           },
           {
-            "rubric_it": "Il sacerdote, rivolto all’altare, dice sottovoce:",
-            "__massEditorPairKeys": {
-              "rubric_it": "11:rubric"
-            },
-            "rubricInset_it": true
-          },
-          {
             "text_it": "Il Corpo di Cristo",
             "__massEditorPairKeys": {
               "text_it": "12:text"
@@ -22506,13 +22578,6 @@
             "__massEditorPairKeys": {
               "text_it": "19:text"
             }
-          },
-          {
-            "rubric_it": "Il sacerdote prende poi la patena o la pisside e si reca verso i comunicandi. Nel presentare",
-            "__massEditorPairKeys": {
-              "rubric_it": "20:rubric"
-            },
-            "rubricInset_it": true
           },
           {
             "text_it": "a ognuno l’ostia, la tiene alquanto sollevata e dice:",
@@ -23090,13 +23155,6 @@
                 }
               },
               {
-                "rubric_it": "Il sacerdote bacia l’altare in segno di venerazione come all’inizio; fa quindi con i ministri",
-                "__massEditorPairKeys": {
-                  "rubric_it": "6:rubric"
-                },
-                "rubricInset_it": true
-              },
-              {
                 "text_it": "un profondo inchino e torna in sacrestia.",
                 "__massEditorPairKeys": {
                   "text_it": "7:text"
@@ -23128,12 +23186,6 @@
             "rubric_it": "Segue il canto finale, secondo l'opportunità.",
             "__massEditorPairKeys": {
               "rubric_it": "0:rubric"
-            }
-          },
-          {
-            "rubric_it": "Il sacerdote venera l'altare e si ritira con i ministri.",
-            "__massEditorPairKeys": {
-              "rubric_it": "1:rubric"
             }
           }
         ]
@@ -34365,13 +34417,6 @@
               "rubricInset_it": true
             },
             {
-              "rubric_it": "Il sacerdote, con le braccia allargate, dice:",
-              "__massEditorPairKeys": {
-                "rubric_it": "35:rubric"
-              },
-              "rubricInset_it": true
-            },
-            {
               "text_it": "Veramente santo sei tu, o Padre, fonte di ogni santità.",
               "__massEditorPairKeys": {
                 "text_it": "36:text"
@@ -35505,13 +35550,6 @@
               "__massEditorPairKeys": {
                 "text_it": "11:text"
               }
-            },
-            {
-              "rubric_it": "Il sacerdote, con le braccia allargate, dice:",
-              "__massEditorPairKeys": {
-                "rubric_it": "12:rubric"
-              },
-              "rubricInset_it": true
             },
             {
               "text_it": "Veramente santo sei tu, o Padre,",
@@ -36958,13 +36996,6 @@
               "rubric_it": "439Preghiera Eucaristica IV",
               "__massEditorPairKeys": {
                 "rubric_it": "32:rubric"
-              },
-              "rubricInset_it": true
-            },
-            {
-              "rubric_it": "Il sacerdote, con le braccia allargate, dice:",
-              "__massEditorPairKeys": {
-                "rubric_it": "33:rubric"
               },
               "rubricInset_it": true
             },

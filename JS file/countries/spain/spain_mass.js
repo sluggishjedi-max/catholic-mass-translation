@@ -37,36 +37,36 @@
             "rubric_es": "1. Reunido el pueblo, el sacerdote con los ministros va al altar mientras se entona el canto"
           },
           {
-            "rubric_es": "de entrada."
+            "rubric_es": "de entrada.",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "Cuando llega al altar, el sacerdote con los ministros hace la debida reverencia, besa el"
+            "rubric_es": "Cuando llega al altar, el sacerdote con los ministros hace la debida reverencia, besa el",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "altar y, si se juzga oportuno, lo inciensa. Después se dirige con los ministros a la sede."
+            "rubric_es": "altar y, si se juzga oportuno, lo inciensa. Después se dirige con los ministros a la sede.",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "Terminado el canto de entrada, el sacerdote y los fieles, de pie, se santiguan mientras"
-          },
-          {
-            "rubric_es": "el sacerdote, de cara al pueblo, dice:"
+            "rubric_es": "Terminado el canto de entrada, el sacerdote y los fieles, de pie, se santiguan mientras",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "En el nombre del Padre, y del Hijo, y del Espíritu Santo."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Amén."
           },
           {
-            "rubric_es": "2. El sacerdote, extendiendo las manos, saluda al pueblo con una de las fórmulas"
-          },
-          {
-            "rubric_es": "siguientes:"
+            "rubric_es": "siguientes:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -109,24 +109,24 @@
             "text_es": "esté con todos vosotros."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Y con tu espíritu."
           },
           {
-            "rubric_es": "También pueden usarse las fórmulas de saludo propias de cada tiempo."
+            "rubric_es": "También pueden usarse las fórmulas de saludo propias de cada tiempo.",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "El obispo, en vez de las anteriores fórmulas, en este primer saludo dice:"
+            "rubric_es": "El obispo, en vez de las anteriores fórmulas, en este primer saludo dice:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "La paz esté con vosotros."
-          },
-          {
-            "rubric_es": "3. El sacerdote, o el diácono, u otro ministro puede hacer una monición muy breve para"
           },
           {
             "rubric_es": "introducir la Misa del día"
@@ -151,7 +151,8 @@
             "rubric_es": "4. A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al"
           },
           {
-            "rubric_es": "arrepentimiento diciendo:"
+            "rubric_es": "arrepentimiento diciendo:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -162,7 +163,8 @@
             "text_es": "reconozcamos nuestros pecados."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -185,7 +187,8 @@
             "text_es": "e invoquemos con esperanza la misericordia de Dios."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -212,7 +215,8 @@
             "text_es": "con Dios y con nuestros hermanos."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -231,13 +235,16 @@
             "text_es": "que también nos reconocemos pecadores."
           },
           {
-            "rubric_es": "Fórmula I"
+            "rubric_es": "Fórmula I",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "Se hace una breve pausa en silencio. Después, hacen todos en común la confesión de"
+            "rubric_es": "Se hace una breve pausa en silencio. Después, hacen todos en común la confesión de",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "sus pecados:"
+            "rubric_es": "sus pecados:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -256,14 +263,16 @@
             "text_es": "de pensamiento, palabra, obra y omisión:"
           },
           {
-            "rubric_es": "Golpeándose el pecho, dicen:"
+            "rubric_es": "Golpeándose el pecho, dicen:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "por mi culpa, por mi culpa, por mi gran culpa."
           },
           {
-            "rubric_es": "Luego prosiguen:"
+            "rubric_es": "Luego prosiguen:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -282,9 +291,6 @@
             "text_es": "que intercedan por mí ante Dios, nuestro Señor."
           },
           {
-            "rubric_es": "El sacerdote concluye con la siguiente plegaria:"
-          },
-          {
             "sp_es": "",
             "text_es": "Dios todopoderoso tenga misericordia de nosotros, perdone"
           },
@@ -293,7 +299,8 @@
             "text_es": "nuestros pecados y nos lleve a la vida eterna."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -310,7 +317,8 @@
             "rubric_es": "4. A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al"
           },
           {
-            "rubric_es": "arrepentimiento diciendo:"
+            "rubric_es": "arrepentimiento diciendo:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -321,7 +329,8 @@
             "text_es": "reconozcamos nuestros pecados."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -344,7 +353,8 @@
             "text_es": "e invoquemos con esperanza la misericordia de Dios."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -371,7 +381,8 @@
             "text_es": "con Dios y con nuestros hermanos."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -390,41 +401,40 @@
             "text_es": "que también nos reconocemos pecadores."
           },
           {
-            "rubric_es": "Fórmula II"
+            "rubric_es": "Fórmula II",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "5. Se hace una breve pausa en silencio."
+            "rubric_es": "5. Se hace una breve pausa en silencio.",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "Después el sacerdote dice:"
+            "rubric_es": "Después el sacerdote dice:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Señor, ten misericordia de nosotros."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Porque hemos pecado contra ti."
           },
           {
-            "rubric_es": "El sacerdote prosigue:"
-          },
-          {
             "sp_es": "",
             "text_es": "Muéstranos, Señor, tu misericordia."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Y danos tu salvación."
-          },
-          {
-            "rubric_es": "El sacerdote concluye con la siguiente plegaria:"
           },
           {
             "sp_es": "",
@@ -435,7 +445,8 @@
             "text_es": "nuestros pecados y nos lleve a la vida eterna."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -452,7 +463,8 @@
             "rubric_es": "4. A continuación se hace el acto penitencial, y el sacerdote invita a los fieles al"
           },
           {
-            "rubric_es": "arrepentimiento diciendo:"
+            "rubric_es": "arrepentimiento diciendo:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -463,7 +475,8 @@
             "text_es": "reconozcamos nuestros pecados."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -486,7 +499,8 @@
             "text_es": "e invoquemos con esperanza la misericordia de Dios."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -513,7 +527,8 @@
             "text_es": "con Dios y con nuestros hermanos."
           },
           {
-            "rubric_es": "O bien:"
+            "rubric_es": "O bien:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -532,13 +547,16 @@
             "text_es": "que también nos reconocemos pecadores."
           },
           {
-            "rubric_es": "Fórmula III"
+            "rubric_es": "Fórmula III",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "6. Se hace una breve pausa en silencio."
+            "rubric_es": "6. Se hace una breve pausa en silencio.",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "Después el sacerdote dice:"
+            "rubric_es": "Después el sacerdote dice:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -549,47 +567,48 @@
             "text_es": "piedad. Kyrie, eléison"
           },
           {
-            "rubric_es": "(O bien: )."
+            "rubric_es": "(O bien: ).",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Señor, ten piedad. Kyrie, eléison"
           },
           {
-            "rubric_es": "(O bien: )."
-          },
-          {
-            "rubric_es": "El sacerdote prosigue:"
+            "rubric_es": "(O bien: ).",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Tú que has venido a llamar a los pecadores: Cristo ten piedad."
           },
           {
-            "rubric_es": "(O"
+            "rubric_es": "(O",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Christe, eléison"
           },
           {
-            "rubric_es": "bien: )."
+            "rubric_es": "bien: ).",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Cristo ten piedad. Christe, eléison"
           },
           {
-            "rubric_es": "(O bien: )."
-          },
-          {
-            "rubric_es": "El sacerdote prosigue:"
+            "rubric_es": "(O bien: ).",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -600,20 +619,20 @@
             "text_es": "nosotros: Señor, ten piedad. Kyrie, eléison"
           },
           {
-            "rubric_es": "(O bien: )."
+            "rubric_es": "(O bien: ).",
+            "rubricInset_es": true
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Señor, ten piedad. Kyrie, eléison"
           },
           {
-            "rubric_es": "(O bien: )."
-          },
-          {
-            "rubric_es": "El sacerdote concluye con la siguiente plegaria:"
+            "rubric_es": "(O bien: ).",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -624,7 +643,8 @@
             "text_es": "nuestros pecados y nos lleve a la vida eterna."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -681,95 +701,95 @@
     },
     "lines": [
       {
-        "rubric_es": "7. A continuación, si está prescrito, se canta el himno:"
-      },
-      {
+        "text_es": "Gloria a Dios en el cielo,",
         "sp_es": "R/.",
-        "text_es": "Gloria a Dios en el cielo,"
+        "__massEditorPairKeys": {
+          "text_es": "0:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "y en la tierra paz a los hombres"
+        "text_es": "y en la tierra paz a los hombres<br>que ama el Señor.",
+        "__massEditorPairKeys": {
+          "text_es": "1:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "que ama el Señor."
+        "text_es": "Por tu inmensa gloria<br>te alabamos,<br>te bendecimos,",
+        "__massEditorPairKeys": {
+          "text_es": "2:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Por tu inmensa gloria"
+        "text_es": "te adoramos,<br>te glorificamos,",
+        "__massEditorPairKeys": {
+          "text_es": "3:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "te alabamos,"
+        "text_es": "te damos gracias,",
+        "__massEditorPairKeys": {
+          "text_es": "4:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "te bendecimos,"
+        "text_es": "Señor Dios, Rey celestial,",
+        "__massEditorPairKeys": {
+          "text_es": "5:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "te adoramos,"
+        "text_es": "Dios Padre todopoderoso.",
+        "__massEditorPairKeys": {
+          "text_es": "6:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "te glorificamos,"
+        "text_es": "Señor, Hijo único, Jesucristo.",
+        "__massEditorPairKeys": {
+          "text_es": "7:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "te damos gracias,"
+        "text_es": "Señor Dios, Cordero de Dios, Hijo del Padre;",
+        "__massEditorPairKeys": {
+          "text_es": "8:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Señor Dios, Rey celestial,"
+        "text_es": "tú que quitas el pecado del mundo, ten piedad de nosotros;",
+        "__massEditorPairKeys": {
+          "text_es": "9:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Dios Padre todopoderoso."
+        "text_es": "tú que quitas el pecado del mundo, atiende nuestra súplica;",
+        "__massEditorPairKeys": {
+          "text_es": "10:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Señor, Hijo único, Jesucristo."
+        "text_es": "tú que estás sentado a la derecha del Padre, ten piedad de<br>nosotros;",
+        "__massEditorPairKeys": {
+          "text_es": "11:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Señor Dios, Cordero de Dios, Hijo del Padre;"
+        "text_es": "porque sólo tú eres Santo,<br>sólo tú Señor,<br>sólo tú Altísimo, Jesucristo,",
+        "__massEditorPairKeys": {
+          "text_es": "12:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "tú que quitas el pecado del mundo, ten piedad de nosotros;"
+        "text_es": "con el Espíritu Santo, en la Gloria de Dios Padre.",
+        "__massEditorPairKeys": {
+          "text_es": "13:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "tú que quitas el pecado del mundo, atiende nuestra súplica;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "tú que estás sentado a la derecha del Padre, ten piedad de"
-      },
-      {
-        "sp_es": "",
-        "text_es": "nosotros;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "porque sólo tú eres Santo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "sólo tú Señor,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "sólo tú Altísimo, Jesucristo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "con el Espíritu Santo, en la Gloria de Dios Padre."
-      },
-      {
-        "sp_es": "",
-        "text_es": "Amén."
+        "text_es": "Amén.",
+        "__massEditorPairKeys": {
+          "text_es": "14:text"
+        }
       }
     ],
     "if": "sunday"
@@ -908,246 +928,263 @@
     "variants": {
       "A": {
         "label": {
-          "es": "Símbolo niceno-constantinopolitano"
+          "es": "Símbolo de los Apóstoles"
         },
         "lines": [
           {
-            "sp_es": "",
-            "text_es": "Creo en un solo Dios,"
+            "text_es": "Creo en Dios, Padre todopoderoso,",
+            "__massEditorPairKeys": {
+              "text_es": "0:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Padre Todopoderoso, Creador del cielo y de la tierra."
+            "text_es": "Creador del cielo y de la tierra.",
+            "__massEditorPairKeys": {
+              "text_es": "1:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "de todo lo visible y lo invisible."
+            "text_es": "Creo en Jesucristo, su único Hijo, nuestro Señor,",
+            "__massEditorPairKeys": {
+              "text_es": "2:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Creo en un solo Señor, Jesucristo, Hijo único de Dios,"
+            "rubric_es": "En las palabras que siguen, hasta María Virgen, todos se inclinan.",
+            "__massEditorPairKeys": {
+              "rubric_es": "3:rubric"
+            },
+            "rubricInset_es": true
           },
           {
-            "sp_es": "",
-            "text_es": "nacido del Padre antes de todos los siglos:"
+            "text_es": "que fue concebido por obra y gracia del Espíritu Santo,<br>nació de santa María Virgen,",
+            "__massEditorPairKeys": {
+              "text_es": "4:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Dios de Dios, Luz de Luz,"
+            "text_es": "padeció bajo el poder de Poncio Pilato,",
+            "__massEditorPairKeys": {
+              "text_es": "5:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Dios verdadero de Dios verdadero,"
+            "text_es": "fue crucificado, muerto y sepultado,",
+            "__massEditorPairKeys": {
+              "text_es": "6:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "engendrado, no creado,"
+            "text_es": "descendió a los infiernos,<br>al tercer día resucitó de entre los muertos,",
+            "__massEditorPairKeys": {
+              "text_es": "7:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "de la misma naturaleza del Padre,"
+            "text_es": "subió a los cielos y está sentado a la derecha de Dios,<br>Padre todopoderoso.",
+            "__massEditorPairKeys": {
+              "text_es": "8:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "por quien todo fue hecho;"
+            "text_es": "Desde allí ha de venir a juzgar a vivos y muertos.",
+            "__massEditorPairKeys": {
+              "text_es": "9:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "que por nosotros, los hombres,"
+            "text_es": "Creo en el Espíritu Santo,",
+            "__massEditorPairKeys": {
+              "text_es": "10:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "y por nuestra salvación bajó del cielo,"
+            "text_es": "la santa Iglesia católica,<br>la comunión de los santos,",
+            "__massEditorPairKeys": {
+              "text_es": "11:text"
+            }
           },
           {
-            "rubric_es": "En las palabras que siguen, hasta se hizo hombre, todos se inclinan."
+            "text_es": "el perdón de los pecados,<br>la resurrección de la carne",
+            "__massEditorPairKeys": {
+              "text_es": "12:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "y por obra del Espíritu Santo"
+            "text_es": "y la vida eterna.",
+            "__massEditorPairKeys": {
+              "text_es": "13:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "se encarnó de María, la Virgen,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y se hizo hombre;"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y por nuestra causa fue crucificado"
-          },
-          {
-            "sp_es": "",
-            "text_es": "en tiempos de Poncio Pilato;"
-          },
-          {
-            "sp_es": "",
-            "text_es": "padeció y fue sepultado,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y resucitó al tercer día, según las Escrituras,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y subió al cielo, y está sentado a la derecha del Padre;"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y de nuevo vendrá con gloria"
-          },
-          {
-            "sp_es": "",
-            "text_es": "para juzgar a vivos y muertos,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y su reino no tendrá fin."
-          },
-          {
-            "sp_es": "",
-            "text_es": "Creo en el Espíritu Santo, Señor y dador de vida,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "que procede del Padre y del Hijo,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "que con el Padre y el Hijo"
-          },
-          {
-            "sp_es": "",
-            "text_es": "recibe una misma adoración y gloria,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y que habló por los profetas."
-          },
-          {
-            "sp_es": "",
-            "text_es": "Creo en la Iglesia,"
-          },
-          {
-            "sp_es": "",
-            "text_es": "que es una, santa, católica y apostólica."
-          },
-          {
-            "sp_es": "",
-            "text_es": "Confieso que hay un solo Bautismo"
-          },
-          {
-            "sp_es": "",
-            "text_es": "para el perdón de los pecados."
-          },
-          {
-            "sp_es": "",
-            "text_es": "Espero la resurrección de los muertos"
-          },
-          {
-            "sp_es": "",
-            "text_es": "y la vida del mundo futuro."
-          },
-          {
-            "sp_es": "",
-            "text_es": "Amén."
+            "text_es": "Amén.",
+            "__massEditorPairKeys": {
+              "text_es": "14:text"
+            }
           }
         ]
       },
       "B": {
         "label": {
-          "es": "Símbolo de los Apóstoles"
+          "es": "Símbolo niceno-constantinopolitano"
         },
         "lines": [
           {
-            "rubric_es": "19. Para utilidad de los fieles, en lugar del símbolo niceno-constantinopolitano, la"
+            "text_es": "Creo",
+            "__massEditorPairKeys": {
+              "text_es": "0:text"
+            }
           },
           {
-            "rubric_es": "profesión de fe se puede hacer, especialmente en el tiempo de Cuaresma y en la"
+            "text_es": "en un solo Dios,",
+            "__massEditorPairKeys": {
+              "text_es": "1:text"
+            }
           },
           {
-            "rubric_es": "Cincuentena pascual, con el siguiente símbolo llamado «de los apóstoles»:"
+            "text_es": "Padre Todopoderoso, Creador del cielo y de la tierra.<br>de todo lo visible y lo invisible.",
+            "__massEditorPairKeys": {
+              "text_es": "2:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Creo en Dios, Padre todopoderoso,"
+            "text_es": "Creo en un solo Señor, Jesucristo, Hijo único de Dios,",
+            "__massEditorPairKeys": {
+              "text_es": "3:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Creador del cielo y de la tierra."
+            "text_es": "nacido del Padre antes de todos los siglos:",
+            "__massEditorPairKeys": {
+              "text_es": "4:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Creo en Jesucristo, su único Hijo, nuestro Señor,"
+            "text_es": "Dios de Dios, Luz de Luz,",
+            "__massEditorPairKeys": {
+              "text_es": "5:text"
+            }
           },
           {
-            "rubric_es": "En las palabras que siguen, hasta María Virgen, todos se inclinan."
+            "text_es": "Dios verdadero de Dios verdadero,<br>engendrado, no creado,",
+            "__massEditorPairKeys": {
+              "text_es": "6:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "que fue concebido por obra y gracia del Espíritu Santo,"
+            "text_es": "de la misma naturaleza del Padre,",
+            "__massEditorPairKeys": {
+              "text_es": "7:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "nació de santa María Virgen,"
+            "text_es": "por quien todo fue hecho;",
+            "__massEditorPairKeys": {
+              "text_es": "8:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "padeció bajo el poder de Poncio Pilato,"
+            "text_es": "que por nosotros, los hombres,<br>y por nuestra salvación bajó del cielo,",
+            "__massEditorPairKeys": {
+              "text_es": "9:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "fue crucificado, muerto y sepultado,"
+            "rubric_es": "En las palabras que siguen, hasta se hizo hombre, todos se inclinan.",
+            "__massEditorPairKeys": {
+              "rubric_es": "10:rubric"
+            },
+            "rubricInset_es": true
           },
           {
-            "sp_es": "",
-            "text_es": "descendió a los infiernos,"
+            "text_es": "y por obra del Espíritu Santo<br>se encarnó de María, la Virgen,<br>y se hizo hombre;",
+            "__massEditorPairKeys": {
+              "text_es": "11:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "al tercer día resucitó de entre los muertos,"
+            "text_es": "y por nuestra causa<br>fue crucificado<br>en tiempos de Poncio Pilato;",
+            "__massEditorPairKeys": {
+              "text_es": "12:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "subió a los cielos y está sentado a la derecha de Dios,"
+            "text_es": "padeció y fue sepultado,",
+            "__massEditorPairKeys": {
+              "text_es": "13:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Padre todopoderoso."
+            "text_es": "y resucitó al tercer día, según las Escrituras,",
+            "__massEditorPairKeys": {
+              "text_es": "14:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Desde allí ha de venir a juzgar a vivos y muertos."
+            "text_es": "y subió al cielo, y está sentado a la derecha del Padre;",
+            "__massEditorPairKeys": {
+              "text_es": "15:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Creo en el Espíritu Santo,"
+            "text_es": "y de nuevo vendrá con gloria<br>para juzgar a vivos y muertos,",
+            "__massEditorPairKeys": {
+              "text_es": "16:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "la santa Iglesia católica,"
+            "text_es": "y su reino no tendrá fin.",
+            "__massEditorPairKeys": {
+              "text_es": "17:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "la comunión de los santos,"
+            "text_es": "Creo en el Espíritu Santo, Señor y dador de vida,",
+            "__massEditorPairKeys": {
+              "text_es": "18:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "el perdón de los pecados,"
+            "text_es": "que procede del Padre y del Hijo,",
+            "__massEditorPairKeys": {
+              "text_es": "19:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "la resurrección de la carne"
+            "text_es": "que con el Padre y el Hijo<br>recibe una misma adoración y gloria,",
+            "__massEditorPairKeys": {
+              "text_es": "20:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "y la vida eterna."
+            "text_es": "y que habló por los profetas.",
+            "__massEditorPairKeys": {
+              "text_es": "21:text"
+            }
           },
           {
-            "sp_es": "",
-            "text_es": "Amén."
+            "text_es": "Creo en la Iglesia,<br>que es una, santa, católica y apostólica.",
+            "__massEditorPairKeys": {
+              "text_es": "22:text"
+            }
+          },
+          {
+            "text_es": "Confieso que hay un solo Bautismo<br>para el perdón de los pecados.",
+            "__massEditorPairKeys": {
+              "text_es": "23:text"
+            }
+          },
+          {
+            "text_es": "Espero la resurrección de los muertos<br>y la vida del mundo futuro.",
+            "__massEditorPairKeys": {
+              "text_es": "24:text"
+            }
+          },
+          {
+            "text_es": "Amén.",
+            "__massEditorPairKeys": {
+              "text_es": "25:text"
+            }
           }
         ]
       }
@@ -1182,22 +1219,24 @@
         "rubric_es": "21. Acabada la Liturgia de la palabra, los ministros colocan en el altar el corporal, el"
       },
       {
-        "rubric_es": "purificador, el cáliz y el misal; mientras tanto puede ejecutarse un canto adecuado."
+        "rubric_es": "purificador, el cáliz y el misal; mientras tanto puede ejecutarse un canto adecuado.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "22. Conviene que los fieles expresan su participación en la ofrenda, bien sea llevando el"
+        "rubric_es": "22. Conviene que los fieles expresan su participación en la ofrenda, bien sea llevando el",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "pan y el vino para la celebración de la eucaristía, bien aportando otros dones para las"
+        "rubric_es": "pan y el vino para la celebración de la eucaristía, bien aportando otros dones para las",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "necesidades de la Iglesia o de los pobres."
+        "rubric_es": "necesidades de la Iglesia o de los pobres.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "23. El sacerdote se acerca al altar, toma la patena con el pan y, manteniéndola un poco"
-      },
-      {
-        "rubric_es": "elevada sobre el altar, dice en secreto:"
+        "rubric_es": "elevada sobre el altar, dice en secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1220,23 +1259,28 @@
         "text_es": "él será para nosotros pan de vida."
       },
       {
-        "rubric_es": "Después deja la patena con el pan sobre el corporal."
+        "rubric_es": "Después deja la patena con el pan sobre el corporal.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "Si no se canta durante la presentación de las ofrendas, el sacerdote puede decir en"
+        "rubric_es": "Si no se canta durante la presentación de las ofrendas, el sacerdote puede decir en",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "voz alta estas palabras; al final el pueblo aclama:"
+        "rubric_es": "voz alta estas palabras; al final el pueblo aclama:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Bendito seas por siempre, Señor."
       },
       {
-        "rubric_es": "24. El diácono, o el sacerdote, echa vino y un poco de agua en el cáliz, diciendo en"
+        "rubric_es": "24. El diácono, o el sacerdote, echa vino y un poco de agua en el cáliz, diciendo en",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "secreto:"
+        "rubric_es": "secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1251,10 +1295,12 @@
         "text_es": "de quien ha querido compartir nuestra condición humana."
       },
       {
-        "rubric_es": "25. Después el sacerdote toma el cáliz y, manteniéndolo un poco elevado sobre el altar,"
+        "rubric_es": "25. Después el sacerdote toma el cáliz y, manteniéndolo un poco elevado sobre el altar,",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "dice en secreto:"
+        "rubric_es": "dice en secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1277,20 +1323,20 @@
         "text_es": "él será para nosotros bebida de salvación."
       },
       {
-        "rubric_es": "Después deja el cáliz sobre el corporal."
+        "rubric_es": "Después deja el cáliz sobre el corporal.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "Si no se canta durante la presentación de las ofrendas, el sacerdote puede decir en"
+        "rubric_es": "Si no se canta durante la presentación de las ofrendas, el sacerdote puede decir en",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "voz alta estas palabras; al final el pueblo puede aclamar:"
+        "rubric_es": "voz alta estas palabras; al final el pueblo puede aclamar:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Bendito seas por siempre, Señor."
-      },
-      {
-        "rubric_es": "26. A continuación, el sacerdote, inclinado, dice en secreto:"
       },
       {
         "sp_es": "",
@@ -1313,23 +1359,28 @@
         "text_es": "Señor, Dios nuestro."
       },
       {
-        "rubric_es": "27. Y, si se juzga oportuno, inciensa las ofrendas y el altar. A continuación el diácono o un"
+        "rubric_es": "27. Y, si se juzga oportuno, inciensa las ofrendas y el altar. A continuación el diácono o un",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "ministro inciensa al sacerdote y al pueblo."
+        "rubric_es": "ministro inciensa al sacerdote y al pueblo.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "28. Luego el sacerdote, de pie a un lado del altar, se lava las manos, diciendo en secreto:"
+        "rubric_es": "28. Luego el sacerdote, de pie a un lado del altar, se lava las manos, diciendo en secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Lava del todo mi delito, Señor, limpia mi pecado."
       },
       {
-        "rubric_es": "29. Después, de pie en el centro del altar y de cara al pueblo, extendiendo y juntando las"
+        "rubric_es": "29. Después, de pie en el centro del altar y de cara al pueblo, extendiendo y juntando las",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "manos, dice una de las siguientes fórmulas:"
+        "rubric_es": "manos, dice una de las siguientes fórmulas:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1344,7 +1395,8 @@
         "text_es": "sea agradable a Dios, Padre todopoderoso."
       },
       {
-        "rubric_es": "O bien:"
+        "rubric_es": "O bien:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1359,7 +1411,8 @@
         "text_es": "oremos a Dios, Padre todopoderoso."
       },
       {
-        "rubric_es": "O bien:"
+        "rubric_es": "O bien:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -1382,7 +1435,8 @@
         "text_es": "agradable a Dios, Padre todopoderoso."
       },
       {
-        "rubric_es": "El pueblo responde:"
+        "rubric_es": "El pueblo responde:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -7297,9 +7351,6 @@
     "forms": {
       "1": [
         {
-          "rubric_es": "84. El sacerdote, con las manos extendidas, dice:"
-        },
-        {
           "sp_es": "CP",
           "text_es": "P adre misericordioso,"
         },
@@ -7312,17 +7363,20 @@
           "text_es": "por Jesucristo, tu Hijo, nuestro Señor,"
         },
         {
-          "rubric_es": "Junta las manos y dice:"
+          "rubric_es": "Junta las manos y dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "que aceptes y bendigas"
         },
         {
-          "rubric_es": "Traza, una sola vez, el signo de la cruz sobre el pan y el cáliz conjuntamente,"
+          "rubric_es": "Traza, una sola vez, el signo de la cruz sobre el pan y el cáliz conjuntamente,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "diciendo:"
+          "rubric_es": "diciendo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7331,9 +7385,6 @@
         {
           "sp_es": "",
           "text_es": "este sacrificio santo y puro que te ofrecemos,"
-        },
-        {
-          "rubric_es": "Con las manos extendidas, prosigue:"
         },
         {
           "sp_es": "",
@@ -7360,17 +7411,20 @@
           "text_es": "con nuestro obispo N.,"
         },
         {
-          "rubric_es": "Puede hacerse mención de los Obispos coadjutores o auxiliares."
+          "rubric_es": "Puede hacerse mención de los Obispos coadjutores o auxiliares.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:"
+          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "conmigo, indigno siervo tuyo,"
         },
         {
-          "rubric_es": "Cuando celebra un Obispo que no es el ordinario diocesano, dice:"
+          "rubric_es": "Cuando celebra un Obispo que no es el ordinario diocesano, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7389,23 +7443,28 @@
           "text_es": "promueven la fe católica y apostólica."
         },
         {
-          "rubric_es": "85. Conmemoración de los vivos"
+          "rubric_es": "85. Conmemoración de los vivos",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "cuérdate, Señor, de tus hijos N. y N."
         },
         {
-          "rubric_es": "Puede decir los nombres de aquellos por quienes tiene intención de orar, o bien"
+          "rubric_es": "Puede decir los nombres de aquellos por quienes tiene intención de orar, o bien",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "junta las manos y ora por ellos unos momentos. Después, con las manos"
+          "rubric_es": "junta las manos y ora por ellos unos momentos. Después, con las manos",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "extendidas, prosigue:"
+          "rubric_es": "extendidas, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "C1",
@@ -7440,10 +7499,12 @@
           "text_es": "eterno Dios, vivo y verdadero."
         },
         {
-          "rubric_es": "86. Conmemoración de los santos"
+          "rubric_es": "86. Conmemoración de los santos",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "R"
+          "rubric_es": "R",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7522,13 +7583,16 @@
           "text_es": "[Por Cristo nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "REUNIDOS EN COMUNIÓN PROPIOS"
+          "rubric_es": "REUNIDOS EN COMUNIÓN PROPIOS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "En los domingos, cuando no hay otro Reunidos en comunión propio:"
+          "rubric_es": "En los domingos, cuando no hay otro Reunidos en comunión propio:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia, para celebrar el domingo, día en que"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia, para celebrar el domingo, día en que",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7543,10 +7607,12 @@
           "text_es": "Jesucristo, nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "En la Natividad del Señor y durante su octava:"
+          "rubric_es": "En la Natividad del Señor y durante su octava:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar (la noche santa) el día"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar (la noche santa) el día",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7561,10 +7627,12 @@
           "text_es": "Virgen María, Madre de Jesucristo, nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "En la Epifanía del Señor:"
+          "rubric_es": "En la Epifanía del Señor:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que tu único"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que tu único",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7579,10 +7647,12 @@
           "text_es": "Virgen María, Madre de Jesucristo, nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "En el Jueves Santo:"
+          "rubric_es": "En el Jueves Santo:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que nuestro"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que nuestro",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7593,10 +7663,12 @@
           "text_es": "de la gloriosa siempre Virgen María, Madre de Jesucristo, nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "Desde la misa de la Vigilia Pascual hasta el Segundo Domingo de Pascua:"
+          "rubric_es": "Desde la misa de la Vigilia Pascual hasta el Segundo Domingo de Pascua:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar (la noche santa) el día"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar (la noche santa) el día",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7611,10 +7683,12 @@
           "text_es": "nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "En la Ascensión del Señor:"
+          "rubric_es": "En la Ascensión del Señor:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que tu único"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día santo en que tu único",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7629,10 +7703,12 @@
           "text_es": "siempre Virgen María, Madre de Jesucristo, nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "En el Domingo de Pentecostés:"
+          "rubric_es": "En el Domingo de Pentecostés:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día de Pentecostés, en"
+          "rubric_es": "Reunidos en comunión con toda la Iglesia para celebrar el día de Pentecostés, en",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7647,10 +7723,8 @@
           "text_es": "nuestro Dios y Señor;*"
         },
         {
-          "rubric_es": "87. Con las manos extendidas prosigue:"
-        },
-        {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7677,14 +7751,16 @@
           "text_es": "y cuéntanos entre tus elegidos."
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "[Por Cristo nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En el Jueves Santo durante la Misa Vespertina de la Cena del Señor:"
+          "rubric_es": "En el Jueves Santo durante la Misa Vespertina de la Cena del Señor:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7735,7 +7811,8 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "Desde la Misa de la Vigilia pascual hasta el segundo domingo de Pascua:"
+          "rubric_es": "Desde la Misa de la Vigilia pascual hasta el segundo domingo de Pascua:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7778,7 +7855,8 @@
           "text_es": "[Por Cristo nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En la Misa del bautismo:"
+          "rubric_es": "En la Misa del bautismo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7821,7 +7899,8 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En la Misa de confirmación:"
+          "rubric_es": "En la Misa de confirmación:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7872,7 +7951,8 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En la Misa de primera comunión:"
+          "rubric_es": "En la Misa de primera comunión:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7919,7 +7999,8 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En la Misa del matrimonio:"
+          "rubric_es": "En la Misa del matrimonio:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -7966,7 +8047,8 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "En la Misa exequial:"
+          "rubric_es": "En la Misa exequial:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8001,10 +8083,12 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "88. Extendiendo las manos sobre las ofrendas, dice:"
+          "rubric_es": "88. Extendiendo las manos sobre las ofrendas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "B"
+          "rubric_es": "B",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8027,23 +8111,28 @@
           "text_es": "Jesucristo, nuestro Señor."
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "89. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con"
+          "rubric_es": "89. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "claridad, como lo requiere la naturaleza de éstas."
+          "rubric_es": "claridad, como lo requiere la naturaleza de éstas.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "E"
+          "rubric_es": "E",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "l cual, la víspera de su Pasión,"
         },
         {
-          "rubric_es": "En la Misa Vespertina del Jueves Santo:"
+          "rubric_es": "En la Misa Vespertina del Jueves Santo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8058,14 +8147,16 @@
           "text_es": "y la de todos los hombres,"
         },
         {
-          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:"
+          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "tomó pan en sus santas y venerables manos,"
         },
         {
-          "rubric_es": "Eleva los ojos."
+          "rubric_es": "Eleva los ojos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8088,32 +8179,40 @@
           "text_es": "y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTO ES MI CUERPO"
+          "rubric_es": "PORQUE ÉSTO ES MI CUERPO",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS."
+          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo"
+          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "adora haciendo genuflexión."
+          "rubric_es": "adora haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "90. Después prosigue:"
+          "rubric_es": "90. Después prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Del mismo modo, acabada la cena,"
         },
         {
-          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:"
+          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8132,51 +8231,64 @@
           "text_es": "y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,"
+          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,"
+          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS"
+          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Y POR MUCHOS"
+          "rubric_es": "Y POR MUCHOS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS."
+          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA."
+          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora"
+          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "haciendo genuflexión."
+          "rubric_es": "haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "91. Luego dice una de las siguientes fórmulas:"
+          "rubric_es": "91. Luego dice una de las siguientes fórmulas:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Éste es el Misterio de la fe."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "CP",
           "text_es": "Éste es el Sacramento de nuestra fe."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8191,7 +8303,8 @@
           "text_es": "¡Ven, Señor Jesús!"
         },
         {
-          "rubric_es": "También puede decirse:"
+          "rubric_es": "También puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8202,7 +8315,8 @@
           "text_es": "Cristo nos redimió."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8221,7 +8335,8 @@
           "text_es": "Señor, hasta que vuelvas."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8232,7 +8347,8 @@
           "text_es": "Cristo se entregó por nosotros."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8243,10 +8359,12 @@
           "text_es": "tu que nos has liberado por tu cruz y resurrección."
         },
         {
-          "rubric_es": "92. Después el sacerdote, con las manos extendidas, dice:"
+          "rubric_es": "92. Después el sacerdote, con las manos extendidas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "P"
+          "rubric_es": "P",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8289,14 +8407,12 @@
           "text_es": "pan de vida eterna y cáliz de eterna salvación."
         },
         {
-          "rubric_es": "M"
+          "rubric_es": "M",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "ira con ojos de bondad esta ofrenda"
-        },
-        {
-          "rubric_es": "93."
         },
         {
           "sp_es": "",
@@ -8319,7 +8435,8 @@
           "text_es": "de tu sumo sacerdote Melquisedec."
         },
         {
-          "rubric_es": "94. Inclinado, con las manos juntas prosigue:"
+          "rubric_es": "94. Inclinado, con las manos juntas prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8354,7 +8471,8 @@
           "text_es": "al participar aquí de este altar,"
         },
         {
-          "rubric_es": "Se endereza y se signa diciendo:"
+          "rubric_es": "Se endereza y se signa diciendo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8365,13 +8483,16 @@
           "text_es": "[Por Cristo, nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "95. Conmemoración de los difuntos."
+          "rubric_es": "95. Conmemoración de los difuntos.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Con las manos expendidas dice:"
+          "rubric_es": "Con las manos expendidas dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8382,7 +8503,8 @@
           "text_es": "de tus hijos N. y N.,"
         },
         {
-          "rubric_es": "Puede decir los nombres de los difuntos por quienes se quiere orar."
+          "rubric_es": "Puede decir los nombres de los difuntos por quienes se quiere orar.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8393,10 +8515,12 @@
           "text_es": "y duermen ya el sueño de la paz."
         },
         {
-          "rubric_es": "Junta las manos y ora unos momentos por los difuntos por quienes tiene"
+          "rubric_es": "Junta las manos y ora unos momentos por los difuntos por quienes tiene",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "intención de orar. Después, con las manos extendidas, prosigue:"
+          "rubric_es": "intención de orar. Después, con las manos extendidas, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8415,24 +8539,24 @@
           "text_es": "de la luz y de la paz."
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "[Por Cristo nuestro Señor. Amén.]"
         },
         {
-          "rubric_es": "96. Con la mano derecha se golpea el pecho diciendo:"
+          "rubric_es": "96. Con la mano derecha se golpea el pecho diciendo:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Y"
+          "rubric_es": "Y",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "a nosotros, pecadores, siervos tuyos,"
-        },
-        {
-          "rubric_es": "Con las manos extendidas prosigue:"
         },
         {
           "sp_es": "",
@@ -8487,14 +8611,16 @@
           "text_es": "sino conforme a tu bondad."
         },
         {
-          "rubric_es": "Junta las manos:"
+          "rubric_es": "Junta las manos:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Por Cristo, Señor nuestro."
         },
         {
-          "rubric_es": "97. Y continúa:"
+          "rubric_es": "97. Y continúa:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8511,21 +8637,20 @@
       ],
       "2": [
         {
-          "rubric_es": "100. El sacerdote, con las manos extendidas, dice:"
-        },
-        {
           "sp_es": "",
           "text_es": "anto eres en verdad, Señor,"
         },
         {
-          "rubric_es": "S"
+          "rubric_es": "S",
+          "rubricInset_es": true
         },
         {
           "sp_es": "CP",
           "text_es": "fuente de toda santidad;"
         },
         {
-          "rubric_es": "101. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:"
+          "rubric_es": "101. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8536,10 +8661,12 @@
           "text_es": "con la efusión de tu Espíritu,"
         },
         {
-          "rubric_es": "Junta las manos y traza el signo de la cruz sobre el pan y el cáliz conjuntamente,"
+          "rubric_es": "Junta las manos y traza el signo de la cruz sobre el pan y el cáliz conjuntamente,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "diciendo:"
+          "rubric_es": "diciendo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8554,20 +8681,24 @@
           "text_es": "de Jesucristo, nuestro Señor."
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "102. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con"
+          "rubric_es": "102. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "claridad, como lo requiere la naturaleza de éstas."
+          "rubric_es": "claridad, como lo requiere la naturaleza de éstas.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "El cual,"
         },
         {
-          "rubric_es": "En la Misa vespertina del Jueves Santo:"
+          "rubric_es": "En la Misa vespertina del Jueves Santo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8582,7 +8713,8 @@
           "text_es": "voluntariamente aceptada,"
         },
         {
-          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:"
+          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8593,32 +8725,40 @@
           "text_es": "y lo dio a sus discípulos, diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTO ES MI CUERPO"
+          "rubric_es": "PORQUE ÉSTO ES MI CUERPO",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS."
+          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo"
+          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "adora haciendo genuflexión."
+          "rubric_es": "adora haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "103. Después prosigue:"
+          "rubric_es": "103. Después prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Del mismo modo, acabada la cena,"
         },
         {
-          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:"
+          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8637,51 +8777,64 @@
           "text_es": "y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,"
+          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,"
+          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS"
+          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Y POR MUCHOS"
+          "rubric_es": "Y POR MUCHOS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS."
+          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA."
+          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora"
+          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "haciendo genuflexión."
+          "rubric_es": "haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "104. Luego dice una de las siguientes fórmulas:"
+          "rubric_es": "104. Luego dice una de las siguientes fórmulas:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Éste es el Misterio de la fe."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "CP",
           "text_es": "Éste es el Sacramento de nuestra fe."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8696,7 +8849,8 @@
           "text_es": "¡Ven, Señor Jesús!"
         },
         {
-          "rubric_es": "También puede decirse:"
+          "rubric_es": "También puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8707,7 +8861,8 @@
           "text_es": "Cristo nos redimió."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8726,7 +8881,8 @@
           "text_es": "Señor, hasta que vuelvas."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8737,7 +8893,8 @@
           "text_es": "Cristo se entregó por nosotros."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8748,10 +8905,12 @@
           "text_es": "tu que nos has liberado por tu cruz y resurrección."
         },
         {
-          "rubric_es": "105. Después el sacerdote, con las manos extendidas, dice:"
+          "rubric_es": "105. Después el sacerdote, con las manos extendidas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8778,7 +8937,8 @@
           "text_es": "porque nos haces dignos de servirte en tu presencia."
         },
         {
-          "rubric_es": "T"
+          "rubric_es": "T",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8797,7 +8957,8 @@
           "text_es": "del Cuerpo y Sangre de Cristo."
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8808,7 +8969,8 @@
           "text_es": "de tu Iglesia extendida por toda la tierra;"
         },
         {
-          "rubric_es": "En los domingos, cuando no hay otro recuerdo más propio, puede decirse:"
+          "rubric_es": "En los domingos, cuando no hay otro recuerdo más propio, puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8831,7 +8993,8 @@
           "text_es": "y nos ha hecho partícipes de su vida inmortal;"
         },
         {
-          "rubric_es": "En la Natividad del Señor y durante su octava:"
+          "rubric_es": "En la Natividad del Señor y durante su octava:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8854,7 +9017,8 @@
           "text_es": "dio a luz al Salvador del mundo;"
         },
         {
-          "rubric_es": "En la Epifanía del Señor:"
+          "rubric_es": "En la Epifanía del Señor:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8885,7 +9049,8 @@
           "text_es": "de nuestra propia carne;"
         },
         {
-          "rubric_es": "Desde la Misa de la Vigilia pascual hasta el segundo domingo de Pascua:"
+          "rubric_es": "Desde la Misa de la Vigilia pascual hasta el segundo domingo de Pascua:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8904,7 +9069,8 @@
           "text_es": "de la resurrección de nuestro Señor Jesucristo;"
         },
         {
-          "rubric_es": "En la Ascensión del Señor:"
+          "rubric_es": "En la Ascensión del Señor:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8927,7 +9093,8 @@
           "text_es": "Señor del cielo y de la tierra;"
         },
         {
-          "rubric_es": "En el domingo de Pentecostés:"
+          "rubric_es": "En el domingo de Pentecostés:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8962,20 +9129,24 @@
           "text_es": "con nuestro Obispo N."
         },
         {
-          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares y, en las"
+          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares y, en las",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "concelebraciones, del Obispo que preside la celebración."
+          "rubric_es": "concelebraciones, del Obispo que preside la celebración.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:"
+          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "conmigo, indigno siervo tuyo,"
         },
         {
-          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:"
+          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -8994,10 +9165,12 @@
           "text_es": "llévala a su perfección por la caridad."
         },
         {
-          "rubric_es": "INTERCESIONES PARTICULARES"
+          "rubric_es": "INTERCESIONES PARTICULARES",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "En las misas de Pascua, de su octava y en la del bautismo de adultos:"
+          "rubric_es": "En las misas de Pascua, de su octava y en la del bautismo de adultos:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9020,7 +9193,8 @@
           "text_es": "con ánimo generoso y ferviente."
         },
         {
-          "rubric_es": "En la misa del bautismo de niños:"
+          "rubric_es": "En la misa del bautismo de niños:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9055,7 +9229,8 @@
           "text_es": "inscribe también sus nombres en el libro de la vida."
         },
         {
-          "rubric_es": "En la misa de confirmación:"
+          "rubric_es": "En la misa de confirmación:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9074,7 +9249,8 @@
           "text_es": "custodia en ellos el don de tu amor."
         },
         {
-          "rubric_es": "En la misa de primera comunión:"
+          "rubric_es": "En la misa de primera comunión:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9105,7 +9281,8 @@
           "text_es": "y en la comunión con tu Iglesia."
         },
         {
-          "rubric_es": "En la misa del matrimonio:"
+          "rubric_es": "En la misa del matrimonio:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9128,7 +9305,8 @@
           "text_es": "se prolongue a lo largo de toda su vida."
         },
         {
-          "rubric_es": "En la misa por los difuntos:"
+          "rubric_es": "En la misa por los difuntos:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9163,7 +9341,8 @@
           "text_es": "la gloria de la resurrección."
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9227,9 +9406,6 @@
       ],
       "3": [
         {
-          "rubric_es": "122. El sacerdote, con las manos extendidas, dice:"
-        },
-        {
           "sp_es": "CP",
           "text_es": "S anto eres en verdad, Padre,"
         },
@@ -9266,10 +9442,12 @@
           "text_es": "desde donde sale el sol hasta el ocaso."
         },
         {
-          "rubric_es": "109. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:"
+          "rubric_es": "109. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "P"
+          "rubric_es": "P",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9284,10 +9462,12 @@
           "text_es": "estos dones que hemos separado para ti,"
         },
         {
-          "rubric_es": "junta las manos y traza el signo de la cruz sobre el pan y el cáliz conjuntamente,"
+          "rubric_es": "junta las manos y traza el signo de la cruz sobre el pan y el cáliz conjuntamente,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "diciendo:"
+          "rubric_es": "diciendo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9302,17 +9482,20 @@
           "text_es": "Hijo tuyo y Señor nuestro,"
         },
         {
-          "rubric_es": "junta las manos"
+          "rubric_es": "junta las manos",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "que nos mandó celebrar estos misterios."
         },
         {
-          "rubric_es": "110. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con"
+          "rubric_es": "110. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "claridad, como lo requiere la naturaleza de las mismas palabras."
+          "rubric_es": "claridad, como lo requiere la naturaleza de las mismas palabras.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9323,7 +9506,8 @@
           "text_es": "la noche en que iba a ser entregado,"
         },
         {
-          "rubric_es": "En la misa vespertina del Jueves santo:"
+          "rubric_es": "En la misa vespertina del Jueves santo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9338,7 +9522,8 @@
           "text_es": "y, mientras cenaba con sus discípulos,"
         },
         {
-          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:"
+          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9349,32 +9534,40 @@
           "text_es": "lo partió y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTO ES MI CUERPO"
+          "rubric_es": "PORQUE ÉSTO ES MI CUERPO",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS."
+          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo"
+          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "adora haciendo genuflexión."
+          "rubric_es": "adora haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "111. Después prosigue:"
+          "rubric_es": "111. Después prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Del mismo modo, acabada la cena,"
         },
         {
-          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:"
+          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9393,51 +9586,64 @@
           "text_es": "y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,"
+          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,"
+          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS"
+          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Y POR MUCHOS"
+          "rubric_es": "Y POR MUCHOS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS."
+          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA."
+          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora"
+          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "haciendo genuflexión."
+          "rubric_es": "haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "112. Luego dice una de las siguientes fórmulas:"
+          "rubric_es": "112. Luego dice una de las siguientes fórmulas:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Éste es el Misterio de la fe."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "CP",
           "text_es": "Éste es el Sacramento de nuestra fe."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9452,7 +9658,8 @@
           "text_es": "¡Ven, Señor Jesús!"
         },
         {
-          "rubric_es": "También puede decirse:"
+          "rubric_es": "También puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9463,7 +9670,8 @@
           "text_es": "Cristo nos redimió."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9482,7 +9690,8 @@
           "text_es": "Señor, hasta que vuelvas."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9493,7 +9702,8 @@
           "text_es": "Cristo se entregó por nosotros."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9504,10 +9714,12 @@
           "text_es": "tu que nos has liberado por tu cruz y resurrección."
         },
         {
-          "rubric_es": "113. Después el sacerdote, con las manos extendidas, dice:"
+          "rubric_es": "113. Después el sacerdote, con las manos extendidas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9538,7 +9750,8 @@
           "text_es": "el sacrificio vivo y santo."
         },
         {
-          "rubric_es": "D"
+          "rubric_es": "D",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9573,7 +9786,8 @@
           "text_es": "formemos en Cristo un solo cuerpo y un solo espíritu."
         },
         {
-          "rubric_es": "Q"
+          "rubric_es": "Q",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9616,7 +9830,8 @@
           "text_es": "confiamos obtener siempre tu ayuda."
         },
         {
-          "rubric_es": "T"
+          "rubric_es": "T",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9647,20 +9862,24 @@
           "text_es": "a nuestro obispo N.,"
         },
         {
-          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares."
+          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:"
+          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "conmigo, indigno siervo tuyo,"
         },
         {
-          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:"
+          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9683,13 +9902,16 @@
           "text_es": "y a todo el pueblo redimido por ti."
         },
         {
-          "rubric_es": "INTERCESIONES PARTICULARES"
+          "rubric_es": "INTERCESIONES PARTICULARES",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "En las misas de Pascua, de su octava y en la del bautismo de adultos:"
+          "rubric_es": "En las misas de Pascua, de su octava y en la del bautismo de adultos:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9704,10 +9926,12 @@
           "text_es": "concédeles andar siempre en una vida nueva."
         },
         {
-          "rubric_es": "En la misa del bautismo de niños:"
+          "rubric_es": "En la misa del bautismo de niños:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9722,10 +9946,12 @@
           "text_es": "vivos, al Cuerpo de Cristo, inscribe también sus nombres en el libro de la vida."
         },
         {
-          "rubric_es": "En la misa de la confirmación:"
+          "rubric_es": "En la misa de la confirmación:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9736,10 +9962,12 @@
           "text_es": "Espíritu Santo; custodia en ellos el don de tu amor."
         },
         {
-          "rubric_es": "En la misa de primera comunión:"
+          "rubric_es": "En la misa de primera comunión:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9754,10 +9982,12 @@
           "text_es": "siempre en tu amistad y en la comunión con tu Iglesia."
         },
         {
-          "rubric_es": "En la misa del matrimonio:"
+          "rubric_es": "En la misa del matrimonio:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9772,7 +10002,8 @@
           "text_es": "se prolongue a lo largo de toda su vida."
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9783,7 +10014,8 @@
           "text_es": "que has congregado en tu presencia."
         },
         {
-          "rubric_es": "En los domingos, cuando no hay otro recuerdo más propio, puede decirse:"
+          "rubric_es": "En los domingos, cuando no hay otro recuerdo más propio, puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9794,7 +10026,8 @@
           "text_es": "de su vida inmortal."
         },
         {
-          "rubric_es": "En la Natividad del Señor y durante su octava:"
+          "rubric_es": "En la Natividad del Señor y durante su octava:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9805,7 +10038,8 @@
           "text_es": "mundo."
         },
         {
-          "rubric_es": "En la Epifanía del Señor:"
+          "rubric_es": "En la Epifanía del Señor:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9816,7 +10050,8 @@
           "text_es": "la verdad de nuestra carne hecho hombre."
         },
         {
-          "rubric_es": "Desde la misa de la Vigilia pascual hasta el segundo domingo de Pascua:"
+          "rubric_es": "Desde la misa de la Vigilia pascual hasta el segundo domingo de Pascua:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9827,7 +10062,8 @@
           "text_es": "Jesucristo según la carne."
         },
         {
-          "rubric_es": "En la Ascensión del Señor"
+          "rubric_es": "En la Ascensión del Señor",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9838,7 +10074,8 @@
           "text_es": "cielo y de la tierra."
         },
         {
-          "rubric_es": "En el domingo de Pentecostés:"
+          "rubric_es": "En el domingo de Pentecostés:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9857,7 +10094,8 @@
           "text_es": "a todos tus hijos dispersos por el mundo."
         },
         {
-          "rubric_es": "*A nuestros hermanos difuntos"
+          "rubric_es": "*A nuestros hermanos difuntos",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9876,13 +10114,16 @@
           "text_es": "de la plenitud eterna de tu gloria,"
         },
         {
-          "rubric_es": "115. Cuando esta plegaria eucarística se utiliza en las misas de difuntos, puede"
+          "rubric_es": "115. Cuando esta plegaria eucarística se utiliza en las misas de difuntos, puede",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "decirse:"
+          "rubric_es": "decirse:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "* Recuerda a tu hijo [hija] N."
+          "rubric_es": "* Recuerda a tu hijo [hija] N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9957,7 +10198,8 @@
           "text_es": "y cantaremos eternamente tus alabanzas,"
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -9973,13 +10215,16 @@
           "rubric_es": "116. Esta plegaria eucarística forma un todo con su prefacio, el cual nunca puede"
         },
         {
-          "rubric_es": "cambiarse. Por consiguiente, no puede decirse cuando está prescrito un prefacio propio."
+          "rubric_es": "cambiarse. Por consiguiente, no puede decirse cuando está prescrito un prefacio propio.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "En los otros casos puede decirse, incluso cuando las rúbricas prescriban un prefacio del"
+          "rubric_es": "En los otros casos puede decirse, incluso cuando las rúbricas prescriban un prefacio del",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "tiempo."
+          "rubric_es": "tiempo.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "R/.",
@@ -10064,9 +10309,6 @@
         {
           "sp_es": "",
           "text_es": "Hosanna en el cielo."
-        },
-        {
-          "rubric_es": "117. El sacerdote, con las manos extendidas, dice:"
         },
         {
           "sp_es": "CP",
@@ -10209,10 +10451,12 @@
           "text_es": "llevando a plenitud su obra en el mundo."
         },
         {
-          "rubric_es": "118. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:"
+          "rubric_es": "118. Junta las manos y, manteniéndolas extendidas sobre las ofrendas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "P"
+          "rubric_es": "P",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10227,10 +10471,12 @@
           "text_es": "santifique, Señor, estas ofrendas,"
         },
         {
-          "rubric_es": "Junta las manos y traza, una sola vez, el signo de la cruz sobre el pan y el cáliz"
+          "rubric_es": "Junta las manos y traza, una sola vez, el signo de la cruz sobre el pan y el cáliz",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "conjuntamente, diciendo:"
+          "rubric_es": "conjuntamente, diciendo:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10245,7 +10491,8 @@
           "text_es": "de Jesucristo, nuestro Señor,"
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10256,10 +10503,12 @@
           "text_es": "que nos dejó como alianza eterna."
         },
         {
-          "rubric_es": "119. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con"
+          "rubric_es": "119. En las fórmulas que siguen, las palabras del Señor han de pronunciarse con",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "claridad, como lo requiere la naturaleza de éstas."
+          "rubric_es": "claridad, como lo requiere la naturaleza de éstas.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10290,7 +10539,8 @@
           "text_es": "Y, mientras cenaba con sus discípulos,"
         },
         {
-          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:"
+          "rubric_es": "Toma el pan y, sosteniéndolo un poco elevado sobre el altar, prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10309,32 +10559,40 @@
           "text_es": "y se lo dio diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y COMED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTO ES MI CUERPO"
+          "rubric_es": "PORQUE ÉSTO ES MI CUERPO",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS."
+          "rubric_es": "QUE SERÁ ENTREGADO POR VOSOTROS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo adora"
+          "rubric_es": "Muestra el pan consagrado al pueblo, lo deposita luego sobre la patena y lo adora",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "haciendo genuflexión."
+          "rubric_es": "haciendo genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "120. Después prosigue:"
+          "rubric_es": "120. Después prosigue:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Del mismo modo, acabada la cena,"
         },
         {
-          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:"
+          "rubric_es": "Toma el cáliz y, sosteniéndolo un poco elevado sobre el altar, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10353,51 +10611,64 @@
           "text_es": "y lo dio a sus discípulos diciendo:"
         },
         {
-          "rubric_es": "Se inclina un poco."
+          "rubric_es": "Se inclina un poco.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,"
+          "rubric_es": "TOMAD Y BEBED TODOS DE ÉL,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,"
+          "rubric_es": "PORQUE ÉSTE ES EL CÁLIZ DE MI SANGRE,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,"
+          "rubric_es": "SANGRE DE LA ALIANZA NUEVA Y ETERNA,",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS"
+          "rubric_es": "QUE SERÁ DERRAMADA POR VOSOTROS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Y POR MUCHOS"
+          "rubric_es": "Y POR MUCHOS",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS."
+          "rubric_es": "PARA EL PERDÓN DE LOS PECADOS.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA."
+          "rubric_es": "HACED ESTO EN CONMEMORACIÓN MÍA.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora haciendo"
+          "rubric_es": "Muestra el cáliz al pueblo, lo deposita luego sobre el corporal y lo adora haciendo",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "genuflexión."
+          "rubric_es": "genuflexión.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "121. Luego dice una de las siguientes fórmulas:"
+          "rubric_es": "121. Luego dice una de las siguientes fórmulas:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Éste es el Misterio de la fe."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "Éste es el Sacramento de nuestra fe."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10412,7 +10683,8 @@
           "text_es": "¡Ven, Señor Jesús!"
         },
         {
-          "rubric_es": "También puede decirse:"
+          "rubric_es": "También puede decirse:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10423,7 +10695,8 @@
           "text_es": "Cristo nos redimió."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10442,7 +10715,8 @@
           "text_es": "Señor, hasta que vuelvas."
         },
         {
-          "rubric_es": "O bien:"
+          "rubric_es": "O bien:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10453,7 +10727,8 @@
           "text_es": "Cristo se entregó por nosotros."
         },
         {
-          "rubric_es": "Y el pueblo prosigue, aclamando:"
+          "rubric_es": "Y el pueblo prosigue, aclamando:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10464,10 +10739,12 @@
           "text_es": "tu que nos has liberado por tu cruz y resurrección."
         },
         {
-          "rubric_es": "122. Después el sacerdote, con las manos extendidas, dice:"
+          "rubric_es": "122. Después el sacerdote, con las manos extendidas, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "P"
+          "rubric_es": "P",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10538,7 +10815,8 @@
           "text_es": "víctima viva para alabanza de tu gloria."
         },
         {
-          "rubric_es": "Y"
+          "rubric_es": "Y",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10561,20 +10839,24 @@
           "text_es": "de nuestro obispo N.,"
         },
         {
-          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares."
+          "rubric_es": "Puede hacerse también mención de los Obispos coadjutores o auxiliares.",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:"
+          "rubric_es": "El Obispo, cuando celebra en su diócesis, dice:",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "conmigo, indigno siervo tuyo,"
         },
         {
-          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:"
+          "rubric_es": "Cuando celebra un Obispo que no es el Ordinario diocesano, dice:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "N. N."
+          "rubric_es": "N. N.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10593,23 +10875,28 @@
           "text_es": "de los oferentes y de los aquí reunidos,"
         },
         {
-          "rubric_es": "INTERCESIONES PARTICULARES"
+          "rubric_es": "INTERCESIONES PARTICULARES",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "En las misas de Pascua y en la del bautismos:"
+          "rubric_es": "En las misas de Pascua y en la del bautismos:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "* de nuestros hermanos [N. y N.]"
+          "rubric_es": "* de nuestros hermanos [N. y N.]",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
           "text_es": "que hoy has hecho renacer del agua del Espíritu Santo,"
         },
         {
-          "rubric_es": "En la misa de la confirmación:"
+          "rubric_es": "En la misa de la confirmación:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "* de tus hijos [N. y N.],"
+          "rubric_es": "* de tus hijos [N. y N.],",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10620,10 +10907,12 @@
           "text_es": "con el sello del Espíritu Santo,"
         },
         {
-          "rubric_es": "En la misa de primera comunión:"
+          "rubric_es": "En la misa de primera comunión:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "* de tus hijos [N. y N.],"
+          "rubric_es": "* de tus hijos [N. y N.],",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10638,10 +10927,12 @@
           "text_es": "en la mesa de tu familia,"
         },
         {
-          "rubric_es": "En la misa del matrimonio:"
+          "rubric_es": "En la misa del matrimonio:",
+          "rubricInset_es": true
         },
         {
-          "rubric_es": "* de tus hijos [N. y N.], que en Cristo hoy"
+          "rubric_es": "* de tus hijos [N. y N.], que en Cristo hoy",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10656,7 +10947,8 @@
           "text_es": "y de aquellos que te buscan con sincero corazón."
         },
         {
-          "rubric_es": "A"
+          "rubric_es": "A",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10707,7 +10999,8 @@
           "text_es": "libre ya de pecado y de muerte,"
         },
         {
-          "rubric_es": "Junta las manos."
+          "rubric_es": "Junta las manos.",
+          "rubricInset_es": true
         },
         {
           "sp_es": "",
@@ -10721,52 +11014,40 @@
     },
     "common_dialogue": [
       {
-        "rubric_es": "31. El sacerdote comienza la plegaria eucarística con el prefacio."
-      },
-      {
-        "rubric_es": "Con las manos extendidas dice:"
-      },
-      {
         "sp_es": "",
         "text_es": "El Señor esté con vosotros."
       },
       {
-        "rubric_es": "El pueblo responde:"
+        "rubric_es": "El pueblo responde:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Y con tu espíritu."
       },
       {
-        "rubric_es": "El sacerdote, elevando las manos, prosigue:"
-      },
-      {
         "sp_es": "",
         "text_es": "Levantemos el corazón."
       },
       {
-        "rubric_es": "El pueblo responde:"
+        "rubric_es": "El pueblo responde:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Lo tenemos levantado hacia el Señor."
       },
       {
-        "rubric_es": "El sacerdote, con las manos extendidas, añade:"
-      },
-      {
         "sp_es": "",
         "text_es": "Demos gracias al Señor, nuestro Dios."
       },
       {
-        "rubric_es": "El pueblo responde:"
+        "rubric_es": "El pueblo responde:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Es justo y necesario."
-      },
-      {
-        "rubric_es": "El sacerdote prosigue el Prefacio con las manos extendidas."
       },
       {
         "rubric_es": "Al final del Prefacio, junta las manos y en unión del pueblo, concluye el prefacio,"
@@ -10996,284 +11277,193 @@
   },
   {
     "id": "3.4 lords_prayer",
-    "type": "part",
+    "type": "selectable",
     "header": {
       "es": "Rito de la comunión — Padrenuestro"
     },
     "lines": [
       {
-        "rubric_es": "124. Una vez que ha dejado el cáliz y la patena, el sacerdote, con las manos juntas, dice:"
+        "text_es": "Fieles a la recomendación del Salvador",
+        "__massEditorPairKeys": {
+          "text_es": "0:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Fieles a la recomendación del Salvador"
+        "text_es": "y siguiendo su divina enseñanza,<br>nos atrevemos a decir:",
+        "__massEditorPairKeys": {
+          "text_es": "1:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "y siguiendo su divina enseñanza,"
+        "text_es": "Padre nuestro, que estás en el cielo,",
+        "__massEditorPairKeys": {
+          "text_es": "2:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "nos atrevemos a decir:"
+        "text_es": "santificado sea tu nombre;",
+        "__massEditorPairKeys": {
+          "text_es": "3:text"
+        }
       },
       {
-        "rubric_es": "O bien:"
+        "text_es": "venga a nosotros tu reino;",
+        "__massEditorPairKeys": {
+          "text_es": "4:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Llenos de alegría por ser hijos de Dios,"
+        "text_es": "hágase tu voluntad en la tierra como en el cielo.",
+        "__massEditorPairKeys": {
+          "text_es": "5:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "digamos confiadamente"
+        "text_es": "Danos hoy nuestro pan de cada día;",
+        "__massEditorPairKeys": {
+          "text_es": "6:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "la oración que Cristo nos enseñó:"
+        "text_es": "perdona nuestras ofensas,",
+        "__massEditorPairKeys": {
+          "text_es": "7:text"
+        }
       },
       {
-        "rubric_es": "O bien:"
+        "text_es": "como nosotros perdonamos<br>a los que nos ofenden;",
+        "__massEditorPairKeys": {
+          "text_es": "8:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "El amor de Dios ha sido derramado"
+        "text_es": "no nos dejes caer en la tentación,",
+        "__massEditorPairKeys": {
+          "text_es": "9:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "en nuestros corazones"
+        "text_es": "y líbranos del mal.",
+        "__massEditorPairKeys": {
+          "text_es": "10:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "con el Espíritu Santo que se nos ha dado;"
+        "text_es": "Líbranos de todos los males, Señor,",
+        "__massEditorPairKeys": {
+          "text_es": "11:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "digamos con fe y esperanza:"
+        "text_es": "y concédenos la paz en nuestros días,",
+        "__massEditorPairKeys": {
+          "text_es": "12:text"
+        }
       },
       {
-        "rubric_es": "O bien:"
+        "text_es": "para que, ayudados por tu misericordia,<br>vivamos siempre libres de pecado",
+        "__massEditorPairKeys": {
+          "text_es": "13:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Antes de participar en el banquete de la Eucaristía,"
+        "text_es": "y protegidos de toda perturbación,",
+        "__massEditorPairKeys": {
+          "text_es": "14:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "signo de reconciliación"
+        "text_es": "mientras esperamos la gloriosa venida",
+        "__massEditorPairKeys": {
+          "text_es": "15:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "y vínculo de unión fraterna,"
+        "text_es": "de nuestro Salvador Jesucristo.",
+        "__massEditorPairKeys": {
+          "text_es": "16:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "oremos juntos como el Señor nos ha enseñado:"
-      },
-      {
-        "rubric_es": "Extiende las manos y, junto con el pueblo, continúa:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Padre nuestro, que estás en el cielo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "santificado sea tu nombre;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "venga a nosotros tu reino;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "hágase tu voluntad en la tierra como en el cielo."
-      },
-      {
-        "sp_es": "",
-        "text_es": "Danos hoy nuestro pan de cada día;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "perdona nuestras ofensas,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "como nosotros perdonamos"
-      },
-      {
-        "sp_es": "",
-        "text_es": "a los que nos ofenden;"
-      },
-      {
-        "sp_es": "",
-        "text_es": "no nos dejes caer en la tentación,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "y líbranos del mal."
-      },
-      {
-        "rubric_es": "125. El sacerdote, con las manos extendidas, prosigue él solo:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Líbranos de todos los males, Señor,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "y concédenos la paz en nuestros días,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "para que, ayudados por tu misericordia,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "vivamos siempre libres de pecado"
-      },
-      {
-        "sp_es": "",
-        "text_es": "y protegidos de toda perturbación,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "mientras esperamos la gloriosa venida"
-      },
-      {
-        "sp_es": "",
-        "text_es": "de nuestro Salvador Jesucristo."
-      },
-      {
-        "rubric_es": "Junta las manos."
-      },
-      {
-        "rubric_es": "El pueblo concluye la oración aclamando:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Tuyo es el reino,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "tuyo el poder y la gloria por siempre, Señor."
+        "text_es": "Tuyo es el reino,<br>tuyo el poder y la gloria por siempre, Señor.",
+        "__massEditorPairKeys": {
+          "text_es": "17:text"
+        }
       }
     ]
   },
   {
     "id": "3.5 peace",
-    "type": "part",
+    "type": "selectable",
     "header": {
       "es": "Rito de la paz"
     },
     "lines": [
       {
-        "rubric_es": "126. Después el sacerdote, con las manos extendidas, dice en voz alta:"
+        "text_es": "Señor Jesucristo,",
+        "__massEditorPairKeys": {
+          "text_es": "0:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Señor Jesucristo,"
+        "text_es": "que dijiste a tus Apóstoles:",
+        "__massEditorPairKeys": {
+          "text_es": "1:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "que dijiste a tus Apóstoles:"
+        "text_es": "«La paz os dejo, mi paz os doy»,",
+        "__massEditorPairKeys": {
+          "text_es": "2:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "«La paz os dejo, mi paz os doy»,"
+        "text_es": "no tengas en cuenta nuestros pecados,",
+        "__massEditorPairKeys": {
+          "text_es": "3:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "no tengas en cuenta nuestros pecados,"
+        "text_es": "sino la fe de tu Iglesia,",
+        "__massEditorPairKeys": {
+          "text_es": "4:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "sino la fe de tu Iglesia,"
+        "text_es": "y conforme a tu palabra,<br>concédele la paz y la unidad.",
+        "__massEditorPairKeys": {
+          "text_es": "5:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "y conforme a tu palabra,"
+        "text_es": "Tú que vives y reinas<br>por los siglos de los siglos.",
+        "__massEditorPairKeys": {
+          "text_es": "6:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "concédele la paz y la unidad."
+        "text_es": "Amén.",
+        "__massEditorPairKeys": {
+          "text_es": "7:text"
+        }
       },
       {
-        "rubric_es": "Junta las manos."
+        "text_es": "La paz del Señor esté siempre con vosotros.",
+        "__massEditorPairKeys": {
+          "text_es": "8:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "Tú que vives y reinas"
+        "text_es": "Y con tu espíritu.",
+        "__massEditorPairKeys": {
+          "text_es": "9:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "por los siglos de los siglos."
-      },
-      {
-        "rubric_es": "El pueblo responde:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Amén."
-      },
-      {
-        "rubric_es": "127. El sacerdote, extendiendo y juntando las manos, añade:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "La paz del Señor esté siempre con vosotros."
-      },
-      {
-        "rubric_es": "El pueblo responde:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Y con tu espíritu."
-      },
-      {
-        "rubric_es": "128. Luego, si se juzga oportuno, el diácono, o el sacerdote, añade:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Daos fraternalmente la paz."
-      },
-      {
-        "rubric_es": "O bien:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Como hijos de Dios, intercambiad ahora"
-      },
-      {
-        "sp_es": "",
-        "text_es": "un signo de comunión fraterna."
-      },
-      {
-        "rubric_es": "O bien:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "En Cristo, que nos ha hecho hermanos con su cruz,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "daos la paz como signo de reconciliación."
-      },
-      {
-        "rubric_es": "O bien:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "En el Espíritu de Cristo resucitado,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "daos fraternalmente la paz."
-      },
-      {
-        "rubric_es": "Y todos, según la costumbre del lugar, se dan la paz. El sacerdote da la paz al diácono"
-      },
-      {
-        "rubric_es": "o ministro."
+        "text_es": "Daos fraternalmente la paz.",
+        "__massEditorPairKeys": {
+          "text_es": "10:text"
+        }
       }
     ]
   },
@@ -11285,59 +11475,40 @@
     },
     "lines": [
       {
-        "rubric_es": "129. Después toma el pan consagrado, lo parte sobre la patena, y deja caer una parte del"
+        "text_es": "Cordero de Dios que quitas el pecado del mundo,",
+        "__massEditorPairKeys": {
+          "text_es": "0:text"
+        }
       },
       {
-        "rubric_es": "mismo en el cáliz, diciendo en secreto:"
+        "text_es": "ten piedad de nosotros.",
+        "__massEditorPairKeys": {
+          "text_es": "1:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "El Cuerpo y la Sangre de nuestro Señor Jesucristo,"
+        "text_es": "Cordero de Dios que quitas el pecado del mundo,",
+        "__massEditorPairKeys": {
+          "text_es": "2:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "unidos en este cáliz,"
+        "text_es": "ten piedad de nosotros.",
+        "__massEditorPairKeys": {
+          "text_es": "3:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "sean para nosotros"
+        "text_es": "Cordero de Dios que quitas el pecado del mundo,",
+        "__massEditorPairKeys": {
+          "text_es": "4:text"
+        }
       },
       {
-        "sp_es": "",
-        "text_es": "alimento de vida eterna."
-      },
-      {
-        "rubric_es": "144. Mientras tanto se canta o se dice:"
-      },
-      {
-        "sp_es": "",
-        "text_es": "Cordero de Dios que quitas el pecado del mundo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "ten piedad de nosotros."
-      },
-      {
-        "sp_es": "",
-        "text_es": "Cordero de Dios que quitas el pecado del mundo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "ten piedad de nosotros."
-      },
-      {
-        "sp_es": "",
-        "text_es": "Cordero de Dios que quitas el pecado del mundo,"
-      },
-      {
-        "sp_es": "",
-        "text_es": "danos la paz."
-      },
-      {
-        "rubric_es": "Si la fracción del pan se prolonga, el canto precedente puede repetirse varias veces."
-      },
-      {
-        "rubric_es": "La última vez se dice: danos la paz."
+        "text_es": "danos la paz.",
+        "__massEditorPairKeys": {
+          "text_es": "5:text"
+        }
       }
     ]
   },
@@ -11352,7 +11523,8 @@
         "rubric_es": "131. A continuación el sacerdote, con las manos juntas, dice en secreto una de las dos"
       },
       {
-        "rubric_es": "oraciones siguientes:"
+        "rubric_es": "oraciones siguientes:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -11387,7 +11559,8 @@
         "text_es": "y jamás permitas que me separe de ti."
       },
       {
-        "rubric_es": "O bien:"
+        "rubric_es": "O bien:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -11414,10 +11587,8 @@
         "text_es": "y como remedio saludable."
       },
       {
-        "rubric_es": "132. El sacerdote hace genuflexión, toma el pan consagrado y, sosteniéndolo un poco"
-      },
-      {
-        "rubric_es": "elevado sobre la patena, lo muestra al pueblo, diciendo:"
+        "rubric_es": "elevado sobre la patena, lo muestra al pueblo, diciendo:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -11432,7 +11603,8 @@
         "text_es": "Dichosos los invitados a la cena del Señor."
       },
       {
-        "rubric_es": "Y, juntamente con el pueblo, añade una vez:"
+        "rubric_es": "Y, juntamente con el pueblo, añade una vez:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -11451,65 +11623,76 @@
         "text_es": "bastará para sanarme."
       },
       {
-        "rubric_es": "133. El sacerdote dice en secreto:"
-      },
-      {
         "sp_es": "",
         "text_es": "El Cuerpo de Cristo me guarde para la vida eterna."
       },
       {
-        "rubric_es": "Y comulga reverentemente el Cuerpo de Cristo."
+        "rubric_es": "Y comulga reverentemente el Cuerpo de Cristo.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "Después toma el cáliz y dice en secreto:"
+        "rubric_es": "Después toma el cáliz y dice en secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "La Sangre de Cristo me guarde para la vida eterna."
       },
       {
-        "rubric_es": "Y bebe reverentemente la Sangre de Cristo."
+        "rubric_es": "Y bebe reverentemente la Sangre de Cristo.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "134. Después toma la patena o la píxide, se acerca a los que quieren comulgar y les"
+        "rubric_es": "134. Después toma la patena o la píxide, se acerca a los que quieren comulgar y les",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "presenta el pan consagrado, que sostiene un poco elevado, diciendo a cada uno de ellos:"
+        "rubric_es": "presenta el pan consagrado, que sostiene un poco elevado, diciendo a cada uno de ellos:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "El Cuerpo de Cristo."
       },
       {
-        "rubric_es": "El que va a comulgar responde:"
+        "rubric_es": "El que va a comulgar responde:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
         "text_es": "Amén."
       },
       {
-        "rubric_es": "Y comulga."
+        "rubric_es": "Y comulga.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "El diácono y los ministros que distribuyen la Eucaristía observan los mismos ritos."
+        "rubric_es": "El diácono y los ministros que distribuyen la Eucaristía observan los mismos ritos.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "135. Si se comulga bajo las dos especies, se observa el rito descrito en su lugar."
+        "rubric_es": "135. Si se comulga bajo las dos especies, se observa el rito descrito en su lugar.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "136. Cuando el sacerdote comulga el Cuerpo de Cristo, comienza el canto de comunión."
+        "rubric_es": "136. Cuando el sacerdote comulga el Cuerpo de Cristo, comienza el canto de comunión.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "137. Acabada la comunión, el diácono, el acólito, o el mismo sacerdote, purifica la patena"
+        "rubric_es": "137. Acabada la comunión, el diácono, el acólito, o el mismo sacerdote, purifica la patena",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "sobre el cáliz y también el mismo cáliz, a no ser que se prefiera purificarlo en la credencia"
+        "rubric_es": "sobre el cáliz y también el mismo cáliz, a no ser que se prefiera purificarlo en la credencia",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "después de la misa."
+        "rubric_es": "después de la misa.",
+        "rubricInset_es": true
       },
       {
-        "rubric_es": "Si el sacerdote hace la purificación, dice en secreto:"
+        "rubric_es": "Si el sacerdote hace la purificación, dice en secreto:",
+        "rubricInset_es": true
       },
       {
         "sp_es": "",
@@ -11605,21 +11788,20 @@
             "rubric_es": "141. Después tiene lugar la despedida. El sacerdote extiende las manos hacia el pueblo y"
           },
           {
-            "rubric_es": "dice:"
+            "rubric_es": "dice:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "El Señor esté con vosotros."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
             "text_es": "Y con tu espíritu."
-          },
-          {
-            "rubric_es": "El sacerdote bendice al pueblo, diciendo:"
           },
           {
             "sp_es": "",
@@ -11634,7 +11816,8 @@
             "text_es": "descienda sobre vosotros."
           },
           {
-            "rubric_es": "El pueblo responde:"
+            "rubric_es": "El pueblo responde:",
+            "rubricInset_es": true
           },
           {
             "sp_es": "",
@@ -11913,6 +12096,778 @@
             "rubric_es": "Después sigue el rito de la Comunión."
           }
         ]
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.4 lords_prayer",
+        "relativePath": [
+          "variants"
+        ],
+        "rows": {
+          "A": {
+            "label": {
+              "es": "Invitación 1"
+            },
+            "lines": [
+              {
+                "text_es": "Fieles a la recomendación del Salvador",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "y siguiendo su divina enseñanza,<br>nos atrevemos a decir:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "Padre nuestro, que estás en el cielo,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "santificado sea tu nombre;",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "venga a nosotros tu reino;",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "hágase tu voluntad en la tierra como en el cielo.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Danos hoy nuestro pan de cada día;",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "perdona nuestras ofensas,",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "como nosotros perdonamos<br>a los que nos ofenden;",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "no nos dejes caer en la tentación,",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "y líbranos del mal.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Líbranos de todos los males, Señor,",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "y concédenos la paz en nuestros días,",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "para que, ayudados por tu misericordia,<br>vivamos siempre libres de pecado",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "y protegidos de toda perturbación,",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              },
+              {
+                "text_es": "mientras esperamos la gloriosa venida",
+                "__massEditorPairKeys": {
+                  "text_es": "15:text"
+                }
+              },
+              {
+                "text_es": "de nuestro Salvador Jesucristo.",
+                "__massEditorPairKeys": {
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "text_es": "Tuyo es el reino,<br>tuyo el poder y la gloria por siempre, Señor.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "es": "Invitación 2"
+            },
+            "lines": [
+              {
+                "text_es": "Llenos de alegría por ser hijos de Dios,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "digamos confiadamente<br>la oración que Cristo nos enseñó:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "Padre nuestro, que estás en el cielo,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "santificado sea tu nombre;",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "venga a nosotros tu reino;",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "hágase tu voluntad en la tierra como en el cielo.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Danos hoy nuestro pan de cada día;",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "perdona nuestras ofensas,",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "como nosotros perdonamos<br>a los que nos ofenden;",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "no nos dejes caer en la tentación,",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "y líbranos del mal.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Líbranos de todos los males, Señor,",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "y concédenos la paz en nuestros días,",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "para que, ayudados por tu misericordia,<br>vivamos siempre libres de pecado",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "y protegidos de toda perturbación,",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              },
+              {
+                "text_es": "mientras esperamos la gloriosa venida",
+                "__massEditorPairKeys": {
+                  "text_es": "15:text"
+                }
+              },
+              {
+                "text_es": "de nuestro Salvador Jesucristo.",
+                "__massEditorPairKeys": {
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "text_es": "Tuyo es el reino,<br>tuyo el poder y la gloria por siempre, Señor.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "es": "Invitación 3"
+            },
+            "lines": [
+              {
+                "text_es": "El amor de Dios ha sido derramado",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "en nuestros corazones<br>con el Espíritu Santo que se nos ha dado;<br>digamos con fe y esperanza:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "Padre nuestro, que estás en el cielo,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "santificado sea tu nombre;",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "venga a nosotros tu reino;",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "hágase tu voluntad en la tierra como en el cielo.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Danos hoy nuestro pan de cada día;",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "perdona nuestras ofensas,",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "como nosotros perdonamos<br>a los que nos ofenden;",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "no nos dejes caer en la tentación,",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "y líbranos del mal.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Líbranos de todos los males, Señor,",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "y concédenos la paz en nuestros días,",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "para que, ayudados por tu misericordia,<br>vivamos siempre libres de pecado",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "y protegidos de toda perturbación,",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              },
+              {
+                "text_es": "mientras esperamos la gloriosa venida",
+                "__massEditorPairKeys": {
+                  "text_es": "15:text"
+                }
+              },
+              {
+                "text_es": "de nuestro Salvador Jesucristo.",
+                "__massEditorPairKeys": {
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "text_es": "Tuyo es el reino,<br>tuyo el poder y la gloria por siempre, Señor.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "es": "Invitación 4"
+            },
+            "lines": [
+              {
+                "text_es": "Antes de participar en el banquete de la Eucaristía,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "signo de reconciliación<br>y vínculo de unión fraterna,<br>oremos juntos como el Señor nos ha enseñado:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "Padre nuestro, que estás en el cielo,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "santificado sea tu nombre;",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "venga a nosotros tu reino;",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "hágase tu voluntad en la tierra como en el cielo.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Danos hoy nuestro pan de cada día;",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "perdona nuestras ofensas,",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "como nosotros perdonamos<br>a los que nos ofenden;",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "no nos dejes caer en la tentación,",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "y líbranos del mal.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              },
+              {
+                "text_es": "Líbranos de todos los males, Señor,",
+                "__massEditorPairKeys": {
+                  "text_es": "11:text"
+                }
+              },
+              {
+                "text_es": "y concédenos la paz en nuestros días,",
+                "__massEditorPairKeys": {
+                  "text_es": "12:text"
+                }
+              },
+              {
+                "text_es": "para que, ayudados por tu misericordia,<br>vivamos siempre libres de pecado",
+                "__massEditorPairKeys": {
+                  "text_es": "13:text"
+                }
+              },
+              {
+                "text_es": "y protegidos de toda perturbación,",
+                "__massEditorPairKeys": {
+                  "text_es": "14:text"
+                }
+              },
+              {
+                "text_es": "mientras esperamos la gloriosa venida",
+                "__massEditorPairKeys": {
+                  "text_es": "15:text"
+                }
+              },
+              {
+                "text_es": "de nuestro Salvador Jesucristo.",
+                "__massEditorPairKeys": {
+                  "text_es": "16:text"
+                }
+              },
+              {
+                "text_es": "Tuyo es el reino,<br>tuyo el poder y la gloria por siempre, Señor.",
+                "__massEditorPairKeys": {
+                  "text_es": "17:text"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "replace": {
+        "entryId": "3.5 peace",
+        "relativePath": [
+          "variants"
+        ],
+        "rows": {
+          "A": {
+            "label": {
+              "es": "Saludo de paz 1"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz os dejo, mi paz os doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,<br>concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas<br>por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con vosotros.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Daos fraternalmente la paz.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              }
+            ]
+          },
+          "B": {
+            "label": {
+              "es": "Saludo de paz 2"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz os dejo, mi paz os doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,<br>concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas<br>por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con vosotros.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "Como hijos de Dios, intercambiad ahora<br>un signo de comunión fraterna.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              }
+            ]
+          },
+          "C": {
+            "label": {
+              "es": "Saludo de paz 3"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz os dejo, mi paz os doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,<br>concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas<br>por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con vosotros.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "En Cristo, que nos ha hecho hermanos con su cruz,<br>daos la paz como signo de reconciliación.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              }
+            ]
+          },
+          "D": {
+            "label": {
+              "es": "Saludo de paz 4"
+            },
+            "lines": [
+              {
+                "text_es": "Señor Jesucristo,",
+                "__massEditorPairKeys": {
+                  "text_es": "0:text"
+                }
+              },
+              {
+                "text_es": "que dijiste a tus Apóstoles:",
+                "__massEditorPairKeys": {
+                  "text_es": "1:text"
+                }
+              },
+              {
+                "text_es": "«La paz os dejo, mi paz os doy»,",
+                "__massEditorPairKeys": {
+                  "text_es": "2:text"
+                }
+              },
+              {
+                "text_es": "no tengas en cuenta nuestros pecados,",
+                "__massEditorPairKeys": {
+                  "text_es": "3:text"
+                }
+              },
+              {
+                "text_es": "sino la fe de tu Iglesia,",
+                "__massEditorPairKeys": {
+                  "text_es": "4:text"
+                }
+              },
+              {
+                "text_es": "y conforme a tu palabra,<br>concédele la paz y la unidad.",
+                "__massEditorPairKeys": {
+                  "text_es": "5:text"
+                }
+              },
+              {
+                "text_es": "Tú que vives y reinas<br>por los siglos de los siglos.",
+                "__massEditorPairKeys": {
+                  "text_es": "6:text"
+                }
+              },
+              {
+                "text_es": "Amén.",
+                "__massEditorPairKeys": {
+                  "text_es": "7:text"
+                }
+              },
+              {
+                "text_es": "La paz del Señor esté siempre con vosotros.",
+                "__massEditorPairKeys": {
+                  "text_es": "8:text"
+                }
+              },
+              {
+                "text_es": "Y con tu espíritu.",
+                "__massEditorPairKeys": {
+                  "text_es": "9:text"
+                }
+              },
+              {
+                "text_es": "En el Espíritu de Cristo resucitado,<br>daos fraternalmente la paz.",
+                "__massEditorPairKeys": {
+                  "text_es": "10:text"
+                }
+              }
+            ]
+          }
+        }
       }
     }
   ];
