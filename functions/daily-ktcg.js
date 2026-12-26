@@ -100,6 +100,15 @@ async function resolveKtcg(date,profile,runtime,{equivalence}={}){
       }
     }
   }
+  // A public, date-specific KPV response remains its own source. It cannot
+  // establish equivalence with the unavailable edition or a northern calendar.
+  if(profile==='VIETNAM_SOUTH' && oldChoices.length && oldChoices.every(choice =>
+      choice.reading1?.[0]?.CONTENT && choice.gospel?.[0]?.CONTENT &&
+      choice.reading1[0].INDEXING && choice.gospel[0].INDEXING)){
+    const via=oldChoices[0].date_info?.daily_title?'temporal':'celebration';
+    runtime.ktcgComparison={status:'legacy-only',date,profile,currentUrl:NEW,legacyUrl:OLD,selectedProvider:'ktcgkpv.org',perDateCompared:false};
+    return {...legacy,kpvProfile:profile,kpvSelectedVia:via,legacyPreferred:true,kpvSourceDate:date};
+  }
   // Never infer per-day content equivalence from the publisher name alone.
   runtime.ktcgComparison={status:'current-unavailable',date,profile,currentUrl:NEW,legacyUrl:OLD,legacyAvailable:oldChoices.length>0};
   throw Error('KTCG-current-unavailable-for-comparison');

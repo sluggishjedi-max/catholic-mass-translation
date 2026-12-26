@@ -92,12 +92,9 @@
         select option { font-size: inherit; }
         .language-picker-trigger { flex: 0 0 220px; max-width: 52%; padding: 8px; border: 1px solid #aaa; border-radius: 5px; color: #1f2937; background: #fff; text-align: left; font: inherit; overflow-wrap: anywhere; }
         select[hidden], .language-picker-trigger[hidden] { display: none !important; }
-        .language-picker-trigger::after { content: ' ▾'; }
-        #language-picker { width: min(480px, 92vw); padding: 16px; border: 0; border-radius: 12px; color: #1f2937; background: #fff; }
-        #language-picker::backdrop { background: rgba(0,0,0,.45); }
-        #language-picker-title { margin: 0 36px 12px 0; font-size: 1rem; }
-        #language-picker-close { position: absolute; top: 9px; right: 12px; border: 0; background: transparent; color: inherit; font-size: 1.4rem; cursor: pointer; }
-        #language-picker-list { max-height: min(58dvh, 440px); overflow: auto; overscroll-behavior: contain; touch-action: none; }
+        .language-picker-trigger::after { content: ' ▾'; float: right; margin-left: 6px; }
+        .language-picker-trigger[aria-expanded="true"]::after { content: ' ▴'; }
+        #language-picker-list { max-height: min(40dvh, 320px); overflow: auto; overscroll-behavior: contain; touch-action: none; margin: -5px 0 15px; border: 1px solid #ccc; border-radius: 5px; }
         #language-picker-list h4 { position: sticky; top: 0; z-index: 1; margin: 0; padding: 8px; background: #f3f4f6; font-size: .85rem; }
         #language-picker-list button { display: block; width: 100%; padding: 9px 8px; border: 0; background: #fff; text-align: left; color: inherit; font: inherit; }
         #language-picker-list button[aria-pressed="true"] { font-weight: 700; background: #e6eef8; }
@@ -838,15 +835,10 @@
     <button type="button" class="quick-home-btn" data-home-tab="churches" onclick="goAppHome('churches')">성당</button>
 </div>
 
-<dialog id="language-picker" aria-labelledby="language-picker-title">
-    <form method="dialog"><button id="language-picker-close" type="submit" aria-label="Close">×</button></form>
-    <h3 id="language-picker-title"></h3>
-    <div id="language-picker-list" onwheel="scrollLanguagePicker(event)" ontouchstart="scrollLanguagePickerTouch(event)" ontouchmove="scrollLanguagePickerTouch(event)"></div>
-</dialog>
 <div id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="lbl-settings-title">
     <div class="settings-content">
         <h3 id="lbl-settings-title">설정 (Settings)</h3>
-        <span id="settings-version-label" class="settings-version-label" aria-label="App version">V32.1</span>
+        <span id="settings-version-label" class="settings-version-label" aria-label="App version">V32.2</span>
         <section class="admin-review-settings" aria-labelledby="admin-review-title">
             <div class="admin-review-heading">
             <h4 id="admin-review-title">관리자 전례 검토</h4>
@@ -866,7 +858,7 @@
 
         <div class="setting-row" id="manual-loc-row">
             <label id="lbl-set-loc">🌐 현재위치 / 원문 언어 (좌측)</label>
-            <button type="button" class="language-picker-trigger" data-language-picker="set-loc" aria-haspopup="dialog" aria-controls="language-picker" onclick="openLanguagePicker('set-loc')" hidden></button>
+            <button type="button" class="language-picker-trigger" data-language-picker="set-loc" aria-expanded="false" aria-controls="language-picker-list" onclick="toggleLanguagePicker('set-loc')" hidden></button>
             <select id="set-loc" onchange="selectManualLocation()">
                 <option value="VA">보편로마전례 | Lingua Latina</option>
                 <optgroup data-region-key="ANGLO_AMERICAN" label="영미권"></optgroup>
@@ -882,7 +874,7 @@
 
         <div class="setting-row">
             <label id="lbl-set-target">🔄 번역 희망 언어 (우측)</label>
-            <button type="button" class="language-picker-trigger" data-language-picker="set-target-lang" aria-haspopup="dialog" aria-controls="language-picker" onclick="openLanguagePicker('set-target-lang')" hidden></button>
+            <button type="button" class="language-picker-trigger" data-language-picker="set-target-lang" aria-expanded="false" aria-controls="language-picker-list" onclick="toggleLanguagePicker('set-target-lang')" hidden></button>
             <select id="set-target-lang" onchange="updateSettings()">
                 <option value="VA">보편로마전례 | Lingua Latina</option>
                 <optgroup data-region-key="ANGLO_AMERICAN" label="영미권"></optgroup>
@@ -925,7 +917,7 @@
 
         <div class="setting-row" id="ui-language-row">
             <label id="lbl-set-ui-lang">⚙️ 설정창 언어 (UI)</label>
-            <button type="button" class="language-picker-trigger" data-language-picker="set-ui-lang" aria-haspopup="dialog" aria-controls="language-picker" onclick="openLanguagePicker('set-ui-lang')" hidden></button>
+            <button type="button" class="language-picker-trigger" data-language-picker="set-ui-lang" aria-expanded="false" aria-controls="language-picker-list" onclick="toggleLanguagePicker('set-ui-lang')" hidden></button>
             <select id="set-ui-lang" onchange="updateSettings()">
                 <option value="KR">한국어</option>
                 <option value="VN">Tiếng Việt</option>
@@ -939,6 +931,8 @@
                 <option value="DE">Deutsch</option>
             </select>
         </div>
+
+        <div id="language-picker-list" hidden onwheel="scrollLanguagePicker(event)" ontouchstart="scrollLanguagePickerTouch(event)" ontouchmove="scrollLanguagePickerTouch(event)" onkeydown="if (event.key === 'Escape') closeLanguagePicker(true)"></div>
 
         <div class="setting-row" id="stacked-layout-row">
             <label id="lbl-set-stacked">📱 원문/번역문 상하 배치 (강제)</label>
@@ -963,7 +957,7 @@
     </footer>
 
 <script defer src="JS%20file/prayer_data_api.js?v=20261027-lazy"></script>
-<script defer src="JS%20file/lazy_data_manifest.js?v=20261223-v321-prayers"></script>
+<script defer src="JS%20file/lazy_data_manifest.js?v=20261227-v322"></script>
 <script defer src="JS%20file/lazy_data_loader.js?v=20261027-lazy"></script>
 <script defer src="JS%20file/korean_temporal_data.js?v=20260822-v26"></script>
 <script defer src="JS%20file/korean_blessing_data.js?v=20261130-v31-5"></script>
@@ -981,7 +975,7 @@
 <script defer src="JS%20file/bible/lang-jp.js?v=20261211-multilingual-passages"></script>
 <script defer src="JS%20file/bible/lang-la.js?v=20261211-multilingual-passages"></script>
 <script defer src="JS%20file/bible/lang-zh.js?v=20261211-multilingual-passages"></script>
-<script defer src="JS%20file/bible/citation.js?v=20261211-multilingual-passages"></script>
+<script defer src="JS%20file/bible/citation.js?v=20261227-jp-psalm"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -995,8 +989,8 @@
 <script defer src="JS%20file/daily_server_loader.js?v=20261116-source-inventory-1"></script>
 <script defer src="JS%20file/liturgical_observance_catalog.js?v=20261124-prefaces-1"></script>
 <script defer src="JS%20file/liturgical_observances.js?v=20261124-prefaces-1"></script>
-<script defer src="JS%20file/cono_sur_daily.js?v=20261211-multilingual-passages"></script>
-<script defer src="JS%20file/app_v32_1.min.js?v=20261223-v321-christmas-7"></script>
+<script defer src="JS%20file/cono_sur_daily.js?v=20261227-v322"></script>
+<script defer src="JS%20file/app_v32_2.min.js?v=20261227-v322"></script>
 <script defer src="JS%20file/workspace_links.js?v=20261118-workspace"></script>
 </body>
 </html>

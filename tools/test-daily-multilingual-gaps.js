@@ -1,6 +1,11 @@
 'use strict';
 const assert=require('node:assert/strict'),fixture=require('./fixtures/daily-multilingual-gaps-20261116.json'),{createRuntime}=require('../functions/daily-runtime');
 const cases=[
+ ['reading1','1요한 1,5―2,2','1 Juan 1, 5 -- 2, 2','ES'],
+ ['reading1','1요한 1,5―2,2','1 Juan 1, 5—2, 2','ES'],
+ ['reading1','1요한 1,5―2,2','1Jo 1, 5–2, 2','PT'],
+ ['reading1','사도 6,8-10; 7,54-59','使徒言行録6・8-10、7・54-60','JP'],
+ ['reading1','창세 15,1-6; 21,1-3','創世紀 十五 1-6, 21,1-3','ZH'],
  ['reading1','묵시 1,1-4.5ㄴ;2,1-5ㄱ','Apocalypse 1:1-4,2:1-5','EN'],
  ['reading1','묵시 1,1-4.5ㄴ;2,1-5ㄱ','Ap 1,1-5a;2,1-5a','IT'],
  ['reading1','묵시 20,1-4.11―21,2','Kh 20,1-4.11-21,2','VN'],
@@ -12,6 +17,18 @@ const cases=[
 const runtime=createRuntime({country:'KR',date:'2026-11-16',source:'official'});
 try{
  runtime.window.__cases=cases;assert(runtime.run("__cases.every(([key,a,b,lang])=>passageCitationsEquivalent(key,a,b,'KR',lang))"));
+ assert(!runtime.run("passageCitationsEquivalent('reading1','1요한 1,5―2,2','1 Juan 1, 5 -- 2, 5','KR','ES')"));
+ runtime.window.__spain='<article data-date="2026-11-16"><div class="readings">'+
+   [['primera','Hch 6, 8-10'],['evangelio','Mt 10, 17-22'],['salmo','Sal 30, 3-4']].map(([id,cit])=>
+     '<button class="reading-header" aria-controls="text-'+id+'"><span class="reading-cita">'+cit+'</span></button><div id="text-'+id+'">'+
+     (id==='salmo'?'<p><strong>R/</strong> Respuesta.</p><p>V/. Estrofa. R/.</p>':'<p class="titulo"><em>Resumen</em></p><p>Texto de la lectura.</p>')+'</div>').join('')+'</div></article>';
+ const es=runtime.run("parseSpainDailyReadings(__spain,getActiveLiturgicalSourceDate()).data");
+ assert.equal(es.reading1.lines[0].role,'summary');assert.equal(es.gospel.lines[1].role,'body');
+ assert.equal(es.psalm.lines[0].sp,'R.');assert.equal(es.psalm.lines[1].sp,'V.');assert(!es.psalm.text.includes('/'));
+ assert.equal(runtime.run("strictBrazilPocketTercoLines('<p><sup>2,1</sup>Texto com 12 pessoas. <sup>2</sup>Fim.</p>').join(' ').replace(/\\s+/g,' ')"),'Texto com 12 pessoas. Fim.');
+ runtime.window.__psalmHtml='<article class="contenu"><h4 class="title">答唱詩編。</h4><h5 class="references"><span class="ten">典</span>25<span class="ten">1</span><span class="ten">2</span><span class="ten">4</span>詩編97・1+2、6+9、8+12</h5><p class="intro">答唱句。</p><p class="text"><em class="verset">97・1</em>詩編の本文。</p></article>';
+ const ps=runtime.run("strictParseDailyMass('JP',__psalmHtml,getActiveLiturgicalSourceDate(),'JP').data.psalm");
+ assert.equal(ps.cit_jp,'詩編97・1+2、6+9、8+12');assert.equal(ps.lines[0].text,'答唱句。');assert.equal(ps.hymnal.number,25);assert.equal(ps.hymnal.stanzas.join(','),'1,2,4');
  assert(!runtime.run("passageCitationsEquivalent('reading1','묵시 1,1-4.5ㄴ;2,1-5ㄱ','Revelation 1:1-8','KR','EN')"));
  assert(!runtime.run("passageCitationsEquivalent('reading1','즈카 2,14-17','Zechariah 2:1-13','KR','EN')"));
  for(const [language,citation,id]of [['VN','Tv 1,1-2.3.4 và 6 Đ. Kh 2,7b','PSA'],['EN','cf.Jn15:16','JHN'],['ZH','若壹四 10','1JN'],['JP','①コリント15・20-26、28','1CO'],['LA','Ap 1,1-4;2,1-5a','REV'],['IT','Dal Sal 150','PSA'],['ES','Del salmo 14','PSA']]){

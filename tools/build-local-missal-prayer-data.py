@@ -631,6 +631,34 @@ KOREAN_EASTER_WEEK_BY_PAGE = {
 }
 
 
+def english_continuations(catalog, pages):
+    """Recover prayers separated from their formulary by the sung preface."""
+    by_page = {int(page["page"]): page["text"] for page in pages}
+    after_pages = {200:204, 207:210, 214:217, 224:227, 234:237, 244:247,
+                   254:257, 451:455, 493:496, 497:499, 500:502, 503:507, 1090:1091}
+    for item in catalog:
+        start = item["page"]
+        end = after_pages.get(start)
+        if not end:
+            continue
+        data = item["data"]
+        antiphon = by_page[454 if start == 451 else end].split("Communion Antiphon", 1)[1]
+        antiphon = antiphon.split("Prayer after Communion", 1)[0].strip()
+        parts = re.split(r"(?:^|\n)(?:When [^\n]*? is read: |Or: )", antiphon)
+        texts = [" ".join(p.splitlines()[1:]).strip() for p in parts if p]
+        data.setdefault("communion", texts[-1] if start in (234, 244, 254) else texts[0])
+        if start in (234, 244, 254):
+            item["communionByGospel"] = dict(zip({234:["John 4"], 244:["John 9", "Luke 15"],
+                                                   254:["John 11", "John 8"]}[start], texts))
+        if start == 207:
+            data["prayer_offerings"] = " ".join(by_page[end].split("Prayer over the Offerings\n")[1].split("\nPreface")[0].splitlines())
+        if start != 1090:
+            post = by_page[end].split("Prayer after Communion\n")[1]
+            post = re.match(r".*?(?:Through Christ our Lord\.|Who lives? and reigns? for ever and ever\.)", post, re.S)[0]
+            data.setdefault("prayer_after", " ".join(post.splitlines()))
+    return catalog
+
+
 def page_catalog(pages: list[dict[str, object]], lang: str, kind: str) -> list[dict[str, object]]:
     entries: list[dict[str, object]] = []
     for index, page_entry in enumerate(pages):
@@ -786,7 +814,7 @@ def main() -> None:
             "EN": {
                 "source": source_descriptor("영어.pdf", "137-509, 799-1113", "PROPER OF TIME, PROPER OF SAINTS, and COMMONS"),
                 "calendar": english_calendar(en_proper_pages),
-                "catalog": page_catalog(en_temporal_pages, "EN", "temporal") + page_catalog(en_common_pages, "EN", "common"),
+                "catalog": english_continuations(page_catalog(en_temporal_pages, "EN", "temporal") + page_catalog(en_common_pages, "EN", "common"), en_temporal_pages + en_common_pages),
             },
             "LA": {
                 "source": source_descriptor("라틴어.pdf", "82-303, 415-593", "PROPRIUM DE TEMPORE, PROPRIUM DE SANCTIS, and COMMUNIA"),

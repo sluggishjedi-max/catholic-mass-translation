@@ -3194,7 +3194,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "After the Lord was baptized, the heavens were opened, and the Spirit descended upon him like a dove, and the voice of the Father thundered: This is my beloved Son, with whom I am well pleased.",
         "collect": "Almighty ever-living God, who, when Christ had been baptized in the River Jordan and as the Holy Spirit descended upon him, solemnly declared him your beloved Son, grant that your children by adoption, reborn of water and the Holy Spirit, may always be well pleasing to you. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Accept, O Lord, the offerings we have brought to honor the revealing of your beloved Son, so that the oblation of your faithful may be transformed into the sacrifice of him who willed in his compassion to wash away the sins of the world. Who lives and reigns for ever and ever."
+        "prayer_offerings": "Accept, O Lord, the offerings we have brought to honor the revealing of your beloved Son, so that the oblation of your faithful may be transformed into the sacrifice of him who willed in his compassion to wash away the sins of the world. Who lives and reigns for ever and ever.",
+        "communion": "Behold the One of whom John said: I have seen and testified that this is the Son of God.",
+        "prayer_after": "Nourished with these sacred gifts, we humbly entreat your mercy, O Lord, that, faithfully listening to your Only Begotten Son, we may be your children in name and in truth. Through Christ our Lord."
       }
     },
     {
@@ -3203,7 +3205,10 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "kind": "temporal",
       "data": {
         "entrance": "You are merciful to all, O Lord, and despise nothing that you have made. You overlook people’s sins, to bring them to repentance, and you spare them, for you are the Lord our God. The Penitential Act is omitted, and the Distribution of Ashes takes its place.",
-        "collect": "Grant, O Lord, that we may begin with holy fasting this campaign of Christian service, so that, as we take up battle against spiritual evils, we may be armed with weapons of self-restraint. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever."
+        "collect": "Grant, O Lord, that we may begin with holy fasting this campaign of Christian service, so that, as we take up battle against spiritual evils, we may be armed with weapons of self-restraint. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
+        "communion": "He who ponders the law of the Lord day and night will yield fruit in due season.",
+        "prayer_offerings": "As we solemnly offer the annual sacrifice for the beginning of Lent, we entreat you, O Lord, that, through works of penance and charity, we may turn away from harmful pleasures and, cleansed from our sins, may become worthy to celebrate devoutly the Passion of your Son. Who lives and reigns for ever and ever.",
+        "prayer_after": "May the Sacrament we have received sustain us, O Lord, that our Lenten fast may be pleasing to you and be for us a healing remedy. Through Christ our Lord."
       }
     },
     {
@@ -3249,7 +3254,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "When he calls on me, I will answer him; I will deliver him and give him glory, I will grant him length of days.",
         "collect": "Grant, almighty God, through the yearly observances of holy Lent, that we may grow in understanding of the riches hidden in Christ and by worthy conduct pursue their effects. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Give us the right dispositions, O Lord, we pray, to make these offerings, for with them we celebrate the beginning of this venerable and sacred time. Through Christ our Lord."
+        "prayer_offerings": "Give us the right dispositions, O Lord, we pray, to make these offerings, for with them we celebrate the beginning of this venerable and sacred time. Through Christ our Lord.",
+        "communion": "One does not live by bread alone, but by every word that comes forth from the mouth of God.",
+        "prayer_after": "Renewed now with heavenly bread, by which faith is nourished, hope increased, and charity strengthened, we pray, O Lord, that we may learn to hunger for Christ, the true and living Bread, and strive to live by every word which proceeds from your mouth. Through Christ our Lord."
       }
     },
     {
@@ -3331,7 +3338,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "Of you my heart has spoken: Seek his face. It is your face, O Lord, that I seek; hide not your face from me.\nOr:\nCf. Ps 25 (24): 6, 2, 22\nRemember your compassion, O Lord, and your merciful love, for they are from of old. Let not our enemies exult over us. Redeem us, O God of Israel, from all our distress.",
         "collect": "O God, who have commanded us to listen to your beloved Son, be pleased, we pray, to nourish us inwardly by your word, that, with spiritual sight made pure, we may rejoice to behold your glory. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "May this sacrifice, O Lord, we pray, cleanse us of our faults and sanctify your faithful in body and mind for the celebration of the paschal festivities. Through Christ our Lord."
+        "prayer_offerings": "May this sacrifice, O Lord, we pray, cleanse us of our faults and sanctify your faithful in body and mind for the celebration of the paschal festivities. Through Christ our Lord.",
+        "communion": "This is my beloved Son, with whom I am well pleased; listen to him.",
+        "prayer_after": "As we receive these glorious mysteries, we make thanksgiving to you, O Lord, for allowing us while still on earth to be partakers even now of the things of heaven. Through Christ our Lord."
       }
     },
     {
@@ -3413,7 +3422,12 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "My eyes are always on the Lord, for he rescues my feet from the snare. Turn to me and have mercy on me, for I am alone and poor.\nOr:\nCf. Ez 36: 23-26\nWhen I prove my holiness among you, I will gather you from all the foreign lands; and I will pour clean water upon you and cleanse you from all your impurities, and I will give you a new spirit, says the Lord.",
         "collect": "O God, author of every mercy and of all goodness, who in fasting, prayer and almsgiving have shown us a remedy for sin, look graciously on this confession of our lowliness, that we, who are bowed down by our conscience, may always be lifted up by your mercy. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Be pleased, O Lord, with these sacrificial offerings, and grant that we who beseech pardon for our own sins, may take care to forgive our neighbor. Through Christ our Lord."
+        "prayer_offerings": "Be pleased, O Lord, with these sacrificial offerings, and grant that we who beseech pardon for our own sins, may take care to forgive our neighbor. Through Christ our Lord.",
+        "communion": "The sparrow finds a home, and the swallow a nest for her young: by your altars, O Lord of hosts, my King and my God. Blessed are they who dwell in your house, for ever singing your praise.",
+        "prayer_after": "As we receive the pledge of things yet hidden in heaven and are nourished while still on earth with the Bread that comes from on high, we humbly entreat you, O Lord, that what is being brought about in us in mystery may come to true completion. Through Christ our Lord."
+      },
+      "communionByGospel": {
+        "John 4": "For anyone who drinks it, says the Lord, the water I shall give will become in him a spring welling up to eternal life."
       }
     },
     {
@@ -3495,7 +3509,13 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "Rejoice, Jerusalem, and all who love her. Be joyful, all who were in mourning; exult and be satisfied at her consoling breast.",
         "collect": "O God, who through your Word reconcile the human race to yourself in a wonderful way, grant, we pray, that with prompt devotion and eager faith the Christian people may hasten toward the solemn celebrations to come. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "We place before you with joy these offerings, which bring eternal remedy, O Lord, praying that we may both faithfully revere them and present them to you, as is fitting, for the salvation of all the world. Through Christ our Lord."
+        "prayer_offerings": "We place before you with joy these offerings, which bring eternal remedy, O Lord, praying that we may both faithfully revere them and present them to you, as is fitting, for the salvation of all the world. Through Christ our Lord.",
+        "communion": "Jerusalem is built as a city bonded as one together. It is there that the tribes go up, the tribes of the Lord, to praise the name of the Lord.",
+        "prayer_after": "O God, who enlighten everyone who comes into this world, illuminate our hearts, we pray, with the splendor of your grace, that we may always ponder what is worthy and pleasing to your majesty and love you in all sincerity. Through Christ our Lord."
+      },
+      "communionByGospel": {
+        "John 9": "The Lord anointed my eyes: I went, I washed, I saw and I believed in God.",
+        "Luke 15": "You must rejoice, my son, for your brother was dead and has come to life; he was lost and is found."
       }
     },
     {
@@ -3577,7 +3597,13 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "Give me justice, O God, and plead my cause against a nation that is faithless. From the deceitful and cunning rescue me, for you, O God, are my strength.",
         "collect": "By your help, we beseech you, Lord our God, may we walk eagerly in that same charity with which, out of love for the world, your Son handed himself over to death. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Hear us, almighty God, and, having instilled in your servants the teachings of the Christian faith, graciously purify them by the working of this sacrifice. Through Christ our Lord."
+        "prayer_offerings": "Hear us, almighty God, and, having instilled in your servants the teachings of the Christian faith, graciously purify them by the working of this sacrifice. Through Christ our Lord.",
+        "communion": "Amen, Amen I say to you: Unless a grain of wheat falls to the ground and dies, it remains a single grain. But if it dies, it bears much fruit.",
+        "prayer_after": "We pray, almighty God, that we may always be counted among the members of Christ, in whose Body and Blood we have communion. Who lives and reigns for ever and ever."
+      },
+      "communionByGospel": {
+        "John 11": "Everyone who lives and believes in me will not die for ever, says the Lord.",
+        "John 8": "Has no one condemned you, woman? No one, Lord. Neither shall I condemn you. From now on, sin no more."
       }
     },
     {
@@ -4327,7 +4353,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "The Spirit of the Lord has filled the whole world and that which contains all things understands what is said, alleluia.\nOr:\nRom 5: 5; cf. 8: 11\nThe love of God has been poured into our hearts through the Spirit of God dwelling within us, alleluia.",
         "collect": "O God, who by the mystery of today’s great feast sanctify your whole Church in every people and nation, pour out, we pray, the gifts of the Holy Spirit across the face of the earth and, with the divine grace that was at work when the Gospel was first proclaimed, fill now once more the hearts of believers. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Grant, we pray, O Lord, that, as promised by your Son, the Holy Spirit may reveal to us more abundantly the hidden mystery of this sacrifice and graciously lead us into all truth. Through Christ our Lord."
+        "prayer_offerings": "Grant, we pray, O Lord, that, as promised by your Son, the Holy Spirit may reveal to us more abundantly the hidden mystery of this sacrifice and graciously lead us into all truth. Through Christ our Lord.",
+        "communion": "They were all filled with the Holy Spirit and spoke of the marvels of God, alleluia.",
+        "prayer_after": "O God, who bestow heavenly gifts upon your Church, safeguard, we pray, the grace you have given, that the gift of the Holy Spirit poured out upon her may retain all its force and that this spiritual food may gain her abundance of eternal redemption. Through Christ our Lord."
       }
     },
     {
@@ -4745,7 +4773,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "Blest be God the Father, and the Only Begotten Son of God, and also the Holy Spirit, for he has shown us his merciful love.",
         "collect": "God our Father, who by sending into the world the Word of truth and the Spirit of sanctification made known to the human race your wondrous mystery, grant us, we pray, that in professing the true faith, we may acknowledge the Trinity of eternal glory and adore your Unity, powerful in majesty. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Sanctify by the invocation of your name, we pray, O Lord our God, this oblation of our service, and by it make of us an eternal offering to you. Through Christ our Lord."
+        "prayer_offerings": "Sanctify by the invocation of your name, we pray, O Lord our God, this oblation of our service, and by it make of us an eternal offering to you. Through Christ our Lord.",
+        "communion": "Since you are children of God, God has sent into your hearts the Spirit of his Son, the Spirit who cries out: Abba, Father.",
+        "prayer_after": "May receiving this Sacrament, O Lord our God, bring us health of body and soul, as we confess your eternal holy Trinity and undivided Unity. Through Christ our Lord."
       }
     },
     {
@@ -4755,7 +4785,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "He fed them with the finest wheat and satisfied them with honey from the rock.",
         "collect": "O God, who in this wonderful Sacrament have left us a memorial of your Passion, grant us, we pray, so to revere the sacred mysteries of your Body and Blood that we may always experience in ourselves the fruits of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Grant your Church, O Lord, we pray, the gifts of unity and peace, whose signs are to be seen in mystery in the offerings we here present. Through Christ our Lord."
+        "prayer_offerings": "Grant your Church, O Lord, we pray, the gifts of unity and peace, whose signs are to be seen in mystery in the offerings we here present. Through Christ our Lord.",
+        "communion": "Whoever eats my flesh and drinks my blood remains in me and I in him, says the Lord.",
+        "prayer_after": "Grant, O Lord, we pray, that we may delight for all eternity in that share in your divine life, which is foreshadowed in the present age by our reception of your precious Body and Blood. Who live and reign for ever and ever."
       }
     },
     {
@@ -4765,7 +4797,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "The designs of his Heart are from age to age, to rescue their souls from death, and to keep them alive in famine.",
         "collect": "Grant, we pray, almighty God, that we, who glory in the Heart of your beloved Son and recall the wonders of his love for us, may be made worthy to receive an overflowing measure of grace from that fount of heavenly gifts. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "Look, O Lord, we pray, on the surpassing charity in the Heart of your beloved Son, that what we offer may be a gift acceptable to you and an expiation of our offenses. Through Christ our Lord."
+        "prayer_offerings": "Look, O Lord, we pray, on the surpassing charity in the Heart of your beloved Son, that what we offer may be a gift acceptable to you and an expiation of our offenses. Through Christ our Lord.",
+        "communion": "Thus says the Lord: Let whoever is thirsty come to me and drink. Streams of living water will flow from within the one who believes in me.",
+        "prayer_after": "May this sacrament of charity, O Lord, make us fervent with the fire of holy love, so that, drawn always to your Son, we may learn to see him in our neighbor. Through Christ our Lord."
       }
     },
     {
@@ -4775,7 +4809,9 @@ globalThis.localMissalPrayerData.languages["EN"] = {
       "data": {
         "entrance": "How worthy is the Lamb who was slain, to receive power and divinity, and wisdom and strength and honor. To him belong glory and power for ever and ever.",
         "collect": "Almighty ever-living God, whose will is to restore all things in your beloved Son, the King of the universe, grant, we pray, that the whole creation, set free from slavery, may render your majesty service and ceaselessly proclaim your praise. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "As we offer you, O Lord, the sacrifice by which the human race is reconciled to you, we humbly pray that your Son himself may bestow on all nations the gifts of unity and peace. Through Christ our Lord."
+        "prayer_offerings": "As we offer you, O Lord, the sacrifice by which the human race is reconciled to you, we humbly pray that your Son himself may bestow on all nations the gifts of unity and peace. Through Christ our Lord.",
+        "communion": "The Lord sits as King for ever. The Lord will bless his people with peace.",
+        "prayer_after": "Having received the food of immortality, we ask, O Lord, that, glorying in obedience to the commands of Christ, the King of the universe, we may live with him eternally in his heavenly Kingdom. Who lives and reigns for ever and ever."
       }
     },
     {
@@ -5256,7 +5292,8 @@ globalThis.localMissalPrayerData.languages["EN"] = {
         "prayer_after": "May the mysteries we have received, O Lord, on this feast day of the Virgins blessed N. and N. constantly bestir and enlighten us, we pray, so that we may stand ready for the coming of your Son and be admitted to his wedding feast on high. Through Christ our Lord.",
         "entrance": "Here is a wise virgin, from among the number of the prudent, who went forth with lighted lamp to meet Christ (E.T. alleluia).\nOr:\nHow beautiful you are, O virgin of Christ, who were worthy to receive the Lord’s crown, the crown of perpetual virginity (E.T. alleluia).",
         "collect": "Hear us, God our Savior, that, as we rejoice in commemorating the Virgin blessed N., we may be instructed by her loving devotion. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, one God, for ever and ever.",
-        "prayer_offerings": "As we proclaim your wonders, O Lord, in the Virgin blessed N., we humbly implore your majesty that, as her merits are pleasing to you, so, too, our dutiful service may find favor in your sight. Through Christ our Lord."
+        "prayer_offerings": "As we proclaim your wonders, O Lord, in the Virgin blessed N., we humbly implore your majesty that, as her merits are pleasing to you, so, too, our dutiful service may find favor in your sight. Through Christ our Lord.",
+        "communion": "Behold, the Bridegroom is coming; come out to meet Christ the Lord (E.T. alleluia)."
       }
     },
     {

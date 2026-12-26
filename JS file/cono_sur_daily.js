@@ -237,7 +237,7 @@
             const proclamation = reading
                 ? (reference?.title || header).replace(/^\s*[+†✠]\s*/u,'') : header;
             const input=[...(summary ? ['<'+summary+'>'] : []),
-                ...(proclamation && displayHeader ? [proclamation] : []),
+                ...(proclamation && displayHeader && !(key==='psalm' && citation) ? [proclamation] : []),
                 ...(reading && citation ? [citation] : []),
                 ...(detached && citation ? lines.slice(1) : lines)];
             const section=formatSection('ES',key,{text:input.join('\n'),lines:input});

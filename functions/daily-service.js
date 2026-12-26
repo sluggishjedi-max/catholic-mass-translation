@@ -101,7 +101,13 @@ function createDailyService({db,enqueue,logger=console,fetchImpl=fetch,runtimeFa
         try{sourceDocuments=await require('./daily-taiwan').collectTaiwanDocuments({date:request.date,db,fetchImpl});}
         catch(error){if(!/12-(?:24|25)$/u.test(request.date))throw error;}
       }
-      runtime=createRuntime(request,{metadata:await metadata(request.country),fetchImpl:conoSurCountries.has(request.country)?archivedConoSurFetch(db,fetchImpl):fetchImpl,sourceDocuments,ktcgProvider:(date,profile,instance)=>resolveKtcg(date,profile,instance)});
+      let kpvPrayerSupplement;
+      if(request.source==='ktcg' && request.variant==='day'){
+        const daily=await store.get({...request,source:'hanoi',sourceId:'hanoi',profile:''});
+        if(daily?.publishedKind==='collected' && daily.date===request.date && daily.parsed?.sourceUrl
+            && daily.collectionStatus!=='partial')kpvPrayerSupplement=daily.parsed;
+      }
+      runtime=createRuntime(request,{metadata:await metadata(request.country),fetchImpl:conoSurCountries.has(request.country)?archivedConoSurFetch(db,fetchImpl):fetchImpl,sourceDocuments,kpvPrayerSupplement,ktcgProvider:(date,profile,instance)=>resolveKtcg(date,profile,instance)});
       if(request.country==='PT'&&request.date.endsWith('-11-02'))runtime.setSourceDocuments(await require('./daily-portugal').collectPortugalDocuments({date:request.date,context:runtime.portugalContext(),db,fetchImpl}));
       await store.registerVariants(request,runtime.variantChoices());
       const variants=runtime.variants(),registered=new Set(variants);

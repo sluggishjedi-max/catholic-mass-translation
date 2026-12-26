@@ -89,10 +89,10 @@ globalThis.ordoLazyDataManifest = {
   "missal": {
     "KR": "lazy/missal-KR.js?v=85e868827997",
     "VN": "lazy/missal-VN.js?v=9ccc1686044f",
-    "EN": "lazy/missal-EN.js?v=a340c85e785d",
+    "EN": "lazy/missal-EN.js?v=0d1d55a6d637",
     "LA": "lazy/missal-LA.js?v=5ddbafcb2b28"
   },
   "daily": {
-    "TW": "countries/taiwan/taiwan_daily_mass_data.js?v=45f07324bfda"
+    "TW": "countries/taiwan/taiwan_daily_mass_data.js?v=abdcf149c49f"
   }
 };

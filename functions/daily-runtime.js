@@ -15,16 +15,19 @@ function safeSourceUrl(value){
   if(url.protocol!=='https:'||url.username||url.password||url.port||!url.hostname.includes('.')||/^(?:localhost|127\.|10\.|192\.168\.|169\.254\.|172\.(?:1[6-9]|2\d|3[01])\.)/.test(url.hostname)||url.hostname.endsWith('.internal'))throw Error('source-url-not-public');
   return url;
 }
-function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDocuments}={}){
+function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDocuments,kpvPrayerSupplement}={}){
   const country=countryCode(input.country),date=isoDate(input.date),lang=COUNTRIES[country][1];
   const virtualConsole=new VirtualConsole();
   const dom=new JSDOM(bundleFiles().html,{url:new URL(bundleFiles().manifest.htmlFile||'index.html','https://sluggishjedi-max.github.io/catholic-mass-translation/').href,runScripts:'outside-only',pretendToBeVisual:true,virtualConsole});
   const window=dom.window,context=dom.getInternalVMContext();
   const snapshots=[],nativeChoices=new Map(),parsedChoices=new Map(),discoveredSources=new Set(),collectedMasses=new Map();
+  const philippineSource=country==='PH'?require('./daily-philippines').createPhilippineSource(date,fetchImpl):null;
   let snapshotBytes=0;
   const deadline=Date.now()+150000;
   let requests=0;
   window.ordoPrayerEditorPreview=true;window.ordoServerCollector=true;
+  if(country==='JP')window.ordoJapanesePsalmRefrains=require('./japanese-psalm-refrains');
+  if(input.source==='ktcg')window.ordoKpvPrayerSupplement=kpvPrayerSupplement;
   window.ordoSpecialDailyFormularies=require('./special-daily-formularies.json');
   window.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
   window.Headers=Headers;window.Request=Request;window.Response=Response;window.AbortController=AbortController;window.AbortSignal=AbortSignal;
@@ -175,7 +178,20 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
       const document=sourceDocuments?.find(item=>item.id===variant),stored=parsedChoices.get(variant);
       let parsed;
       try{
-        if(stored)parsed=structuredClone(stored.parsed);
+        if(philippineSource&&!stored&&!sourceDocuments){
+          const novena=variant===require('./daily-philippines').NOVENA;
+          try{
+            parsed=await philippineSource(variant,nativeChoices,snapshots);
+            if(!parsed&&novena)throw Error('ph-novena-not-published');
+          }catch(error){
+            if(novena)throw error;
+            console.warn('PH missalette unavailable',date,variant,error.message);
+          }
+        }
+        if(parsed){
+          window.__phParsed=parsed;
+          parsed=run('ordoDailyContent.normalizeParsed(sanitizeDailyAcclamationReferences(__phParsed))');
+        }else if(stored)parsed=structuredClone(stored.parsed);
         else if(sourceDocuments){
           if(!document)throw Error('requested-pdf-mass-not-found');
           if(document.error)throw Error(document.error);
@@ -187,7 +203,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
         window.__parsed=parsed;
         parsed=run('enforceChristmasGospelVariant(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang)');
       }catch(error){
-        if(!/12-(?:24|25)$/u.test(date))throw error;
+        if(!/12-(?:24|25)$/u.test(date)||variant==='ph-christmas-novena')throw error;
         await run('loadChristmasFormularies(getActiveLiturgicalSourceDate())');
         parsed=run('validatedBundledChristmasMass(__collectorInput.lang,getActiveLiturgicalSourceDate(),__collectorInput.country)');
         if(!parsed)throw error;
@@ -205,12 +221,27 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
         }
       }
       window.__parsed=parsed;
-      parsed=run('completeMissingDailyProperSections(enforceChristmasGospelVariant(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang),__collectorInput.lang,getActiveLiturgicalSourceDate())');
+      parsed=run('enforceChristmasGospelVariant(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang)');
       window.__parsed=parsed;
+      // Evaluate completeness only after KPV native readings and matching
+      // supplementary sections have been assembled for this Mass.
+      parsed=input.source==='ktcg'
+        ? await run('applyKpvMissalPrayers(__parsed,getActiveLiturgicalSourceDate())')
+        : run('completeMissingDailyProperSections(__parsed,__collectorInput.lang,getActiveLiturgicalSourceDate())');
+      window.__parsed=parsed;
+      if(parsed.data?.collect && (country==='PH' ||
+          (country==='US' && date>='2021-02-17' && parsed.properSources?.collect?.kind==='missal-supplement'))){
+        // USCCB (Ash Wednesday 2021) and CBCP (Advent 2021) collect
+        // conclusion. Preserve publisher text in the US and leave the Creed alone.
+        const collect=parsed.data.collect;
+        const ending=text=>typeof text==='string'?text.replace(/(Holy Spirit,\s*)one God(?=,\s*for ever and ever)/giu,'$1God'):text;
+        for(const section of [collect,...(collect.options||[])]){
+          if(section.text)section.text=ending(section.text);
+          for(const line of section.lines||[])if(line.text)line.text=ending(line.text);
+        }
+      }
       const validation=run(`({missing:missingCoreDailyReadingSections(__parsed,getActiveLiturgicalSourceDate(),__collectorInput.lang,__collectorInput.country),fixed:countrySpecialMassRecord(getActiveLiturgicalSourceDate(),__collectorInput.country)?.fetchDaily===false})`);
       if(validation.missing.length&&!validation.fixed&&!Object.keys(parsed.data||{}).length)throw Error('incomplete-source:'+validation.missing.join(','));
-      // Store Missal prayers when a public diocesan source supplies them; no AI is used.
-      if(input.source==='ktcg')parsed=await run('applyKpvMissalPrayers(__parsed,getActiveLiturgicalSourceDate())');
       const result=JSON.parse(JSON.stringify(parsed));
       if(input.source==='ktcg'&&runtime.ktcgComparison?.selectedProvider==='ktcgkpv.org'){
         result.sourceUrl='https://ktcgkpv.org/readings/mass-reading';result.sourceName='KTCG · ktcgkpv.org';

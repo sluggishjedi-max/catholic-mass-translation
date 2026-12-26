@@ -55,7 +55,10 @@
   }
   function parse(value, lang, options={}) {
     const code = language(lang);
-    let text = fold(normalizeVerseConjunctions(String(value || '').replace(/[ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ]/g,c => subverses[c])))
+    const referenceText = code === 'JP'
+      ? String(value || '').replace(/^典[\d\s(),、・·]+(?=詩編)/u, '')
+      : String(value || '');
+    let text = fold(normalizeVerseConjunctions(referenceText.replace(/[ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ]/g,c => subverses[c])))
       .replace(/\s*[（(\[]\s*(?:◎|℟|r(?:esp)?\.?|đ\.?|dap\.?|答(?:唱)?|response|refrain|kv\.?|cf\.?|cfr\.?|see|x\.?|vgl\.?)\s*[:：./-]?[^)）\]]*[)）\]]\s*$/iu,'')
       // Vietnamese lectionaries also append the response reference without
       // parentheses (for example "Đ. c.6b" or "Đ. x. c.5").  It is metadata
@@ -99,7 +102,9 @@
       }
       const chapter = hanNumber(match[1]);
       if (!Number.isInteger(chapter) || chapter < 1) return null;
-      const rawVerses = code === 'EN' ? match[4] : match[4].replace(code === 'KR' ? /[—―─](\d+)[,.](\d+)/g : /[—―─](\d+),(\d+)/g,'-$1:$2');
+      // The Cono Sur lectionary uses two hyphens for a cross-chapter range.
+      // Limit this normalization to a numeric chapter and verse endpoint.
+      const rawVerses = code === 'EN' ? match[4] : match[4].replace(code === 'KR' ? /[—―─](\d+)[,.](\d+)/g : /(?:[—―─]|--)(\d+),(\d+)/g,'-$1:$2');
       const commaChapter = entry.id !== 'PSA' && /[,・、]$/u.test(tail.slice(0, -match[4].length));
       const verses = rawVerses.replace(/[ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ]/g,c => subverses[c])
         // Printed Chinese references can delimit the next chapter with a
