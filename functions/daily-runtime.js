@@ -248,6 +248,7 @@ function createRuntime(input,{metadata={},fetchImpl=fetch,ktcgProvider,sourceDoc
       }
       const originals=snapshots.slice(snapshotStart);
       if(stored)originals.push(...stored.snapshots);
+      if(country==='VN')require('./daily-vietnamese-readings').normalizeVietnameseReadings(result,originals);
       if(!originals.length)originals.push({url:'app-bundle://'+PARSER_REVISION+'/'+country+'/'+date+'/'+variant,status:200,kind:'compiled-data',body:JSON.stringify({parsed:result})});
       collectedMasses.set(variant,{parsed:result,snapshots:originals});
       return {parsed:result,validation:{complete:!validation.missing.length||validation.fixed,missing:validation.missing,fixed:validation.fixed},parserRevision:PARSER_REVISION,snapshots:originals,fingerprint:digest({parsed:result,sources:originals.filter(s=>s.status===200&&!s.verification).map(s=>({url:s.url,body:s.body.replace(/\r\n/g,'\n').trim()})).sort((a,b)=>a.url.localeCompare(b.url))})};
